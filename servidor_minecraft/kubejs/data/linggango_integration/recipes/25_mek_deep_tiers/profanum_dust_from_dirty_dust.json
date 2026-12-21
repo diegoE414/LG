@@ -1,0 +1,11 @@
+{
+  "type": "mekanism:enriching",
+  "input": {
+    "ingredient": {
+      "tag": "mekanism:dirty_dusts/profanum"
+    }
+  },
+  "output": {
+    "item": "linggango_tweaks:profanum_dust"
+  }
+}

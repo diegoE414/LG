@@ -1,0 +1,44 @@
+
+#Drop shadows under items in menus, the hotbar and JEI.
+#Always off while graphics are set to Fast.
+[general]
+	#Draw item drop shadows.
+	enabled = false
+	#Shadow colour as #RRGGBB.
+	color = "#000000"
+	#Shadow opacity, 0 is invisible and 255 is solid.
+	#Range: 0 ~ 255
+	alpha = 99
+	#How many pixels right of the item the shadow sits. Negative moves it left.
+	#Range: -8 ~ 8
+	x_offset = 1
+	#How many pixels below the item the shadow sits. Negative moves it up.
+	#Range: -8 ~ 8
+	y_offset = 1
+	#Lift items a little towards the screen so the shadow always has room behind them.
+	#Turn off only if another mod's overlays end up under items.
+	offset_items = true
+
+#Where shadows are drawn.
+[where]
+	hotbar = true
+	slots = true
+	#The item under the mouse.
+	hovered = true
+	#The item carried on the mouse.
+	cursor = true
+	#Items outside real slots, such as the JEI ingredient list, recipe pages and the advancements screen.
+	elsewhere = true
+
+#Clip the shadow to its slot so it never spills over the slot border.
+[crop]
+	hotbar = true
+	slots = true
+	hovered = true
+
+[items]
+	#Items and #tags whose shadow is drawn at half opacity, like glass.
+	translucent = ["#c:glass_blocks", "#c:glass_panes", "#forge:glass", "#forge:glass_panes", "minecraft:beacon"]
+	#Items and #tags that never get a shadow.
+	transparent = []
+

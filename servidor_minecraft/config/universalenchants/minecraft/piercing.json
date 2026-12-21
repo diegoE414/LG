@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 2,
+  "items": [
+    "$minecraft:crossbow",
+    "biomancy:injector",
+    "celestisynth:rainfall_serenity",
+    "enigmaticaddons:astral_spear",
+    "$minecraft:trident",
+    "$minecraft:bow"
+  ],
+  "incompatible": [
+    "minecraft:efficiency",
+    "enigmaticlegacy:sharpshooter"
+  ]
+}

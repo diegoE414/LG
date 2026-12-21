@@ -1,0 +1,28 @@
+{
+  "type": "mekanism:enriching",
+  "conditions": [
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "forge:ores/regalium"
+      }
+    },
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "forge:ingots/regalium"
+      }
+    }
+  ],
+  "input": {
+    "ingredient": {
+      "tag": "forge:ores/regalium"
+    }
+  },
+  "output": {
+    "count": 2,
+    "item": "undergarden:regalium_crystal"
+  }
+}

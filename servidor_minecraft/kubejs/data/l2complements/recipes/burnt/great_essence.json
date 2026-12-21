@@ -1,0 +1,10 @@
+{
+  "type": "l2complements:burnt",
+  "chance": 625,
+  "ingredient": {
+    "item": "knightlib:great_essence"
+  },
+  "result": {
+    "item": "l2complements:heirophant_green"
+  }
+}

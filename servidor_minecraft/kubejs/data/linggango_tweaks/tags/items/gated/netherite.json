@@ -1,0 +1,1329 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "adamsarsplus:generals_wheel",
+      "required": false
+    },
+    {
+      "id": "animus:blood_orb_transcendent",
+      "required": false
+    },
+    {
+      "id": "animus:crystallized_demon_will_block",
+      "required": false
+    },
+    {
+      "id": "animus:sigil_free_soul",
+      "required": false
+    },
+    {
+      "id": "animus:sigil_heavenly_wrath",
+      "required": false
+    },
+    {
+      "id": "animus:sigil_temporal_dominance",
+      "required": false
+    },
+    {
+      "id": "animus:sigil_transposition",
+      "required": false
+    },
+    {
+      "id": "ars_elemental:air_focus",
+      "required": false
+    },
+    {
+      "id": "ars_elemental:air_turret",
+      "required": false
+    },
+    {
+      "id": "ars_elemental:earth_focus",
+      "required": false
+    },
+    {
+      "id": "ars_elemental:earth_turret",
+      "required": false
+    },
+    {
+      "id": "ars_elemental:fire_focus",
+      "required": false
+    },
+    {
+      "id": "ars_elemental:fire_turret",
+      "required": false
+    },
+    {
+      "id": "ars_elemental:manipulation_turret",
+      "required": false
+    },
+    {
+      "id": "ars_elemental:necrotic_focus",
+      "required": false
+    },
+    {
+      "id": "ars_elemental:water_focus",
+      "required": false
+    },
+    {
+      "id": "ars_elemental:water_turret",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:archmage_spell_book",
+      "required": false
+    },
+    {
+      "id": "bloodmagic:archmagebloodorb",
+      "required": false
+    },
+    {
+      "id": "celestisynth:celestial_spell_book",
+      "required": false
+    },
+    {
+      "id": "celestisynth:starlit_factory",
+      "required": false
+    },
+    {
+      "id": "compactmachines:machine_normal",
+      "required": false
+    },
+    {
+      "id": "compactmachines:machine_small",
+      "required": false
+    },
+    {
+      "id": "compactmachines:machine_tiny",
+      "required": false
+    },
+    {
+      "id": "compactmachines:personal_shrinking_device",
+      "required": false
+    },
+    {
+      "id": "compactmachines:tunnel",
+      "required": false
+    },
+    {
+      "id": "covenant_of_the_seven:all_seeing_eye",
+      "required": false
+    },
+    {
+      "id": "covenant_of_the_seven:benediction_charm",
+      "required": false
+    },
+    {
+      "id": "covenant_of_the_seven:deliverance_albarest",
+      "required": false
+    },
+    {
+      "id": "covenant_of_the_seven:divine_scroll",
+      "required": false
+    },
+    {
+      "id": "covenant_of_the_seven:holy_stone",
+      "required": false
+    },
+    {
+      "id": "covenant_of_the_seven:mnestia_raiment",
+      "required": false
+    },
+    {
+      "id": "covenant_of_the_seven:potioneer_pearl",
+      "required": false
+    },
+    {
+      "id": "covenant_of_the_seven:the_just",
+      "required": false
+    },
+    {
+      "id": "create_fantasizing:compact_wind_engine",
+      "required": false
+    },
+    {
+      "id": "create_new_age:netherite_magnet",
+      "required": false
+    },
+    {
+      "id": "createoreexcavation:netherite_drill",
+      "required": false
+    },
+    {
+      "id": "darkermagic:volume_of_the_deep",
+      "required": false
+    },
+    {
+      "id": "enigmaticaddons:avarice_ring",
+      "required": false
+    },
+    {
+      "id": "enigmaticaddons:bless_amplifier",
+      "required": false
+    },
+    {
+      "id": "enigmaticaddons:extradimensional_scepter",
+      "required": false
+    },
+    {
+      "id": "enigmaticaddons:illusion_lantern",
+      "required": false
+    },
+    {
+      "id": "enigmaticaddons:lost_engine",
+      "required": false
+    },
+    {
+      "id": "enigmaticaddons:night_scroll",
+      "required": false
+    },
+    {
+      "id": "enigmaticaddons:scorched_charm",
+      "required": false
+    },
+    {
+      "id": "enigmaticaddons:the_bless",
+      "required": false
+    },
+    {
+      "id": "enigmaticaddons:thunder_scroll",
+      "required": false
+    },
+    {
+      "id": "enigmaticaddons:totem_of_malice",
+      "required": false
+    },
+    {
+      "id": "enigmaticlegacy:avarice_scroll",
+      "required": false
+    },
+    {
+      "id": "enigmaticlegacy:berserk_charm",
+      "required": false
+    },
+    {
+      "id": "enigmaticlegacy:cursed_scroll",
+      "required": false
+    },
+    {
+      "id": "enigmaticlegacy:enchanter_pearl",
+      "required": false
+    },
+    {
+      "id": "enigmaticlegacy:infernal_shield",
+      "required": false
+    },
+    {
+      "id": "enigmaticlegacy:monster_charm",
+      "required": false
+    },
+    {
+      "id": "enigmaticlegacy:soul_compass",
+      "required": false
+    },
+    {
+      "id": "enigmaticlegacy:the_twist",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:elite_personal_barrel",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:elite_personal_chest",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:elite_solar_generator",
+      "required": false
+    },
+    {
+      "id": "experienceobelisk:fortuitous_amulet",
+      "required": false
+    },
+    {
+      "id": "experienceobelisk:memory_tablet",
+      "required": false
+    },
+    {
+      "id": "extrahnn:blank_extra_data_model",
+      "required": false
+    },
+    {
+      "id": "extrahnn:merger_camera",
+      "required": false
+    },
+    {
+      "id": "extrahnn:setting_card",
+      "required": false
+    },
+    {
+      "id": "extrahnn:ultimate_loot_fabricator_v1",
+      "required": false
+    },
+    {
+      "id": "extrahnn:ultimate_sim_chamber_v1",
+      "required": false
+    },
+    {
+      "id": "extrahnn:upgrade_speed",
+      "required": false
+    },
+    {
+      "id": "goety:arca_compass",
+      "required": false
+    },
+    {
+      "id": "goety:bygone_scroll",
+      "required": false
+    },
+    {
+      "id": "goety:heart_of_the_night",
+      "required": false
+    },
+    {
+      "id": "goety:hogging_focus",
+      "required": false
+    },
+    {
+      "id": "goety:meteor_shower_focus",
+      "required": false
+    },
+    {
+      "id": "goety:nameless_staff",
+      "required": false
+    },
+    {
+      "id": "goety:wither_skull_focus",
+      "required": false
+    },
+    {
+      "id": "goety_cataclysm:extinct_flame_focus",
+      "required": false
+    },
+    {
+      "id": "goety_cataclysm:flare_bomb_focus",
+      "required": false
+    },
+    {
+      "id": "goety_revelation:god_forging_scroll",
+      "required": false
+    },
+    {
+      "id": "goety_revelation:halo_of_the_end",
+      "required": false
+    },
+    {
+      "id": "goety_revelation:revelation_focus",
+      "required": false
+    },
+    {
+      "id": "goety_revelation:runestone_engraved_table",
+      "required": false
+    },
+    {
+      "id": "goety_revelation:the_needle",
+      "required": false
+    },
+    {
+      "id": "goety_revelation:wither_quietus_focus",
+      "required": false
+    },
+    {
+      "id": "goetyawaken:access_focus",
+      "required": false
+    },
+    {
+      "id": "goetyawaken:agony_focus",
+      "required": false
+    },
+    {
+      "id": "goetyawaken:blood_rain_focus",
+      "required": false
+    },
+    {
+      "id": "goetyawaken:burning_shield_focus",
+      "required": false
+    },
+    {
+      "id": "goetyawaken:champion_focus",
+      "required": false
+    },
+    {
+      "id": "goetyawaken:chasing_flame_focus",
+      "required": false
+    },
+    {
+      "id": "goetyawaken:fireball_feast_focus",
+      "required": false
+    },
+    {
+      "id": "goetyawaken:great_meteor_focus",
+      "required": false
+    },
+    {
+      "id": "goetyawaken:heaven_rift_focus",
+      "required": false
+    },
+    {
+      "id": "goetyawaken:nether_reactor_core",
+      "required": false
+    },
+    {
+      "id": "goetyawaken:ruby_grimoire",
+      "required": false
+    },
+    {
+      "id": "hexerei:broom_netherite_tip",
+      "required": false
+    },
+    {
+      "id": "hexerei:mahogany_broom",
+      "required": false
+    },
+    {
+      "id": "hexerei:warhammer",
+      "required": false
+    },
+    {
+      "id": "industrialforegoing:advanced_black_hole_tank",
+      "required": false
+    },
+    {
+      "id": "industrialforegoing:advanced_black_hole_unit",
+      "required": false
+    },
+    {
+      "id": "industrialforegoing:efficiency_addon_2",
+      "required": false
+    },
+    {
+      "id": "industrialforegoing:enchantment_applicator",
+      "required": false
+    },
+    {
+      "id": "industrialforegoing:enchantment_extractor",
+      "required": false
+    },
+    {
+      "id": "industrialforegoing:enchantment_factory",
+      "required": false
+    },
+    {
+      "id": "industrialforegoing:enchantment_sorter",
+      "required": false
+    },
+    {
+      "id": "industrialforegoing:fluid_laser_base",
+      "required": false
+    },
+    {
+      "id": "industrialforegoing:fluid_sieving_machine",
+      "required": false
+    },
+    {
+      "id": "industrialforegoing:infinity_backpack",
+      "required": false
+    },
+    {
+      "id": "industrialforegoing:infinity_charger",
+      "required": false
+    },
+    {
+      "id": "industrialforegoing:infinity_drill",
+      "required": false
+    },
+    {
+      "id": "industrialforegoing:infinity_hammer",
+      "required": false
+    },
+    {
+      "id": "industrialforegoing:infinity_launcher",
+      "required": false
+    },
+    {
+      "id": "industrialforegoing:infinity_saw",
+      "required": false
+    },
+    {
+      "id": "industrialforegoing:infinity_trident",
+      "required": false
+    },
+    {
+      "id": "industrialforegoing:material_stonework_factory",
+      "required": false
+    },
+    {
+      "id": "industrialforegoing:mob_crusher",
+      "required": false
+    },
+    {
+      "id": "industrialforegoing:mob_duplicator",
+      "required": false
+    },
+    {
+      "id": "industrialforegoing:mycelial_crimed",
+      "required": false
+    },
+    {
+      "id": "industrialforegoing:mycelial_death",
+      "required": false
+    },
+    {
+      "id": "industrialforegoing:mycelial_disenchantment",
+      "required": false
+    },
+    {
+      "id": "industrialforegoing:mycelial_ender",
+      "required": false
+    },
+    {
+      "id": "industrialforegoing:mycelial_explosive",
+      "required": false
+    },
+    {
+      "id": "industrialforegoing:mycelial_magma",
+      "required": false
+    },
+    {
+      "id": "industrialforegoing:mycelial_potion",
+      "required": false
+    },
+    {
+      "id": "industrialforegoing:mycelial_rocket",
+      "required": false
+    },
+    {
+      "id": "industrialforegoing:mycelial_slimey",
+      "required": false
+    },
+    {
+      "id": "industrialforegoing:ore_laser_base",
+      "required": false
+    },
+    {
+      "id": "industrialforegoing:potion_brewer",
+      "required": false
+    },
+    {
+      "id": "industrialforegoing:processing_addon_2",
+      "required": false
+    },
+    {
+      "id": "industrialforegoing:speed_addon_2",
+      "required": false
+    },
+    {
+      "id": "industrialforegoing:stasis_chamber",
+      "required": false
+    },
+    {
+      "id": "industrialforegoing:washing_factory",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:cursed_doll_spell_book",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:dragonskin_spell_book",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:ice_spell_book",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:necronomicon_spell_book",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:netherite_spell_book",
+      "required": false
+    },
+    {
+      "id": "linggango_tweaks:linggangoonium_ingot",
+      "required": false
+    },
+    {
+      "id": "linggango_tweaks:magic_vessel",
+      "required": false
+    },
+    {
+      "id": "linggango_tweaks:purified_shard_of_compressed_mana",
+      "required": false
+    },
+    {
+      "id": "linggango_tweaks:sanguine_alembic",
+      "required": false
+    },
+    {
+      "id": "linggango_tweaks:shard_of_compressed_mana",
+      "required": false
+    },
+    {
+      "id": "linggango_tweaks:tartaric_foundry",
+      "required": false
+    },
+    {
+      "id": "mahoutsukai:fog_projector",
+      "required": false
+    },
+    {
+      "id": "mahoutsukai:mana_circuit",
+      "required": false
+    },
+    {
+      "id": "mahoutsukai:mystic_code_first_sorcery",
+      "required": false
+    },
+    {
+      "id": "mahoutsukai:scroll_black_flame",
+      "required": false
+    },
+    {
+      "id": "mahoutsukai:scroll_death_collection",
+      "required": false
+    },
+    {
+      "id": "mahoutsukai:scroll_fay_sight",
+      "required": false
+    },
+    {
+      "id": "mahoutsukai:scroll_insight",
+      "required": false
+    },
+    {
+      "id": "mahoutsukai:scroll_mystic_eyes",
+      "required": false
+    },
+    {
+      "id": "mahoutsukai:scroll_prediction",
+      "required": false
+    },
+    {
+      "id": "mahoutsukai:scroll_reversion_eyes",
+      "required": false
+    },
+    {
+      "id": "mahoutsukai:staff_emrys",
+      "required": false
+    },
+    {
+      "id": "mekanism:advanced_induction_cell",
+      "required": false
+    },
+    {
+      "id": "mekanism:advanced_induction_provider",
+      "required": false
+    },
+    {
+      "id": "mekanism:advanced_injecting_factory",
+      "required": false
+    },
+    {
+      "id": "mekanism:basic_induction_cell",
+      "required": false
+    },
+    {
+      "id": "mekanism:basic_induction_provider",
+      "required": false
+    },
+    {
+      "id": "mekanism:basic_injecting_factory",
+      "required": false
+    },
+    {
+      "id": "mekanism:chemical_dissolution_chamber",
+      "required": false
+    },
+    {
+      "id": "mekanism:chemical_injection_chamber",
+      "required": false
+    },
+    {
+      "id": "mekanism:dosimeter",
+      "required": false
+    },
+    {
+      "id": "mekanism:elite_bin",
+      "required": false
+    },
+    {
+      "id": "mekanism:elite_chemical_tank",
+      "required": false
+    },
+    {
+      "id": "mekanism:elite_combining_factory",
+      "required": false
+    },
+    {
+      "id": "mekanism:elite_compressing_factory",
+      "required": false
+    },
+    {
+      "id": "mekanism:elite_crushing_factory",
+      "required": false
+    },
+    {
+      "id": "mekanism:elite_energy_cube",
+      "required": false
+    },
+    {
+      "id": "mekanism:elite_enriching_factory",
+      "required": false
+    },
+    {
+      "id": "mekanism:elite_fluid_tank",
+      "required": false
+    },
+    {
+      "id": "mekanism:elite_infusing_factory",
+      "required": false
+    },
+    {
+      "id": "mekanism:elite_injecting_factory",
+      "required": false
+    },
+    {
+      "id": "mekanism:elite_logistical_transporter",
+      "required": false
+    },
+    {
+      "id": "mekanism:elite_mechanical_pipe",
+      "required": false
+    },
+    {
+      "id": "mekanism:elite_pressurized_tube",
+      "required": false
+    },
+    {
+      "id": "mekanism:elite_purifying_factory",
+      "required": false
+    },
+    {
+      "id": "mekanism:elite_sawing_factory",
+      "required": false
+    },
+    {
+      "id": "mekanism:elite_smelting_factory",
+      "required": false
+    },
+    {
+      "id": "mekanism:elite_thermodynamic_conductor",
+      "required": false
+    },
+    {
+      "id": "mekanism:elite_tier_installer",
+      "required": false
+    },
+    {
+      "id": "mekanism:elite_universal_cable",
+      "required": false
+    },
+    {
+      "id": "mekanism:geiger_counter",
+      "required": false
+    },
+    {
+      "id": "mekanism:hazmat_boots",
+      "required": false
+    },
+    {
+      "id": "mekanism:hazmat_gown",
+      "required": false
+    },
+    {
+      "id": "mekanism:hazmat_mask",
+      "required": false
+    },
+    {
+      "id": "mekanism:hazmat_pants",
+      "required": false
+    },
+    {
+      "id": "mekanism:induction_casing",
+      "required": false
+    },
+    {
+      "id": "mekanism:induction_port",
+      "required": false
+    },
+    {
+      "id": "mekanism:isotopic_centrifuge",
+      "required": false
+    },
+    {
+      "id": "mekanism:jetpack_armored",
+      "required": false
+    },
+    {
+      "id": "mekanism:modification_station",
+      "required": false
+    },
+    {
+      "id": "mekanism:module_attack_amplification_unit",
+      "required": false
+    },
+    {
+      "id": "mekanism:module_energy_unit",
+      "required": false
+    },
+    {
+      "id": "mekanism:radioactive_waste_barrel",
+      "required": false
+    },
+    {
+      "id": "mekanism:reprocessed_fissile_fragment",
+      "required": false
+    },
+    {
+      "id": "mekanism:shard_copper",
+      "required": false
+    },
+    {
+      "id": "mekanism:shard_gold",
+      "required": false
+    },
+    {
+      "id": "mekanism:shard_iron",
+      "required": false
+    },
+    {
+      "id": "mekanism:shard_lead",
+      "required": false
+    },
+    {
+      "id": "mekanism:shard_osmium",
+      "required": false
+    },
+    {
+      "id": "mekanism:shard_tin",
+      "required": false
+    },
+    {
+      "id": "mekanism:shard_uranium",
+      "required": false
+    },
+    {
+      "id": "mekanism:solar_neutron_activator",
+      "required": false
+    },
+    {
+      "id": "mekanismgenerators:control_rod_assembly",
+      "required": false
+    },
+    {
+      "id": "mekanismgenerators:electromagnetic_coil",
+      "required": false
+    },
+    {
+      "id": "mekanismgenerators:fission_fuel_assembly",
+      "required": false
+    },
+    {
+      "id": "mekanismgenerators:fission_reactor_casing",
+      "required": false
+    },
+    {
+      "id": "mekanismgenerators:fission_reactor_logic_adapter",
+      "required": false
+    },
+    {
+      "id": "mekanismgenerators:fission_reactor_port",
+      "required": false
+    },
+    {
+      "id": "mekanismgenerators:reactor_glass",
+      "required": false
+    },
+    {
+      "id": "mekanismgenerators:rotational_complex",
+      "required": false
+    },
+    {
+      "id": "mekanismgenerators:saturating_condenser",
+      "required": false
+    },
+    {
+      "id": "mekanismgenerators:turbine_blade",
+      "required": false
+    },
+    {
+      "id": "mekanismgenerators:turbine_casing",
+      "required": false
+    },
+    {
+      "id": "mekanismgenerators:turbine_rotor",
+      "required": false
+    },
+    {
+      "id": "mekanismgenerators:turbine_valve",
+      "required": false
+    },
+    {
+      "id": "mekanismgenerators:turbine_vent",
+      "required": false
+    },
+    {
+      "id": "mekaweapons:meka_gun",
+      "required": false
+    },
+    {
+      "id": "mekaweapons:module_arrowenergy_unit",
+      "required": false
+    },
+    {
+      "id": "mekaweapons:module_attackamplification_unit",
+      "required": false
+    },
+    {
+      "id": "mekaweapons:module_autofire_unit",
+      "required": false
+    },
+    {
+      "id": "mekaweapons:module_drawspeed_unit",
+      "required": false
+    },
+    {
+      "id": "mekaweapons:module_looting_unit",
+      "required": false
+    },
+    {
+      "id": "mekaweapons:module_sweeping_unit",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:absorption_iv_augment",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:attack_aoe_ii_augment",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:blaze_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:blaze_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:blazing_crystal_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:blazing_crystal_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:constantan_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:constantan_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:electrum_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:electrum_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:end_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:end_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:enderman_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:enderman_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:energized_steel_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:energized_steel_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:experience_droplet",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:experience_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:experience_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:fluix_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:fluix_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:fluorite_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:fluorite_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:ghast_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:ghast_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:gold_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:gold_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:haste_ii_augment",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:health_boost_iv_augment",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:hop_graphite_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:hop_graphite_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:hunger_resistance_augment",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:imperium_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:imperium_farmland",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:imperium_furnace",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:imperium_growth_accelerator",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:imperium_upgrade",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:imperium_watering_can",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:invar_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:invar_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:jump_boost_iii_augment",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:lapis_lazuli_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:lapis_lazuli_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:lumium_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:lumium_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:mining_aoe_iii_augment",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:mining_fatigue_resistance_augment",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:mithril_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:mithril_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:nickel_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:nickel_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:osmium_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:osmium_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:pathing_aoe_iv_augment",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:poison_resistance_augment",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:refined_glowstone_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:refined_glowstone_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:refined_obsidian_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:refined_obsidian_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:rose_gold_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:rose_gold_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:ruby_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:ruby_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:sapphire_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:sapphire_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:signalum_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:signalum_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:soulium_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:soulium_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:soulium_spawner",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:speed_iii_augment",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:steel_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:steel_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:strength_ii_augment",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:tilling_aoe_iii_augment",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:uranium_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:uranium_seeds",
+      "required": false
+    },
+    {
+      "id": "naturesaura:blast_furnace_booster",
+      "required": false
+    },
+    {
+      "id": "naturesaura:break_prevention",
+      "required": false
+    },
+    {
+      "id": "naturesaura:chunk_loader",
+      "required": false
+    },
+    {
+      "id": "naturesaura:death_ring",
+      "required": false
+    },
+    {
+      "id": "naturesaura:ender_access",
+      "required": false
+    },
+    {
+      "id": "naturesaura:ender_crate",
+      "required": false
+    },
+    {
+      "id": "naturesaura:field_creator",
+      "required": false
+    },
+    {
+      "id": "naturesaura:firework_generator",
+      "required": false
+    },
+    {
+      "id": "naturesaura:generator_limit_remover",
+      "required": false
+    },
+    {
+      "id": "naturesaura:lower_limiter",
+      "required": false
+    },
+    {
+      "id": "naturesaura:mover_cart",
+      "required": false
+    },
+    {
+      "id": "naturesaura:netherite_finder",
+      "required": false
+    },
+    {
+      "id": "naturesaura:rf_converter",
+      "required": false
+    },
+    {
+      "id": "naturesaura:shockwave_creator",
+      "required": false
+    },
+    {
+      "id": "naturesaura:time_changer",
+      "required": false
+    },
+    {
+      "id": "naturesaura:weather_changer",
+      "required": false
+    },
+    {
+      "id": "roacw:evasion_scarf",
+      "required": false
+    },
+    {
+      "id": "roacw:high_ruler_shield",
+      "required": false
+    },
+    {
+      "id": "sanguine_networks:virtual_sacrificer",
+      "required": false
+    },
+    {
+      "id": "somakespells:burning_magma_2_spell_book",
+      "required": false
+    },
+    {
+      "id": "somakespells:dawnlit_gospel_2_spell_book",
+      "required": false
+    },
+    {
+      "id": "somakespells:frostvein_codex_2_spell_book",
+      "required": false
+    },
+    {
+      "id": "somakespells:invoker_canon_2_spell_book",
+      "required": false
+    },
+    {
+      "id": "somakespells:sanguine_testament_2_spell_book",
+      "required": false
+    },
+    {
+      "id": "somakespells:starless_grimoire_2_spell_book",
+      "required": false
+    },
+    {
+      "id": "somakespells:stoneheart_codex_2_spell_book",
+      "required": false
+    },
+    {
+      "id": "somakespells:stormcaller_lexicon_2_spell_book",
+      "required": false
+    },
+    {
+      "id": "somakespells:tidebound_2_spell_book",
+      "required": false
+    },
+    {
+      "id": "somakespells:verdant_testament_2_spell_book",
+      "required": false
+    },
+    {
+      "id": "somakespells:voidbound_codex_2_spell_book",
+      "required": false
+    },
+    {
+      "id": "traveloptics:sanctified_spell_slot_upgrade",
+      "required": false
+    }
+  ]
+}

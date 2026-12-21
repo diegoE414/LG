@@ -1,0 +1,13 @@
+{
+  "tier": "gold",
+  "color": "E3C27A",
+  "soul": "legendary_monsters:dune_sentinel",
+  "entities": {
+    "legendary_monsters:dune_sentinel": {
+      "health": 550,
+      "armor": 15,
+      "damage": 0.938,
+      "drops": true
+    }
+  }
+}

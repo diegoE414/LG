@@ -1,0 +1,24 @@
+{
+  "type": "ae2:inscriber",
+  "mode": "press",
+  "ingredients": {
+    "top": {
+      "item": "ae2:logic_processor"
+    },
+    "middle": {
+      "item": "minecraft:emerald"
+    },
+    "bottom": {
+      "item": "ae2:calculation_processor"
+    }
+  },
+  "result": {
+    "item": "armageddon_mod:builder_stone"
+  },
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "ae2"
+    }
+  ]
+}

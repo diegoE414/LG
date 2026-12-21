@@ -1,0 +1,10 @@
+{
+  "type": "l2complements:burnt",
+  "chance": 3,
+  "ingredient": {
+    "item": "linggango_tweaks:hostile_core"
+  },
+  "result": {
+    "item": "l2hostility:hostility_essence"
+  }
+}

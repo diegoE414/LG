@@ -1,0 +1,1192 @@
+{
+  "simplyswords:gold_glaive": [
+    {
+      "attribute": "forge:entity_reach",
+      "value": 0.15,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.04,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.03,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplyswords:gold_greataxe": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.07,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:life_steal",
+      "value": 0.012,
+      "operation": "ADDITION"
+    }
+  ],
+  "simplyswords:gold_greathammer": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.07,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:life_steal",
+      "value": 0.012,
+      "operation": "ADDITION"
+    }
+  ],
+  "simplyswords:gold_halberd": [
+    {
+      "attribute": "forge:entity_reach",
+      "value": 0.15,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.04,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.03,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplyswords:gold_katana": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.06,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplyswords:gold_longsword": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.06,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplyswords:gold_rapier": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.06,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplyswords:gold_sai": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.06,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplyswords:gold_scythe": [
+    {
+      "attribute": "forge:entity_reach",
+      "value": 0.15,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.04,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.03,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplyswords:gold_spear": [
+    {
+      "attribute": "forge:entity_reach",
+      "value": 0.15,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.04,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.03,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplyswords:gold_twinblade": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.06,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplyswords:gold_warglaive": [
+    {
+      "attribute": "forge:entity_reach",
+      "value": 0.15,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.04,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.03,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplyswords:harbinger": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplyswords:hearthflame": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.18,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.12,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplyswords:hiveheart": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplyswords:icewhisper": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.15,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplyswords:ionbound_stormscale": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.24,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.16,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplyswords:iron_chakram": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.03,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.02,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplyswords:iron_claymore": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.035,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:life_steal",
+      "value": 0.006,
+      "operation": "ADDITION"
+    }
+  ],
+  "simplyswords:iron_cutlass": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.03,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.02,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplyswords:iron_glaive": [
+    {
+      "attribute": "forge:entity_reach",
+      "value": 0.075,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.02,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.015,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplyswords:iron_greataxe": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.035,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:life_steal",
+      "value": 0.006,
+      "operation": "ADDITION"
+    }
+  ],
+  "simplyswords:iron_greathammer": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.035,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:life_steal",
+      "value": 0.006,
+      "operation": "ADDITION"
+    }
+  ],
+  "simplyswords:iron_halberd": [
+    {
+      "attribute": "forge:entity_reach",
+      "value": 0.075,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.02,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.015,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplyswords:iron_katana": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.03,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.02,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplyswords:iron_longsword": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.03,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.02,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplyswords:iron_rapier": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.03,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.02,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplyswords:iron_sai": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.03,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.02,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplyswords:iron_scythe": [
+    {
+      "attribute": "forge:entity_reach",
+      "value": 0.075,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.02,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.015,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplyswords:iron_spear": [
+    {
+      "attribute": "forge:entity_reach",
+      "value": 0.075,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.02,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.015,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplyswords:iron_twinblade": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.03,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.02,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplyswords:iron_warglaive": [
+    {
+      "attribute": "forge:entity_reach",
+      "value": 0.075,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.02,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.015,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplyswords:livyatan": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.15,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplyswords:magiblade": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplyswords:magiscythe": [
+    {
+      "attribute": "forge:entity_reach",
+      "value": 0.3,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.08,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.06,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplyswords:magispear": [
+    {
+      "attribute": "forge:entity_reach",
+      "value": 0.3,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.08,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.06,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplyswords:mjolnir": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.18,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.12,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplyswords:molten_edge": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplyswords:netherite_chakram": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplyswords:netherite_claymore": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.14,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:life_steal",
+      "value": 0.024,
+      "operation": "ADDITION"
+    }
+  ],
+  "simplyswords:netherite_cutlass": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplyswords:netherite_glaive": [
+    {
+      "attribute": "forge:entity_reach",
+      "value": 0.3,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.08,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.06,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplyswords:netherite_greataxe": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.14,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:life_steal",
+      "value": 0.024,
+      "operation": "ADDITION"
+    }
+  ],
+  "simplyswords:netherite_greathammer": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.14,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:life_steal",
+      "value": 0.024,
+      "operation": "ADDITION"
+    }
+  ],
+  "simplyswords:netherite_halberd": [
+    {
+      "attribute": "forge:entity_reach",
+      "value": 0.3,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.08,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.06,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplyswords:netherite_katana": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplyswords:netherite_longsword": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplyswords:netherite_rapier": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplyswords:netherite_sai": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplyswords:netherite_scythe": [
+    {
+      "attribute": "forge:entity_reach",
+      "value": 0.3,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.08,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.06,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplyswords:netherite_spear": [
+    {
+      "attribute": "forge:entity_reach",
+      "value": 0.3,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.08,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.06,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplyswords:netherite_twinblade": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplyswords:netherite_warglaive": [
+    {
+      "attribute": "forge:entity_reach",
+      "value": 0.3,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.08,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.06,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplyswords:ribboncleaver": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.14,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:life_steal",
+      "value": 0.024,
+      "operation": "ADDITION"
+    }
+  ],
+  "simplyswords:riftmane": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.18,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.12,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplyswords:righteous_relic": [
+    {
+      "attribute": "irons_spellbooks:spell_power",
+      "value": 0.14,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:cooldown_reduction",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplyswords:runic_chakram": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplyswords:runic_claymore": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.14,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:life_steal",
+      "value": 0.024,
+      "operation": "ADDITION"
+    }
+  ],
+  "simplyswords:runic_cutlass": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplyswords:runic_glaive": [
+    {
+      "attribute": "forge:entity_reach",
+      "value": 0.3,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.08,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.06,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplyswords:runic_greataxe": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.14,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:life_steal",
+      "value": 0.024,
+      "operation": "ADDITION"
+    }
+  ],
+  "simplyswords:runic_greathammer": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.14,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:life_steal",
+      "value": 0.024,
+      "operation": "ADDITION"
+    }
+  ],
+  "simplyswords:runic_halberd": [
+    {
+      "attribute": "forge:entity_reach",
+      "value": 0.3,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.08,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.06,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplyswords:runic_katana": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplyswords:runic_longsword": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplyswords:runic_rapier": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplyswords:runic_sai": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplyswords:runic_scythe": [
+    {
+      "attribute": "forge:entity_reach",
+      "value": 0.3,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.08,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.06,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplyswords:runic_spear": [
+    {
+      "attribute": "forge:entity_reach",
+      "value": 0.3,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.08,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.06,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplyswords:runic_twinblade": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplyswords:runic_warglaive": [
+    {
+      "attribute": "forge:entity_reach",
+      "value": 0.3,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.08,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.06,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplyswords:shadowsting": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplyswords:slumbering_lichblade": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.06,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplyswords:soulkeeper": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.18,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.12,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplyswords:soulpyre": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.15,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplyswords:soulrender": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.18,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.12,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplyswords:soulstalker": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.18,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.12,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplyswords:soulstealer": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplyswords:stars_edge": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplyswords:stormbringer": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplyswords:storms_edge": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplyswords:stormscale": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.18,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.12,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplyswords:sunfire": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplyswords:sword_on_a_stick": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplyswords:tainted_relic": [
+    {
+      "attribute": "irons_spellbooks:spell_power",
+      "value": 0.14,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:cooldown_reduction",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplyswords:tempest": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplyswords:the_devourer": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.24,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.16,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplyswords:thunderbrand": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.15,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplyswords:toxic_longsword": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.06,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplyswords:twisted_blade": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ]
+}

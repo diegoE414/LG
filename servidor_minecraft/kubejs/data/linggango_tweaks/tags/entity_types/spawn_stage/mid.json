@@ -1,0 +1,265 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "born_in_chaos_v1:zombie_bruiser",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:pumpkin_bruiser",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:skeleton_thrasher",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:skeleton_demoman",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:door_knight",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:dread_hound",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:dire_hound_leader",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:fallen_chaos_knight",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:spiritof_chaos",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:dark_vortex",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:restless_spirit",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:seared_spirit",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:phantom_creeper",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:missioner",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:firelight",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:siamese_skeletons",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:sir_pumpkinhead",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:bonescaller",
+      "required": false
+    },
+    {
+      "id": "primitive_mobs:blazing_juggernaut",
+      "required": false
+    },
+    {
+      "id": "primitive_mobs:trollager",
+      "required": false
+    },
+    {
+      "id": "primitive_mobs:void_eye",
+      "required": false
+    },
+    {
+      "id": "primitive_mobs:bewitched_tome",
+      "required": false
+    },
+    {
+      "id": "primitive_mobs:haunted_tool",
+      "required": false
+    },
+    {
+      "id": "mythsandlegends:abaddon",
+      "required": false
+    },
+    {
+      "id": "mythsandlegends:alp",
+      "required": false
+    },
+    {
+      "id": "mythsandlegends:amarok",
+      "required": false
+    },
+    {
+      "id": "mythsandlegends:black_charro",
+      "required": false
+    },
+    {
+      "id": "mythsandlegends:condemned",
+      "required": false
+    },
+    {
+      "id": "mythsandlegends:gargoyle",
+      "required": false
+    },
+    {
+      "id": "mythsandlegends:imp",
+      "required": false
+    },
+    {
+      "id": "mythsandlegends:karakondjul",
+      "required": false
+    },
+    {
+      "id": "mythsandlegends:lampad",
+      "required": false
+    },
+    {
+      "id": "mythsandlegends:possessed_armor",
+      "required": false
+    },
+    {
+      "id": "mythsandlegends:possessed_armor_archer",
+      "required": false
+    },
+    {
+      "id": "mythsandlegends:possessed_armor_inquisitor",
+      "required": false
+    },
+    {
+      "id": "mythsandlegends:scorched_sentinel",
+      "required": false
+    },
+    {
+      "id": "mythsandlegends:warborn_aegis",
+      "required": false
+    },
+    {
+      "id": "terramity:megabite",
+      "required": false
+    },
+    {
+      "id": "terramity:uvogre",
+      "required": false
+    },
+    {
+      "id": "terramity:thunker",
+      "required": false
+    },
+    {
+      "id": "terramity:duskrok",
+      "required": false
+    },
+    {
+      "id": "terramity:hellrok",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:big_chungus",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:evil_forlorn",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:withered_demon",
+      "required": false
+    },
+    {
+      "id": "fromtheshadows:cleric",
+      "required": false
+    },
+    {
+      "id": "fromtheshadows:nehemoth",
+      "required": false
+    },
+    {
+      "id": "fromtheshadows:bulldrogioth",
+      "required": false
+    },
+    {
+      "id": "cataclysm:deepling",
+      "required": false
+    },
+    {
+      "id": "cataclysm:deepling_angler",
+      "required": false
+    },
+    {
+      "id": "cataclysm:deepling_brute",
+      "required": false
+    },
+    {
+      "id": "cataclysm:deepling_priest",
+      "required": false
+    },
+    {
+      "id": "cataclysm:deepling_warlock",
+      "required": false
+    },
+    {
+      "id": "cataclysm:coral_golem",
+      "required": false
+    },
+    {
+      "id": "cataclysm:koboleton",
+      "required": false
+    },
+    {
+      "id": "goetyhostility:geomancer",
+      "required": false
+    },
+    {
+      "id": "goetyhostility:iceologer",
+      "required": false
+    },
+    {
+      "id": "goetyhostility:hostile_leapleaf",
+      "required": false
+    },
+    {
+      "id": "goetyhostility:hostile_whisperer",
+      "required": false
+    },
+    {
+      "id": "goetyhostility:vanguard",
+      "required": false
+    },
+    {
+      "id": "goety:warlock",
+      "required": false
+    },
+    {
+      "id": "goety:muck_wraith",
+      "required": false
+    },
+    {
+      "id": "goety:reaper",
+      "required": false
+    },
+    {
+      "id": "opposing_force:dicer",
+      "required": false
+    },
+    {
+      "id": "opposing_force:guzzler",
+      "required": false
+    }
+  ]
+}

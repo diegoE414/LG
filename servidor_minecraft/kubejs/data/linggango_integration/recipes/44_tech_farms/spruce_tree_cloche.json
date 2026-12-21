@@ -1,0 +1,23 @@
+{
+  "type": "immersiveengineering:cloche",
+  "input": {
+    "item": "minecraft:spruce_sapling"
+  },
+  "soil": {
+    "item": "minecraft:dirt"
+  },
+  "results": [
+    {
+      "item": "minecraft:spruce_log",
+      "count": 3
+    },
+    {
+      "item": "minecraft:stick"
+    }
+  ],
+  "time": 1600,
+  "render": {
+    "type": "generic",
+    "block": "minecraft:spruce_sapling"
+  }
+}

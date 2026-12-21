@@ -1,0 +1,54 @@
+{
+  "type": "create:splashing",
+  "ingredients": [
+    {
+      "item": "minecraft:dirt"
+    }
+  ],
+  "results": [
+    {
+      "item": "minecraft:wheat_seeds",
+      "chance": 0.05
+    },
+    {
+      "item": "minecraft:potato",
+      "chance": 0.03
+    },
+    {
+      "item": "minecraft:carrot",
+      "chance": 0.03
+    },
+    {
+      "item": "minecraft:pumpkin_seeds",
+      "chance": 0.02
+    },
+    {
+      "item": "minecraft:beetroot_seeds",
+      "chance": 0.02
+    },
+    {
+      "item": "minecraft:melon_seeds",
+      "chance": 0.02
+    },
+    {
+      "item": "minecraft:sweet_berries",
+      "chance": 0.01
+    },
+    {
+      "item": "farmersdelight:cabbage_seeds",
+      "chance": 0.02
+    },
+    {
+      "item": "farmersdelight:tomato_seeds",
+      "chance": 0.02
+    },
+    {
+      "item": "farmersdelight:onion",
+      "chance": 0.02
+    },
+    {
+      "item": "farmersdelight:rice",
+      "chance": 0.01
+    }
+  ]
+}

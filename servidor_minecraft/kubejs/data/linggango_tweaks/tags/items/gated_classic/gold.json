@@ -1,0 +1,605 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "create:controls",
+      "required": false
+    },
+    {
+      "id": "create:railway_casing",
+      "required": false
+    },
+    {
+      "id": "create:track_observer",
+      "required": false
+    },
+    {
+      "id": "create:track_signal",
+      "required": false
+    },
+    {
+      "id": "create:track_station",
+      "required": false
+    },
+    {
+      "id": "create:train_door",
+      "required": false
+    },
+    {
+      "id": "create:train_trapdoor",
+      "required": false
+    },
+    {
+      "id": "create_fantasizing:compact_hydraulic_engine",
+      "required": false
+    },
+    {
+      "id": "createaddition:alternator",
+      "required": false
+    },
+    {
+      "id": "createaddition:connector",
+      "required": false
+    },
+    {
+      "id": "createaddition:digital_adapter",
+      "required": false
+    },
+    {
+      "id": "createaddition:electric_motor",
+      "required": false
+    },
+    {
+      "id": "createaddition:electrum_amulet",
+      "required": false
+    },
+    {
+      "id": "createaddition:large_connector",
+      "required": false
+    },
+    {
+      "id": "createaddition:modular_accumulator",
+      "required": false
+    },
+    {
+      "id": "createaddition:portable_energy_interface",
+      "required": false
+    },
+    {
+      "id": "createaddition:redstone_relay",
+      "required": false
+    },
+    {
+      "id": "createaddition:small_light_connector",
+      "required": false
+    },
+    {
+      "id": "createaddition:tesla_coil",
+      "required": false
+    },
+    {
+      "id": "createoreexcavation:drill",
+      "required": false
+    },
+    {
+      "id": "createoreexcavation:drilling_machine",
+      "required": false
+    },
+    {
+      "id": "createoreexcavation:extractor",
+      "required": false
+    },
+    {
+      "id": "createoreexcavation:raw_diamond",
+      "required": false
+    },
+    {
+      "id": "createoreexcavation:raw_emerald",
+      "required": false
+    },
+    {
+      "id": "createoreexcavation:raw_redstone",
+      "required": false
+    },
+    {
+      "id": "createoreexcavation:sample_drill",
+      "required": false
+    },
+    {
+      "id": "createoreexcavation:vein_finder",
+      "required": false
+    },
+    {
+      "id": "goety:call_focus",
+      "required": false
+    },
+    {
+      "id": "goety:recall_focus",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:blastbrick_reinforced",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:blastfurnace_preheater",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:breaker_switch",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:capacitor_lv",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:capacitor_mv",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:charging_station",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:circuit_table",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:cloche",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:connector_lv",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:connector_lv_relay",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:connector_mv",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:connector_mv_relay",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:connector_probe",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:connector_redstone",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:conveyor_basic",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:conveyor_dropper",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:conveyor_extract",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:conveyor_redstone",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:conveyor_splitter",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:conveyor_vertical",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:current_transformer",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:dust_saltpeter",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:dynamo",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:electric_lantern",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:floodlight",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:fluid_pump",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:fluid_sorter",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:furnace_heater",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:item_batcher",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:light_engineering",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:powerpack",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:rs_engineering",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:sample_drill",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:slab_blastbrick_reinforced",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:sorter",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:thermoelectric_generator",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:toolupgrade_powerpack_antenna",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:toolupgrade_shield_shock",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:transformer",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:absorption_i_augment",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:absorption_ii_augment",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:aluminum_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:aluminum_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:amethyst_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:amethyst_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:apatite_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:apatite_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:blindness_resistance_augment",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:chicken_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:chicken_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:coal_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:coal_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:coral_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:coral_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:cow_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:cow_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:deepslate_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:deepslate_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:dirt_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:dirt_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:dye_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:dye_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:fish_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:fish_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:health_boost_i_augment",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:health_boost_ii_augment",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:honey_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:honey_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:hostile_soulium_dagger",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:ice_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:ice_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:inferium_farmland",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:inferium_furnace",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:inferium_growth_accelerator",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:inferium_watering_can",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:infusion_altar",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:infusion_pedestal",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:jump_boost_i_augment",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:limestone_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:limestone_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:luck_i_augment",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:mining_aoe_i_augment",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:mystical_flower_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:mystical_flower_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:nature_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:nature_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:nausea_resistance_augment",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:nether_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:nether_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:night_vision_augment",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:passive_soulium_dagger",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:pathing_aoe_i_augment",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:pathing_aoe_ii_augment",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:pig_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:pig_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:prudentium_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:prudentium_farmland",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:prudentium_furnace",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:prudentium_growth_accelerator",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:prudentium_watering_can",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:saltpeter_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:saltpeter_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:sheep_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:sheep_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:silicon_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:silicon_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:slime_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:slime_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:speed_i_augment",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:squid_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:squid_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:stone_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:stone_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:sulfur_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:sulfur_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:tilling_aoe_i_augment",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:turtle_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:turtle_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:water_breathing_augment",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:wood_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:wood_seeds",
+      "required": false
+    }
+  ]
+}

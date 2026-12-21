@@ -1,0 +1,58 @@
+{
+  "structureId": "linggango_integration:source_crucible",
+  "ticks": 300,
+  "inputs": [
+    {
+      "type": "linggango_tweaks:input/consume",
+      "ingredient": {
+        "type": "linggango_tweaks:item",
+        "item": "minecraft:wither_skeleton_skull",
+        "count": 1
+      },
+      "chance": 0
+    },
+    {
+      "type": "linggango_tweaks:input/consume",
+      "ingredient": {
+        "type": "linggango_tweaks:item",
+        "item": "minecraft:bone_meal",
+        "count": 1
+      },
+      "chance": 0
+    },
+    {
+      "type": "linggango_tweaks:input/consume",
+      "ingredient": {
+        "type": "linggango_tweaks:item",
+        "item": "minecraft:golden_apple",
+        "count": 1
+      },
+      "chance": 0
+    },
+    {
+      "type": "linggango_tweaks:input/consume",
+      "ingredient": {
+        "type": "linggango_tweaks:item",
+        "item": "ars_nouveau:source_gem",
+        "count": 7
+      }
+    },
+    {
+      "type": "linggango_tweaks:input/consume",
+      "ingredient": {
+        "type": "linggango_tweaks:energy",
+        "amount": 5000
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "type": "linggango_tweaks:output/simple",
+      "ingredient": {
+        "type": "linggango_tweaks:item",
+        "item": "ars_elemental:anima_essence",
+        "count": 1
+      }
+    }
+  ]
+}

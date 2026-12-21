@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "#linggango_tweaks:damage/slash",
+    "#linggango_tweaks:damage/blunt",
+    "#linggango_tweaks:damage/pierce"
+  ]
+}

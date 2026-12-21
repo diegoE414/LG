@@ -1,0 +1,253 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "alexsmobs:bison",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:gorilla",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:grizzly_bear",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:maned_wolf",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:moose",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:tasmanian_devil",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:tiger",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:dire_hound_leader",
+      "required": false
+    },
+    {
+      "id": "goety:bear_servant",
+      "required": false
+    },
+    {
+      "id": "goety:black_beast",
+      "required": false
+    },
+    {
+      "id": "goety:black_wolf",
+      "required": false
+    },
+    {
+      "id": "goety:hoglin_servant",
+      "required": false
+    },
+    {
+      "id": "goety:hostile_black_wolf",
+      "required": false
+    },
+    {
+      "id": "macabre:biter",
+      "required": false
+    },
+    {
+      "id": "macabre:blindballoon",
+      "required": false
+    },
+    {
+      "id": "macabre:brainhemoth",
+      "required": false
+    },
+    {
+      "id": "macabre:brainjelly",
+      "required": false
+    },
+    {
+      "id": "macabre:brainmite",
+      "required": false
+    },
+    {
+      "id": "macabre:canine",
+      "required": false
+    },
+    {
+      "id": "macabre:cave_dweller",
+      "required": false
+    },
+    {
+      "id": "macabre:cave_saliva",
+      "required": false
+    },
+    {
+      "id": "macabre:crack",
+      "required": false
+    },
+    {
+      "id": "macabre:fatty",
+      "required": false
+    },
+    {
+      "id": "macabre:fernrot",
+      "required": false
+    },
+    {
+      "id": "macabre:giant",
+      "required": false
+    },
+    {
+      "id": "macabre:gorebat",
+      "required": false
+    },
+    {
+      "id": "macabre:gorehound",
+      "required": false
+    },
+    {
+      "id": "macabre:handbush",
+      "required": false
+    },
+    {
+      "id": "macabre:handtree",
+      "required": false
+    },
+    {
+      "id": "macabre:hemor",
+      "required": false
+    },
+    {
+      "id": "macabre:hemoslime",
+      "required": false
+    },
+    {
+      "id": "macabre:hollow",
+      "required": false
+    },
+    {
+      "id": "macabre:hunchback_vil",
+      "required": false
+    },
+    {
+      "id": "macabre:incisor",
+      "required": false
+    },
+    {
+      "id": "macabre:infested",
+      "required": false
+    },
+    {
+      "id": "macabre:limbsplitter",
+      "required": false
+    },
+    {
+      "id": "macabre:limp",
+      "required": false
+    },
+    {
+      "id": "macabre:loose",
+      "required": false
+    },
+    {
+      "id": "macabre:molar",
+      "required": false
+    },
+    {
+      "id": "macabre:monolith",
+      "required": false
+    },
+    {
+      "id": "macabre:observer",
+      "required": false
+    },
+    {
+      "id": "macabre:saliva",
+      "required": false
+    },
+    {
+      "id": "macabre:scalper",
+      "required": false
+    },
+    {
+      "id": "macabre:skinmaw",
+      "required": false
+    },
+    {
+      "id": "macabre:skinned_vil",
+      "required": false
+    },
+    {
+      "id": "macabre:skinray_mount",
+      "required": false
+    },
+    {
+      "id": "macabre:smiley",
+      "required": false
+    },
+    {
+      "id": "macabre:smirk",
+      "required": false
+    },
+    {
+      "id": "macabre:spewer",
+      "required": false
+    },
+    {
+      "id": "macabre:spitter",
+      "required": false
+    },
+    {
+      "id": "macabre:split",
+      "required": false
+    },
+    {
+      "id": "macabre:stagnant",
+      "required": false
+    },
+    {
+      "id": "macabre:stich_vil",
+      "required": false
+    },
+    {
+      "id": "macabre:stinger",
+      "required": false
+    },
+    {
+      "id": "macabre:trunk",
+      "required": false
+    },
+    {
+      "id": "macabre:veintree_mid",
+      "required": false
+    },
+    {
+      "id": "macabre:victim_vil",
+      "required": false
+    },
+    {
+      "id": "macabre:witness",
+      "required": false
+    },
+    {
+      "id": "macabre:witness_maw",
+      "required": false
+    },
+    {
+      "id": "minecraft:hoglin",
+      "required": false
+    },
+    {
+      "id": "minecraft:wolf",
+      "required": false
+    },
+    {
+      "id": "terramity:virtue",
+      "required": false
+    }
+  ]
+}

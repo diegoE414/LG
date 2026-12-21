@@ -1,0 +1,76 @@
+{
+  "entity": "goety:apostle",
+  "name": "The Apostle",
+  "tier": 7,
+  "aliases": [
+    "goety:inferno",
+    "goety:malghast",
+    "goety:damned",
+    "goety:obsidian_monolith",
+    "goety:hell_blast",
+    "goety:lavaball",
+    "goety:hell_cloud",
+    "goety:fire_tornado",
+    "goety:fire_blast_trap",
+    "goety:nether_meteor",
+    "goety:hellfire"
+  ],
+  "phases": [
+    {
+      "name": "Weak spots",
+      "tips": [
+        "Weak to Holy and Frost, resists Fire and Arcane.",
+        "Inferno: weak to Frost, resists Fire.",
+        "Obsidian Monolith: weak to Blunt and Lightning, resists Fire and Pierce.",
+        "A weakness takes 25 percent more, a resistance 25 percent less. The right weather or place makes it 50."
+      ]
+    },
+    {
+      "name": "How it fights",
+      "tips": [
+        "It fights with a bow first. Its arrows carry the poison of its title: the Abhorrent harms, the Defiler poisons, the Dark withers, the Great Shadow blinds you with darkness, the Witch King weakens, the Pyre Lord burns, the Profane starves you, the Cruel slows, the Atrocious saps. Read the name over its head before you commit.",
+        "Every fourth hit you land makes it teleport, every second hit in phase two. Keep a ranged option ready instead of chasing it across the arena.",
+        "Get within 4 blocks and it roars, a fire blast that throws you back. In phase two the roar also leaves a burning trap where it stood.",
+        "It cannot be hurt at all while one of its obsidian monoliths stands. Break every monolith first, and breaking one slows the Apostle down for a few seconds.",
+        "Its other spells rotate: hellfire bolts, a hell cloud that rains fire on you, a flaming tornado and summoned Infernos.",
+        "If something other than a player hits it while you are near, that damage is halved. Servants help, but you have to be the one dealing it."
+      ]
+    },
+    {
+      "name": "Phase two",
+      "tips": [
+        "At half health it stops, becomes untouchable and heals back to full. A storm rolls in. Use the pause to drink, swap gear and reposition.",
+        "Phase two adds the Damned, sometimes Malghasts, and up to two monoliths at a time. Its blessings change too, check the new traits on its name.",
+        "Smite on your weapon stops its healing for one second per level after every hit. It is the single best enchantment for this fight."
+      ]
+    },
+    {
+      "name": "In the Nether",
+      "tips": [
+        "Summoning it in the Nether is a different fight. It takes half damage, its armour is no longer halved, it calls twice the Infernos and every blessing is a rank higher with fire traits on top.",
+        "The Nether fight drops the hard loot table. Fight it in the Overworld first."
+      ]
+    },
+    {
+      "name": "Parry and dodge",
+      "tips": [
+        "Parry (F) cancels a hit and everything it would put on you, but a boss never staggers from it. Parry to survive, not to punish.",
+        "A red ring is a heavy hit: it cannot be parried, dash or roll (R) through it. A blue ring is the opposite: rolling fails, parry it."
+      ]
+    },
+    {
+      "name": "Hostility traits",
+      "tips": [
+        "It is fixed at hostility level 666: no extra health, about double damage in the Overworld and two and a half times in the Nether.",
+        "Its traits come from its title and its phase, so two Apostles never play the same. Almost all of them Teleport away from melee and Regenerate, and most are Masters that call their own guards.",
+        "Dispell blocks your magic armour bonuses and disables enchantments on random gear for a while. Reflect turns your direct hits into magic damage back at you, swap to a bow if it has a high Reflect."
+      ]
+    },
+    {
+      "name": "Not recommended",
+      "tips": [
+        "Lightning, fall damage and suffocation do nothing to it. It walks through fire and lava, and resists fire and arcane damage."
+      ]
+    }
+  ]
+}

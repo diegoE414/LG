@@ -1,0 +1,35 @@
+{
+  "type": "bloodmagic:alchemytable",
+  "input": [
+    {
+      "item": "armageddon_mod:colossal_iron_ingot"
+    },
+    {
+      "item": "minecraft:gold_ingot"
+    },
+    {
+      "item": "minecraft:gold_ingot"
+    },
+    {
+      "item": "minecraft:gold_ingot"
+    },
+    {
+      "item": "minecraft:gold_ingot"
+    },
+    {
+      "item": "bloodmagic:blankrune"
+    }
+  ],
+  "syphon": 1500,
+  "ticks": 200,
+  "upgradeLevel": 1,
+  "output": {
+    "item": "armageddon_mod:strange_coin"
+  },
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "bloodmagic"
+    }
+  ]
+}

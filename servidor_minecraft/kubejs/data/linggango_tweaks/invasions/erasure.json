@@ -1,0 +1,106 @@
+{
+  "unlock": "minecraft:end/kill_dragon",
+  "dimension": "minecraft:the_end",
+  "night": false,
+  "points": 60,
+  "max_alive": 18,
+  "color": "white",
+  "erasure": {
+    "warning": 1800,
+    "onset": 1200,
+    "max": 14400
+  },
+  "waves": [
+    {
+      "at": 0.0,
+      "mobs": [
+        {
+          "id": "eeeabsmobs:immortal_skeleton",
+          "weight": 8,
+          "points": 1
+        },
+        {
+          "id": "eeeabsmobs:immortal_archer",
+          "weight": 8,
+          "points": 1
+        },
+        {
+          "id": "cataclysm:endermaptera",
+          "weight": 6,
+          "points": 1
+        },
+        {
+          "id": "minecraft:vex",
+          "weight": 5,
+          "points": 1
+        },
+        {
+          "id": "adamsarsplus:void_mage",
+          "weight": 4,
+          "points": 2
+        },
+        {
+          "id": "traveloptics:fading_mage",
+          "weight": 4,
+          "points": 2
+        }
+      ]
+    },
+    {
+      "at": 0.35,
+      "mobs": [
+        {
+          "id": "eeeabsmobs:immortal_mage",
+          "weight": 4,
+          "points": 2
+        },
+        {
+          "id": "eeeabsmobs:immortal_shaman",
+          "weight": 3,
+          "points": 2
+        },
+        {
+          "id": "mythsandlegends:possessed_armor_archer",
+          "weight": 5,
+          "points": 2
+        },
+        {
+          "id": "minecraft:illusioner",
+          "weight": 3,
+          "points": 2
+        },
+        {
+          "id": "somakespells:ender_ghost",
+          "weight": 4,
+          "points": 2
+        }
+      ]
+    },
+    {
+      "at": 0.65,
+      "mobs": [
+        {
+          "id": "eeeabsmobs:immortal_golem",
+          "weight": 3,
+          "points": 5
+        },
+        {
+          "id": "eeeabsmobs:immortal_executioner",
+          "weight": 3,
+          "points": 5
+        },
+        {
+          "id": "eeeabsmobs:immortal_knight",
+          "weight": 2,
+          "points": 4
+        }
+      ]
+    }
+  ],
+  "finale": {
+    "id": "eeeabsmobs:immortal_golem",
+    "health": 6.0,
+    "damage": 1.5,
+    "name": "linggango_tweaks.invasion.erasure.boss"
+  }
+}

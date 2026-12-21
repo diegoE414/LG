@@ -1,0 +1,71 @@
+{
+  "structureId": "linggango_integration:sanguine_alembic",
+  "ticks": 100,
+  "inputs": [
+    {
+      "type": "linggango_tweaks:input/consume",
+      "ingredient": {
+        "type": "linggango_tweaks:item",
+        "item": "bloodmagic:sand_hellforged",
+        "count": 1
+      }
+    },
+    {
+      "type": "linggango_tweaks:input/consume",
+      "ingredient": {
+        "type": "linggango_tweaks:item",
+        "item": "bloodmagic:tauoil",
+        "count": 1
+      }
+    },
+    {
+      "type": "linggango_tweaks:input/consume",
+      "ingredient": {
+        "type": "linggango_tweaks:item",
+        "item": "bloodmagic:voiding_anointment",
+        "count": 1
+      }
+    },
+    {
+      "type": "linggango_tweaks:input/consume",
+      "ingredient": {
+        "type": "linggango_tweaks:item",
+        "item": "minecraft:amethyst_shard",
+        "count": 1
+      }
+    },
+    {
+      "type": "linggango_tweaks:input/consume",
+      "ingredient": {
+        "type": "linggango_tweaks:item",
+        "item": "minecraft:cobbled_deepslate",
+        "count": 1
+      }
+    },
+    {
+      "type": "linggango_tweaks:input/consume",
+      "ingredient": {
+        "type": "linggango_tweaks:fluid",
+        "fluid": "bloodmagic:life_essence_fluid",
+        "amount": 2000
+      }
+    },
+    {
+      "type": "linggango_tweaks:input/consume",
+      "ingredient": {
+        "type": "linggango_tweaks:energy",
+        "amount": 5000
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "type": "linggango_tweaks:output/simple",
+      "ingredient": {
+        "type": "linggango_tweaks:item",
+        "item": "bloodmagic:voiding_anointment_xl",
+        "count": 1
+      }
+    }
+  ]
+}

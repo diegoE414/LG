@@ -1,0 +1,10 @@
+{
+  "type": "l2complements:burnt",
+  "chance": 1,
+  "ingredient": {
+    "item": "endrem:witch_eye"
+  },
+  "result": {
+    "item": "l2hostility:witch_droplet"
+  }
+}

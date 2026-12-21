@@ -1,0 +1,145 @@
+{
+  "minecraft:wooden_sword": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 1.0,
+      "operation": "ADDITION"
+    }
+  ],
+  "minecraft:stone_sword": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 1.5,
+      "operation": "ADDITION"
+    }
+  ],
+  "minecraft:iron_sword": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 2.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_knockback",
+      "value": 0.25,
+      "operation": "ADDITION"
+    }
+  ],
+  "minecraft:golden_sword": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 5.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:crit_chance",
+      "value": 0.05,
+      "operation": "ADDITION"
+    }
+  ],
+  "notenoughemeralds:emerald_sword": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 4.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:crit_damage",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "minecraft:diamond_sword": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 5.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:armor_shred",
+      "value": 0.05,
+      "operation": "ADDITION"
+    }
+  ],
+  "minecraft:netherite_sword": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 6.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:armor_shred",
+      "value": 0.03,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:crit_chance",
+      "value": 0.03,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:crit_damage",
+      "value": 0.03,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "minecraft:wooden_axe": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": -3.0,
+      "operation": "ADDITION"
+    }
+  ],
+  "minecraft:stone_axe": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": -2.0,
+      "operation": "ADDITION"
+    }
+  ],
+  "minecraft:iron_axe": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": -1.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_knockback",
+      "value": 0.25,
+      "operation": "ADDITION"
+    }
+  ],
+  "minecraft:golden_axe": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 1.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:crit_chance",
+      "value": 0.05,
+      "operation": "ADDITION"
+    }
+  ],
+  "minecraft:netherite_axe": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 1.0,
+      "operation": "ADDITION"
+    }
+  ],
+  "minecraft:trident": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 6.0,
+      "operation": "ADDITION"
+    }
+  ],
+  "minecraft:netherite_hoe": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 7.0,
+      "operation": "ADDITION"
+    }
+  ]
+}

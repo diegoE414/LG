@@ -1,0 +1,665 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "adamsarsplus:glyph_effectsummonundead_m",
+      "required": false
+    },
+    {
+      "id": "ars_additions:glyph_recall",
+      "required": false
+    },
+    {
+      "id": "ars_additions:warp_index",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:alchemists_crown",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:amulet_of_mana_boost",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:amulet_of_mana_regen",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:arcane_core",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:belt_of_levitation",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:belt_of_unstable_gifts",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:dominion_wand",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:drygmy_charm",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:enchanters_eye",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:enchanters_shield",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:enchanting_apparatus",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:jar_of_light",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:jump_ring",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:lingering_flask_cannon",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:potion_diffuser",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:ring_of_lesser_discount",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:scryers_oculus",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:spell_sensor",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:splash_flask_cannon",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:thread_amethyst_golem",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:thread_cheap_damage",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:thread_chilling",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:thread_depths",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:thread_drygmy",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:thread_feather",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:thread_gliding",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:thread_heights",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:thread_high_step",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:thread_immolation",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:thread_kindling",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:thread_life_drain",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:thread_magic_capacity",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:thread_repairing",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:thread_slow_power",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:thread_spellpower",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:thread_starbuncle",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:thread_undying",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:thread_warding",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:thread_whirlisprig",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:thread_wild_magic",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:thread_wixie",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:void_jar",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:whirlisprig_charm",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:wixie_charm",
+      "required": false
+    },
+    {
+      "id": "bloodmagic:alchemicalreactionchamber",
+      "required": false
+    },
+    {
+      "id": "bloodmagic:altarcapacityrune",
+      "required": false
+    },
+    {
+      "id": "bloodmagic:averagepowercatalyst",
+      "required": false
+    },
+    {
+      "id": "bloodmagic:bow_power_anointment_2",
+      "required": false
+    },
+    {
+      "id": "bloodmagic:bow_power_anointment_3",
+      "required": false
+    },
+    {
+      "id": "bloodmagic:bow_velocity_anointment_2",
+      "required": false
+    },
+    {
+      "id": "bloodmagic:bow_velocity_anointment_3",
+      "required": false
+    },
+    {
+      "id": "bloodmagic:copperfragment",
+      "required": false
+    },
+    {
+      "id": "bloodmagic:coppergravel",
+      "required": false
+    },
+    {
+      "id": "bloodmagic:demonitefragment",
+      "required": false
+    },
+    {
+      "id": "bloodmagic:demonitegravel",
+      "required": false
+    },
+    {
+      "id": "bloodmagic:dislocationrune",
+      "required": false
+    },
+    {
+      "id": "bloodmagic:fortune_anointment_2",
+      "required": false
+    },
+    {
+      "id": "bloodmagic:fortune_anointment_3",
+      "required": false
+    },
+    {
+      "id": "bloodmagic:fragment_netherite_scrap",
+      "required": false
+    },
+    {
+      "id": "bloodmagic:goldfragment",
+      "required": false
+    },
+    {
+      "id": "bloodmagic:goldgravel",
+      "required": false
+    },
+    {
+      "id": "bloodmagic:gravel_netherite_scrap",
+      "required": false
+    },
+    {
+      "id": "bloodmagic:hidden_knowledge_anointment_2",
+      "required": false
+    },
+    {
+      "id": "bloodmagic:hidden_knowledge_anointment_3",
+      "required": false
+    },
+    {
+      "id": "bloodmagic:holy_water_anointment_2",
+      "required": false
+    },
+    {
+      "id": "bloodmagic:holy_water_anointment_3",
+      "required": false
+    },
+    {
+      "id": "bloodmagic:ironfragment",
+      "required": false
+    },
+    {
+      "id": "bloodmagic:irongravel",
+      "required": false
+    },
+    {
+      "id": "bloodmagic:looting_anointment_2",
+      "required": false
+    },
+    {
+      "id": "bloodmagic:looting_anointment_3",
+      "required": false
+    },
+    {
+      "id": "bloodmagic:magicianbloodorb",
+      "required": false
+    },
+    {
+      "id": "bloodmagic:melee_anointment_2",
+      "required": false
+    },
+    {
+      "id": "bloodmagic:melee_anointment_3",
+      "required": false
+    },
+    {
+      "id": "bloodmagic:mundanepowercatalyst",
+      "required": false
+    },
+    {
+      "id": "bloodmagic:quick_draw_anointment_2",
+      "required": false
+    },
+    {
+      "id": "bloodmagic:quick_draw_anointment_3",
+      "required": false
+    },
+    {
+      "id": "bloodmagic:sand_netherite",
+      "required": false
+    },
+    {
+      "id": "bloodmagic:selfsacrificerune",
+      "required": false
+    },
+    {
+      "id": "bloodmagic:soulgemcommon",
+      "required": false
+    },
+    {
+      "id": "bloodmagic:strong_tau",
+      "required": false
+    },
+    {
+      "id": "bloodmagic:syntheticpoint",
+      "required": false
+    },
+    {
+      "id": "bloodmagic:weakbloodshard",
+      "required": false
+    },
+    {
+      "id": "bloodmagic:weapon_repair_anointment_2",
+      "required": false
+    },
+    {
+      "id": "bloodmagic:weapon_repair_anointment_3",
+      "required": false
+    },
+    {
+      "id": "create:adjustable_chain_gearshift",
+      "required": false
+    },
+    {
+      "id": "create:attribute_filter",
+      "required": false
+    },
+    {
+      "id": "create:blaze_burner",
+      "required": false
+    },
+    {
+      "id": "create:brass_casing",
+      "required": false
+    },
+    {
+      "id": "create:brass_door",
+      "required": false
+    },
+    {
+      "id": "create:brass_funnel",
+      "required": false
+    },
+    {
+      "id": "create:brass_hand",
+      "required": false
+    },
+    {
+      "id": "create:brass_tunnel",
+      "required": false
+    },
+    {
+      "id": "create:clockwork_bearing",
+      "required": false
+    },
+    {
+      "id": "create:content_observer",
+      "required": false
+    },
+    {
+      "id": "create:contraption_controls",
+      "required": false
+    },
+    {
+      "id": "create:controller_rail",
+      "required": false
+    },
+    {
+      "id": "create:crafter_slot_cover",
+      "required": false
+    },
+    {
+      "id": "create:crushing_wheel",
+      "required": false
+    },
+    {
+      "id": "create:deployer",
+      "required": false
+    },
+    {
+      "id": "create:display_board",
+      "required": false
+    },
+    {
+      "id": "create:display_link",
+      "required": false
+    },
+    {
+      "id": "create:electron_tube",
+      "required": false
+    },
+    {
+      "id": "create:elevator_pulley",
+      "required": false
+    },
+    {
+      "id": "create:empty_blaze_burner",
+      "required": false
+    },
+    {
+      "id": "create:extendo_grip",
+      "required": false
+    },
+    {
+      "id": "create:factory_gauge",
+      "required": false
+    },
+    {
+      "id": "create:flywheel",
+      "required": false
+    },
+    {
+      "id": "create:mechanical_arm",
+      "required": false
+    },
+    {
+      "id": "create:mechanical_crafter",
+      "required": false
+    },
+    {
+      "id": "create:mechanical_roller",
+      "required": false
+    },
+    {
+      "id": "create:nixie_tube",
+      "required": false
+    },
+    {
+      "id": "create:package_frogport",
+      "required": false
+    },
+    {
+      "id": "create:packager",
+      "required": false
+    },
+    {
+      "id": "create:potato_cannon",
+      "required": false
+    },
+    {
+      "id": "create:precision_mechanism",
+      "required": false
+    },
+    {
+      "id": "create:pulse_extender",
+      "required": false
+    },
+    {
+      "id": "create:pulse_repeater",
+      "required": false
+    },
+    {
+      "id": "create:pulse_timer",
+      "required": false
+    },
+    {
+      "id": "create:redstone_requester",
+      "required": false
+    },
+    {
+      "id": "create:repackager",
+      "required": false
+    },
+    {
+      "id": "create:rotation_speed_controller",
+      "required": false
+    },
+    {
+      "id": "create:sequenced_gearshift",
+      "required": false
+    },
+    {
+      "id": "create:smart_chute",
+      "required": false
+    },
+    {
+      "id": "create:smart_fluid_pipe",
+      "required": false
+    },
+    {
+      "id": "create:steam_engine",
+      "required": false
+    },
+    {
+      "id": "create:stock_link",
+      "required": false
+    },
+    {
+      "id": "create:stock_ticker",
+      "required": false
+    },
+    {
+      "id": "create:stockpile_switch",
+      "required": false
+    },
+    {
+      "id": "create:wand_of_symmetry",
+      "required": false
+    },
+    {
+      "id": "create_connected:brass_chute",
+      "required": false
+    },
+    {
+      "id": "create_connected:brass_gearbox",
+      "required": false
+    },
+    {
+      "id": "create_connected:control_chip",
+      "required": false
+    },
+    {
+      "id": "create_connected:dashboard",
+      "required": false
+    },
+    {
+      "id": "create_connected:inventory_access_port",
+      "required": false
+    },
+    {
+      "id": "create_connected:inventory_bridge",
+      "required": false
+    },
+    {
+      "id": "create_connected:kinetic_battery",
+      "required": false
+    },
+    {
+      "id": "create_connected:kinetic_bridge",
+      "required": false
+    },
+    {
+      "id": "create_connected:overstress_clutch",
+      "required": false
+    },
+    {
+      "id": "create_connected:redstone_link_wildcard",
+      "required": false
+    },
+    {
+      "id": "create_connected:sequenced_pulse_generator",
+      "required": false
+    },
+    {
+      "id": "create_connected:vertical_brass_gearbox",
+      "required": false
+    },
+    {
+      "id": "create_fantasizing:brass_crate",
+      "required": false
+    },
+    {
+      "id": "create_fantasizing:transporter",
+      "required": false
+    },
+    {
+      "id": "create_fantasizing:tree_cutter",
+      "required": false
+    },
+    {
+      "id": "goety:ender_chest_focus",
+      "required": false
+    },
+    {
+      "id": "goety:grapple_focus",
+      "required": false
+    },
+    {
+      "id": "goety:illusion_focus",
+      "required": false
+    },
+    {
+      "id": "goety:launch_focus",
+      "required": false
+    },
+    {
+      "id": "goety:leaping_focus",
+      "required": false
+    },
+    {
+      "id": "goety:telekinesis_focus",
+      "required": false
+    },
+    {
+      "id": "goety:tunnel_focus",
+      "required": false
+    },
+    {
+      "id": "goetyawaken:iron_grimoire",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:uncommon_ink",
+      "required": false
+    },
+    {
+      "id": "linggango_tweaks:coven_retort_energy_input",
+      "required": false
+    },
+    {
+      "id": "linggango_tweaks:enchanting_forge_energy_input",
+      "required": false
+    },
+    {
+      "id": "linggango_tweaks:source_crucible_energy_input",
+      "required": false
+    },
+    {
+      "id": "linggango_tweaks:verdant_font_energy_input",
+      "required": false
+    },
+    {
+      "id": "modularrouters:modular_router",
+      "required": false
+    },
+    {
+      "id": "naturesaura:aura_cache",
+      "required": false
+    },
+    {
+      "id": "naturesaura:furnace_heater",
+      "required": false
+    },
+    {
+      "id": "naturesaura:hopper_upgrade",
+      "required": false
+    },
+    {
+      "id": "naturesaura:placer",
+      "required": false
+    }
+  ]
+}

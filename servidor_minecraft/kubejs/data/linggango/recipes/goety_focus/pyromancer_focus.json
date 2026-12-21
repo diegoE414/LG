@@ -1,0 +1,30 @@
+{
+  "type": "goety:ritual",
+  "ritual_type": "goety:craft",
+  "activation_item": {
+    "item": "goety:empty_focus"
+  },
+  "craftType": "adept_nether",
+  "soulCost": 10,
+  "duration": 10,
+  "ingredients": [
+    {
+      "item": "irons_spellbooks:fire_rune"
+    },
+    {
+      "item": "irons_spellbooks:cinder_essence"
+    },
+    {
+      "item": "minecraft:blaze_rod"
+    },
+    {
+      "item": "irons_spellbooks:magic_cloth"
+    },
+    {
+      "item": "irons_spellbooks:cinder_essence"
+    }
+  ],
+  "result": {
+    "item": "linggango_tweaks:pyromancer_focus"
+  }
+}

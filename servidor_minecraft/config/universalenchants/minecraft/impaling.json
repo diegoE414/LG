@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 2,
+  "items": [
+    "$minecraft:trident",
+    "industrialforegoing:infinity_trident",
+    "cataclysm:coral_spear",
+    "cataclysm:coral_bardiche",
+    "goety_revelation:gungnir",
+    "legendary_monsters:resurrected_javelin",
+    "$minecraft:weapon",
+    "$minecraft:universal_enchants_axe"
+  ],
+  "incompatible": [
+    "enigmaticlegacy:wrath",
+    "deeperdarker:sculk_smite",
+    "minecraft:smite",
+    "enigmaticlegacy:torrent",
+    "minecraft:bane_of_arthropods"
+  ]
+}

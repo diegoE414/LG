@@ -1,0 +1,45 @@
+{
+  "type": "ars_nouveau:enchanting_apparatus",
+  "keepNbtOfReagent": false,
+  "reagent": [
+    {
+      "item": "armageddon_mod:ancient_blueprint"
+    }
+  ],
+  "pedestalItems": [
+    {
+      "item": "armageddon_mod:khyros_tear"
+    },
+    {
+      "item": "armageddon_mod:khyros_tear"
+    },
+    {
+      "item": "armageddon_mod:khyros_tear"
+    },
+    {
+      "item": "armageddon_mod:khyros_tear"
+    },
+    {
+      "item": "armageddon_mod:gilded_plate"
+    },
+    {
+      "item": "armageddon_mod:gilded_plate"
+    },
+    {
+      "item": "armageddon_mod:gilded_plate"
+    },
+    {
+      "item": "linggango_tweaks:shard_of_compressed_mana"
+    }
+  ],
+  "sourceCost": 6000,
+  "output": {
+    "item": "armageddon_mod:titan_insigna"
+  },
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "ars_nouveau"
+    }
+  ]
+}

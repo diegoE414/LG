@@ -1,0 +1,17 @@
+{
+  "type": "mekanism:combining",
+  "mainInput": {
+    "amount": 6,
+    "ingredient": {
+      "tag": "linggango_integration:coal_blocks"
+    }
+  },
+  "extraInput": {
+    "ingredient": {
+      "item": "minecraft:obsidian"
+    }
+  },
+  "output": {
+    "item": "minecraft:diamond"
+  }
+}

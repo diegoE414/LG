@@ -1,0 +1,60 @@
+{
+  "entity": "armageddon_mod:arion_tyrantofthe_emerald_wrath_ravager",
+  "name": "Arion, Tyrant of the Emerald Wrath",
+  "tier": 3,
+  "aliases": [
+    "armageddon_mod:arion_tyrant_of_the_emerald_wrath_soldat"
+  ],
+  "final": "armageddon_mod:arion_tyrant_of_the_emerald_wrath_soldat",
+  "phases": [
+    {
+      "name": "Weak spots",
+      "tips": [
+        "Weak to Frost and Pierce, resists Slash.",
+        "Second phase: weak to Frost and Pierce, resists Arcane.",
+        "A weakness takes 25 percent more, a resistance 25 percent less. The right weather or place makes it 50."
+      ]
+    },
+    {
+      "name": "The beast",
+      "tips": [
+        "It freezes before each attack. Dash sideways instead of backing off in a straight line, the charge follows you.",
+        "The bite reaches 6 blocks and leaves you slowed and weakened for ten seconds. That is the hit that sets up the kill, so parry it or wait out the weakness at range.",
+        "The roar slows everyone within 12 blocks. Nothing to do but keep your distance.",
+        "When the beast dies it is not over. Back off, the rider stands up about eight seconds later."
+      ]
+    },
+    {
+      "name": "The rider",
+      "tips": [
+        "Green fangs erupt under your feet, five in a row and later a chain of seven. The moment fangs appear under you, dash sideways. Standing still eats the whole chain.",
+        "It buffs itself, glowing, resistant and stronger for thirty seconds. Play safe while it glows and hit hard when it fades.",
+        "A three-hit combo on whoever it is looking at. Parry the first swing and the rest miss."
+      ]
+    },
+    {
+      "name": "Parry and dodge",
+      "tips": [
+        "Parry (F) cancels a hit and everything it would put on you, but a boss never staggers from it. Parry to survive, not to punish.",
+        "A red ring is a heavy hit: it cannot be parried, dash or roll (R) through it. A blue ring is the opposite: rolling fails, parry it.",
+        "Nothing it does directly takes more than half your health in one hit. That first hit is your warning to get out."
+      ]
+    },
+    {
+      "name": "Hostility traits",
+      "tips": [
+        "Hostility level 90: +63% health and +45% damage over its base. Once your own level passes 45 it climbs with you, and every death drops your level by a third.",
+        "The beast is Speedy: you will not outrun it, so dodge instead. Its bites slow you on top of their own effect.",
+        "Moonwalk around the beast: within 15 blocks your jumps float. A floating player is exactly where the charge wants you, so keep your feet down and dash.",
+        "The rider has Counter Strike: every time you hit it, it lunges straight at you a moment later. Hit, then dash sideways, never stand and swing.",
+        "Weakener: the rider's hits weaken you."
+      ]
+    },
+    {
+      "name": "Not recommended",
+      "tips": [
+        "Fire and explosions do nothing to either form."
+      ]
+    }
+  ]
+}

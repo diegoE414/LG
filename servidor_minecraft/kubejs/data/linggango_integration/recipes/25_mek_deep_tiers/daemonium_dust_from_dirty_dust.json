@@ -1,0 +1,11 @@
+{
+  "type": "mekanism:enriching",
+  "input": {
+    "ingredient": {
+      "tag": "mekanism:dirty_dusts/daemonium"
+    }
+  },
+  "output": {
+    "item": "linggango_tweaks:daemonium_dust"
+  }
+}

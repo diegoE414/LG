@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 2,
+  "items": [
+    "$minecraft:trident",
+    "industrialforegoing:infinity_trident",
+    "cataclysm:coral_spear",
+    "cataclysm:coral_bardiche",
+    "goety_revelation:gungnir",
+    "legendary_monsters:resurrected_javelin"
+  ],
+  "incompatible": [
+    "celestial_enchantments:sharp_halberd_tip"
+  ]
+}

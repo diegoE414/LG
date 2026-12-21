@@ -1,0 +1,13 @@
+{
+  "tier": "emerald",
+  "color": "E05A8A",
+  "soul": "meetyourfight:rosalyne",
+  "entities": {
+    "meetyourfight:rosalyne": {
+      "health": 750,
+      "armor": 18,
+      "damage": 0.226,
+      "drops": true
+    }
+  }
+}

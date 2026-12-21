@@ -1,0 +1,39 @@
+{
+  "type": "ars_nouveau:enchanting_apparatus",
+  "keepNbtOfReagent": false,
+  "output": {
+    "item": "linggango_tweaks:magic_vessel"
+  },
+  "pedestalItems": [
+    {
+      "item": "linggango_tweaks:fartinium_ingot"
+    },
+    {
+      "item": "ars_nouveau:archmage_spell_book"
+    },
+    {
+      "item": "hexerei:crow_ankh_amulet"
+    },
+    {
+      "item": "naturesaura:depth_ingot"
+    },
+    {
+      "item": "irons_spellbooks:netherite_spell_book"
+    },
+    {
+      "item": "bloodmagic:masterbloodorb"
+    },
+    {
+      "item": "naturesaura:sky_ingot"
+    },
+    {
+      "item": "goety:forbidden_fragment"
+    }
+  ],
+  "reagent": [
+    {
+      "item": "linggango_tweaks:shard_of_compressed_mana"
+    }
+  ],
+  "sourceCost": 10000
+}

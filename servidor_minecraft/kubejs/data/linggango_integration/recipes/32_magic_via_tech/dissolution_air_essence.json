@@ -1,0 +1,35 @@
+{
+  "type": "industrialforegoing:dissolution_chamber",
+  "input": [
+    {
+      "item": "ars_nouveau:source_gem"
+    },
+    {
+      "item": "ars_nouveau:source_gem"
+    },
+    {
+      "item": "ars_nouveau:source_gem"
+    },
+    {
+      "item": "ars_nouveau:source_gem"
+    },
+    {
+      "item": "ars_nouveau:source_gem"
+    },
+    {
+      "item": "minecraft:feather"
+    },
+    {
+      "item": "ars_nouveau:wilden_wing"
+    },
+    {
+      "tag": "minecraft:arrows"
+    }
+  ],
+  "inputFluid": "{Amount:1000,FluidName:\"industrialforegoing:latex\"}",
+  "output": {
+    "count": 1,
+    "item": "ars_nouveau:air_essence"
+  },
+  "processingTime": 400
+}

@@ -1,0 +1,17 @@
+{
+  "type": "bloodmagic:alchemytable",
+  "input": [
+    {
+      "tag": "forge:ingots/iron"
+    },
+    {
+      "tag": "forge:dusts/redstone"
+    }
+  ],
+  "output": {
+    "item": "mekanism:alloy_infused"
+  },
+  "syphon": 1000,
+  "ticks": 100,
+  "upgradeLevel": 0
+}

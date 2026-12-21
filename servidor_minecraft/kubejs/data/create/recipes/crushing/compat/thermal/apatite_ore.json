@@ -1,0 +1,27 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "thermal:apatite_ore"
+    }
+  ],
+  "processingTime": 250,
+  "results": [
+    {
+      "count": 10,
+      "item": "thermal:apatite"
+    },
+    {
+      "chance": 0.5,
+      "item": "thermal:apatite"
+    },
+    {
+      "chance": 0.75,
+      "item": "create:experience_nugget"
+    },
+    {
+      "chance": 0.125,
+      "item": "minecraft:cobblestone"
+    }
+  ]
+}

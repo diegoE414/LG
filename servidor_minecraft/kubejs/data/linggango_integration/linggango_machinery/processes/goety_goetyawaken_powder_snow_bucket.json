@@ -1,0 +1,56 @@
+{
+  "structureId": "linggango_integration:sabbath_engine",
+  "ticks": 100,
+  "inputs": [
+    {
+      "type": "linggango_tweaks:input/consume",
+      "ingredient": {
+        "type": "linggango_tweaks:item",
+        "item": "goety:ice_cube",
+        "count": 1
+      }
+    },
+    {
+      "type": "linggango_tweaks:input/consume",
+      "ingredient": {
+        "type": "linggango_tweaks:item",
+        "item": "minecraft:bucket",
+        "count": 1
+      }
+    },
+    {
+      "type": "linggango_tweaks:input/consume",
+      "ingredient": {
+        "type": "linggango_tweaks:item",
+        "item": "minecraft:snowball",
+        "count": 4
+      }
+    },
+    {
+      "type": "linggango_tweaks:input/consume",
+      "ingredient": {
+        "type": "linggango_tweaks:item",
+        "tag": "minecraft:soul_fire_base_blocks",
+        "count": 1
+      },
+      "chance": 0.2
+    },
+    {
+      "type": "linggango_tweaks:input/consume",
+      "ingredient": {
+        "type": "linggango_tweaks:energy",
+        "amount": 5000
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "type": "linggango_tweaks:output/simple",
+      "ingredient": {
+        "type": "linggango_tweaks:item",
+        "item": "minecraft:powder_snow_bucket",
+        "count": 1
+      }
+    }
+  ]
+}

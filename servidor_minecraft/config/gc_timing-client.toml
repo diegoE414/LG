@@ -1,0 +1,15 @@
+#Run young garbage collections while a menu, a loading screen or another window has focus, so fewer pauses land during play.
+enabled = true
+#When long-lived world data keeps getting copied by every collection, move it to the old generation during a menu.
+flushSurvivors = false
+#How full the young generation must be before a menu collection runs (0.1 to 0.9).
+#Range: 0.1 ~ 0.9
+edenFraction = 0.3
+#Log every collection this mod runs.
+log = false
+#Grow the heap to its full size once on the title screen. Otherwise the JVM does it in one step in the middle of play, the first time the heap fills up, and the whole game freezes for 130 to 310 ms. Skipped when the PC has little free memory.
+growHeapEarly = true
+#How long one collection may stop the game, in milliseconds. Java aims for 200 on its own, which lands as freezes of 35 to 80 ms while exploring. 8 gives many more pauses that are a fraction as long. It is raised by itself on PCs where the collections take too much time. Left alone when the launch arguments set it. 0 turns this off. Needs a restart.
+#Range: 0 ~ 200
+pauseGoal = 8
+

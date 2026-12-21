@@ -1,0 +1,8 @@
+{
+  "irons_spellbooks:graybeard_staff": [{"attribute": "minecraft:generic.attack_damage", "value": 2.0, "operation": "ADDITION"}],
+  "irons_spellbooks:artificer_cane": [{"attribute": "minecraft:generic.attack_damage", "value": 2.0, "operation": "ADDITION"}],
+  "irons_spellbooks:ice_staff": [{"attribute": "minecraft:generic.attack_damage", "value": 3.0, "operation": "ADDITION"}],
+  "irons_spellbooks:lightning_rod": [{"attribute": "minecraft:generic.attack_damage", "value": 4.0, "operation": "ADDITION"}],
+  "irons_spellbooks:blood_staff": [{"attribute": "minecraft:generic.attack_damage", "value": 3.0, "operation": "ADDITION"}],
+  "irons_spellbooks:pyrium_staff": [{"attribute": "minecraft:generic.attack_damage", "value": 4.0, "operation": "ADDITION"}]
+}

@@ -1,0 +1,209 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "alexscaves:frostmint_spear",
+      "required": false
+    },
+    {
+      "id": "alexscaves:frostmint_spear_inventory",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:broken_sword_of_the_elements_ice",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:shivering_shard",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:sword_of_the_elements_ice",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:ultimate_sword_of_the_elements_ice",
+      "required": false
+    },
+    {
+      "id": "block_factorys_bosses:frozen_fist",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:frostbitten_blade",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:icy_sweetness",
+      "required": false
+    },
+    {
+      "id": "brutality:absolute_zero",
+      "required": false
+    },
+    {
+      "id": "brutality:frostmourne",
+      "required": false
+    },
+    {
+      "id": "brutality:ice_cube",
+      "required": false
+    },
+    {
+      "id": "brutality:permafrost_cube",
+      "required": false
+    },
+    {
+      "id": "brutality:winter_melon",
+      "required": false
+    },
+    {
+      "id": "celestisynth:frostbound",
+      "required": false
+    },
+    {
+      "id": "enigmaticdice:permafrost",
+      "required": false
+    },
+    {
+      "id": "goety:diamond_ice_axe",
+      "required": false
+    },
+    {
+      "id": "goety:frost_staff",
+      "required": false
+    },
+    {
+      "id": "goety:frozen_blade",
+      "required": false
+    },
+    {
+      "id": "goety:iron_ice_axe",
+      "required": false
+    },
+    {
+      "id": "goety:reinforced_ice_axe",
+      "required": false
+    },
+    {
+      "id": "goety_revelation:frostbloom_staff",
+      "required": false
+    },
+    {
+      "id": "hazennstuff:ice_pike",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:boreal_blade",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:ice_staff",
+      "required": false
+    },
+    {
+      "id": "l2archery:froze_bow",
+      "required": false
+    },
+    {
+      "id": "l2archery:winter_bow",
+      "required": false
+    },
+    {
+      "id": "l2complements:scepter_of_boreas",
+      "required": false
+    },
+    {
+      "id": "l2complements:winterstorm_wand",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:the_great_frost",
+      "required": false
+    },
+    {
+      "id": "peyroscythe:ice_judgment",
+      "required": false
+    },
+    {
+      "id": "simplymore:grandfrost",
+      "required": false
+    },
+    {
+      "id": "simplyswords:frostfall",
+      "required": false
+    },
+    {
+      "id": "simplyswords:icewhisper",
+      "required": false
+    },
+    {
+      "id": "simplyswords:livyatan",
+      "required": false
+    },
+    {
+      "id": "somakespells:frostflow_dual_saber",
+      "required": false
+    },
+    {
+      "id": "somakespells:frostflow_light_saber",
+      "required": false
+    },
+    {
+      "id": "somakespells:glacium_greataxe",
+      "required": false
+    },
+    {
+      "id": "somakespells:tide_piercer",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:frostmourne",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:glaive_of_hodir",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:leviathan_axe",
+      "required": false
+    },
+    {
+      "id": "terramity:icebrand",
+      "required": false
+    },
+    {
+      "id": "too_many_bows:cyroheart_bow",
+      "required": false
+    },
+    {
+      "id": "too_many_bows:frostbite",
+      "required": false
+    },
+    {
+      "id": "undergarden:froststeel_axe",
+      "required": false
+    },
+    {
+      "id": "undergarden:froststeel_hoe",
+      "required": false
+    },
+    {
+      "id": "undergarden:froststeel_pickaxe",
+      "required": false
+    },
+    {
+      "id": "undergarden:froststeel_shovel",
+      "required": false
+    },
+    {
+      "id": "undergarden:froststeel_sword",
+      "required": false
+    },
+    {
+      "id": "roacw:endo_hydra_staff",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "type": "evolvedmekanism:alloying",
+  "mainInput": {
+    "ingredient": {
+      "item": "armageddon_mod:calamitous_core"
+    }
+  },
+  "extraInput": {
+    "amount": 1,
+    "ingredient": {
+      "item": "minecraft:egg"
+    }
+  },
+  "secondExtraInput": {
+    "amount": 1,
+    "ingredient": {
+      "item": "minecraft:nether_wart"
+    }
+  },
+  "output": {
+    "item": "armageddon_mod:cocoon_of_blood"
+  },
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "evolvedmekanism"
+    }
+  ]
+}

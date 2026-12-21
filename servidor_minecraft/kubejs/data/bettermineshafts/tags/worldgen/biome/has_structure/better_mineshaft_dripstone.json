@@ -1,0 +1,33 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "lithoform:karst_caves",
+      "required": false
+    },
+    {
+      "id": "lithoform:strata_caves",
+      "required": false
+    },
+    {
+      "id": "lithoform:talus_caves",
+      "required": false
+    },
+    {
+      "id": "lithoform:sinter_caves",
+      "required": false
+    },
+    {
+      "id": "lithoform:geode_caves",
+      "required": false
+    },
+    {
+      "id": "lithoform:magma_caves",
+      "required": false
+    },
+    {
+      "id": "lithoform:travertine_terraces",
+      "required": false
+    }
+  ]
+}

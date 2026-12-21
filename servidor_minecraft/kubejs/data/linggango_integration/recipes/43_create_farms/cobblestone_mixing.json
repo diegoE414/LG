@@ -1,0 +1,21 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "fluid": "minecraft:water",
+      "amount": 1,
+      "nbt": {}
+    },
+    {
+      "fluid": "minecraft:lava",
+      "amount": 1,
+      "nbt": {}
+    }
+  ],
+  "results": [
+    {
+      "item": "minecraft:cobblestone"
+    }
+  ],
+  "processingTime": 20
+}

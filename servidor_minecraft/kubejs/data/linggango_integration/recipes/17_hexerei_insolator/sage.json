@@ -1,0 +1,18 @@
+{
+  "type": "thermal:insolator",
+  "ingredient": {
+    "item": "hexerei:sage_seed"
+  },
+  "result": [
+    {
+      "item": "hexerei:sage",
+      "chance": 2.0
+    },
+    {
+      "item": "hexerei:sage_seed",
+      "chance": 1.0
+    }
+  ],
+  "energy_mod": 1.5,
+  "water_mod": 1.5
+}

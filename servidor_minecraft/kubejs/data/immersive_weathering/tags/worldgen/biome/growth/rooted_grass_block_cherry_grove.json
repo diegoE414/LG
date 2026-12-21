@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:cherry_grove",
+    {
+      "id": "lithoform:wisteria_vale",
+      "required": false
+    },
+    {
+      "id": "lithoform:frost_blossom",
+      "required": false
+    }
+  ]
+}

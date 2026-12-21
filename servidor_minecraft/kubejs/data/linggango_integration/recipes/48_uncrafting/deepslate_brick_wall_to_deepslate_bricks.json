@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:deepslate_brick_wall"
+    },
+    {
+      "item": "minecraft:deepslate_brick_wall"
+    }
+  ],
+  "result": {
+    "item": "minecraft:deepslate_bricks",
+    "count": 2
+  }
+}

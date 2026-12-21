@@ -1,0 +1,71 @@
+{
+  "structureId": "linggango_integration:sabbath_engine",
+  "ticks": 600,
+  "inputs": [
+    {
+      "type": "linggango_tweaks:input/consume",
+      "ingredient": {
+        "type": "linggango_tweaks:item",
+        "item": "goety:cursed_infuser",
+        "count": 1
+      }
+    },
+    {
+      "type": "linggango_tweaks:input/consume",
+      "ingredient": {
+        "type": "linggango_tweaks:item",
+        "item": "goety:shade_stone_chiseled",
+        "count": 2
+      }
+    },
+    {
+      "type": "linggango_tweaks:input/consume",
+      "ingredient": {
+        "type": "linggango_tweaks:item",
+        "item": "goety:shadow_essence",
+        "count": 4
+      }
+    },
+    {
+      "type": "linggango_tweaks:input/consume",
+      "ingredient": {
+        "type": "linggango_tweaks:item",
+        "item": "minecraft:anvil",
+        "count": 1
+      }
+    },
+    {
+      "type": "linggango_tweaks:input/consume",
+      "ingredient": {
+        "type": "linggango_tweaks:item",
+        "item": "minecraft:soul_campfire",
+        "count": 1
+      }
+    },
+    {
+      "type": "linggango_tweaks:input/consume",
+      "ingredient": {
+        "type": "linggango_tweaks:item",
+        "tag": "minecraft:soul_fire_base_blocks",
+        "count": 6
+      }
+    },
+    {
+      "type": "linggango_tweaks:input/consume",
+      "ingredient": {
+        "type": "linggango_tweaks:energy",
+        "amount": 5000
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "type": "linggango_tweaks:output/simple",
+      "ingredient": {
+        "type": "linggango_tweaks:item",
+        "item": "goety:soul_mender",
+        "count": 1
+      }
+    }
+  ]
+}

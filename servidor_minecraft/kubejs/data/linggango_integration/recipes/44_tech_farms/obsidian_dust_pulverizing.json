@@ -1,0 +1,16 @@
+{
+  "type": "thermal:pulverizer",
+  "ingredient": {
+    "tag": "forge:dusts/obsidian"
+  },
+  "result": [
+    {
+      "item": "create:zinc_nugget",
+      "chance": 0.12
+    },
+    {
+      "item": "minecraft:ghast_tear",
+      "chance": 0.08
+    }
+  ]
+}

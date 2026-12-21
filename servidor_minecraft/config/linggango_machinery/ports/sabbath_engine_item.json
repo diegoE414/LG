@@ -1,0 +1,12 @@
+{
+  "id": "sabbath_engine_item",
+  "name": "Sabbath Engine Item Port",
+  "controllerIds": [
+    "linggango_tweaks:sabbath_engine"
+  ],
+  "type": "linggango_tweaks:item",
+  "config": {
+    "rows": 3,
+    "columns": 9
+  }
+}

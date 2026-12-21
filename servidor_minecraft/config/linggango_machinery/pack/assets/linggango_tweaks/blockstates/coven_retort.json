@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "linggango_tweaks:block/coven_retort",
+      "y": 270
+    },
+    "facing=north": {
+      "model": "linggango_tweaks:block/coven_retort",
+      "y": 180
+    },
+    "facing=south": {
+      "model": "linggango_tweaks:block/coven_retort"
+    },
+    "facing=west": {
+      "model": "linggango_tweaks:block/coven_retort",
+      "y": 90
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "name": "Vampire",
+  "description": "Creature of night, evolved into something weaker but now adapted to the sun.",
+  "icon": "minecraft:redstone",
+  "color": "#CC2244",
+  "order": 140,
+  "growth": 0.06,
+  "stats": [
+    "&6+10% Height",
+    "&a+10% Life Steal",
+    "&a+50% Jump Height",
+    "&a+3 Hearts",
+    "&a+15% Speed",
+    "&a+25% Blood Spell Power",
+    "&c-25% Fire Spell Power",
+    "&c-100% Fire and Holy Magic Resistance",
+    "&c-25% Healing Received",
+    "&c-20% Swim Speed"
+  ],
+  "attributes": [
+    "attributeslib:life_steal=0.1:addition",
+    "brutality:jump_height=0.5:multiply_base",
+    "minecraft:generic.max_health=6.0:addition",
+    "minecraft:generic.movement_speed=0.15:multiply_base",
+    "irons_spellbooks:blood_spell_power=0.25:multiply_base",
+    "irons_spellbooks:fire_spell_power=-0.25:multiply_base",
+    "irons_spellbooks:fire_magic_resist=-1.0:addition",
+    "irons_spellbooks:holy_magic_resist=-1.0:addition",
+    "attributeslib:healing_received=-0.25:multiply_base",
+    "forge:swim_speed=-0.2:multiply_base"
+  ],
+  "commands": [
+    "scale set pehkui:height 1.1 %player%",
+    "scale set pehkui:width 1.0 %player%",
+    "scale persist set true %player%"
+  ],
+  "skill": {
+    "id": "linggango_tweaks:blood_infusion",
+    "name": "Blood Infusion",
+    "icon": "minecraft:redstone",
+    "cooldown": "2m",
+    "description": "Your next 10 hits heal you for 60% of the damage dealt (45% after your healing penalty). Each one adds 100 LP to your Blood Magic network, plus another 100 for every different boss you have defeated."
+  },
+  "passives": [
+    {
+      "id": "linggango_tweaks:creature_of_the_night",
+      "name": "Day and Night",
+      "icon": "minecraft:clock",
+      "description": "From dawn to dusk, under open sky: Weakness and -2 hearts. At night: Regeneration and Speed."
+    },
+    {
+      "id": "linggango_tweaks:attunement",
+      "name": "Attuned: Blood",
+      "description": "Your hits also count as Blood at half strength: +12% against mobs weak to Blood, +25% when boosted, never resisted. Hemorrhage builds 50% faster for you. Hemorrhage bursts you cause heal you for 15% of your max health. Your Blood spells build Hemorrhage like weapons do.",
+      "params": {
+        "kind": "blood",
+        "strength": 0.5,
+        "buildup": 1.5,
+        "burst_heal": 0.15,
+        "spells": "own"
+      }
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "entity": "opposing_force:guzzler",
+  "name": "Guzzler",
+  "tier": 2,
+  "boss": false,
+  "aliases": [
+    "opposing_force:fire_slime"
+  ],
+  "phases": [
+    {
+      "name": "Weak spots",
+      "tips": [
+        "Weak to Frost, resists Fire.",
+        "Fire Slime: weak to Frost and Slash, resists Fire and Blunt.",
+        "A weakness takes 25 percent more, a resistance 25 percent less. The right weather or place makes it 50."
+      ]
+    },
+    {
+      "name": "How it fights",
+      "tips": [
+        "A slow, heavy brute with 100 health that shrugs off half of all knockback.",
+        "From range it spews Fire Slimes at you every second or so. Kill the slimes or they pile up.",
+        "Up close it slams the ground. Keep moving around it rather than trading hits."
+      ]
+    },
+    {
+      "name": "Where",
+      "tips": [
+        "Below y -16, and only once the nearest player has beaten Arion."
+      ]
+    },
+    {
+      "name": "Parry and dodge",
+      "tips": [
+        "Parry (F) cancels a hit and everything it would put on you, but a boss never staggers from it. Parry to survive, not to punish.",
+        "A red ring is a heavy hit: it cannot be parried, dash or roll (R) through it. A blue ring is the opposite: rolling fails, parry it."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "structureId": "linggango_integration:enchanting_forge",
+  "ticks": 210,
+  "inputs": [
+    {
+      "type": "linggango_tweaks:input/consume",
+      "ingredient": {
+        "type": "linggango_tweaks:item",
+        "item": "ars_nouveau:basic_spell_turret",
+        "count": 1
+      }
+    },
+    {
+      "type": "linggango_tweaks:input/consume",
+      "ingredient": {
+        "type": "linggango_tweaks:item",
+        "item": "minecraft:clock",
+        "count": 1
+      }
+    },
+    {
+      "type": "linggango_tweaks:input/consume",
+      "ingredient": {
+        "type": "linggango_tweaks:energy",
+        "amount": 5000
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "type": "linggango_tweaks:output/simple",
+      "ingredient": {
+        "type": "linggango_tweaks:item",
+        "item": "ars_nouveau:timer_spell_turret",
+        "count": 1
+      }
+    }
+  ]
+}

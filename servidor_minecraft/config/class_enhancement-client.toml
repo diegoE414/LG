@@ -1,0 +1,22 @@
+
+[screen]
+	#Disables screen transitions, springs and hover animations.
+	reduceMotion = false
+	#Volume of the class menu sounds.
+	#Range: 0.0 ~ 2.0
+	soundVolume = 1.0
+	#Show your character wearing the class gear in the class menu.
+	playerPreview = true
+
+#The skill box on the left side of the screen.
+[skill_hud]
+	enabled = true
+	#Keep the box visible outside of combat.
+	alwaysVisible = false
+	#Distance from the left edge of the screen.
+	#Range: 0 ~ 4000
+	x = 14
+	#Offset from the vertical centre of the screen.
+	#Range: -2000 ~ 2000
+	y = 55
+

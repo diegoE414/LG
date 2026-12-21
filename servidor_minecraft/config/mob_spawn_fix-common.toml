@@ -1,0 +1,90 @@
+
+[mob_spawning]
+	enable_dynamic_balancing = true
+	#Range: 0.0 ~ 100.0
+	global_mob_multiplier = 1.0
+	#Multiplier for alexsmobs rhinoceros (0.2 = 5x less)
+	#Range: 0.0 ~ 100.0
+	alexsmobs_rhino_multiplier = 0.2
+	#Multiplier for all goetyhostility mobs
+	#Range: 0.0 ~ 100.0
+	goetyhostility_multiplier = 2.0
+	#Multiplier for all knightquest mobs
+	#Range: 0.0 ~ 100.0
+	knightquest_multiplier = 2.0
+	#Should knightquest mobs ignore biome restrictions and spawn anywhere?
+	knightquest_ignore_biomes = true
+	#Namespace multipliers in modid=multiplier format. These override built-in namespace defaults.
+	namespace_multipliers = ["minecraft=0.8", "species=1.5", "saintsdragons=0.333", "gtbcs_geomancy_plus=0.333", "traveloptics=0.4", "crittersandcompanions=0.5", "adamsarsplus=0.5", "legendary_monsters=0.5", "born_in_chaos_v1=0.667", "terra_entity=0.1", "alexsmobs=0.7", "ars_nouveau=0.5", "hexerei=0.5"]
+	#Range: 0.0 ~ 1.0
+	target_modded_ratio = 0.4
+	#Caps any mob's biome spawn weight at this multiple of the median weight in that biome's spawn list. Lower = more variety. Default: 3.0
+	#Range: 1.0 ~ 10.0
+	weight_cap_factor = 3.0
+	#Extra multiplier for water creature and water ambient spawn weights. Lower this if oceans or rivers are too crowded.
+	#Range: 0.0 ~ 10.0
+	aquatic_spawn_multiplier = 0.55
+	#Weight bonus for mobs in their native biome
+	#Range: 0.0 ~ 10.0
+	biome_native_multiplier = 1.15
+	#Weight penalty for mobs outside their native biome (0.85 = mild penalty, allows variety)
+	#Range: 0.0 ~ 10.0
+	biome_foreign_multiplier = 0.85
+	#Radius checked around a new natural spawn for local crowding. Smaller is faster but less strict.
+	#Range: 4.0 ~ 32.0
+	nearby_scan_radius = 12.0
+	#Maximum weighted candidate rolls when replacing an overrepresented mob. Lower is faster.
+	#Range: 0 ~ 16
+	max_runtime_replacement_attempts = 4
+	#Maximum nearby monster-category mobs before new natural spawns are cancelled.
+	#Range: 1 ~ 128
+	max_nearby_monsters = 24
+	#Maximum nearby creature-category mobs before new natural spawns are cancelled.
+	#Range: 1 ~ 128
+	max_nearby_creatures = 16
+	#Maximum nearby water creature mobs before new natural spawns are cancelled.
+	#Range: 1 ~ 64
+	max_nearby_water_creatures = 4
+	#Maximum nearby water ambient mobs before new natural spawns are cancelled.
+	#Range: 1 ~ 128
+	max_nearby_water_ambient = 6
+	#Range: 1 ~ 100
+	hard_cap_per_type = 8
+	#Range: 1 ~ 100
+	max_same_type_per_chunk = 4
+	#Manual blacklist for specific boss IDs (auto-detection catches most)
+	boss_mob_blacklist = ["minecraft:wither", "minecraft:warden", "cataclysm:ender_golem", "cataclysm:ignis", "cataclysm:netherite_monstrosity", "cataclysm:the_harbinger", "cataclysm:the_leviathan", "elemental_synergies:deepling_archmage", "blighted_beasts:reverb", "gtbcs_geomancy_plus:geo_grandmaster", "terra_entity:clothier", "traveloptics:aqua_grandmaster", "minecraft:ocelot"]
+	#If a mob's registry path contains any of these underscore-separated words, it is excluded from natural spawn pools automatically
+	auto_excluded_mob_segments = ["boss", "miniboss", "bomb", "explosive", "projectile", "missile", "bullet", "dummy", "test", "companion", "npc", "merchant", "trader", "minion", "summon", "totem", "trap", "turret", "vehicle", "seat", "sentry", "decoy", "clone", "part", "segment"]
+	#Should missing mobs with natural spawns be auto-injected globally into overworld biomes?
+	auto_inject_global_fallback = true
+	#Specific mob multipliers in modid:mobname=multiplier format. These apply on top of namespace multipliers and are strictly enforced at spawn time.
+	specific_mob_multipliers = ["alexsmobs:crow=0.6", "alexsmobs:hummingbird=0.5", "primitive_mobs:rocket_creeper=0.4", "primitive_mobs:support_creeper=0.4", "primitive_mobs:festive_creeper=0.4", "alexsmobs:sunbird=0.1", "saintsdragons:atroxiia=0.3", "mowziesmobs:umvuthana_raptor=0.33", "minecraft:magma_cube=0.33", "terramity:green_fairy=0.3", "terramity:blue_fairy=0.3", "terramity:pink_fairy=0.3"]
+	#Specific mobs that cannot spawn close to each other. Uses spatial_cooldown_distance.
+	spatial_cooldown_mobs = ["terramity:pink_fairy", "terramity:blue_fairy", "elemental_synergies:deepling_archmage"]
+	#Minimum block distance (in blocks) between spawns of the same rare mob. 160.0 blocks is roughly 10 chunks.
+	#Range: 16.0 ~ 1024.0
+	spatial_cooldown_distance = 160.0
+	#Maximum nearby ambient-category mobs before new natural spawns are cancelled.
+	#Range: 1 ~ 128
+	max_nearby_ambient = 8
+	#Animals, water and ambient mobs: every mod gets a share of a biome's spawns that grows with the square root of how many mobs it has there, instead of all modded mobs splitting target_modded_ratio. Monsters keep target_modded_ratio.
+	fair_share_per_mod = true
+	#Spawn weight given to one unit of fair share. Only matters against mobs outside the rebalance.
+	#Range: 1.0 ~ 1000.0
+	fair_share_weight = 40.0
+	#biome=vanilla_biome. The biome also gets every modded mob spawn that other mods give the vanilla biome, spawns only, no features. For biome mods that stay out of vanilla tags like is_forest.
+	biome_spawn_analogs = ["lithoform:alder_mire=minecraft:swamp", "lithoform:amber_wood=minecraft:forest", "lithoform:ash_volcano=minecraft:windswept_gravelly_hills", "lithoform:aspen_grove=minecraft:birch_forest", "lithoform:azalea_brook=minecraft:flower_forest", "lithoform:bamboo_grove=minecraft:bamboo_jungle", "lithoform:basalt_causeway=minecraft:stony_shore", "lithoform:beech_hanger=minecraft:forest", "lithoform:blood_falls=minecraft:windswept_gravelly_hills", "lithoform:bloom_flats=minecraft:sunflower_plains", "lithoform:blossom_scarp=minecraft:cherry_grove", "lithoform:bluebell_wood=minecraft:flower_forest", "lithoform:bluebonnet_creek=minecraft:plains", "lithoform:butte_valley=minecraft:badlands", "lithoform:cano_cristales=minecraft:sparse_jungle", "lithoform:cascade_lakes=minecraft:forest", "lithoform:cenote_forest=minecraft:jungle", "lithoform:chocolate_hills=minecraft:sparse_jungle", "lithoform:crag_peaks=minecraft:jagged_peaks", "lithoform:crimson_bayou=minecraft:mangrove_swamp", "lithoform:cypress_hills=minecraft:savanna", "lithoform:daisy_desert=minecraft:desert", "lithoform:doline_caverns=minecraft:lush_caves", "lithoform:elder_grove=minecraft:dark_forest", "lithoform:fairy_chimneys=minecraft:savanna_plateau", "lithoform:fir_colonnade=minecraft:snowy_taiga", "lithoform:frost_blossom=minecraft:grove", "lithoform:geode_caves=minecraft:dripstone_caves", "lithoform:geyser_basin=minecraft:taiga", "lithoform:ghost_pines=minecraft:snowy_taiga", "lithoform:glacier_spires=minecraft:ice_spikes", "lithoform:granite_domes=minecraft:windswept_forest", "lithoform:hoodoo_desert=minecraft:desert", "lithoform:ice_hummocks=minecraft:frozen_ocean", "lithoform:karst_bay=minecraft:beach", "lithoform:karst_caves=minecraft:dripstone_caves", "lithoform:larch_tundra=minecraft:snowy_taiga", "lithoform:laurel_hollow=minecraft:forest", "lithoform:lichen_hollows=minecraft:lush_caves", "lithoform:lupine_fields=minecraft:meadow", "lithoform:magma_caves=minecraft:dripstone_caves", "lithoform:mist_sinkhole=minecraft:jungle", "lithoform:moraine_taiga=minecraft:taiga", "lithoform:moss_lava_field=minecraft:windswept_hills", "lithoform:moss_rainforest=minecraft:old_growth_spruce_taiga", "lithoform:ochre_pines=minecraft:savanna", "lithoform:outcrop_woods=minecraft:forest", "lithoform:painted_hills=minecraft:eroded_badlands", "lithoform:palm_oasis=minecraft:desert", "lithoform:paradise_meadow=minecraft:meadow", "lithoform:patterned_tundra=minecraft:snowy_plains", "lithoform:rainbow_river=minecraft:river", "lithoform:redwood_coast=minecraft:old_growth_pine_taiga", "lithoform:rice_terraces=minecraft:sparse_jungle", "lithoform:rime_barrens=minecraft:snowy_plains", "lithoform:rime_caves=minecraft:dripstone_caves", "lithoform:rowan_ridge=minecraft:windswept_forest", "lithoform:rust_terraces=minecraft:snowy_slopes", "lithoform:salt_mirror=minecraft:desert", "lithoform:sandstone_pillars=minecraft:forest", "lithoform:scree_hills=minecraft:windswept_hills", "lithoform:scrub_steppe=minecraft:savanna", "lithoform:shingle_shore=minecraft:stony_shore", "lithoform:sinter_caves=minecraft:dripstone_caves", "lithoform:spore_hollow=minecraft:dark_forest", "lithoform:stone_forest=minecraft:forest", "lithoform:strata_caves=minecraft:dripstone_caves", "lithoform:sulfur_pans=minecraft:desert", "lithoform:talus_caves=minecraft:dripstone_caves", "lithoform:tepui_plateau=minecraft:sparse_jungle", "lithoform:travertine_terraces=minecraft:savanna_plateau", "lithoform:tulip_steppe=minecraft:plains", "lithoform:wisteria_vale=minecraft:flower_forest"]
+	#Multiplier on the vanilla creature mob cap of 10. 1.0 = vanilla.
+	#Range: 0.0 ~ 10.0
+	creature_cap_multiplier = 2.0
+	#Multiplier on the vanilla ambient mob cap of 15. 1.0 = vanilla.
+	#Range: 0.0 ~ 10.0
+	ambient_cap_multiplier = 1.5
+	#Ticks between passive creature spawn rounds. 400 = vanilla.
+	#Range: 1 ~ 24000
+	creature_spawn_interval_ticks = 200
+	#Multiplier on each biome's creature spawn probability during chunk generation, capped at 0.5 (about one herd per chunk). Only affects newly generated chunks. 1.0 = vanilla. Requires a world reload.
+	#Range: 0.0 ~ 5.0
+	creature_generation_probability_multiplier = 2.0
+

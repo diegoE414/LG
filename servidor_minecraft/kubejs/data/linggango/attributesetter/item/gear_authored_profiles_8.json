@@ -1,0 +1,899 @@
+{
+  "mythsandlegends:infernum_warplate_boots": [
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.knockback_resistance",
+      "value": 0.25,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:fire_damage",
+      "value": 0.9,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:critical_strike_chance",
+      "value": 0.05,
+      "operation": "ADDITION"
+    }
+  ],
+  "ars_elemental:air_hat": [
+    {
+      "attribute": "irons_spellbooks:lightning_spell_power",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:cooldown_reduction",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "ars_elemental:air_robes": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 4.5,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "irons_spellbooks:lightning_spell_power",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:dodge_chance",
+      "value": 0.05,
+      "operation": "ADDITION"
+    }
+  ],
+  "ars_elemental:air_leggings": [
+    {
+      "attribute": "irons_spellbooks:casting_movespeed",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:spell_power",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "ars_elemental:air_boots": [
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "linggango_tweaks:roll_distance",
+      "value": 0.3,
+      "operation": "ADDITION"
+    }
+  ],
+  "ars_elemental:aqua_hat": [
+    {
+      "attribute": "irons_spellbooks:ice_spell_power",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:healing_received",
+      "value": 0.05,
+      "operation": "ADDITION"
+    }
+  ],
+  "ars_elemental:aqua_robes": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 6.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "irons_spellbooks:ice_spell_power",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "ending_library:natural_regeneration_increase",
+      "value": 0.2,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "ars_elemental:aqua_leggings": [
+    {
+      "attribute": "irons_spellbooks:cooldown_reduction",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:cast_time_reduction",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "ars_elemental:aqua_boots": [
+    {
+      "attribute": "forge:swim_speed",
+      "value": 0.3,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:healing_received",
+      "value": 0.05,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "irons_spellbooks:ice_magic_resist",
+      "value": 0.2,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "ars_elemental:earth_hat": [
+    {
+      "attribute": "irons_spellbooks:nature_spell_power",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 3.0,
+      "operation": "ADDITION"
+    }
+  ],
+  "ars_elemental:earth_robes": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 9.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:damage_taken",
+      "value": -0.05,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.knockback_resistance",
+      "value": 0.25,
+      "operation": "ADDITION"
+    }
+  ],
+  "ars_elemental:earth_leggings": [
+    {
+      "attribute": "irons_spellbooks:nature_spell_power",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:cooldown_reduction",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "linggango_tweaks:stun_duration",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "ars_elemental:earth_boots": [
+    {
+      "attribute": "ending_library:natural_regeneration_increase",
+      "value": 0.4,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.knockback_resistance",
+      "value": 0.25,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "forge:step_height_addition",
+      "value": 0.5,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:healing_received",
+      "value": 0.1,
+      "operation": "ADDITION"
+    }
+  ],
+  "ars_elemental:fire_hat": [
+    {
+      "attribute": "irons_spellbooks:fire_spell_power",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:cooldown_reduction",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "ars_elemental:fire_robes": [
+    {
+      "attribute": "irons_spellbooks:fire_spell_power",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 4.5,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "irons_spellbooks:fire_magic_resist",
+      "value": 0.15,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "ars_elemental:fire_leggings": [
+    {
+      "attribute": "attributeslib:fire_damage",
+      "value": 0.9,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "irons_spellbooks:casting_movespeed",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:spell_power",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "ars_elemental:fire_boots": [
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.075,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:cast_time_reduction",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:casting_movespeed",
+      "value": 0.025,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:elvenite_halo_helmet": [
+    {
+      "attribute": "irons_spellbooks:holy_spell_power",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:healing_received",
+      "value": 0.05,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 4.5,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "irons_spellbooks:spell_power",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "legendary_spellbooks:oblivionmancer_hat": [
+    {
+      "attribute": "irons_spellbooks:cooldown_reduction",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "legendary_spellbooks:oblivionmancer_robe": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 6.0,
+      "operation": "ADDITION"
+    }
+  ],
+  "legendary_spellbooks:oblivionmancer_leggings": [
+    {
+      "attribute": "irons_spellbooks:cast_time_reduction",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "legendary_spellbooks:oblivionmancer_boots": [
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.02,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "linggango_tweaks:dodge_window",
+      "value": 0.3,
+      "operation": "ADDITION"
+    }
+  ],
+  "summonity:obsidian_helmet": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 1.5,
+      "operation": "ADDITION"
+    }
+  ],
+  "summonity:obsidian_chestplate": [],
+  "summonity:obsidian_leggings": [
+    {
+      "attribute": "irons_spellbooks:summon_damage",
+      "value": 0.025,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "tiered:generic.summon_health",
+      "value": 0.025,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "summonity:obsidian_boots": [],
+  "summonity:spider_helmet": [
+    {
+      "attribute": "irons_spellbooks:summon_damage",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "tiered:generic.summon_health",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "summonity:spider_chestplate": [],
+  "summonity:spider_leggings": [],
+  "summonity:spider_boots": [
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "summonity:virentium_summoner_helmet": [
+    {
+      "attribute": "irons_spellbooks:cooldown_reduction",
+      "value": 0.0333,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "summonity:virentium_summoner_chestplate": [
+    {
+      "attribute": "irons_spellbooks:summon_damage",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "tiered:generic.summon_health",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "summonity:virentium_summoner_leggings": [
+    {
+      "attribute": "ending_library:natural_regeneration_increase",
+      "value": 0.2,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "summonity:virentium_summoner_boots": [
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "summonity:sniffer_helmet": [
+    {
+      "attribute": "irons_spellbooks:summon_damage",
+      "value": 0.15,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "tiered:generic.summon_health",
+      "value": 0.15,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:cooldown_reduction",
+      "value": 0.066,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 6.0,
+      "operation": "ADDITION"
+    }
+  ],
+  "summonity:sniffer_chestplate": [
+    {
+      "attribute": "irons_spellbooks:summon_damage",
+      "value": 0.2,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "tiered:generic.summon_health",
+      "value": 0.2,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 9.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:damage_taken",
+      "value": -0.05,
+      "operation": "ADDITION"
+    }
+  ],
+  "summonity:sniffer_leggings": [
+    {
+      "attribute": "irons_spellbooks:summon_damage",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "tiered:generic.summon_health",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "ending_library:natural_regeneration_increase",
+      "value": 0.2,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "summonity:sniffer_boots": [
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:mining_speed",
+      "value": 0.2,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.luck",
+      "value": 2.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:healing_received",
+      "value": 0.05,
+      "operation": "ADDITION"
+    }
+  ],
+  "saintsdragons:draconian_helmet": [
+    {
+      "attribute": "irons_spellbooks:fire_magic_resist",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "brutality:critical_strike_chance",
+      "value": 0.05,
+      "operation": "ADDITION"
+    }
+  ],
+  "saintsdragons:draconian_chestplate": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 6.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "saintsdragons:draconian_leggings": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:fire_damage",
+      "value": 0.7,
+      "operation": "ADDITION"
+    }
+  ],
+  "saintsdragons:draconian_boots": [
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "linggango_tweaks:roll_distance",
+      "value": 0.15,
+      "operation": "ADDITION"
+    }
+  ],
+  "saintsdragons:blood_tempest_helmet": [
+    {
+      "attribute": "brutality:critical_strike_chance",
+      "value": 0.1,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.1,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 3.0,
+      "operation": "ADDITION"
+    }
+  ],
+  "saintsdragons:blood_tempest_chestplate": [
+    {
+      "attribute": "brutality:lifesteal",
+      "value": 0.04,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 6.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "linggango_tweaks:dodge_damage",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "saintsdragons:blood_tempest_leggings": [
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "linggango_tweaks:dodge_window",
+      "value": 0.5,
+      "operation": "ADDITION"
+    }
+  ],
+  "saintsdragons:blood_tempest_boots": [
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "linggango_tweaks:roll_distance",
+      "value": 0.15,
+      "operation": "ADDITION"
+    }
+  ],
+  "saintsdragons:dragonlord_helmet": [
+    {
+      "attribute": "irons_spellbooks:fire_spell_power",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "brutality:critical_strike_chance",
+      "value": 0.05,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "linggango_tweaks:stun_duration",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "saintsdragons:dragonlord_chestplate": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.15,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "brutality:lifesteal",
+      "value": 0.03,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:fire_damage",
+      "value": 1.55,
+      "operation": "ADDITION"
+    }
+  ],
+  "saintsdragons:dragonlord_leggings": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.1,
+      "operation": "ADDITION"
+    }
+  ],
+  "saintsdragons:dragonlord_boots": [
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.075,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "legendary_spellbooks:stormmancer_hood": [
+    {
+      "attribute": "irons_spellbooks:cooldown_reduction",
+      "value": 0.0333,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "legendary_spellbooks:stormmancer_robe": [],
+  "legendary_spellbooks:stormmancer_leggings": [],
+  "legendary_spellbooks:stormmancer_boots": [
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "opposing_force:bone_helmet": [
+    {
+      "attribute": "brutality:critical_strike_chance",
+      "value": 0.05,
+      "operation": "ADDITION"
+    }
+  ],
+  "opposing_force:bone_chestplate": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 3.0,
+      "operation": "ADDITION"
+    }
+  ],
+  "opposing_force:bone_leggings": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "opposing_force:bone_boots": [
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.025,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "linggango_tweaks:dodge_window",
+      "value": 0.25,
+      "operation": "ADDITION"
+    }
+  ],
+  "opposing_force:stone_helmet": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 1.5,
+      "operation": "ADDITION"
+    }
+  ],
+  "opposing_force:stone_chestplate": [
+    {
+      "attribute": "brutality:damage_taken",
+      "value": -0.05,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 1.5,
+      "operation": "ADDITION"
+    }
+  ],
+  "opposing_force:stone_leggings": [
+    {
+      "attribute": "linggango_tweaks:stun_duration",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "opposing_force:stone_boots": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 3.0,
+      "operation": "ADDITION"
+    }
+  ],
+  "opposing_force:emerald_mask": [
+    {
+      "attribute": "brutality:critical_strike_chance",
+      "value": 0.05,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:healing_received",
+      "value": 0.05,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.luck",
+      "value": 1.0,
+      "operation": "ADDITION"
+    }
+  ],
+  "opposing_force:emerald_chestplate": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 4.5,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "ending_library:natural_regeneration_increase",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "opposing_force:emerald_leggings": [
+    {
+      "attribute": "attributeslib:dodge_chance",
+      "value": 0.05,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "opposing_force:emerald_boots": [
+    {
+      "attribute": "linggango_tweaks:dodge_window",
+      "value": 0.5,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "linggango_tweaks:roll_recharge",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "opposing_force:recon_knight_helmet": [
+    {
+      "attribute": "brutality:critical_strike_chance",
+      "value": 0.05,
+      "operation": "ADDITION"
+    }
+  ],
+  "opposing_force:recon_knight_chestplate": [],
+  "opposing_force:recon_knight_leggings": [],
+  "opposing_force:recon_knight_boots": [
+    {
+      "attribute": "linggango_tweaks:roll_distance",
+      "value": 0.15,
+      "operation": "ADDITION"
+    }
+  ],
+  "opposing_force:slug_baron_helmet": [
+    {
+      "attribute": "summonity:minion_slots",
+      "value": 1.0,
+      "operation": "ADDITION"
+    }
+  ],
+  "opposing_force:slug_baron_chestplate": [
+    {
+      "attribute": "irons_spellbooks:summon_damage",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "tiered:generic.summon_health",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 3.0,
+      "operation": "ADDITION"
+    }
+  ],
+  "opposing_force:slug_baron_leggings": [
+    {
+      "attribute": "irons_spellbooks:cooldown_reduction",
+      "value": 0.0333,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "opposing_force:slug_baron_boots": [],
+  "goetyawaken:champion_helmet": [
+    {
+      "attribute": "brutality:critical_strike_chance",
+      "value": 0.1,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.1,
+      "operation": "ADDITION"
+    }
+  ],
+  "goetyawaken:champion_chestplate": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 6.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "goetyawaken:champion_leggings": [
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "linggango_tweaks:stun_duration",
+      "value": 0.15,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "linggango_tweaks:parry_window",
+      "value": 0.5,
+      "operation": "ADDITION"
+    }
+  ],
+  "goetyawaken:champion_boots": [
+    {
+      "attribute": "linggango_tweaks:parry_recovery",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "linggango_tweaks:dodge_damage",
+      "value": 0.15,
+      "operation": "MULTIPLY_BASE"
+    }
+  ]
+}

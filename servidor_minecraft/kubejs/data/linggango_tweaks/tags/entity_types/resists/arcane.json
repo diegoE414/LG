@@ -1,0 +1,365 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "adamsarsplus:adam",
+      "required": false
+    },
+    {
+      "id": "adamsarsplus:cade",
+      "required": false
+    },
+    {
+      "id": "adamsarsplus:cam",
+      "required": false
+    },
+    {
+      "id": "adamsarsplus:josh",
+      "required": false
+    },
+    {
+      "id": "adamsarsplus:mage",
+      "required": false
+    },
+    {
+      "id": "adamsarsplus:mage_knight",
+      "required": false
+    },
+    {
+      "id": "adamsarsplus:matt",
+      "required": false
+    },
+    {
+      "id": "adamsarsplus:nick",
+      "required": false
+    },
+    {
+      "id": "adamsarsplus:ryan",
+      "required": false
+    },
+    {
+      "id": "alexscaves:deep_one_mage",
+      "required": false
+    },
+    {
+      "id": "alexscaves:licowitch",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:cosmic_cod",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:endergrade",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:enderiophage",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:ancient_allay",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:arion_tyrant_of_the_emerald_wrath_soldat",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:eldoraththe_ancient_builder",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:little_mage_goblin",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:the_chaos",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:bonescaller",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:bonescaller_not_despawn",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:supreme_bonescaller",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:supreme_bonescaller_not_despawn",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:supreme_bonescaller_stage_2",
+      "required": false
+    },
+    {
+      "id": "bosses_of_mass_destruction:lich",
+      "required": false
+    },
+    {
+      "id": "cataclysm:amethyst_crab",
+      "required": false
+    },
+    {
+      "id": "cataclysm:deepling_priest",
+      "required": false
+    },
+    {
+      "id": "cataclysm:deepling_warlock",
+      "required": false
+    },
+    {
+      "id": "cataclysm:ender_golem",
+      "required": false
+    },
+    {
+      "id": "cataclysm:ender_guardian",
+      "required": false
+    },
+    {
+      "id": "cataclysm:endermaptera",
+      "required": false
+    },
+    {
+      "id": "cataclysm:nameless_sorcerer",
+      "required": false
+    },
+    {
+      "id": "eeeabsmobs:corpse_warlock",
+      "required": false
+    },
+    {
+      "id": "eeeabsmobs:immortal_mage",
+      "required": false
+    },
+    {
+      "id": "eeeabsmobs:immortal_shaman",
+      "required": false
+    },
+    {
+      "id": "eeeabsmobs:realm_warden",
+      "required": false
+    },
+    {
+      "id": "fromtheshadows:cleric",
+      "required": false
+    },
+    {
+      "id": "goety:apostle",
+      "required": false
+    },
+    {
+      "id": "goety:bound_evoker",
+      "required": false
+    },
+    {
+      "id": "goety:cairn_necromancer",
+      "required": false
+    },
+    {
+      "id": "goety:cairn_necromancer_servant",
+      "required": false
+    },
+    {
+      "id": "goety:crone",
+      "required": false
+    },
+    {
+      "id": "goety:drowned_necromancer_servant",
+      "required": false
+    },
+    {
+      "id": "goety:ender_keeper",
+      "required": false
+    },
+    {
+      "id": "goety:endersent",
+      "required": false
+    },
+    {
+      "id": "goety:evoker_servant",
+      "required": false
+    },
+    {
+      "id": "goety:heretic_servant",
+      "required": false
+    },
+    {
+      "id": "goety:mossy_necromancer",
+      "required": false
+    },
+    {
+      "id": "goety:mossy_necromancer_servant",
+      "required": false
+    },
+    {
+      "id": "goety:necromancer",
+      "required": false
+    },
+    {
+      "id": "goety:necromancer_servant",
+      "required": false
+    },
+    {
+      "id": "goety:sorcerer",
+      "required": false
+    },
+    {
+      "id": "goety:vizier",
+      "required": false
+    },
+    {
+      "id": "goety:warlock",
+      "required": false
+    },
+    {
+      "id": "goety:warlock_servant",
+      "required": false
+    },
+    {
+      "id": "goety:witch_servant",
+      "required": false
+    },
+    {
+      "id": "goety:wither_necromancer",
+      "required": false
+    },
+    {
+      "id": "goety:wither_necromancer_servant",
+      "required": false
+    },
+    {
+      "id": "goety_cataclysm:deepling_priest_servant",
+      "required": false
+    },
+    {
+      "id": "goety_cataclysm:deepling_warlock_servant",
+      "required": false
+    },
+    {
+      "id": "goety_cataclysm:draugr_necromancer",
+      "required": false
+    },
+    {
+      "id": "goety_cataclysm:draugr_necromancer_servant",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:archevoker",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:cultist",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:necromancer",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:priest",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:chorusling",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:endersent",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:fractured_apostle",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:shulker_mimic",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:the_obliterator",
+      "required": false
+    },
+    {
+      "id": "macabre:valamon",
+      "required": false
+    },
+    {
+      "id": "meetyourfight:dame_fortuna",
+      "required": false
+    },
+    {
+      "id": "minecraft:ender_dragon",
+      "required": false
+    },
+    {
+      "id": "minecraft:evoker",
+      "required": false
+    },
+    {
+      "id": "minecraft:illusioner",
+      "required": false
+    },
+    {
+      "id": "minecraft:witch",
+      "required": false
+    },
+    {
+      "id": "mutantmonsters:mutant_enderman",
+      "required": false
+    },
+    {
+      "id": "revelationfix:ice_hermit",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:dark_sorcerer",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:moonknight",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:night_prowler",
+      "required": false
+    },
+    {
+      "id": "terramity:conjurling",
+      "required": false
+    },
+    {
+      "id": "terramity:enchanter_merlin",
+      "required": false
+    },
+    {
+      "id": "terramity:gatmancer",
+      "required": false
+    },
+    {
+      "id": "terramity:gundalf",
+      "required": false
+    },
+    {
+      "id": "terramity:sorceress_circe",
+      "required": false
+    },
+    {
+      "id": "terramity:virtue",
+      "required": false
+    },
+    {
+      "id": "traveloptics:fading_mage",
+      "required": false
+    },
+    {
+      "id": "traveloptics:voidshelf_golem",
+      "required": false
+    }
+  ]
+}

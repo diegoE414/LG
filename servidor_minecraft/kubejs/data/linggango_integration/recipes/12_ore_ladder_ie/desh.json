@@ -1,0 +1,30 @@
+{
+  "type": "immersiveengineering:crusher",
+  "conditions": [
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "forge:ores/desh"
+      }
+    },
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "forge:raw_materials/desh"
+      }
+    }
+  ],
+  "energy": 6000,
+  "input": {
+    "tag": "forge:ores/desh"
+  },
+  "result": {
+    "base_ingredient": {
+      "tag": "forge:raw_materials/desh"
+    },
+    "count": 2
+  },
+  "secondaries": []
+}

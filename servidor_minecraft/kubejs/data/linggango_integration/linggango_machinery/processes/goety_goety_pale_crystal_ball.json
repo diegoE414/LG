@@ -1,0 +1,72 @@
+{
+  "structureId": "linggango_integration:sabbath_engine",
+  "ticks": 200,
+  "inputs": [
+    {
+      "type": "linggango_tweaks:input/consume",
+      "ingredient": {
+        "type": "linggango_tweaks:item",
+        "item": "goety:ectoplasm",
+        "count": 1
+      }
+    },
+    {
+      "type": "linggango_tweaks:input/consume",
+      "ingredient": {
+        "type": "linggango_tweaks:item",
+        "item": "minecraft:ghast_tear",
+        "count": 1
+      }
+    },
+    {
+      "type": "linggango_tweaks:input/consume",
+      "ingredient": {
+        "type": "linggango_tweaks:item",
+        "tag": "forge:ender_pearls",
+        "count": 1
+      }
+    },
+    {
+      "type": "linggango_tweaks:input/consume",
+      "ingredient": {
+        "type": "linggango_tweaks:item",
+        "tag": "forge:gems/quartz",
+        "count": 1
+      }
+    },
+    {
+      "type": "linggango_tweaks:input/consume",
+      "ingredient": {
+        "type": "linggango_tweaks:item",
+        "tag": "goety:ominous_metal_ingot",
+        "count": 1
+      }
+    },
+    {
+      "type": "linggango_tweaks:input/consume",
+      "ingredient": {
+        "type": "linggango_tweaks:item",
+        "tag": "minecraft:soul_fire_base_blocks",
+        "count": 1
+      },
+      "chance": 0.4
+    },
+    {
+      "type": "linggango_tweaks:input/consume",
+      "ingredient": {
+        "type": "linggango_tweaks:energy",
+        "amount": 5000
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "type": "linggango_tweaks:output/simple",
+      "ingredient": {
+        "type": "linggango_tweaks:item",
+        "item": "goety:pale_crystal_ball",
+        "count": 1
+      }
+    }
+  ]
+}

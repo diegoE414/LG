@@ -1,0 +1,131 @@
+[21Dec2026 01:58:51.044] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeserver, --fml.forgeVersion, 47.3.7, --fml.mcVersion, 1.20.1, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20230612.114412, nogui]
+[21Dec2026 01:58:51.048] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher 10.0.9+10.0.9+main.dcd20f30 starting: java version 17.0.21.1 by Ubuntu; OS Linux arch amd64 version 6.8.0-1073-azure
+[21Dec2026 01:58:54.662] [main/INFO] [net.minecraftforge.fml.loading.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because launch target is forgeserver
+[21Dec2026 01:58:54.792] [main/INFO] [Slothfullllll/]: Nested jars are read from disk instead of being held in memory
+[21Dec2026 01:58:54.868] [main/INFO] [Slothfullllll/]: Module graph speedup installed in 69 ms
+[21Dec2026 01:58:55.209] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.5 Source=union:/workspaces/LG/servidor_minecraft/libraries/org/spongepowered/mixin/0.8.5/mixin-0.8.5.jar%2365!/ Service=ModLauncher Env=SERVER
+[21Dec2026 01:58:55.324] [main/INFO] [Slothfullllll/]: Mixin opcode name lookup cached
+[21Dec2026 01:58:55.329] [main/INFO] [Slothfullllll/]: Fast mixin resource lookup installed over org.spongepowered.asm.service.modlauncher.MixinServiceModLauncher
+[21Dec2026 01:58:55.685] [main/INFO] [AsyncLogger/]: Successfully configured async logger context with [wrapSysOutSysErr=false, filtering.enabled=false, filtering.global=false]
+[21Dec2026 01:58:57.470] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file /workspaces/LG/servidor_minecraft/libraries/net/minecraftforge/fmlcore/1.20.1-47.3.7/fmlcore-1.20.1-47.3.7.jar is missing mods.toml file
+[21Dec2026 01:58:57.472] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file /workspaces/LG/servidor_minecraft/libraries/net/minecraftforge/javafmllanguage/1.20.1-47.3.7/javafmllanguage-1.20.1-47.3.7.jar is missing mods.toml file
+[21Dec2026 01:58:57.475] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file /workspaces/LG/servidor_minecraft/libraries/net/minecraftforge/lowcodelanguage/1.20.1-47.3.7/lowcodelanguage-1.20.1-47.3.7.jar is missing mods.toml file
+[21Dec2026 01:58:57.476] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file /workspaces/LG/servidor_minecraft/libraries/net/minecraftforge/mclanguage/1.20.1-47.3.7/mclanguage-1.20.1-47.3.7.jar is missing mods.toml file
+[21Dec2026 01:58:59.262] [main/WARN] [net.minecraftforge.jarjar.selection.JarSelector/]: Attempted to select a dependency jar for JarJar which was passed in as source: geckolib. Using Mod File: /workspaces/LG/servidor_minecraft/mods/geckolib-forge-1.20.1-4.8.4.jar
+[21Dec2026 01:58:59.263] [main/WARN] [net.minecraftforge.jarjar.selection.JarSelector/]: Attempted to select a dependency jar for JarJar which was passed in as source: l2library. Using Mod File: /workspaces/LG/servidor_minecraft/mods/l2library-2.5.7.jar
+[21Dec2026 01:58:59.263] [main/WARN] [net.minecraftforge.jarjar.selection.JarSelector/]: Attempted to select a dependency jar for JarJar which was passed in as source: mezz_config. Using Mod File: /workspaces/LG/servidor_minecraft/mods/mezz_config-1.20.1-forge-0.6.3.jar
+[21Dec2026 01:58:59.263] [main/INFO] [net.minecraftforge.fml.loading.moddiscovery.JarInJarDependencyLocator/]: Found 71 dependencies adding them to mods collection
+[21Dec2026 01:58:59.562] [main/ERROR] [net.minecraftforge.fml.loading.ModSorter/LOADING]: Missing or unsupported mandatory dependencies:
+	Mod ID: 'forge', Requested by: 'irons_spellbooks', Expected range: '[47.4.0,)', Actual version: '47.3.7'
+	Mod ID: 'forge', Requested by: 'wdutils', Expected range: '[47.3.10,)', Actual version: '47.3.7'
+	Mod ID: 'forge', Requested by: 'gtbcs_geomancy_plus', Expected range: '[47.4.0,)', Actual version: '47.3.7'
+	Mod ID: 'forge', Requested by: 'refined_mod', Expected range: '[47.4.0,)', Actual version: '47.3.7'
+	Mod ID: 'forge', Requested by: 'libtooltips', Expected range: '[47.3.10,)', Actual version: '47.3.7'
+	Mod ID: 'forge', Requested by: 'irons_lib', Expected range: '[47.4.0,)', Actual version: '47.3.7'
+	Mod ID: 'forge', Requested by: 'brutality', Expected range: '[47.3.39,)', Actual version: '47.3.7'
+	Mod ID: 'forge', Requested by: 'better_spellcasting', Expected range: '[47.4.0,)', Actual version: '47.3.7'
+	Mod ID: 'forge', Requested by: 'saintsdragons', Expected range: '[47.4.0,)', Actual version: '47.3.7'
+	Mod ID: 'forge', Requested by: 'biomeswevegone', Expected range: '[47.4,)', Actual version: '47.3.7'
+	Mod ID: 'forge', Requested by: 'goetydelight', Expected range: '[47.3.22,)', Actual version: '47.3.7'
+	Mod ID: 'forge', Requested by: 'subtle_effects', Expected range: '[47.4.14,)', Actual version: '47.3.7'
+	Mod ID: 'forge', Requested by: 'somakespells', Expected range: '[47.4.0,)', Actual version: '47.3.7'
+	Mod ID: 'forge', Requested by: 'starcatcher', Expected range: '[47.3.10,)', Actual version: '47.3.7'
+	Mod ID: 'forge', Requested by: 'structure_layout_optimizer', Expected range: '[47.3.12,)', Actual version: '47.3.7'
+	Mod ID: 'forge', Requested by: 'morerelics', Expected range: '[47.4,)', Actual version: '47.3.7'
+	Mod ID: 'forge', Requested by: 'soulsweapons', Expected range: '[47.4.0,)', Actual version: '47.3.7'
+[21Dec2026 01:59:01.223] [main/INFO] [mixin/]: Compatibility level set to JAVA_17
+[21Dec2026 01:59:01.261] [main/INFO] [cpw.mods.modlauncher.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgeserver' with arguments [nogui]
+[21Dec2026 01:59:07.920] [main/FATAL] [net.minecraftforge.fml.ModLoader/CORE]: Error during pre-loading phase
+net.minecraftforge.fml.ModLoadingException: Mod §eirons_spellbooks§r requires §6forge§r §o47.4.0 or above§r
+§7Currently, §6forge§r§7 is §o47.3.7
+	at net.minecraftforge.fml.ModLoadingException.lambda$fromEarlyException$0(ModLoadingException.java:50) ~[?:?]
+	at java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197) ~[?:?]
+	at java.util.AbstractList$RandomAccessSpliterator.forEachRemaining(AbstractList.java:720) ~[?:?]
+	at java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509) ~[?:?]
+	at java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499) ~[?:?]
+	at java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:150) ~[?:?]
+	at java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:173) ~[?:?]
+	at java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234) ~[?:?]
+	at java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596) ~[?:?]
+	at java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276) ~[?:?]
+	at java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1625) ~[?:?]
+	at java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509) ~[?:?]
+	at java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499) ~[?:?]
+	at java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921) ~[?:?]
+	at java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234) ~[?:?]
+	at java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:682) ~[?:?]
+	at net.minecraftforge.fml.ModLoader.<init>(ModLoader.java:96) ~[?:?]
+	at net.minecraftforge.fml.ModLoader.get(ModLoader.java:128) ~[?:?]
+	at net.minecraftforge.server.loading.ServerModLoader.load(ServerModLoader.java:30) ~[?:?]
+	at net.minecraft.server.Main.main(Main.java:125) ~[?:?]
+	at jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:?]
+	at jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[?:?]
+	at jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:?]
+	at java.lang.reflect.Method.invoke(Method.java:569) ~[?:?]
+	at net.minecraftforge.fml.loading.targets.CommonLaunchHandler.runTarget(CommonLaunchHandler.java:111) ~[fmlloader-1.20.1-47.3.7.jar%2369!/:?]
+	at net.minecraftforge.fml.loading.targets.CommonLaunchHandler.serverService(CommonLaunchHandler.java:103) ~[fmlloader-1.20.1-47.3.7.jar%2369!/:?]
+	at net.minecraftforge.fml.loading.targets.CommonServerLaunchHandler.lambda$makeService$0(CommonServerLaunchHandler.java:27) ~[fmlloader-1.20.1-47.3.7.jar%2369!/:?]
+	at cpw.mods.modlauncher.LaunchServiceHandlerDecorator.launch(LaunchServiceHandlerDecorator.java:30) ~[modlauncher-10.0.9.jar%2355!/:?]
+	at cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:53) ~[modlauncher-10.0.9.jar%2355!/:?]
+	at cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:71) ~[modlauncher-10.0.9.jar%2355!/:?]
+	at cpw.mods.modlauncher.Launcher.run(Launcher.java:108) ~[modlauncher-10.0.9.jar%2355!/:?]
+	at cpw.mods.modlauncher.Launcher.main(Launcher.java:78) ~[modlauncher-10.0.9.jar%2355!/:?]
+	at cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:26) ~[modlauncher-10.0.9.jar%2355!/:?]
+	at cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:23) ~[modlauncher-10.0.9.jar%2355!/:?]
+	at cpw.mods.bootstraplauncher.BootstrapLauncher.main(BootstrapLauncher.java:141) ~[bootstraplauncher-1.1.2.jar:?]
+[21Dec2026 01:59:08.049] [main/FATAL] [net.minecraftforge.server.loading.ServerModLoader/]: Crash report saved to ./crash-reports/crash-2026-12-21_01.59.08-fml.txt
+[21Dec2026 01:59:08.052] [main/ERROR] [net.minecraft.server.Main/FATAL]: Failed to start the minecraft server
+net.minecraftforge.fml.LoadingFailedException: Loading errors encountered: [
+	Mod §eirons_spellbooks§r requires §6forge§r §o47.4.0 or above§r
+§7Currently, §6forge§r§7 is §o47.3.7,
+	Mod §ewdutils§r requires §6forge§r §o47.3.10 or above§r
+§7Currently, §6forge§r§7 is §o47.3.7,
+	Mod §egtbcs_geomancy_plus§r requires §6forge§r §o47.4.0 or above§r
+§7Currently, §6forge§r§7 is §o47.3.7,
+	Mod §erefined_mod§r requires §6forge§r §o47.4.0 or above§r
+§7Currently, §6forge§r§7 is §o47.3.7,
+	Mod §elibtooltips§r requires §6forge§r §o47.3.10 or above§r
+§7Currently, §6forge§r§7 is §o47.3.7,
+	Mod §eirons_lib§r requires §6forge§r §o47.4.0 or above§r
+§7Currently, §6forge§r§7 is §o47.3.7,
+	Mod §ebrutality§r requires §6forge§r §o47.3.39 or above§r
+§7Currently, §6forge§r§7 is §o47.3.7,
+	Mod §ebetter_spellcasting§r requires §6forge§r §o47.4.0 or above§r
+§7Currently, §6forge§r§7 is §o47.3.7,
+	Mod §esaintsdragons§r requires §6forge§r §o47.4.0 or above§r
+§7Currently, §6forge§r§7 is §o47.3.7,
+	Mod §ebiomeswevegone§r requires §6forge§r §o47.4 or above§r
+§7Currently, §6forge§r§7 is §o47.3.7,
+	Mod §egoetydelight§r requires §6forge§r §o47.3.22 or above§r
+§7Currently, §6forge§r§7 is §o47.3.7,
+	Mod §esubtle_effects§r requires §6forge§r §o47.4.14 or above§r
+§7Currently, §6forge§r§7 is §o47.3.7,
+	Mod §esomakespells§r requires §6forge§r §o47.4.0 or above§r
+§7Currently, §6forge§r§7 is §o47.3.7,
+	Mod §estarcatcher§r requires §6forge§r §o47.3.10 or above§r
+§7Currently, §6forge§r§7 is §o47.3.7,
+	Mod §estructure_layout_optimizer§r requires §6forge§r §o47.3.12 or above§r
+§7Currently, §6forge§r§7 is §o47.3.7,
+	Mod §emorerelics§r requires §6forge§r §o47.4 or above§r
+§7Currently, §6forge§r§7 is §o47.3.7,
+	Mod §esoulsweapons§r requires §6forge§r §o47.4.0 or above§r
+§7Currently, §6forge§r§7 is §o47.3.7
+]
+	at net.minecraftforge.fml.ModLoader.gatherAndInitializeMods(ModLoader.java:149) ~[?:?]
+	at net.minecraftforge.server.loading.ServerModLoader.load(ServerModLoader.java:30) ~[?:?]
+	at net.minecraft.server.Main.main(Main.java:125) ~[?:?]
+	at jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:?]
+	at jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[?:?]
+	at jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:?]
+	at java.lang.reflect.Method.invoke(Method.java:569) ~[?:?]
+	at net.minecraftforge.fml.loading.targets.CommonLaunchHandler.runTarget(CommonLaunchHandler.java:111) ~[fmlloader-1.20.1-47.3.7.jar%2369!/:?]
+	at net.minecraftforge.fml.loading.targets.CommonLaunchHandler.serverService(CommonLaunchHandler.java:103) ~[fmlloader-1.20.1-47.3.7.jar%2369!/:?]
+	at net.minecraftforge.fml.loading.targets.CommonServerLaunchHandler.lambda$makeService$0(CommonServerLaunchHandler.java:27) ~[fmlloader-1.20.1-47.3.7.jar%2369!/:?]
+	at cpw.mods.modlauncher.LaunchServiceHandlerDecorator.launch(LaunchServiceHandlerDecorator.java:30) ~[modlauncher-10.0.9.jar%2355!/:?]
+	at cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:53) ~[modlauncher-10.0.9.jar%2355!/:?]
+	at cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:71) ~[modlauncher-10.0.9.jar%2355!/:?]
+	at cpw.mods.modlauncher.Launcher.run(Launcher.java:108) ~[modlauncher-10.0.9.jar%2355!/:?]
+	at cpw.mods.modlauncher.Launcher.main(Launcher.java:78) ~[modlauncher-10.0.9.jar%2355!/:?]
+	at cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:26) ~[modlauncher-10.0.9.jar%2355!/:?]
+	at cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:23) ~[modlauncher-10.0.9.jar%2355!/:?]
+	at cpw.mods.bootstraplauncher.BootstrapLauncher.main(BootstrapLauncher.java:141) ~[bootstraplauncher-1.1.2.jar:?]

@@ -1,0 +1,233 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "create_new_age:advanced_energiser",
+      "required": false
+    },
+    {
+      "id": "create_new_age:advanced_motor",
+      "required": false
+    },
+    {
+      "id": "create_new_age:advanced_solar_heating_plate",
+      "required": false
+    },
+    {
+      "id": "create_new_age:basic_motor_extension",
+      "required": false
+    },
+    {
+      "id": "create_new_age:layered_magnet",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:creative_control_circuit",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:dense_control_circuit",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:multiversal_control_circuit",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:overclocked_control_circuit",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:quantum_control_circuit",
+      "required": false
+    },
+    {
+      "id": "experienceobelisk:accelerator",
+      "required": false
+    },
+    {
+      "id": "experienceobelisk:attunement_staff",
+      "required": false
+    },
+    {
+      "id": "experienceobelisk:enlightened_amulet",
+      "required": false
+    },
+    {
+      "id": "experienceobelisk:experience_fountain",
+      "required": false
+    },
+    {
+      "id": "experienceobelisk:experience_obelisk",
+      "required": false
+    },
+    {
+      "id": "experienceobelisk:linear_accelerator",
+      "required": false
+    },
+    {
+      "id": "experienceobelisk:precision_dispeller",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:buzzsaw",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:capacitor_hv",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:connector_bundled",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:connector_hv",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:connector_hv_relay",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:drill",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:generator",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:heavy_engineering",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:logic_unit",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:radiator",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:redstone_breaker",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:skyhook",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:transformer_hv",
+      "required": false
+    },
+    {
+      "id": "linggango_tweaks:coven_retort",
+      "required": false
+    },
+    {
+      "id": "linggango_tweaks:source_crucible",
+      "required": false
+    },
+    {
+      "id": "linggango_tweaks:verdant_font",
+      "required": false
+    },
+    {
+      "id": "megacells:cell_dock",
+      "required": false
+    },
+    {
+      "id": "mob_grinding_utils:absorption_hopper",
+      "required": false
+    },
+    {
+      "id": "mob_grinding_utils:entity_conveyor",
+      "required": false
+    },
+    {
+      "id": "mob_grinding_utils:fan",
+      "required": false
+    },
+    {
+      "id": "mob_grinding_utils:saw",
+      "required": false
+    },
+    {
+      "id": "mob_grinding_utils:spikes",
+      "required": false
+    },
+    {
+      "id": "mob_grinding_utils:tank_sink",
+      "required": false
+    },
+    {
+      "id": "mob_grinding_utils:xp_tap",
+      "required": false
+    },
+    {
+      "id": "mob_grinding_utils:xpsolidifier",
+      "required": false
+    },
+    {
+      "id": "thermal:device_potion_diffuser",
+      "required": false
+    },
+    {
+      "id": "thermal:device_soil_infuser",
+      "required": false
+    },
+    {
+      "id": "thermal:device_xp_condenser",
+      "required": false
+    },
+    {
+      "id": "thermal:dynamo_disenchantment",
+      "required": false
+    },
+    {
+      "id": "thermal:dynamo_fuel_augment",
+      "required": false
+    },
+    {
+      "id": "thermal:dynamo_output_augment",
+      "required": false
+    },
+    {
+      "id": "thermal:item_buffer",
+      "required": false
+    },
+    {
+      "id": "thermal:machine_brewer",
+      "required": false
+    },
+    {
+      "id": "thermal:machine_chiller",
+      "required": false
+    },
+    {
+      "id": "thermal:machine_crystallizer",
+      "required": false
+    },
+    {
+      "id": "thermal:machine_cycle_augment",
+      "required": false
+    },
+    {
+      "id": "thermal:machine_efficiency_augment",
+      "required": false
+    },
+    {
+      "id": "thermal:machine_insolator",
+      "required": false
+    },
+    {
+      "id": "thermal:machine_refinery",
+      "required": false
+    },
+    {
+      "id": "thermal:upgrade_augment_2",
+      "required": false
+    }
+  ]
+}

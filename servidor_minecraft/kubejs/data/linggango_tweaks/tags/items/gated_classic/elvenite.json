@@ -1,0 +1,101 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "ae2:256k_crafting_storage",
+      "required": false
+    },
+    {
+      "id": "ae2:cell_component_256k",
+      "required": false
+    },
+    {
+      "id": "ae2:fluid_storage_cell_256k",
+      "required": false
+    },
+    {
+      "id": "ae2:item_storage_cell_256k",
+      "required": false
+    },
+    {
+      "id": "ae2:portable_fluid_cell_256k",
+      "required": false
+    },
+    {
+      "id": "ae2:portable_item_cell_256k",
+      "required": false
+    },
+    {
+      "id": "ae2things:disk_drive_256k",
+      "required": false
+    },
+    {
+      "id": "appmek:chemical_storage_cell_256k",
+      "required": false
+    },
+    {
+      "id": "appmek:portable_chemical_storage_cell_256k",
+      "required": false
+    },
+    {
+      "id": "ars_additions:ender_source_jar",
+      "required": false
+    },
+    {
+      "id": "arseng:portable_source_cell_256k",
+      "required": false
+    },
+    {
+      "id": "arseng:source_storage_cell_256k",
+      "required": false
+    },
+    {
+      "id": "expatternprovider:circuit_cutter",
+      "required": false
+    },
+    {
+      "id": "expatternprovider:ex_charger",
+      "required": false
+    },
+    {
+      "id": "expatternprovider:ex_inscriber",
+      "required": false
+    },
+    {
+      "id": "expatternprovider:ex_molecular_assembler",
+      "required": false
+    },
+    {
+      "id": "expatternprovider:oversize_interface",
+      "required": false
+    },
+    {
+      "id": "expatternprovider:oversize_interface_part",
+      "required": false
+    },
+    {
+      "id": "expatternprovider:wireless_advanced_tool",
+      "required": false
+    },
+    {
+      "id": "expatternprovider:wireless_ex_ct",
+      "required": false
+    },
+    {
+      "id": "expatternprovider:wireless_ex_pat",
+      "required": false
+    },
+    {
+      "id": "expatternprovider:wireless_hub",
+      "required": false
+    },
+    {
+      "id": "megacells:radioactive_cell_component",
+      "required": false
+    },
+    {
+      "id": "megacells:radioactive_chemical_cell",
+      "required": false
+    }
+  ]
+}

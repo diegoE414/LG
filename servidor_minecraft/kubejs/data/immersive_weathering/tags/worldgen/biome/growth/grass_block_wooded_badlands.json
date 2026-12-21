@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:wooded_badlands",
+    "minecraft:savanna",
+    "minecraft:savanna_plateau",
+    "minecraft:windswept_savanna",
+    {
+      "id": "lithoform:scrub_steppe",
+      "required": false
+    },
+    {
+      "id": "lithoform:cano_cristales",
+      "required": false
+    },
+    {
+      "id": "lithoform:sandstone_pillars",
+      "required": false
+    }
+  ]
+}

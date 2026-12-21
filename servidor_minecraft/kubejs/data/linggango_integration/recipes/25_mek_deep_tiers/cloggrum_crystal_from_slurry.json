@@ -1,0 +1,11 @@
+{
+  "type": "mekanism:crystallizing",
+  "chemicalType": "slurry",
+  "input": {
+    "amount": 200,
+    "slurry": "linggango_tweaks:clean_cloggrum"
+  },
+  "output": {
+    "item": "linggango_tweaks:crystal_cloggrum"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "cde",
+    "Pfa"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:stone"
+    },
+    "b": {
+      "item": "minecraft:lapis_lazuli"
+    },
+    "c": {
+      "item": "minecraft:iron_ingot"
+    },
+    "d": {
+      "item": "minecraft:emerald"
+    },
+    "e": {
+      "item": "minecraft:redstone"
+    },
+    "f": {
+      "item": "minecraft:gold_ingot"
+    },
+    "P": [
+      {
+        "type": "forge:partial_nbt",
+        "item": "linggango_tweaks:boss_soul",
+        "nbt": {
+          "boss": "meetyourfight:rosalyne"
+        }
+      },
+      {
+        "type": "forge:partial_nbt",
+        "item": "linggango_tweaks:boss_soul",
+        "nbt": {
+          "boss": "mowziesmobs:umvuthi"
+        }
+      },
+      {
+        "type": "forge:partial_nbt",
+        "item": "linggango_tweaks:boss_soul",
+        "nbt": {
+          "boss": "legendary_monsters:ancient_guardian"
+        }
+      },
+      {
+        "type": "forge:partial_nbt",
+        "item": "linggango_tweaks:boss_soul",
+        "nbt": {
+          "boss": "legendary_monsters:cloud_golem"
+        }
+      }
+    ]
+  },
+  "result": {
+    "item": "armageddon_mod:builder_stone",
+    "count": 1
+  }
+}

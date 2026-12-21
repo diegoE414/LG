@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {"item": "composite_material:primitive_upgrade_smithing_template"},
+  "base": {"item": "minecraft:stone_pickaxe"},
+  "addition": {"item": "composite_material:primitive_tenacity"},
+  "result": {"item": "composite_material:primitive_pickaxe"}
+}

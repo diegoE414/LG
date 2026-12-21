@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 2,
+  "items": [
+    "$minecraft:pet"
+  ],
+  "incompatible": [
+    "domesticationinnovation:frost_fang",
+    "domesticationinnovation:amphibious",
+    "domesticationinnovation:deflection",
+    "domesticationinnovation:immunity_frame",
+    "domesticationinnovation:disc_jockey",
+    "domesticationinnovation:shadow_hands"
+  ]
+}

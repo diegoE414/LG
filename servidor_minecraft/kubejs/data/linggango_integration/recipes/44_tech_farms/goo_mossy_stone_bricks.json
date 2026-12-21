@@ -1,0 +1,12 @@
+{
+  "type": "justdirethings:goospread",
+  "craftingDuration": 1200,
+  "id": "linggango_integration:44_tech_farms/goo_mossy_stone_bricks",
+  "input": {
+    "Name": "minecraft:stone_bricks"
+  },
+  "output": {
+    "Name": "minecraft:mossy_stone_bricks"
+  },
+  "tierRequirement": 1
+}

@@ -1,0 +1,1181 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "ad_astra:zombified_mogler",
+      "required": false
+    },
+    {
+      "id": "ad_astra:zombified_pygro",
+      "required": false
+    },
+    {
+      "id": "adamsarsplus:adam",
+      "required": false
+    },
+    {
+      "id": "adamsarsplus:earth_mage",
+      "required": false
+    },
+    {
+      "id": "adamsarsplus:flame_mage",
+      "required": false
+    },
+    {
+      "id": "adamsarsplus:frost_mage",
+      "required": false
+    },
+    {
+      "id": "adamsarsplus:void_mage",
+      "required": false
+    },
+    {
+      "id": "alexscaves:forsaken",
+      "required": false
+    },
+    {
+      "id": "alexscaves:gloomoth",
+      "required": false
+    },
+    {
+      "id": "alexscaves:hullbreaker",
+      "required": false
+    },
+    {
+      "id": "alexscaves:underzealot",
+      "required": false
+    },
+    {
+      "id": "alexscaves:vesper",
+      "required": false
+    },
+    {
+      "id": "alexscaves:watcher",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:bone_serpent",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:endergrade",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:enderiophage",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:murmur",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:skelewag",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:soul_vulture",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:spectre",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:blood_orb",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:bringer_of_doom",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:bringer_of_doom_p_2",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:nyxaris_the_veil_of_oblivion",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:sanghor_lord_of_blood",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:sanghor_lord_of_bloodp_2",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:the_famine",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:vaedricthe_fallen_wanderer",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:zoranththe_forgotten_one",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:pumpkin_warden",
+      "required": false
+    },
+    {
+      "id": "block_factorys_bosses:flaming_skeleton_guard_fireball",
+      "required": false
+    },
+    {
+      "id": "block_factorys_bosses:flaming_skeleton_guard_sword",
+      "required": false
+    },
+    {
+      "id": "block_factorys_bosses:pile_of_bones",
+      "required": false
+    },
+    {
+      "id": "block_factorys_bosses:soul_knight_wither_skeleton",
+      "required": false
+    },
+    {
+      "id": "block_factorys_bosses:soul_skeleton",
+      "required": false
+    },
+    {
+      "id": "block_factorys_bosses:underworld_knight",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:baby_skeleton",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:baby_skeleton_minion",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:barrel_zombie",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:bloody_gadfly",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:bone_imp",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:bone_imp_minion",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:bonescaller",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:bonescaller_not_despawn",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:controlled_baby_skeleton",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:controlled_spiritual_assistant",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:corpse_fish",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:corpse_fly",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:dark_vortex",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:decaying_zombie",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:decaying_zombie_not_despawn",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:decrepit_skeleton",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:dread_hound",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:dread_hound_not_despawn",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:felsteed",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:infernal_spirit",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:krampus",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:krampus_henchman",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:lifestealer",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:lifestealer_true_form",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:lord_pumpkinhead",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:lord_pumpkinhead_head",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:lord_pumpkinhead_withouta_horse",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:lords_felsteed",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:maggot",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:nightmare_stalker",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:phantom_creeper",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:phantom_creeper_copy",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:pumpkin_spirit",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:restless_spirit",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:scarlet_persecutor",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:seared_spirit",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:seared_spirit_not_despawn",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:siamese_skeletons",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:siamese_skeletonsleft",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:siamese_skeletonsright",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:skeleton_demoman",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:skeleton_thrasher",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:skeleton_thrasher_not_despawn",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:spirit_guide",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:spirit_guide_assistant",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:spiritof_chaos",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:supreme_bonescaller",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:supreme_bonescaller_not_despawn",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:supreme_bonescaller_stage_2",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:zombie_bruiser",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:zombie_clown",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:zombie_clown_not_despawn",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:zombie_fisherman",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:zombie_lumberjack",
+      "required": false
+    },
+    {
+      "id": "bosses_of_mass_destruction:lich",
+      "required": false
+    },
+    {
+      "id": "bosses_of_mass_destruction:void_blossom",
+      "required": false
+    },
+    {
+      "id": "cataclysm:ancient_remnant",
+      "required": false
+    },
+    {
+      "id": "cataclysm:aptrgangr",
+      "required": false
+    },
+    {
+      "id": "cataclysm:draugr",
+      "required": false
+    },
+    {
+      "id": "cataclysm:drowned_host",
+      "required": false
+    },
+    {
+      "id": "cataclysm:elite_draugr",
+      "required": false
+    },
+    {
+      "id": "cataclysm:ender_golem",
+      "required": false
+    },
+    {
+      "id": "cataclysm:ender_guardian",
+      "required": false
+    },
+    {
+      "id": "cataclysm:endermaptera",
+      "required": false
+    },
+    {
+      "id": "cataclysm:ignited_revenant",
+      "required": false
+    },
+    {
+      "id": "cataclysm:koboleton",
+      "required": false
+    },
+    {
+      "id": "cataclysm:maledictus",
+      "required": false
+    },
+    {
+      "id": "cataclysm:royal_draugr",
+      "required": false
+    },
+    {
+      "id": "cataclysm:the_leviathan",
+      "required": false
+    },
+    {
+      "id": "cataclysm:the_watcher",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:sculk_snapper",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:stalker",
+      "required": false
+    },
+    {
+      "id": "dungeonnowloading:chaos_spawner",
+      "required": false
+    },
+    {
+      "id": "dungeonnowloading:hollow",
+      "required": false
+    },
+    {
+      "id": "dungeonnowloading:whimper",
+      "required": false
+    },
+    {
+      "id": "dungeonsdelight:rotten_zombie",
+      "required": false
+    },
+    {
+      "id": "eeeabsmobs:corpse",
+      "required": false
+    },
+    {
+      "id": "eeeabsmobs:corpse_villager",
+      "required": false
+    },
+    {
+      "id": "eeeabsmobs:corpse_warlock",
+      "required": false
+    },
+    {
+      "id": "eeeabsmobs:immortal",
+      "required": false
+    },
+    {
+      "id": "eeeabsmobs:immortal_archer",
+      "required": false
+    },
+    {
+      "id": "eeeabsmobs:immortal_knight",
+      "required": false
+    },
+    {
+      "id": "eeeabsmobs:immortal_mage",
+      "required": false
+    },
+    {
+      "id": "eeeabsmobs:immortal_skeleton",
+      "required": false
+    },
+    {
+      "id": "eeeabsmobs:immortal_warrior",
+      "required": false
+    },
+    {
+      "id": "fromtheshadows:nehemoth",
+      "required": false
+    },
+    {
+      "id": "goety:apostle",
+      "required": false
+    },
+    {
+      "id": "goety:bone_spider",
+      "required": false
+    },
+    {
+      "id": "goety:bone_spider_servant",
+      "required": false
+    },
+    {
+      "id": "goety:border_wraith",
+      "required": false
+    },
+    {
+      "id": "goety:border_wraith_servant",
+      "required": false
+    },
+    {
+      "id": "goety:cairn_necromancer",
+      "required": false
+    },
+    {
+      "id": "goety:cairn_necromancer_servant",
+      "required": false
+    },
+    {
+      "id": "goety:crypt_slime",
+      "required": false
+    },
+    {
+      "id": "goety:crypt_slime_servant",
+      "required": false
+    },
+    {
+      "id": "goety:drowned_necromancer_servant",
+      "required": false
+    },
+    {
+      "id": "goety:drowned_servant",
+      "required": false
+    },
+    {
+      "id": "goety:ender_keeper",
+      "required": false
+    },
+    {
+      "id": "goety:endersent",
+      "required": false
+    },
+    {
+      "id": "goety:frozen_zombie_servant",
+      "required": false
+    },
+    {
+      "id": "goety:grave_golem",
+      "required": false
+    },
+    {
+      "id": "goety:haunt",
+      "required": false
+    },
+    {
+      "id": "goety:haunted_armor",
+      "required": false
+    },
+    {
+      "id": "goety:haunted_skull",
+      "required": false
+    },
+    {
+      "id": "goety:heresiarch",
+      "required": false
+    },
+    {
+      "id": "goety:heretic",
+      "required": false
+    },
+    {
+      "id": "goety:hostile_skeleton_pillager",
+      "required": false
+    },
+    {
+      "id": "goety:hostile_zombie_vindicator",
+      "required": false
+    },
+    {
+      "id": "goety:husk_servant",
+      "required": false
+    },
+    {
+      "id": "goety:jungle_zombie_servant",
+      "required": false
+    },
+    {
+      "id": "goety:mossy_necromancer",
+      "required": false
+    },
+    {
+      "id": "goety:mossy_necromancer_servant",
+      "required": false
+    },
+    {
+      "id": "goety:mossy_skeleton_servant",
+      "required": false
+    },
+    {
+      "id": "goety:muck_wraith",
+      "required": false
+    },
+    {
+      "id": "goety:muck_wraith_servant",
+      "required": false
+    },
+    {
+      "id": "goety:necromancer",
+      "required": false
+    },
+    {
+      "id": "goety:necromancer_servant",
+      "required": false
+    },
+    {
+      "id": "goety:phantom_servant",
+      "required": false
+    },
+    {
+      "id": "goety:skeleton_pillager",
+      "required": false
+    },
+    {
+      "id": "goety:skeleton_servant",
+      "required": false
+    },
+    {
+      "id": "goety:skeleton_wolf",
+      "required": false
+    },
+    {
+      "id": "goety:skull_lord",
+      "required": false
+    },
+    {
+      "id": "goety:sunken_skeleton_servant",
+      "required": false
+    },
+    {
+      "id": "goety:vex_servant",
+      "required": false
+    },
+    {
+      "id": "goety:wight",
+      "required": false
+    },
+    {
+      "id": "goety:wither_necromancer",
+      "required": false
+    },
+    {
+      "id": "goety:wither_necromancer_servant",
+      "required": false
+    },
+    {
+      "id": "goety:wither_skeleton_servant",
+      "required": false
+    },
+    {
+      "id": "goety:wraith",
+      "required": false
+    },
+    {
+      "id": "goety:wraith_servant",
+      "required": false
+    },
+    {
+      "id": "goety:zombie_servant",
+      "required": false
+    },
+    {
+      "id": "goety:zombie_villager_servant",
+      "required": false
+    },
+    {
+      "id": "goety:zombie_vindicator",
+      "required": false
+    },
+    {
+      "id": "goety:zpiglin_brute_servant",
+      "required": false
+    },
+    {
+      "id": "goety:zpiglin_servant",
+      "required": false
+    },
+    {
+      "id": "goety_cataclysm:draugr_necromancer",
+      "required": false
+    },
+    {
+      "id": "goety_cataclysm:draugr_necromancer_servant",
+      "required": false
+    },
+    {
+      "id": "goety_cataclysm:draugr_servant",
+      "required": false
+    },
+    {
+      "id": "goety_cataclysm:drowned_host_servant",
+      "required": false
+    },
+    {
+      "id": "goety_cataclysm:elite_draugr_servant",
+      "required": false
+    },
+    {
+      "id": "goety_cataclysm:ignited_revenant",
+      "required": false
+    },
+    {
+      "id": "goety_cataclysm:royal_draugr_servant",
+      "required": false
+    },
+    {
+      "id": "goety_cataclysm:watcher_servant",
+      "required": false
+    },
+    {
+      "id": "goety_cataclysm:zombie_amethyst_crab",
+      "required": false
+    },
+    {
+      "id": "goety_revelation:apollyon",
+      "required": false
+    },
+    {
+      "id": "goetydelight:ghost_farmer",
+      "required": false
+    },
+    {
+      "id": "goetyhostility:frozen_zombie",
+      "required": false
+    },
+    {
+      "id": "goetyhostility:jungle_zombie",
+      "required": false
+    },
+    {
+      "id": "goetyhostility:mossy_skeleton",
+      "required": false
+    },
+    {
+      "id": "goetyhostility:sunken_skeleton",
+      "required": false
+    },
+    {
+      "id": "goetyhostility:zombified_piglin_brute",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:dead_king",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:dead_king_corpse",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:necromancer",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:chorusling",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:endersent",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:haunted_guard",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:haunted_knight",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:posessed_paladin",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:shulker_mimic",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:skeletosaurus",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:wandering_eye",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:withered_abomination",
+      "required": false
+    },
+    {
+      "id": "macabre:baal",
+      "required": false
+    },
+    {
+      "id": "macabre:baloon_eye",
+      "required": false
+    },
+    {
+      "id": "macabre:blood_breather",
+      "required": false
+    },
+    {
+      "id": "macabre:eyebaloon",
+      "required": false
+    },
+    {
+      "id": "macabre:eyebush",
+      "required": false
+    },
+    {
+      "id": "macabre:eyetree",
+      "required": false
+    },
+    {
+      "id": "macabre:flesh_mount",
+      "required": false
+    },
+    {
+      "id": "macabre:gargamaw",
+      "required": false
+    },
+    {
+      "id": "macabre:gomoria",
+      "required": false
+    },
+    {
+      "id": "macabre:marrow",
+      "required": false
+    },
+    {
+      "id": "macabre:morphegor",
+      "required": false
+    },
+    {
+      "id": "macabre:morphegor_split",
+      "required": false
+    },
+    {
+      "id": "macabre:the_hollow_man",
+      "required": false
+    },
+    {
+      "id": "macabre:valamon",
+      "required": false
+    },
+    {
+      "id": "meetyourfight:bellringer",
+      "required": false
+    },
+    {
+      "id": "minecraft:drowned",
+      "required": false
+    },
+    {
+      "id": "minecraft:enderman",
+      "required": false
+    },
+    {
+      "id": "minecraft:husk",
+      "required": false
+    },
+    {
+      "id": "minecraft:phantom",
+      "required": false
+    },
+    {
+      "id": "minecraft:shulker",
+      "required": false
+    },
+    {
+      "id": "minecraft:skeleton",
+      "required": false
+    },
+    {
+      "id": "minecraft:skeleton_horse",
+      "required": false
+    },
+    {
+      "id": "minecraft:vex",
+      "required": false
+    },
+    {
+      "id": "minecraft:warden",
+      "required": false
+    },
+    {
+      "id": "minecraft:wither",
+      "required": false
+    },
+    {
+      "id": "minecraft:wither_skeleton",
+      "required": false
+    },
+    {
+      "id": "minecraft:zoglin",
+      "required": false
+    },
+    {
+      "id": "minecraft:zombie",
+      "required": false
+    },
+    {
+      "id": "minecraft:zombie_horse",
+      "required": false
+    },
+    {
+      "id": "minecraft:zombie_villager",
+      "required": false
+    },
+    {
+      "id": "minecraft:zombified_piglin",
+      "required": false
+    },
+    {
+      "id": "mutantmonsters:mutant_enderman",
+      "required": false
+    },
+    {
+      "id": "mutantmonsters:mutant_skeleton",
+      "required": false
+    },
+    {
+      "id": "mutantmonsters:mutant_zombie",
+      "required": false
+    },
+    {
+      "id": "mythsandlegends:abaddon",
+      "required": false
+    },
+    {
+      "id": "mythsandlegends:alp",
+      "required": false
+    },
+    {
+      "id": "mythsandlegends:black_charro",
+      "required": false
+    },
+    {
+      "id": "mythsandlegends:condemned",
+      "required": false
+    },
+    {
+      "id": "mythsandlegends:imp",
+      "required": false
+    },
+    {
+      "id": "mythsandlegends:karakondjul",
+      "required": false
+    },
+    {
+      "id": "mythsandlegends:possessed_armor_archer",
+      "required": false
+    },
+    {
+      "id": "mythsandlegends:possessed_armor_inquisitor",
+      "required": false
+    },
+    {
+      "id": "netherexp:apparition",
+      "required": false
+    },
+    {
+      "id": "netherexp:banshee",
+      "required": false
+    },
+    {
+      "id": "netherexp:carcass",
+      "required": false
+    },
+    {
+      "id": "netherexp:ecto_slab",
+      "required": false
+    },
+    {
+      "id": "netherexp:vessel",
+      "required": false
+    },
+    {
+      "id": "netherexp:wisp",
+      "required": false
+    },
+    {
+      "id": "primitive_mobs:haunted_tool",
+      "required": false
+    },
+    {
+      "id": "primitive_mobs:skeleton_warrior",
+      "required": false
+    },
+    {
+      "id": "primitive_mobs:void_eye",
+      "required": false
+    },
+    {
+      "id": "quark:forgotten",
+      "required": false
+    },
+    {
+      "id": "quark:wraith",
+      "required": false
+    },
+    {
+      "id": "somakespells:aqua_ghost",
+      "required": false
+    },
+    {
+      "id": "somakespells:blood_ghost",
+      "required": false
+    },
+    {
+      "id": "somakespells:eldritch_ghost",
+      "required": false
+    },
+    {
+      "id": "somakespells:ender_ghost",
+      "required": false
+    },
+    {
+      "id": "somakespells:evocation_ghost",
+      "required": false
+    },
+    {
+      "id": "somakespells:fire_ghost",
+      "required": false
+    },
+    {
+      "id": "somakespells:geo_ghost",
+      "required": false
+    },
+    {
+      "id": "somakespells:ice_ghost",
+      "required": false
+    },
+    {
+      "id": "somakespells:lightning_ghost",
+      "required": false
+    },
+    {
+      "id": "somakespells:nature_ghost",
+      "required": false
+    },
+    {
+      "id": "somakespells:sound_ghost",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:accursed_lord_boss",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:chaos_monarch",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:dark_sorcerer",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:draugr_boss",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:night_prowler",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:night_shade",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:remnant",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:returning_knight",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:rime_spectre",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:soul_reaper_ghost",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:withered_demon",
+      "required": false
+    },
+    {
+      "id": "species:bewereager",
+      "required": false
+    },
+    {
+      "id": "species:ghoul",
+      "required": false
+    },
+    {
+      "id": "species:spectre",
+      "required": false
+    },
+    {
+      "id": "species:wicked",
+      "required": false
+    },
+    {
+      "id": "terramity:dungeon_effigy",
+      "required": false
+    },
+    {
+      "id": "terramity:duskrok",
+      "required": false
+    },
+    {
+      "id": "terramity:elite_skeleton",
+      "required": false
+    },
+    {
+      "id": "terramity:gatmancer",
+      "required": false
+    },
+    {
+      "id": "terramity:sorceress_circe",
+      "required": false
+    },
+    {
+      "id": "traveloptics:enraged_dead_king",
+      "required": false
+    },
+    {
+      "id": "traveloptics:the_nightwarden",
+      "required": false
+    },
+    {
+      "id": "traveloptics:void_tome",
+      "required": false
+    },
+    {
+      "id": "traveloptics:voidshelf_golem",
+      "required": false
+    },
+    {
+      "id": "undergarden:forgotten",
+      "required": false
+    },
+    {
+      "id": "undergarden:rotbeast",
+      "required": false
+    },
+    {
+      "id": "undergarden:rotling",
+      "required": false
+    },
+    {
+      "id": "undergarden:rotwalker",
+      "required": false
+    },
+    {
+      "id": "opposing_force:frowzy",
+      "required": false
+    },
+    {
+      "id": "opposing_force:rambler",
+      "required": false
+    },
+    {
+      "id": "opposing_force:terror",
+      "required": false
+    }
+  ]
+}

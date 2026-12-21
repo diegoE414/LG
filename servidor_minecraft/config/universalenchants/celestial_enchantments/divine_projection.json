@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 2,
+  "items": [
+    "$minecraft:bow_and_crossbow"
+  ],
+  "incompatible": [
+    "minecraft:power",
+    "celestial_enchantments:arrow_storm",
+    "celestial_enchantments:sharp_arrow"
+  ]
+}

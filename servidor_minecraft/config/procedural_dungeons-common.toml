@@ -1,0 +1,50 @@
+
+[generation]
+	#How close (blocks) a player must be to an open doorway before the next room generates.
+	#Range: 1.0 ~ 64.0
+	trigger_radius = 12.0
+	#Ticks between room-generation attempts. Higher = rooms appear more slowly.
+	#Range: 1 ~ 200
+	gen_interval_ticks = 3
+	#Ticks between combat checks (spawn/clear).
+	#Range: 1 ~ 200
+	combat_interval_ticks = 5
+	#Maximum rooms in one dungeon run before generation stops.
+	#Range: 10 ~ 5000
+	max_rooms = 400
+
+[cleanup]
+	#Minutes an empty dungeon waits before it slowly collapses back to stone.
+	#Range: 1 ~ 240
+	collapse_delay_minutes = 10
+	#Minutes before collapse to warn players in chat.
+	#Range: 1 ~ 120
+	warn_minutes_before = 5
+
+[combat]
+	#Chance (0-1) a room spawns a second mob group.
+	#Range: 0.0 ~ 1.0
+	double_group_chance = 0.05
+	#Every Nth room (by depth) is a safe room with no mobs. 0 disables safe rooms.
+	#Range: 0 ~ 100
+	safe_room_interval = 4
+	#Interior floor area below this counts as a small room (2-4 mobs).
+	#Range: 1 ~ 100000
+	small_room_area = 150
+	#Interior floor area at or above this counts as a big room (4-7 mobs).
+	#Range: 1 ~ 100000
+	big_room_area = 300
+	#Extra mobs added per room of depth.
+	#Range: 0.0 ~ 10.0
+	count_depth_scaling = 0.1
+	#Mob max-health multiplier added per room of depth (0.08 = +8%/room).
+	#Range: 0.0 ~ 10.0
+	health_scaling = 0.08
+	#Mob attack-damage multiplier added per room of depth.
+	#Range: 0.0 ~ 10.0
+	damage_scaling = 0.04
+	#If true, use the built-in spawn list (vanilla + bundled modded mobs).
+	#If false, ignore the built-in list and spawn only entities in the 'procedural_dungeons:spawnable' tag,
+	#which you control with your own datapack.
+	use_default_spawn_pool = true
+

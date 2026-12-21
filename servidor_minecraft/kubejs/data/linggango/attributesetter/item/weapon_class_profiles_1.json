@@ -1,0 +1,1134 @@
+{
+  "ae2:certus_quartz_sword": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.06,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "ae2:fluix_sword": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.06,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "ae2:nether_quartz_sword": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.06,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "alexscaves:desolate_dagger": [
+    {
+      "attribute": "brutality:critical_strike_chance",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "alexscaves:extinction_spear": [
+    {
+      "attribute": "forge:entity_reach",
+      "value": 0.45,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.09,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "alexscaves:frostmint_spear": [
+    {
+      "attribute": "forge:entity_reach",
+      "value": 0.15,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.04,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.03,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "alexscaves:sharpened_candy_cane": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.06,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "animus:spear_bound": [
+    {
+      "attribute": "forge:entity_reach",
+      "value": 0.15,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.04,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.03,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "animus:spear_diamond": [
+    {
+      "attribute": "forge:entity_reach",
+      "value": 0.15,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.04,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.03,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "animus:spear_iron": [
+    {
+      "attribute": "forge:entity_reach",
+      "value": 0.075,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.02,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.015,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "animus:spear_sentient": [
+    {
+      "attribute": "forge:entity_reach",
+      "value": 0.15,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.04,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.03,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:antique_melted_iron_sword": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.03,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.02,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:aqua_tide": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.06,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:bloody_throwing_dagger": [
+    {
+      "attribute": "brutality:critical_strike_chance",
+      "value": 0.18,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.12,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:broken_sword_of_the_element_schulk": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.06,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:broken_sword_of_the_elements_fire": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.06,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:broken_sword_of_the_elements_grass": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.06,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:broken_sword_of_the_elements_ice": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.06,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:broken_sword_of_the_elements_lightning": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.06,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:broken_sword_ofthe_elements": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.06,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:cleaver_of_the_starved": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.07,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:life_steal",
+      "value": 0.012,
+      "operation": "ADDITION"
+    }
+  ],
+  "armageddon_mod:diamond_pike": [
+    {
+      "attribute": "forge:entity_reach",
+      "value": 0.15,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.04,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.03,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:diamond_throwing_dagger": [
+    {
+      "attribute": "brutality:critical_strike_chance",
+      "value": 0.06,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:dragons_fang": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:echo_of_discord": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.15,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:elvenite_throwing_dagger": [
+    {
+      "attribute": "brutality:critical_strike_chance",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:emerald_pike": [
+    {
+      "attribute": "forge:entity_reach",
+      "value": 0.15,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.04,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.03,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:fork_of_lamentations": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.15,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:gilded_goblins_mace": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.07,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:life_steal",
+      "value": 0.012,
+      "operation": "ADDITION"
+    }
+  ],
+  "armageddon_mod:gilded_pike": [
+    {
+      "attribute": "forge:entity_reach",
+      "value": 0.15,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.04,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.03,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:golden_pike": [
+    {
+      "attribute": "forge:entity_reach",
+      "value": 0.15,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.04,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.03,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:golden_throwing_dagger": [
+    {
+      "attribute": "brutality:critical_strike_chance",
+      "value": 0.06,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:helionite_hoe": [
+    {
+      "attribute": "attributeslib:mining_speed",
+      "value": 0.8,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:helionite_throwing_dagger": [
+    {
+      "attribute": "brutality:critical_strike_chance",
+      "value": 0.24,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.16,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:hellforged_bident": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:illagers_executioner": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.06,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:incendarius": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:indomita_furia": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.15,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:iron_colossus_arm": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.03,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.02,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:iron_pike": [
+    {
+      "attribute": "forge:entity_reach",
+      "value": 0.075,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.02,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.015,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:iron_throwing_dagger": [
+    {
+      "attribute": "brutality:critical_strike_chance",
+      "value": 0.03,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.02,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:lament_of_khyros": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.15,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:netherite_lostsword": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:netherite_throwing_dagger": [
+    {
+      "attribute": "brutality:critical_strike_chance",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:piglins_battleaxe": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.07,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:life_steal",
+      "value": 0.012,
+      "operation": "ADDITION"
+    }
+  ],
+  "armageddon_mod:primalis": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.15,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:prismatic_axe": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.055,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.045,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:prismatic_hoe": [
+    {
+      "attribute": "attributeslib:mining_speed",
+      "value": 0.2,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:prismatic_pickaxe": [
+    {
+      "attribute": "attributeslib:mining_speed",
+      "value": 0.2,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:prismatic_shovel": [
+    {
+      "attribute": "attributeslib:mining_speed",
+      "value": 0.2,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:prismatic_sword": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.06,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:radiant_sanctifier": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.06,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:rustyswordofthelegendaryhero": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:sanguir": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.18,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.12,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:scalding_silence": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:scorching_staff": [
+    {
+      "attribute": "irons_spellbooks:fire_spell_power",
+      "value": 0.14,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:cooldown_reduction",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:shivering_shard": [
+    {
+      "attribute": "brutality:critical_strike_chance",
+      "value": 0.06,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:skyfang_tempest": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:spear_of_longinus": [
+    {
+      "attribute": "forge:entity_reach",
+      "value": 0.45,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.09,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:staff_of_the_abyss": [
+    {
+      "attribute": "irons_spellbooks:ender_spell_power",
+      "value": 0.14,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:cooldown_reduction",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:sword_of_the_element_schulk": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:sword_of_the_elements_fire": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:sword_of_the_elements_ice": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:sword_of_the_elements_lightning": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:sword_ofthe_elements_grass": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:swordofthe_elements": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:thalassar": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.18,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.12,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:the_annihilation": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.18,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.12,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:the_chaos_saber": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.18,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.12,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:the_chaosphere_blade": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.15,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:the_exsanguination": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.18,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.12,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:the_gale_piercer": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.06,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:the_holy_sword": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:the_north_star": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:the_oathbreaker_of_chaos": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.175,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:life_steal",
+      "value": 0.03,
+      "operation": "ADDITION"
+    }
+  ],
+  "armageddon_mod:the_prismatic_blade": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:the_scarlet_guillotine": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.18,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.12,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:the_scorchfang": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.06,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:the_sword_of_the_starved": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.18,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.12,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:the_teleportation_dagger": [
+    {
+      "attribute": "brutality:critical_strike_chance",
+      "value": 0.15,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:the_vampiric_blade": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.18,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.12,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:the_voidfang_saber": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.15,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:the_warden_slayer": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.15,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:the_whisper_of_poison": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.06,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:the_wilting_virescence": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:true_aqua_tide": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:ultimate_sword_of_the_element_schulk": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.15,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:ultimate_sword_of_the_elements": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.15,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:ultimate_sword_of_the_elements_fire": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.15,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:ultimate_sword_of_the_elements_grass": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.15,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:ultimate_sword_of_the_elements_ice": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.15,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    }
+  ]
+}

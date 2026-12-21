@@ -1,0 +1,25 @@
+{
+  "type": "mekanism:purifying",
+  "conditions": [
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "forge:ores/aluminum"
+      }
+    }
+  ],
+  "chemicalInput": {
+    "amount": 1,
+    "gas": "mekanism:oxygen"
+  },
+  "itemInput": {
+    "ingredient": {
+      "tag": "forge:ores/aluminum"
+    }
+  },
+  "output": {
+    "count": 3,
+    "item": "linggango_tweaks:clump_aluminum"
+  }
+}

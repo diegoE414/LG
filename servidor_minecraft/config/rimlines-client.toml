@@ -1,0 +1,30 @@
+
+#Lit outlines along terrain and mob silhouettes, and along the item held in first person.
+#Off while a shader pack is active or graphics are on Fast.
+[rim_lines]
+	enabled = false
+	#Outline width in pixels.
+	#Range: 1.0 ~ 12.0
+	thickness = 3.0
+	#Range: 0.0 ~ 5.0
+	strength = 0.65
+	#How big a depth step has to be before it gets an outline. Lower draws more lines.
+	#Range: 0.01 ~ 2.0
+	depthThreshold = 0.1
+	#Outlines fade out by this many blocks away.
+	#Range: 1.0 ~ 1024.0
+	maxDistance = 96.0
+	#Range: 0.0 ~ 2.0
+	colorRed = 0.65
+	#Range: 0.0 ~ 2.0
+	colorGreen = 0.76
+	#Range: 0.0 ~ 2.0
+	colorBlue = 1.0
+	#How much the outline takes on the colour of the surface under it.
+	#Range: 0.0 ~ 1.0
+	sceneColorInfluence = 0.35
+	#Outlines fade out on surfaces darker than this and are gone below it.
+	#Full strength at three times this brightness. 0 keeps outlines in the dark.
+	#Range: 0.0 ~ 0.3
+	darknessCutoff = 0.04
+

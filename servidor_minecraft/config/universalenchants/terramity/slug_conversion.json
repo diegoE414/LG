@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 2,
+  "items": [
+    "$minecraft:terramity_slug_conversion"
+  ],
+  "incompatible": [
+    "terramity:narrowed_pellets"
+  ]
+}

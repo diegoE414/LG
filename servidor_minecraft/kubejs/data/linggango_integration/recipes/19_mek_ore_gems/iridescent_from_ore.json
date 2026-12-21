@@ -1,0 +1,28 @@
+{
+  "type": "mekanism:enriching",
+  "conditions": [
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "forge:ores/iridescent"
+      }
+    },
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "forge:gems/iridescent"
+      }
+    }
+  ],
+  "input": {
+    "ingredient": {
+      "tag": "forge:ores/iridescent"
+    }
+  },
+  "output": {
+    "count": 5,
+    "item": "terramity:iridescent_shard"
+  }
+}

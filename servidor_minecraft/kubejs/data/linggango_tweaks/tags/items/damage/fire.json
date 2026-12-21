@@ -1,0 +1,709 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "alexscaves:extinction_spear",
+      "required": false
+    },
+    {
+      "id": "alexscaves:extinction_spear_inventory",
+      "required": false
+    },
+    {
+      "id": "animus:hellforged_bow",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:broken_sword_of_the_elements_fire",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:helionite_axe",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:helionite_hoe",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:helionite_paxel",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:helionite_pickaxe",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:helionite_scythe",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:helionite_shovel",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:helionite_sword",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:helionite_throwing_dagger",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:hellforged_bident",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:incendarius",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:netherite_lostsword",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:primalis",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:scalding_silence",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:scorching_staff",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:sword_of_the_elements_fire",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:the_annihilation",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:the_duskfire_blade",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:the_eye_of_the_sun",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:the_scorchfang",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:the_world_breaker_axe",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:the_world_flare_axe",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:true_helionite_sword",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:ultimate_sword_of_the_elements_fire",
+      "required": false
+    },
+    {
+      "id": "artifacts:fire_gauntlet",
+      "required": false
+    },
+    {
+      "id": "block_factorys_bosses:dragon_skull",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:fel_lamp",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:lord_pumpkinheads_lamp",
+      "required": false
+    },
+    {
+      "id": "brutality:cinder_block",
+      "required": false
+    },
+    {
+      "id": "brutality:golden_phoenix",
+      "required": false
+    },
+    {
+      "id": "brutality:onyx_phasesaber",
+      "required": false
+    },
+    {
+      "id": "brutality:rhitta",
+      "required": false
+    },
+    {
+      "id": "brutality:ruby_phasesaber",
+      "required": false
+    },
+    {
+      "id": "brutality:sapphire_phasesaber",
+      "required": false
+    },
+    {
+      "id": "brutality:supernova",
+      "required": false
+    },
+    {
+      "id": "brutality:topaz_phasesaber",
+      "required": false
+    },
+    {
+      "id": "cataclysm:bulwark_of_the_flame",
+      "required": false
+    },
+    {
+      "id": "cataclysm:gauntlet_of_bulwark",
+      "required": false
+    },
+    {
+      "id": "cataclysm:infernal_forge",
+      "required": false
+    },
+    {
+      "id": "cataclysm:laser_gatling",
+      "required": false
+    },
+    {
+      "id": "cataclysm:the_immolator",
+      "required": false
+    },
+    {
+      "id": "cataclysm:the_incinerator",
+      "required": false
+    },
+    {
+      "id": "celestisynth:solaris",
+      "required": false
+    },
+    {
+      "id": "cnb:cinder_sword",
+      "required": false
+    },
+    {
+      "id": "cnb:cinder_sword_1",
+      "required": false
+    },
+    {
+      "id": "cnb:cinder_sword_2",
+      "required": false
+    },
+    {
+      "id": "cnb:cinder_sword_3",
+      "required": false
+    },
+    {
+      "id": "cnb:cinder_sword_4",
+      "required": false
+    },
+    {
+      "id": "composite_material:obsidian_wand",
+      "required": false
+    },
+    {
+      "id": "confluence:fire_gauntlet",
+      "required": false
+    },
+    {
+      "id": "dungeonsdelight:fiery_cleaver",
+      "required": false
+    },
+    {
+      "id": "dungeonsdelight:fiery_knife",
+      "required": false
+    },
+    {
+      "id": "eeeabsmobs:netherworld_katana",
+      "required": false
+    },
+    {
+      "id": "enigmaticdice:crucible_of_rile",
+      "required": false
+    },
+    {
+      "id": "enigmaticdice:fire_crystal_greatsword",
+      "required": false
+    },
+    {
+      "id": "enigmaticdice:fire_crystal_spear",
+      "required": false
+    },
+    {
+      "id": "enigmaticdice:phoenix",
+      "required": false
+    },
+    {
+      "id": "fromtheshadows:devil_splitter",
+      "required": false
+    },
+    {
+      "id": "goety:nether_staff",
+      "required": false
+    },
+    {
+      "id": "goety_revelation:valettein",
+      "required": false
+    },
+    {
+      "id": "goetydelight:apocalyptium_knife",
+      "required": false
+    },
+    {
+      "id": "hazennstuff:draconic_splitter",
+      "required": false
+    },
+    {
+      "id": "hazennstuff:fireblossom_rapier",
+      "required": false
+    },
+    {
+      "id": "hazennstuff:ravens_bane",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:hellrazor",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:pyrium_staff",
+      "required": false
+    },
+    {
+      "id": "justdirethings:blazegold_axe",
+      "required": false
+    },
+    {
+      "id": "justdirethings:blazegold_hoe",
+      "required": false
+    },
+    {
+      "id": "justdirethings:blazegold_pickaxe",
+      "required": false
+    },
+    {
+      "id": "justdirethings:blazegold_shovel",
+      "required": false
+    },
+    {
+      "id": "justdirethings:blazegold_sword",
+      "required": false
+    },
+    {
+      "id": "justdirethings:bow_blazegold",
+      "required": false
+    },
+    {
+      "id": "l2archery:flame_bow",
+      "required": false
+    },
+    {
+      "id": "l2archery:sun_bow",
+      "required": false
+    },
+    {
+      "id": "l2complements:hellfire_wand",
+      "required": false
+    },
+    {
+      "id": "l2complements:scepter_of_helios",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:fiery_jaw",
+      "required": false
+    },
+    {
+      "id": "lethality:bladecrest_oathsword",
+      "required": false
+    },
+    {
+      "id": "lethality:devils_devastation",
+      "required": false
+    },
+    {
+      "id": "lethality:exalted_oathblade",
+      "required": false
+    },
+    {
+      "id": "lethality:hellspec_bafs",
+      "required": false
+    },
+    {
+      "id": "mythsandlegends:molten_fist",
+      "required": false
+    },
+    {
+      "id": "quark:flamerang",
+      "required": false
+    },
+    {
+      "id": "refined_mod:flame_tongue_sword",
+      "required": false
+    },
+    {
+      "id": "simplymore:cindergorge",
+      "required": false
+    },
+    {
+      "id": "simplymore:exedrill",
+      "required": false
+    },
+    {
+      "id": "simplymore:molten_flare",
+      "required": false
+    },
+    {
+      "id": "simplyswords:brimstone_claymore",
+      "required": false
+    },
+    {
+      "id": "simplyswords:emberblade",
+      "required": false
+    },
+    {
+      "id": "simplyswords:emberlash",
+      "required": false
+    },
+    {
+      "id": "simplyswords:flamewind",
+      "required": false
+    },
+    {
+      "id": "simplyswords:hearthflame",
+      "required": false
+    },
+    {
+      "id": "simplyswords:molten_edge",
+      "required": false
+    },
+    {
+      "id": "simplyswords:sunfire",
+      "required": false
+    },
+    {
+      "id": "simplyswords:waxweaver",
+      "required": false
+    },
+    {
+      "id": "simplyswords:wickpiercer",
+      "required": false
+    },
+    {
+      "id": "somakespells:flare_dual_saber",
+      "required": false
+    },
+    {
+      "id": "somakespells:flare_light_saber",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:crucible_sword",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:dragon_staff",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:supernova",
+      "required": false
+    },
+    {
+      "id": "summonity:imp_staff",
+      "required": false
+    },
+    {
+      "id": "summonity:magma_whip",
+      "required": false
+    },
+    {
+      "id": "summonity:miniature_sun",
+      "required": false
+    },
+    {
+      "id": "summonity:prismatic_lantern",
+      "required": false
+    },
+    {
+      "id": "terramity:fireball_sceptre",
+      "required": false
+    },
+    {
+      "id": "terramity:flare_gun",
+      "required": false
+    },
+    {
+      "id": "terramity:hellfire_flurry",
+      "required": false
+    },
+    {
+      "id": "terramity:hellrok_gauntlet",
+      "required": false
+    },
+    {
+      "id": "terramity:hellrok_gigaton_hammer",
+      "required": false
+    },
+    {
+      "id": "terramity:hellspec_axe",
+      "required": false
+    },
+    {
+      "id": "terramity:hellspec_hoe",
+      "required": false
+    },
+    {
+      "id": "terramity:hellspec_pickaxe",
+      "required": false
+    },
+    {
+      "id": "terramity:hellspec_shovel",
+      "required": false
+    },
+    {
+      "id": "terramity:hellspec_sword",
+      "required": false
+    },
+    {
+      "id": "terramity:lava_gauntlet",
+      "required": false
+    },
+    {
+      "id": "terramity:meteor_cannon",
+      "required": false
+    },
+    {
+      "id": "terramity:simmeredge",
+      "required": false
+    },
+    {
+      "id": "terramity:sword_of_the_imprisoned",
+      "required": false
+    },
+    {
+      "id": "terramity:vulcan",
+      "required": false
+    },
+    {
+      "id": "tiered:pyrekings_edict",
+      "required": false
+    },
+    {
+      "id": "too_many_bows:burnt_relic",
+      "required": false
+    },
+    {
+      "id": "too_many_bows:dragons_breath",
+      "required": false
+    },
+    {
+      "id": "too_many_bows:flame_bow",
+      "required": false
+    },
+    {
+      "id": "too_many_bows:necro_flame_bow",
+      "required": false
+    },
+    {
+      "id": "too_many_bows:solar_bow",
+      "required": false
+    },
+    {
+      "id": "too_many_bows:torchbearer",
+      "required": false
+    },
+    {
+      "id": "traveloptics:flames_of_eldritch",
+      "required": false
+    },
+    {
+      "id": "traveloptics:flames_of_eldritch_level_one",
+      "required": false
+    },
+    {
+      "id": "traveloptics:flames_of_eldritch_level_three",
+      "required": false
+    },
+    {
+      "id": "traveloptics:flames_of_eldritch_level_two",
+      "required": false
+    },
+    {
+      "id": "traveloptics:infernal_devastator",
+      "required": false
+    },
+    {
+      "id": "traveloptics:infernal_devastator_level_one",
+      "required": false
+    },
+    {
+      "id": "traveloptics:infernal_devastator_level_three",
+      "required": false
+    },
+    {
+      "id": "traveloptics:infernal_devastator_level_two",
+      "required": false
+    },
+    {
+      "id": "opposing_force:black_blaster",
+      "required": false
+    },
+    {
+      "id": "opposing_force:black_laser_blade",
+      "required": false
+    },
+    {
+      "id": "opposing_force:blaster",
+      "required": false
+    },
+    {
+      "id": "opposing_force:blue_blaster",
+      "required": false
+    },
+    {
+      "id": "opposing_force:blue_laser_blade",
+      "required": false
+    },
+    {
+      "id": "opposing_force:brown_blaster",
+      "required": false
+    },
+    {
+      "id": "opposing_force:brown_laser_blade",
+      "required": false
+    },
+    {
+      "id": "opposing_force:cyan_blaster",
+      "required": false
+    },
+    {
+      "id": "opposing_force:cyan_laser_blade",
+      "required": false
+    },
+    {
+      "id": "opposing_force:gray_blaster",
+      "required": false
+    },
+    {
+      "id": "opposing_force:gray_laser_blade",
+      "required": false
+    },
+    {
+      "id": "opposing_force:green_blaster",
+      "required": false
+    },
+    {
+      "id": "opposing_force:green_laser_blade",
+      "required": false
+    },
+    {
+      "id": "opposing_force:inferno_staff",
+      "required": false
+    },
+    {
+      "id": "opposing_force:laser_blade",
+      "required": false
+    },
+    {
+      "id": "opposing_force:light_blue_blaster",
+      "required": false
+    },
+    {
+      "id": "opposing_force:light_blue_laser_blade",
+      "required": false
+    },
+    {
+      "id": "opposing_force:light_gray_blaster",
+      "required": false
+    },
+    {
+      "id": "opposing_force:light_gray_laser_blade",
+      "required": false
+    },
+    {
+      "id": "opposing_force:lime_blaster",
+      "required": false
+    },
+    {
+      "id": "opposing_force:lime_laser_blade",
+      "required": false
+    },
+    {
+      "id": "opposing_force:magenta_blaster",
+      "required": false
+    },
+    {
+      "id": "opposing_force:magenta_laser_blade",
+      "required": false
+    },
+    {
+      "id": "opposing_force:orange_blaster",
+      "required": false
+    },
+    {
+      "id": "opposing_force:orange_laser_blade",
+      "required": false
+    },
+    {
+      "id": "opposing_force:pink_blaster",
+      "required": false
+    },
+    {
+      "id": "opposing_force:pink_laser_blade",
+      "required": false
+    },
+    {
+      "id": "opposing_force:purple_blaster",
+      "required": false
+    },
+    {
+      "id": "opposing_force:purple_laser_blade",
+      "required": false
+    },
+    {
+      "id": "opposing_force:red_blaster",
+      "required": false
+    },
+    {
+      "id": "opposing_force:red_laser_blade",
+      "required": false
+    },
+    {
+      "id": "opposing_force:white_blaster",
+      "required": false
+    },
+    {
+      "id": "opposing_force:white_laser_blade",
+      "required": false
+    },
+    {
+      "id": "opposing_force:yellow_blaster",
+      "required": false
+    },
+    {
+      "id": "opposing_force:yellow_laser_blade",
+      "required": false
+    },
+    {
+      "id": "roacw:defiled_greatsword",
+      "required": false
+    },
+    {
+      "id": "roacw:the_burning_sky",
+      "required": false
+    },
+    {
+      "id": "roacw:corvid_harbinger_staff",
+      "required": false
+    }
+  ]
+}

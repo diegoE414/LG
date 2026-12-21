@@ -1,0 +1,27 @@
+{
+  "type": "evolvedmekanism:chemixing",
+  "mainInput": {
+    "ingredient": {
+      "item": "minecraft:sunflower"
+    }
+  },
+  "extraInput": {
+    "amount": 4,
+    "ingredient": {
+      "item": "armageddon_mod:bloody_ingot"
+    }
+  },
+  "gasInput": {
+    "amount": 900,
+    "gas": "mekanism:lithium"
+  },
+  "output": {
+    "item": "armageddon_mod:the_sun_emblem"
+  },
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "evolvedmekanism"
+    }
+  ]
+}

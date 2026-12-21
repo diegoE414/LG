@@ -1,0 +1,28 @@
+{
+  "type": "thermal:pulverizer",
+  "conditions": [
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "forge:gems/sapphire"
+      }
+    },
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "forge:dusts/sapphire"
+      }
+    }
+  ],
+  "ingredient": {
+    "tag": "forge:gems/sapphire"
+  },
+  "result": [
+    {
+      "item": "thermal:sapphire_dust",
+      "count": 1
+    }
+  ]
+}

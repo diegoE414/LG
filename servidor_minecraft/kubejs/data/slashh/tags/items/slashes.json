@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#linggango_tweaks:damage/slash",
+      "required": false
+    }
+  ]
+}

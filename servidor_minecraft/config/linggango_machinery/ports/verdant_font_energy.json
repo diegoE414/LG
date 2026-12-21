@@ -1,0 +1,13 @@
+{
+  "id": "verdant_font_energy",
+  "name": "Verdant Font Energy Port",
+  "controllerIds": [
+    "linggango_tweaks:verdant_font"
+  ],
+  "type": "linggango_tweaks:energy",
+  "config": {
+    "capacity": 200000,
+    "maxReceive": 5000,
+    "maxExtract": 5000
+  }
+}

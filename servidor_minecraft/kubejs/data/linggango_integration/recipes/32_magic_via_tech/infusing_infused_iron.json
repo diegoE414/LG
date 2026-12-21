@@ -1,0 +1,15 @@
+{
+  "type": "mekanism:metallurgic_infusing",
+  "chemicalInput": {
+    "amount": 20,
+    "tag": "mekanism:fungi"
+  },
+  "itemInput": {
+    "ingredient": {
+      "tag": "forge:ingots/iron"
+    }
+  },
+  "output": {
+    "item": "naturesaura:infused_iron"
+  }
+}

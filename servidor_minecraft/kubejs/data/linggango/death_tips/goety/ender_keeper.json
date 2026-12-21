@@ -1,0 +1,43 @@
+{
+  "entity": "goety:ender_keeper",
+  "name": "The Ender Keeper",
+  "tier": 6,
+  "phases": [
+    {
+      "name": "Weak spots",
+      "tips": [
+        "Weak to Holy, resists Arcane.",
+        "A weakness takes 25 percent more, a resistance 25 percent less. The right weather or place makes it 50."
+      ]
+    },
+    {
+      "name": "How it fights",
+      "tips": [
+        "It cannot be hurt from more than 12 blocks away. Shoot it from range and it simply teleports up to you. This is a close fight.",
+        "Every hit it lands adds 5 percent of your maximum health on top. A bigger health bar does not make it safer.",
+        "Its sword combos come in a fast slice chain and a rapid flurry. Parry the first swing of a chain or dash out.",
+        "It casts void shocks at you, void bombs that burst around it and void lightning traps on the ground. Below half health every spell comes twice."
+      ]
+    },
+    {
+      "name": "Life steal",
+      "tips": [
+        "When it raises its hand and the void hums, it drags you in and heals for what it takes, then bursts and leaves you Void Touched. Run straight away from it the moment the sound starts.",
+        "Summoned allies only do half damage to it."
+      ]
+    },
+    {
+      "name": "Parry and dodge",
+      "tips": [
+        "Parry (F) cancels a hit and everything it would put on you, but a boss never staggers from it. Parry to survive, not to punish.",
+        "A red ring is a heavy hit: it cannot be parried, dash or roll (R) through it. A blue ring is the opposite: rolling fails, parry it."
+      ]
+    },
+    {
+      "name": "Hostility traits",
+      "tips": [
+        "Every hit on it is capped at 20 damage and it shrugs off hits for three quarters of a second after each one. A steady stream of decent hits beats one huge hit."
+      ]
+    }
+  ]
+}

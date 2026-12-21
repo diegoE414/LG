@@ -1,0 +1,59 @@
+{
+  "entity": "revelationfix:ice_hermit",
+  "name": "The Ice Hermit",
+  "tier": 4,
+  "aliases": [
+    "revelationfix:hermit_ice_spike",
+    "revelationfix:hermit_ice_chunk",
+    "revelationfix:hermit_ice_beam",
+    "revelationfix:hermit_ice_beam_warning",
+    "revelationfix:hermit_ice_storm",
+    "revelationfix:hermit_hail_cloud",
+    "revelationfix:hermit_glacial_wall"
+  ],
+  "phases": [
+    {
+      "name": "Weak spots",
+      "tips": [
+        "Weak to Fire and Blunt, resists Frost and Arcane.",
+        "A weakness takes 25 percent more, a resistance 25 percent less. The right weather or place makes it 50."
+      ]
+    },
+    {
+      "name": "How it fights",
+      "tips": [
+        "Its ice fills a frost meter on you. When the meter is full you freeze solid and cannot move. Frost robes halve what the Hermit adds.",
+        "It teleports next to you every few seconds and whenever you hit it, so do not count on a safe distance.",
+        "Ice spikes bounce off walls, hail clouds and frost storms hurt anyone under them over time, and falling ice drops in threes. Keep moving.",
+        "Stay far away and it raises glacial walls between you. A red warning line on the ground is an ice beam about to fire: step off it."
+      ]
+    },
+    {
+      "name": "Below half health",
+      "tips": [
+        "It stops taking damage and starts a 30 second ritual, fed by four ice pillars around the court.",
+        "Break all four pillars to interrupt it and stun it for three seconds. If the ritual finishes it heals to three quarters health and calls a thunderstorm.",
+        "After the ritual it hits harder, has more armour and regains 1 health every second while it fights. Do not take breaks."
+      ]
+    },
+    {
+      "name": "Below a quarter health",
+      "tips": [
+        "It opens Absolute Zero: a 60 block domain that throws you back and rains ice beams worth 20 damage each. Read the warnings and keep dodging."
+      ]
+    },
+    {
+      "name": "Its own rules",
+      "tips": [
+        "No single hit can deal more than 50 damage to it. Freezing damage under 6 does nothing, stronger freezing hits are halved."
+      ]
+    },
+    {
+      "name": "Parry and dodge",
+      "tips": [
+        "Parry (F) cancels a hit and everything it would put on you, but a boss never staggers from it. Parry to survive, not to punish.",
+        "A red ring is a heavy hit: it cannot be parried, dash or roll (R) through it. A blue ring is the opposite: rolling fails, parry it."
+      ]
+    }
+  ]
+}

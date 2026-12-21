@@ -1,0 +1,1057 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "ae2:16k_crafting_storage",
+      "required": false
+    },
+    {
+      "id": "ae2:1k_crafting_storage",
+      "required": false
+    },
+    {
+      "id": "ae2:4k_crafting_storage",
+      "required": false
+    },
+    {
+      "id": "ae2:cable_pattern_provider",
+      "required": false
+    },
+    {
+      "id": "ae2:cell_component_16k",
+      "required": false
+    },
+    {
+      "id": "ae2:controller",
+      "required": false
+    },
+    {
+      "id": "ae2:crafting_accelerator",
+      "required": false
+    },
+    {
+      "id": "ae2:crafting_card",
+      "required": false
+    },
+    {
+      "id": "ae2:crafting_monitor",
+      "required": false
+    },
+    {
+      "id": "ae2:crafting_unit",
+      "required": false
+    },
+    {
+      "id": "ae2:fluid_storage_cell_16k",
+      "required": false
+    },
+    {
+      "id": "ae2:item_storage_cell_16k",
+      "required": false
+    },
+    {
+      "id": "ae2:matter_cannon",
+      "required": false
+    },
+    {
+      "id": "ae2:me_p2p_tunnel",
+      "required": false
+    },
+    {
+      "id": "ae2:molecular_assembler",
+      "required": false
+    },
+    {
+      "id": "ae2:not_so_mysterious_cube",
+      "required": false
+    },
+    {
+      "id": "ae2:pattern_access_terminal",
+      "required": false
+    },
+    {
+      "id": "ae2:pattern_encoding_terminal",
+      "required": false
+    },
+    {
+      "id": "ae2:pattern_provider",
+      "required": false
+    },
+    {
+      "id": "ae2:portable_fluid_cell_16k",
+      "required": false
+    },
+    {
+      "id": "ae2:portable_item_cell_16k",
+      "required": false
+    },
+    {
+      "id": "ae2:wireless_access_point",
+      "required": false
+    },
+    {
+      "id": "ae2:wireless_crafting_terminal",
+      "required": false
+    },
+    {
+      "id": "ae2:wireless_terminal",
+      "required": false
+    },
+    {
+      "id": "ae2wtlib:magnet_card",
+      "required": false
+    },
+    {
+      "id": "ae2wtlib:wireless_pattern_access_terminal",
+      "required": false
+    },
+    {
+      "id": "ae2wtlib:wireless_pattern_encoding_terminal",
+      "required": false
+    },
+    {
+      "id": "appmek:chemical_cell_housing",
+      "required": false
+    },
+    {
+      "id": "appmek:chemical_p2p_tunnel",
+      "required": false
+    },
+    {
+      "id": "appmek:chemical_storage_cell_16k",
+      "required": false
+    },
+    {
+      "id": "appmek:chemical_storage_cell_1k",
+      "required": false
+    },
+    {
+      "id": "appmek:chemical_storage_cell_4k",
+      "required": false
+    },
+    {
+      "id": "appmek:portable_chemical_storage_cell_16k",
+      "required": false
+    },
+    {
+      "id": "appmek:portable_chemical_storage_cell_1k",
+      "required": false
+    },
+    {
+      "id": "appmek:portable_chemical_storage_cell_4k",
+      "required": false
+    },
+    {
+      "id": "create_fantasizing:block_placer",
+      "required": false
+    },
+    {
+      "id": "create_new_age:advanced_motor_extension",
+      "required": false
+    },
+    {
+      "id": "create_new_age:fluxuated_magnetite",
+      "required": false
+    },
+    {
+      "id": "create_new_age:reactor_casing",
+      "required": false
+    },
+    {
+      "id": "create_new_age:reactor_fuel_acceptor",
+      "required": false
+    },
+    {
+      "id": "create_new_age:reactor_glass",
+      "required": false
+    },
+    {
+      "id": "create_new_age:reactor_heat_vent",
+      "required": false
+    },
+    {
+      "id": "create_new_age:reactor_rod",
+      "required": false
+    },
+    {
+      "id": "create_new_age:reinforced_energiser",
+      "required": false
+    },
+    {
+      "id": "create_new_age:reinforced_motor",
+      "required": false
+    },
+    {
+      "id": "createoreexcavation:diamond_drill",
+      "required": false
+    },
+    {
+      "id": "createstockbridge:ae_bridge",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:advanced_personal_barrel",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:advanced_personal_chest",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:advanced_solar_generator",
+      "required": false
+    },
+    {
+      "id": "experienceobelisk:bibliophage",
+      "required": false
+    },
+    {
+      "id": "experienceobelisk:calcarine_matrix",
+      "required": false
+    },
+    {
+      "id": "experienceobelisk:experience_jelly",
+      "required": false
+    },
+    {
+      "id": "experienceobelisk:extravagant_agar",
+      "required": false
+    },
+    {
+      "id": "experienceobelisk:flask_of_chaos",
+      "required": false
+    },
+    {
+      "id": "experienceobelisk:flask_of_hades",
+      "required": false
+    },
+    {
+      "id": "experienceobelisk:flask_of_poseidon",
+      "required": false
+    },
+    {
+      "id": "experienceobelisk:fluorescent_agar",
+      "required": false
+    },
+    {
+      "id": "experienceobelisk:insightful_agar",
+      "required": false
+    },
+    {
+      "id": "experienceobelisk:molecular_metamorpher",
+      "required": false
+    },
+    {
+      "id": "experienceobelisk:nutrient_agar",
+      "required": false
+    },
+    {
+      "id": "experienceobelisk:primordial_assembly",
+      "required": false
+    },
+    {
+      "id": "hostilenetworks:deep_learner",
+      "required": false
+    },
+    {
+      "id": "hostilenetworks:loot_fabricator",
+      "required": false
+    },
+    {
+      "id": "hostilenetworks:sim_chamber",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:tesla_coil",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:turret_chem",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:turret_gun",
+      "required": false
+    },
+    {
+      "id": "industrialforegoing:efficiency_addon_1",
+      "required": false
+    },
+    {
+      "id": "industrialforegoing:fermentation_station",
+      "required": false
+    },
+    {
+      "id": "industrialforegoing:hydroponic_bed",
+      "required": false
+    },
+    {
+      "id": "industrialforegoing:hydroponic_simulation_processor",
+      "required": false
+    },
+    {
+      "id": "industrialforegoing:laser_drill",
+      "required": false
+    },
+    {
+      "id": "industrialforegoing:marine_fisher",
+      "required": false
+    },
+    {
+      "id": "industrialforegoing:mob_detector",
+      "required": false
+    },
+    {
+      "id": "industrialforegoing:mob_imprisonment_tool",
+      "required": false
+    },
+    {
+      "id": "industrialforegoing:mycelial_culinary",
+      "required": false
+    },
+    {
+      "id": "industrialforegoing:mycelial_frosty",
+      "required": false
+    },
+    {
+      "id": "industrialforegoing:mycelial_furnace",
+      "required": false
+    },
+    {
+      "id": "industrialforegoing:mycelial_pink",
+      "required": false
+    },
+    {
+      "id": "industrialforegoing:pity_black_hole_tank",
+      "required": false
+    },
+    {
+      "id": "industrialforegoing:pity_black_hole_unit",
+      "required": false
+    },
+    {
+      "id": "industrialforegoing:plant_fertilizer",
+      "required": false
+    },
+    {
+      "id": "industrialforegoing:simple_black_hole_tank",
+      "required": false
+    },
+    {
+      "id": "industrialforegoing:simple_black_hole_unit",
+      "required": false
+    },
+    {
+      "id": "industrialforegoing:simulated_hydroponic_bed",
+      "required": false
+    },
+    {
+      "id": "justdirethings:blazejet_wand",
+      "required": false
+    },
+    {
+      "id": "justdirethings:blockswappert1",
+      "required": false
+    },
+    {
+      "id": "justdirethings:creaturecatcher",
+      "required": false
+    },
+    {
+      "id": "justdirethings:experienceholder",
+      "required": false
+    },
+    {
+      "id": "justdirethings:generatorfluidt1",
+      "required": false
+    },
+    {
+      "id": "justdirethings:gooblock_tier2",
+      "required": false
+    },
+    {
+      "id": "justdirethings:inventoryholder",
+      "required": false
+    },
+    {
+      "id": "justdirethings:playeraccessor",
+      "required": false
+    },
+    {
+      "id": "justdirethings:polymorphic_wand",
+      "required": false
+    },
+    {
+      "id": "justdirethings:portal_gun",
+      "required": false
+    },
+    {
+      "id": "justdirethings:totem_of_death_recall",
+      "required": false
+    },
+    {
+      "id": "linggango_tweaks:enchanting_forge",
+      "required": false
+    },
+    {
+      "id": "linggango_tweaks:me_kitchen_station",
+      "required": false
+    },
+    {
+      "id": "linggango_tweaks:sanguine_alembic_energy_input",
+      "required": false
+    },
+    {
+      "id": "linggango_tweaks:sanguine_alembic_energy_output",
+      "required": false
+    },
+    {
+      "id": "linggango_tweaks:sanguine_alembic_fluid_input",
+      "required": false
+    },
+    {
+      "id": "linggango_tweaks:sanguine_alembic_fluid_output",
+      "required": false
+    },
+    {
+      "id": "linggango_tweaks:sanguine_alembic_item_input",
+      "required": false
+    },
+    {
+      "id": "linggango_tweaks:sanguine_alembic_item_output",
+      "required": false
+    },
+    {
+      "id": "linggango_tweaks:tartaric_foundry_energy_input",
+      "required": false
+    },
+    {
+      "id": "linggango_tweaks:tartaric_foundry_energy_output",
+      "required": false
+    },
+    {
+      "id": "linggango_tweaks:tartaric_foundry_item_input",
+      "required": false
+    },
+    {
+      "id": "linggango_tweaks:tartaric_foundry_item_output",
+      "required": false
+    },
+    {
+      "id": "mekanism:advanced_bin",
+      "required": false
+    },
+    {
+      "id": "mekanism:advanced_chemical_tank",
+      "required": false
+    },
+    {
+      "id": "mekanism:advanced_combining_factory",
+      "required": false
+    },
+    {
+      "id": "mekanism:advanced_compressing_factory",
+      "required": false
+    },
+    {
+      "id": "mekanism:advanced_crushing_factory",
+      "required": false
+    },
+    {
+      "id": "mekanism:advanced_energy_cube",
+      "required": false
+    },
+    {
+      "id": "mekanism:advanced_enriching_factory",
+      "required": false
+    },
+    {
+      "id": "mekanism:advanced_fluid_tank",
+      "required": false
+    },
+    {
+      "id": "mekanism:advanced_infusing_factory",
+      "required": false
+    },
+    {
+      "id": "mekanism:advanced_logistical_transporter",
+      "required": false
+    },
+    {
+      "id": "mekanism:advanced_mechanical_pipe",
+      "required": false
+    },
+    {
+      "id": "mekanism:advanced_pressurized_tube",
+      "required": false
+    },
+    {
+      "id": "mekanism:advanced_purifying_factory",
+      "required": false
+    },
+    {
+      "id": "mekanism:advanced_sawing_factory",
+      "required": false
+    },
+    {
+      "id": "mekanism:advanced_smelting_factory",
+      "required": false
+    },
+    {
+      "id": "mekanism:advanced_thermodynamic_conductor",
+      "required": false
+    },
+    {
+      "id": "mekanism:advanced_tier_installer",
+      "required": false
+    },
+    {
+      "id": "mekanism:advanced_universal_cable",
+      "required": false
+    },
+    {
+      "id": "mekanism:basic_combining_factory",
+      "required": false
+    },
+    {
+      "id": "mekanism:basic_compressing_factory",
+      "required": false
+    },
+    {
+      "id": "mekanism:basic_purifying_factory",
+      "required": false
+    },
+    {
+      "id": "mekanism:chargepad",
+      "required": false
+    },
+    {
+      "id": "mekanism:chemical_infuser",
+      "required": false
+    },
+    {
+      "id": "mekanism:chemical_oxidizer",
+      "required": false
+    },
+    {
+      "id": "mekanism:clump_copper",
+      "required": false
+    },
+    {
+      "id": "mekanism:clump_gold",
+      "required": false
+    },
+    {
+      "id": "mekanism:clump_iron",
+      "required": false
+    },
+    {
+      "id": "mekanism:clump_lead",
+      "required": false
+    },
+    {
+      "id": "mekanism:clump_osmium",
+      "required": false
+    },
+    {
+      "id": "mekanism:clump_tin",
+      "required": false
+    },
+    {
+      "id": "mekanism:clump_uranium",
+      "required": false
+    },
+    {
+      "id": "mekanism:combiner",
+      "required": false
+    },
+    {
+      "id": "mekanism:dirty_dust_copper",
+      "required": false
+    },
+    {
+      "id": "mekanism:dirty_dust_gold",
+      "required": false
+    },
+    {
+      "id": "mekanism:dirty_dust_iron",
+      "required": false
+    },
+    {
+      "id": "mekanism:dirty_dust_lead",
+      "required": false
+    },
+    {
+      "id": "mekanism:dirty_dust_osmium",
+      "required": false
+    },
+    {
+      "id": "mekanism:dirty_dust_tin",
+      "required": false
+    },
+    {
+      "id": "mekanism:dirty_dust_uranium",
+      "required": false
+    },
+    {
+      "id": "mekanism:electrolytic_separator",
+      "required": false
+    },
+    {
+      "id": "mekanism:flamethrower",
+      "required": false
+    },
+    {
+      "id": "mekanism:formulaic_assemblicator",
+      "required": false
+    },
+    {
+      "id": "mekanism:free_runners_armored",
+      "required": false
+    },
+    {
+      "id": "mekanism:jetpack",
+      "required": false
+    },
+    {
+      "id": "mekanism:laser",
+      "required": false
+    },
+    {
+      "id": "mekanism:laser_amplifier",
+      "required": false
+    },
+    {
+      "id": "mekanism:laser_tractor_beam",
+      "required": false
+    },
+    {
+      "id": "mekanism:osmium_compressor",
+      "required": false
+    },
+    {
+      "id": "mekanism:painting_machine",
+      "required": false
+    },
+    {
+      "id": "mekanism:pigment_mixer",
+      "required": false
+    },
+    {
+      "id": "mekanism:pressurized_reaction_chamber",
+      "required": false
+    },
+    {
+      "id": "mekanism:purification_chamber",
+      "required": false
+    },
+    {
+      "id": "mekanism:rotary_condensentrator",
+      "required": false
+    },
+    {
+      "id": "mekanism:thermal_evaporation_block",
+      "required": false
+    },
+    {
+      "id": "mekanism:thermal_evaporation_controller",
+      "required": false
+    },
+    {
+      "id": "mekanism:thermal_evaporation_valve",
+      "required": false
+    },
+    {
+      "id": "mekanismgenerators:advanced_solar_generator",
+      "required": false
+    },
+    {
+      "id": "mekanismgenerators:gas_burning_generator",
+      "required": false
+    },
+    {
+      "id": "merequester:requester",
+      "required": false
+    },
+    {
+      "id": "merequester:requester_terminal",
+      "required": false
+    },
+    {
+      "id": "mob_grinding_utils:entity_spawner",
+      "required": false
+    },
+    {
+      "id": "mob_grinding_utils:gm_chicken_feed",
+      "required": false
+    },
+    {
+      "id": "mob_grinding_utils:gm_chicken_feed_cursed",
+      "required": false
+    },
+    {
+      "id": "mob_grinding_utils:mob_swab",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:absorption_iii_augment",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:attack_aoe_i_augment",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:basalz_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:basalz_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:blank_record",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:blitz_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:blitz_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:blizz_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:blizz_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:brass_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:brass_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:bronze_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:bronze_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:certus_quartz_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:certus_quartz_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:conductive_alloy_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:copper_alloy_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:copper_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:copper_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:creeper_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:creeper_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:dark_steel_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:enchanter",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:end_steel_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:energetic_alloy_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:fire_resistance_augment",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:flux_infused_gem_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:flux_infused_ingot_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:glowstone_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:glowstone_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:grains_of_infinity_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:harvester",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:haste_i_augment",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:health_boost_iii_augment",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:inferium_upgrade",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:iron_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:iron_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:jump_boost_ii_augment",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:lead_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:lead_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:luck_ii_augment",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:mining_aoe_ii_augment",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:nether_quartz_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:nether_quartz_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:no_fall_damage_augment",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:obsidian_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:obsidian_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:pathing_aoe_iii_augment",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:peridot_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:prismarine_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:prismarine_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:prudentium_upgrade",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:pulsating_alloy_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:rabbit_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:rabbit_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:redstone_alloy_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:redstone_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:redstone_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:seed_reprocessor",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:silver_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:silver_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:skeleton_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:skeleton_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:slow_falling_augment",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:slowness_resistance_augment",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:soul_extractor",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:soularium_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:speed_ii_augment",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:spider_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:spider_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:step_assist_augment",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:strength_i_augment",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:tertium_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:tertium_farmland",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:tertium_furnace",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:tertium_growth_accelerator",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:tertium_upgrade",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:tertium_watering_can",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:tilling_aoe_ii_augment",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:tin_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:tin_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:vibrant_alloy_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:weakness_resistance_augment",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:zinc_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:zinc_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:zombie_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:zombie_seeds",
+      "required": false
+    },
+    {
+      "id": "thermal:machine_crucible",
+      "required": false
+    },
+    {
+      "id": "thermal:machine_pyrolyzer",
+      "required": false
+    },
+    {
+      "id": "thermal:upgrade_augment_3",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "type": "mysticalagriculture:infusion",
+  "input": {
+    "item": "armageddon_mod:ancient_blueprint"
+  },
+  "ingredients": [
+    {
+      "item": "armageddon_mod:khyros_tear"
+    },
+    {
+      "item": "armageddon_mod:khyros_tear"
+    },
+    {
+      "item": "armageddon_mod:khyros_tear"
+    },
+    {
+      "item": "armageddon_mod:khyros_tear"
+    },
+    {
+      "item": "armageddon_mod:gilded_plate"
+    },
+    {
+      "item": "armageddon_mod:gilded_plate"
+    },
+    {
+      "item": "armageddon_mod:gilded_plate"
+    },
+    {
+      "item": "mysticalagriculture:imperium_ingot"
+    }
+  ],
+  "result": {
+    "item": "armageddon_mod:titan_insigna"
+  },
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mysticalagriculture"
+    }
+  ]
+}

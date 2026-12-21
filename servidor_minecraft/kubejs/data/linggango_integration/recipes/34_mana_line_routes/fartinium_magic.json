@@ -1,0 +1,39 @@
+{
+  "type": "ars_nouveau:enchanting_apparatus",
+  "keepNbtOfReagent": false,
+  "output": {
+    "item": "linggango_tweaks:fartinium_ingot"
+  },
+  "pedestalItems": [
+    {
+      "item": "armageddon_mod:frog_leg"
+    },
+    {
+      "item": "armageddon_mod:glowbug_lantern"
+    },
+    {
+      "item": "armageddon_mod:poisonous_hand"
+    },
+    {
+      "item": "experienceobelisk:experience_jelly"
+    },
+    {
+      "item": "experienceobelisk:experience_jelly"
+    },
+    {
+      "item": "minecraft:slime_block"
+    },
+    {
+      "item": "brutality:extra_virgin_olive_oil_charm"
+    },
+    {
+      "item": "brutality:extra_virgin_olive_oil_charm"
+    }
+  ],
+  "reagent": [
+    {
+      "item": "armageddon_mod:arion_heart"
+    }
+  ],
+  "sourceCost": 10000
+}

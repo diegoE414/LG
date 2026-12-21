@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "LTL",
+    "LSL"
+  ],
+  "key": {
+    "L": {
+      "tag": "forge:gems/lapis"
+    },
+    "T": [
+      {
+        "item": "minecraft:ice"
+      },
+      {
+        "item": "minecraft:water_bucket"
+      }
+    ],
+    "S": {
+      "tag": "minecraft:saplings"
+    }
+  },
+  "result": {
+    "item": "ars_nouveau:blue_archwood_sapling"
+  }
+}

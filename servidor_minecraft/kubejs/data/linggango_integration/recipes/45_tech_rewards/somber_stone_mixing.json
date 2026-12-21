@@ -1,0 +1,38 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "item": "minecraft:gold_block"
+    },
+    {
+      "item": "minecraft:blaze_rod"
+    },
+    {
+      "item": "minecraft:blaze_rod"
+    },
+    {
+      "item": "minecraft:blackstone"
+    },
+    {
+      "item": "minecraft:blackstone"
+    },
+    {
+      "item": "minecraft:blackstone"
+    },
+    {
+      "item": "minecraft:blackstone"
+    },
+    {
+      "fluid": "minecraft:lava",
+      "amount": 250,
+      "nbt": {}
+    }
+  ],
+  "results": [
+    {
+      "item": "linggango_tweaks:somber_stone",
+      "count": 2
+    }
+  ],
+  "heatRequirement": "superheated"
+}

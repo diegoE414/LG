@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SGS",
+    "FEF",
+    "SGS"
+  ],
+  "key": {
+    "S": {
+      "item": "minecraft:soul_soil"
+    },
+    "G": {
+      "item": "goety:ectoplasm"
+    },
+    "F": {
+      "item": "minecraft:fermented_spider_eye"
+    },
+    "E": {
+      "item": "minecraft:emerald"
+    }
+  },
+  "result": {
+    "item": "terramity:spiteful_soul"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "entity": "goety:hostile_redstone_golem",
+  "name": "entity.goety.hostile_redstone_golem",
+  "gui_scale": 0.5,
+  "gui_x_offset": 0.0,
+  "gui_y_offset": 0.0,
+  "gui_z_offset": 0.0,
+  "sim_cost": 2560,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "item": "hostilenetworks:overworld_prediction"
+  },
+  "fabricator_drops": [
+    {
+      "item": "minecraft:redstone",
+      "count": 16
+    },
+    {
+      "item": "minecraft:diamond",
+      "count": 4
+    }
+  ],
+  "data_per_kill": [
+    128,
+    512,
+    1024,
+    2048
+  ],
+  "tier_data": [
+    128,
+    1024,
+    4096,
+    16384
+  ]
+}

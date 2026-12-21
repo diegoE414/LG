@@ -1,0 +1,11 @@
+{
+  "type": "mekanism:crushing",
+  "input": {
+    "ingredient": {
+      "tag": "mekanism:clumps/mithril"
+    }
+  },
+  "output": {
+    "item": "linggango_tweaks:dirty_dust_mithril"
+  }
+}

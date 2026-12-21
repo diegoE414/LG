@@ -1,0 +1,12 @@
+{
+  "type": "thermal:pulverizer",
+  "ingredient": {
+    "item": "minecraft:purpur_block"
+  },
+  "result": [
+    {
+      "item": "minecraft:shulker_shell",
+      "chance": 0.08
+    }
+  ]
+}

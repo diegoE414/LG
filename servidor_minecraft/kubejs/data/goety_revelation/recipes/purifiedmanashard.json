@@ -1,0 +1,53 @@
+{
+  "type": "goety:ritual",
+  "ritual_type": "goety:craft",
+  "activation_item": {
+    "item": "linggango_tweaks:magic_vessel"
+  },
+  "craftType": "expert_nether",
+  "research": "forbidden",
+  "entity_to_sacrifice": {
+    "tag": "minecraft:raiders",
+    "display_name": "entity.goety.apostle"
+  },
+  "soulCost": 666,
+  "duration": 40,
+  "ingredients": [
+    {
+      "item": "brutality:pocket_black_hole"
+    },
+    {
+      "item": "traveloptics:pocket_black_hole"
+    },
+    {
+      "item": "armageddon_mod:calamitous_core"
+    },
+    {
+      "item": "block_factorys_bosses:knight_sword"
+    },
+    {
+      "item": "goety_revelation:valettein"
+    },
+    {
+      "item": "cataclysm:abyss_eye"
+    },
+    {
+      "item": "enigmaticdelicacy:harmonious_grail"
+    },
+    {
+      "item": "alexsmobs:void_worm_eye"
+    },
+    {
+      "item": "linggango_tweaks:fartinium_ingot"
+    },
+    {
+      "item": "linggango_tweaks:fading_shard_of_compressed_mana"
+    },
+    {
+      "item": "terramity:kamehameha"
+    }
+  ],
+  "result": {
+    "item": "linggango_tweaks:purified_shard_of_compressed_mana"
+  }
+}

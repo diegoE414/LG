@@ -1,0 +1,54 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "bcb",
+    "abP"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:end_stone"
+    },
+    "b": {
+      "item": "minecraft:ender_pearl"
+    },
+    "c": {
+      "item": "armageddon_mod:elvenite_ingot"
+    },
+    "P": [
+      {
+        "type": "forge:partial_nbt",
+        "item": "linggango_tweaks:boss_soul",
+        "nbt": {
+          "boss": "cataclysm:the_harbinger"
+        }
+      },
+      {
+        "type": "forge:partial_nbt",
+        "item": "linggango_tweaks:boss_soul",
+        "nbt": {
+          "boss": "cataclysm:the_leviathan"
+        }
+      },
+      {
+        "type": "forge:partial_nbt",
+        "item": "linggango_tweaks:boss_soul",
+        "nbt": {
+          "boss": "soulsweapons:moonknight"
+        }
+      },
+      {
+        "type": "forge:partial_nbt",
+        "item": "linggango_tweaks:boss_soul",
+        "nbt": {
+          "boss": "cataclysm:ender_guardian"
+        }
+      }
+    ]
+  },
+  "result": {
+    "item": "armageddon_mod:wanderers_fallen_shard",
+    "count": 1
+  }
+}

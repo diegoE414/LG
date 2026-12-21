@@ -1,0 +1,361 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "adamsarsplus:mage_tome",
+      "required": false
+    },
+    {
+      "id": "ae2:charged_staff",
+      "required": false
+    },
+    {
+      "id": "alexscaves:sea_staff",
+      "required": false
+    },
+    {
+      "id": "alexscaves:sugar_staff",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:scorching_staff",
+      "required": false
+    },
+    {
+      "id": "ars_elemental:air_caster_tome",
+      "required": false
+    },
+    {
+      "id": "ars_elemental:anima_caster_tome",
+      "required": false
+    },
+    {
+      "id": "ars_elemental:earth_caster_tome",
+      "required": false
+    },
+    {
+      "id": "ars_elemental:fire_caster_tome",
+      "required": false
+    },
+    {
+      "id": "ars_elemental:manipulation_caster_tome",
+      "required": false
+    },
+    {
+      "id": "ars_elemental:water_caster_tome",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:apprentice_spell_book",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:archmage_spell_book",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:caster_tome",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:creative_spell_book",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:novice_spell_book",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:wand",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:bonescaller_staff",
+      "required": false
+    },
+    {
+      "id": "brutality:bamboo_staff",
+      "required": false
+    },
+    {
+      "id": "brutality:brimwielder_tome",
+      "required": false
+    },
+    {
+      "id": "brutality:celestia_tome",
+      "required": false
+    },
+    {
+      "id": "brutality:cosmic_tome",
+      "required": false
+    },
+    {
+      "id": "brutality:daemonic_tome",
+      "required": false
+    },
+    {
+      "id": "brutality:darkist_tome",
+      "required": false
+    },
+    {
+      "id": "brutality:evergreen_tome",
+      "required": false
+    },
+    {
+      "id": "brutality:exodic_tome",
+      "required": false
+    },
+    {
+      "id": "brutality:umbral_tome",
+      "required": false
+    },
+    {
+      "id": "brutality:void_tome",
+      "required": false
+    },
+    {
+      "id": "composite_material:allay_wand",
+      "required": false
+    },
+    {
+      "id": "composite_material:amethyst_wand",
+      "required": false
+    },
+    {
+      "id": "composite_material:etherite_wand",
+      "required": false
+    },
+    {
+      "id": "composite_material:obsidian_wand",
+      "required": false
+    },
+    {
+      "id": "composite_material:primitive_wand",
+      "required": false
+    },
+    {
+      "id": "composite_material:sonic_boom_wand",
+      "required": false
+    },
+    {
+      "id": "composite_material:summon_wand",
+      "required": false
+    },
+    {
+      "id": "darkermagic:whisper_staff",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:sonorous_staff",
+      "required": false
+    },
+    {
+      "id": "eeeabsmobs:immortal_staff",
+      "required": false
+    },
+    {
+      "id": "enigmaticaddons:extradimensional_scepter",
+      "required": false
+    },
+    {
+      "id": "enigmaticaddons:quartz_scepter",
+      "required": false
+    },
+    {
+      "id": "goety:abyss_staff",
+      "required": false
+    },
+    {
+      "id": "goety:dark_wand",
+      "required": false
+    },
+    {
+      "id": "goety:frost_staff",
+      "required": false
+    },
+    {
+      "id": "goety:geo_staff",
+      "required": false
+    },
+    {
+      "id": "goety:nameless_staff",
+      "required": false
+    },
+    {
+      "id": "goety:necro_staff",
+      "required": false
+    },
+    {
+      "id": "goety:nether_staff",
+      "required": false
+    },
+    {
+      "id": "goety:ominous_staff",
+      "required": false
+    },
+    {
+      "id": "goety:storm_staff",
+      "required": false
+    },
+    {
+      "id": "goety:void_staff",
+      "required": false
+    },
+    {
+      "id": "goety:wild_staff",
+      "required": false
+    },
+    {
+      "id": "goety:wind_staff",
+      "required": false
+    },
+    {
+      "id": "goety_revelation:frostbloom_staff",
+      "required": false
+    },
+    {
+      "id": "goetydelight:sugar_scepter",
+      "required": false
+    },
+    {
+      "id": "hazennstuff:divine_scepter",
+      "required": false
+    },
+    {
+      "id": "hazennstuff:enderconic_scepter",
+      "required": false
+    },
+    {
+      "id": "hazennstuff:frieren_staff",
+      "required": false
+    },
+    {
+      "id": "hazennstuff:grimoire_staff",
+      "required": false
+    },
+    {
+      "id": "hazennstuff:white_lily_staff",
+      "required": false
+    },
+    {
+      "id": "hazennstuff:wisewood_cane",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:artificer_cane",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:blood_staff",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:graybeard_staff",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:hither_thither_wand",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:ice_staff",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:improved_blood_staff",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:pyrium_staff",
+      "required": false
+    },
+    {
+      "id": "l2complements:diffusion_wand",
+      "required": false
+    },
+    {
+      "id": "l2complements:hellfire_wand",
+      "required": false
+    },
+    {
+      "id": "l2complements:winterstorm_wand",
+      "required": false
+    },
+    {
+      "id": "mahoutsukai:mystic_staff",
+      "required": false
+    },
+    {
+      "id": "mahoutsukai:spatial_disorientation_staff",
+      "required": false
+    },
+    {
+      "id": "mowziesmobs:sculptor_staff",
+      "required": false
+    },
+    {
+      "id": "naturesaura:light_staff",
+      "required": false
+    },
+    {
+      "id": "opposing_force:inferno_staff",
+      "required": false
+    },
+    {
+      "id": "opposing_force:vile_staff",
+      "required": false
+    },
+    {
+      "id": "somakespells:aquamancer_staff",
+      "required": false
+    },
+    {
+      "id": "somakespells:spirit_staff",
+      "required": false
+    },
+    {
+      "id": "somakespells:symmetry_staff",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:chungus_staff",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:dragon_staff",
+      "required": false
+    },
+    {
+      "id": "terramity:enderswap_sceptre",
+      "required": false
+    },
+    {
+      "id": "terramity:fireball_sceptre",
+      "required": false
+    },
+    {
+      "id": "terramity:galebounce_tome",
+      "required": false
+    },
+    {
+      "id": "terramity:guardian_grimoire",
+      "required": false
+    },
+    {
+      "id": "terramity:lightning_sceptre",
+      "required": false
+    },
+    {
+      "id": "terramity:lightning_staff",
+      "required": false
+    },
+    {
+      "id": "terramity:perish_staff",
+      "required": false
+    },
+    {
+      "id": "traveloptics:titanlord_scepter",
+      "required": false
+    }
+  ]
+}

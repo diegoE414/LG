@@ -1,0 +1,13 @@
+{
+  "tier": "gold",
+  "color": "C8A060",
+  "soul": "block_factorys_bosses:sandworm",
+  "entities": {
+    "block_factorys_bosses:sandworm": {
+      "health": 550,
+      "armor": 15,
+      "damage": 0.333,
+      "drops": true
+    }
+  }
+}

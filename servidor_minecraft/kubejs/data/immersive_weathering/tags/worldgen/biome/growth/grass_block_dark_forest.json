@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:dark_forest",
+    {
+      "id": "lithoform:old_growth_dark_forest",
+      "required": false
+    },
+    {
+      "id": "lithoform:spore_hollow",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,245 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "ad_astra:ran_over",
+      "required": false
+    },
+    {
+      "id": "alexscaves:gumball",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:freddy",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:crush",
+      "required": false
+    },
+    {
+      "id": "attributeslib:detonation",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:cattail_explosion",
+      "required": false
+    },
+    {
+      "id": "brutality:throwing_blunt",
+      "required": false
+    },
+    {
+      "id": "create:crush",
+      "required": false
+    },
+    {
+      "id": "create:cuckoo_surprise",
+      "required": false
+    },
+    {
+      "id": "create:mechanical_roller",
+      "required": false
+    },
+    {
+      "id": "create:potato_cannon",
+      "required": false
+    },
+    {
+      "id": "create:run_over",
+      "required": false
+    },
+    {
+      "id": "difficulty_enhancement:backlash",
+      "required": false
+    },
+    {
+      "id": "difficulty_enhancement:recoil",
+      "required": false
+    },
+    {
+      "id": "dungeonsdelight:ancient_egg",
+      "required": false
+    },
+    {
+      "id": "dungeonsdelight:shatter",
+      "required": false
+    },
+    {
+      "id": "eeeabsmobs:bypass_iframe",
+      "required": false
+    },
+    {
+      "id": "eeeabsmobs:guardian_robust_attack",
+      "required": false
+    },
+    {
+      "id": "fdbosses:chesed_attack",
+      "required": false
+    },
+    {
+      "id": "fdbosses:chesed_ba_attack",
+      "required": false
+    },
+    {
+      "id": "fdbosses:chesed_earthquake",
+      "required": false
+    },
+    {
+      "id": "fdbosses:chesed_falling_block",
+      "required": false
+    },
+    {
+      "id": "fdbosses:chesed_lor_attack",
+      "required": false
+    },
+    {
+      "id": "fdbosses:chesed_rock_attack",
+      "required": false
+    },
+    {
+      "id": "fdbosses:chesed_roll_attack",
+      "required": false
+    },
+    {
+      "id": "fdbosses:geburah_earthquake",
+      "required": false
+    },
+    {
+      "id": "fdbosses:malkuth_cannons",
+      "required": false
+    },
+    {
+      "id": "fdbosses:malkuth_chainpunch",
+      "required": false
+    },
+    {
+      "id": "fdbosses:malkuth_earthshatter",
+      "required": false
+    },
+    {
+      "id": "fdbosses:malkuth_side_rocks",
+      "required": false
+    },
+    {
+      "id": "goety:loot_explode",
+      "required": false
+    },
+    {
+      "id": "goety:loot_explode_owned",
+      "required": false
+    },
+    {
+      "id": "goety:wind_blast",
+      "required": false
+    },
+    {
+      "id": "gtbcs_geomancy_plus:geo_magic",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:crushed",
+      "required": false
+    },
+    {
+      "id": "minecraft:cramming",
+      "required": false
+    },
+    {
+      "id": "minecraft:explosion",
+      "required": false
+    },
+    {
+      "id": "minecraft:falling_anvil",
+      "required": false
+    },
+    {
+      "id": "minecraft:falling_block",
+      "required": false
+    },
+    {
+      "id": "minecraft:fireworks",
+      "required": false
+    },
+    {
+      "id": "minecraft:fly_into_wall",
+      "required": false
+    },
+    {
+      "id": "minecraft:in_wall",
+      "required": false
+    },
+    {
+      "id": "minecraft:player_explosion",
+      "required": false
+    },
+    {
+      "id": "minecraft:thrown",
+      "required": false
+    },
+    {
+      "id": "mutantmonsters:player_seismic_wave",
+      "required": false
+    },
+    {
+      "id": "netherexp:jackhammer",
+      "required": false
+    },
+    {
+      "id": "netherexp:shotgun_explosion",
+      "required": false
+    },
+    {
+      "id": "netherexp:sorrowsquished",
+      "required": false
+    },
+    {
+      "id": "netherexp:stampede_crush",
+      "required": false
+    },
+    {
+      "id": "species:crunch",
+      "required": false
+    },
+    {
+      "id": "species:kinetic",
+      "required": false
+    },
+    {
+      "id": "supplementaries:bomb_explosion",
+      "required": false
+    },
+    {
+      "id": "supplementaries:cannonball",
+      "required": false
+    },
+    {
+      "id": "supplementaries:player_bomb_explosion",
+      "required": false
+    },
+    {
+      "id": "supplementaries:player_cannonball",
+      "required": false
+    },
+    {
+      "id": "supplementaries:slingshot",
+      "required": false
+    },
+    {
+      "id": "traveloptics:aerial_collapse",
+      "required": false
+    },
+    {
+      "id": "traveloptics:primordial_crest",
+      "required": false
+    },
+    {
+      "id": "traveloptics:tectonic_crest",
+      "required": false
+    },
+    {
+      "id": "undergarden:depthrock_pebble",
+      "required": false
+    }
+  ]
+}

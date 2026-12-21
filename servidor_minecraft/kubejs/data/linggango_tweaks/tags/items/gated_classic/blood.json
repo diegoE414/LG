@@ -1,0 +1,49 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "aeinfinitybooster:dimension_card",
+      "required": false
+    },
+    {
+      "id": "megacells:16m_crafting_storage",
+      "required": false
+    },
+    {
+      "id": "megacells:cell_component_16m",
+      "required": false
+    },
+    {
+      "id": "megacells:chemical_storage_cell_16m",
+      "required": false
+    },
+    {
+      "id": "megacells:fluid_storage_cell_16m",
+      "required": false
+    },
+    {
+      "id": "megacells:item_storage_cell_16m",
+      "required": false
+    },
+    {
+      "id": "megacells:portable_chemical_cell_16m",
+      "required": false
+    },
+    {
+      "id": "megacells:portable_fluid_cell_16m",
+      "required": false
+    },
+    {
+      "id": "megacells:portable_item_cell_16m",
+      "required": false
+    },
+    {
+      "id": "megacells:portable_source_cell_16m",
+      "required": false
+    },
+    {
+      "id": "megacells:source_storage_cell_16m",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "Pa ",
+    "aba",
+    " a "
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:gold_ingot"
+    },
+    "b": {
+      "item": "armageddon_mod:colossal_iron_ingot"
+    },
+    "P": [
+      {
+        "type": "forge:partial_nbt",
+        "item": "linggango_tweaks:boss_soul",
+        "nbt": {
+          "boss": "meetyourfight:swampjaw"
+        }
+      },
+      {
+        "type": "forge:partial_nbt",
+        "item": "linggango_tweaks:boss_soul",
+        "nbt": {
+          "boss": "mowziesmobs:ferrous_wroughtnaut"
+        }
+      },
+      {
+        "type": "forge:partial_nbt",
+        "item": "linggango_tweaks:boss_soul",
+        "nbt": {
+          "boss": "legendary_monsters:overgrown_colossus"
+        }
+      },
+      {
+        "type": "forge:partial_nbt",
+        "item": "linggango_tweaks:boss_soul",
+        "nbt": {
+          "boss": "legendary_monsters:skeletosaurus"
+        }
+      },
+      {
+        "item": "mysticalagriculture:inferium_ingot"
+      }
+    ]
+  },
+  "result": {
+    "item": "armageddon_mod:strange_coin",
+    "count": 1
+  }
+}

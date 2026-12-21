@@ -1,0 +1,50 @@
+{
+  "entity": "armageddon_mod:the_elvenite_paladin",
+  "name": "The Elvenite Paladin",
+  "tier": 6,
+  "aliases": [
+    "armageddon_mod:elvenite_hammer_projectile"
+  ],
+  "phases": [
+    {
+      "name": "Weak spots",
+      "tips": [
+        "Weak to Dark and Blunt, resists Holy and Slash.",
+        "A weakness takes 25 percent more, a resistance 25 percent less. The right weather or place makes it 50."
+      ]
+    },
+    {
+      "name": "How it fights",
+      "tips": [
+        "Almost every hit stuns you for five seconds, and the next swing follows while you cannot move. Never let the first hit land: parry it or stay out of its 5 block reach.",
+        "The spinning charge hits everyone within 2.5 blocks five times in three seconds while it is sped up. Dash away the moment it starts spinning.",
+        "The three-hit slam grows with each hit, 4 then 5 then 7 blocks, and the last one throws you up and stuns you. Run on the second hit.",
+        "Later it calls lightning and throws elvenite hammers in fans of six to eight. The hammers stun on touch, jump over the line or parry them."
+      ]
+    },
+    {
+      "name": "Parry and dodge",
+      "tips": [
+        "Parry (F) cancels a hit and everything it would put on you, but a boss never staggers from it. Parry to survive, not to punish.",
+        "A red ring is a heavy hit: it cannot be parried, dash or roll (R) through it. A blue ring is the opposite: rolling fails, parry it.",
+        "Nothing it does directly takes more than half your health in one hit. That first hit is your warning to get out."
+      ]
+    },
+    {
+      "name": "Hostility traits",
+      "tips": [
+        "Hostility level 200: +60% health and +100% damage over its base. Once your own level passes 100 it climbs with you, and every death drops your level by a third.",
+        "Tanky II: +40% health and +30 armour. Reflect IV: a fifth of your melee damage comes straight back at you as magic. Hard hitters, watch your own health bar.",
+        "Counter Strike: after you hit it, it lunges at you. Hit and dash sideways.",
+        "Its hits give 18 seconds of nausea, float you and set you on fire, and they chew durability off a random armour piece. Bring repair and parry the first swing.",
+        "Fiery: any hit you land on it sets you alight for 5 seconds."
+      ]
+    },
+    {
+      "name": "Not recommended",
+      "tips": [
+        "Poison, wither, weakness, bleeding and stun are cleansed. Fire, lightning and explosions do nothing."
+      ]
+    }
+  ]
+}

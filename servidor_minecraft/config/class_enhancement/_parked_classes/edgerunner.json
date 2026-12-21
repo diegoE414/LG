@@ -1,0 +1,77 @@
+{
+  "name": "Edgerunner",
+  "description": "Believe yourself to be special?",
+  "icon": "linggango_tweaks:sandevistan_mk1",
+  "color": "#35E8FF",
+  "order": 230,
+  "growth": 0.06,
+  "tags": ["Melee", "Speed"],
+  "stats": [
+    "&a+50% Sandevistan Time",
+    "&a2x Sandevistan Recharge",
+    "&a+30% Sandevistan Speed Boost",
+    "&a-40% Cyberware Backlash",
+    "&cHealing items don't work on you",
+    "&c-25% Spell Power",
+    "&c-100 Max Mana",
+    "&c-1 Charm Slot per 2 Implants",
+    "&c-25% Lightning Magic Resistance"
+  ],
+  "attributes": [
+    "irons_spellbooks:spell_power=-0.25:multiply_base",
+    "irons_spellbooks:max_mana=-100.0:addition",
+    "ars_nouveau:ars_nouveau.perk.max_mana=-100.0:addition",
+    "irons_spellbooks:lightning_magic_resist=-0.25:addition"
+  ],
+  "items": [
+    "linggango_tweaks:sandevistan_mk1=1",
+    "linggango_tweaks:immunosuppressant=3"
+  ],
+  "commands": [
+    "scale set pehkui:height 1.0 %player%",
+    "scale set pehkui:width 1.0 %player%",
+    "scale persist set true %player%"
+  ],
+  "skill": {
+    "id": "linggango_tweaks:cut_loose",
+    "name": "Time To Cut Loose",
+    "icon": "linggango_tweaks:sandevistan_mk1",
+    "cooldown": "10m",
+    "description": "Needs a Sandevistan on your back. Stops draining it for 60s. While in this form, you are in your peak form and nothing knocks you back!",
+    "params": {
+      "ticks": 1200,
+      "damage": 0.25,
+      "attack_speed": 0.15,
+      "backlash": 2.0,
+      "lockout_ticks": 1800,
+      "crash_damage": 4.0,
+      "crash_ticks": 600
+    }
+  },
+  "passives": [
+    {
+      "id": "linggango_tweaks:chrome_tolerance",
+      "name": "Built for Chrome",
+      "icon": "linggango_tweaks:sandevistan_mk2",
+      "description": "Your Sandevistan lasts 50% longer, recharges twice as fast and its speed boost is 30% stronger.",
+      "params": {
+        "charge": 1.5,
+        "recharge": 2.0,
+        "speed": 1.3,
+        "psychosis": 0.6
+      }
+    },
+    {
+      "id": "linggango_tweaks:chrome_rejects",
+      "name": "Chrome Won't Take It",
+      "icon": "linggango_tweaks:immunosuppressant",
+      "drawback": true,
+      "description": "Healing items do nothing for you: potions you drink, golden apples, food that regenerates, healing rings and lifesteal weapons. Splash potions, beacons and natural regeneration still work though. The Immunosuppressant is your medicine now.",
+      "params": {
+        "heal": 6.0,
+        "regen_ticks": 200,
+        "hunger_ticks": 400
+      }
+    }
+  ]
+}

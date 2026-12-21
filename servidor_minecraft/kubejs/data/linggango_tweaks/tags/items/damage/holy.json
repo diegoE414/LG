@@ -1,0 +1,209 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "armageddon_mod:radiant_sanctifier",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:spear_of_longinus",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:the_holy_sword",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:the_specters_judgement",
+      "required": false
+    },
+    {
+      "id": "brutality:amaterasu",
+      "required": false
+    },
+    {
+      "id": "brutality:atomic_judgement",
+      "required": false
+    },
+    {
+      "id": "brutality:holy_hand_grenade",
+      "required": false
+    },
+    {
+      "id": "brutality:photon",
+      "required": false
+    },
+    {
+      "id": "brutality:pouch_o_photons",
+      "required": false
+    },
+    {
+      "id": "brutality:providence",
+      "required": false
+    },
+    {
+      "id": "brutality:rhongomyniad",
+      "required": false
+    },
+    {
+      "id": "enigmaticaddons:the_bless",
+      "required": false
+    },
+    {
+      "id": "goety_revelation:bow_of_revelation",
+      "required": false
+    },
+    {
+      "id": "hazennstuff:divine_scepter",
+      "required": false
+    },
+    {
+      "id": "hazennstuff:excalibur",
+      "required": false
+    },
+    {
+      "id": "justdirethings:bow_celestigem",
+      "required": false
+    },
+    {
+      "id": "justdirethings:celestigem_axe",
+      "required": false
+    },
+    {
+      "id": "justdirethings:celestigem_hoe",
+      "required": false
+    },
+    {
+      "id": "justdirethings:celestigem_paxel",
+      "required": false
+    },
+    {
+      "id": "justdirethings:celestigem_pickaxe",
+      "required": false
+    },
+    {
+      "id": "justdirethings:celestigem_shovel",
+      "required": false
+    },
+    {
+      "id": "justdirethings:celestigem_sword",
+      "required": false
+    },
+    {
+      "id": "lethality:sacrifice",
+      "required": false
+    },
+    {
+      "id": "lethality:sword_of_acclaim",
+      "required": false
+    },
+    {
+      "id": "lethality:sword_of_majesty",
+      "required": false
+    },
+    {
+      "id": "lethality:sword_of_splendor",
+      "required": false
+    },
+    {
+      "id": "naturesaura:light_staff",
+      "required": false
+    },
+    {
+      "id": "simplymore:ascended_idol",
+      "required": false
+    },
+    {
+      "id": "simplymore:holylight",
+      "required": false
+    },
+    {
+      "id": "simplymore:lustrous_moxie",
+      "required": false
+    },
+    {
+      "id": "simplyswords:caelestis",
+      "required": false
+    },
+    {
+      "id": "simplyswords:righteous_relic",
+      "required": false
+    },
+    {
+      "id": "somakespells:hallow_sword",
+      "required": false
+    },
+    {
+      "id": "somakespells:radiant_judgment",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:dawnbreaker",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:empowered_dawnbreaker",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:excalibur",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:freyr_sword",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:holy_greatsword",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:holy_moonlight_greatsword",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:holy_moonlight_sword",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:master_sword",
+      "required": false
+    },
+    {
+      "id": "terramity:celestial_sixty",
+      "required": false
+    },
+    {
+      "id": "terramity:divine_intervention",
+      "required": false
+    },
+    {
+      "id": "terramity:excalibur",
+      "required": false
+    },
+    {
+      "id": "terramity:stairway_to_heaven",
+      "required": false
+    },
+    {
+      "id": "too_many_bows:auroras_grace",
+      "required": false
+    },
+    {
+      "id": "too_many_bows:radiance",
+      "required": false
+    },
+    {
+      "id": "traveloptics:wand_of_final_light",
+      "required": false
+    },
+    {
+      "id": "simplyswords:dawnquiver",
+      "required": false
+    },
+    {
+      "id": "roacw:earth_splitter",
+      "required": false
+    }
+  ]
+}

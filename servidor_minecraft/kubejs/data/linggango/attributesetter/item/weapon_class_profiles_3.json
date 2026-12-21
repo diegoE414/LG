@@ -1,0 +1,1147 @@
+{
+  "cataclysm:gauntlet_of_maelstrom": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.15,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "cataclysm:infernal_forge": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.06,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "cataclysm:khopesh": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.03,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.02,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "cataclysm:meat_shredder": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "cataclysm:soul_render": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "cataclysm:the_incinerator": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "cataclysm:tidal_claws": [
+    {
+      "attribute": "brutality:critical_strike_chance",
+      "value": 0.15,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "cataclysm:void_forge": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "celestial_core:guardian_ocean_axe": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.055,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.045,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "celestial_core:guardian_ocean_hoe": [
+    {
+      "attribute": "attributeslib:mining_speed",
+      "value": 0.2,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "celestial_core:guardian_ocean_pickaxe": [
+    {
+      "attribute": "attributeslib:mining_speed",
+      "value": 0.2,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "celestial_core:guardian_ocean_shovel": [
+    {
+      "attribute": "attributeslib:mining_speed",
+      "value": 0.2,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "celestial_core:guardian_ocean_sword": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.06,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "celestial_core:sakura_axe": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.0275,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.0225,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "celestial_core:sakura_hoe": [
+    {
+      "attribute": "attributeslib:mining_speed",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "celestial_core:sakura_pickaxe": [
+    {
+      "attribute": "attributeslib:mining_speed",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "celestial_core:sakura_shovel": [
+    {
+      "attribute": "attributeslib:mining_speed",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "celestial_core:sakura_sword": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.03,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.02,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "celestial_core:virtual_gold_axe": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.11,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.09,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "celestial_core:virtual_gold_hoe": [
+    {
+      "attribute": "attributeslib:mining_speed",
+      "value": 0.4,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "celestial_core:virtual_gold_pickaxe": [
+    {
+      "attribute": "attributeslib:mining_speed",
+      "value": 0.4,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "celestial_core:virtual_gold_shovel": [
+    {
+      "attribute": "attributeslib:mining_speed",
+      "value": 0.4,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "celestial_core:virtual_gold_sword": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "cnb:cinder_sword_4": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.03,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.02,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "composite_material:abyss_blade": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.03,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.02,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "composite_material:allay_steel_axe": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.11,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.09,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "composite_material:allay_steel_hoe": [
+    {
+      "attribute": "attributeslib:mining_speed",
+      "value": 0.4,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "composite_material:allay_steel_pickaxe": [
+    {
+      "attribute": "attributeslib:mining_speed",
+      "value": 0.4,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "composite_material:allay_steel_shovel": [
+    {
+      "attribute": "attributeslib:mining_speed",
+      "value": 0.4,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "composite_material:allay_steel_sword": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "composite_material:amethyst_axe": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.0275,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.0225,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "composite_material:amethyst_hoe": [
+    {
+      "attribute": "attributeslib:mining_speed",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "composite_material:amethyst_pickaxe": [
+    {
+      "attribute": "attributeslib:mining_speed",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "composite_material:amethyst_shovel": [
+    {
+      "attribute": "attributeslib:mining_speed",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "composite_material:amethyst_sword": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.03,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.02,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "composite_material:dungeon_axe": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.055,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.045,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "composite_material:dungeon_hammer": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.07,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:life_steal",
+      "value": 0.012,
+      "operation": "ADDITION"
+    }
+  ],
+  "composite_material:dungeon_pickaxe": [
+    {
+      "attribute": "attributeslib:mining_speed",
+      "value": 0.2,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "composite_material:dungeon_sword": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.06,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "composite_material:dungeon_sword_reinforced": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.15,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "composite_material:echoium_axe": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.1375,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.1125,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "composite_material:echoium_hoe": [
+    {
+      "attribute": "attributeslib:mining_speed",
+      "value": 0.5,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "composite_material:echoium_pickaxe": [
+    {
+      "attribute": "attributeslib:mining_speed",
+      "value": 0.5,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "composite_material:echoium_shovel": [
+    {
+      "attribute": "attributeslib:mining_speed",
+      "value": 0.5,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "composite_material:echoium_sword": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.15,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "composite_material:echoium_sword_reinforced": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.15,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "composite_material:etherite_axe": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.22,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.18,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "composite_material:etherite_hoe": [
+    {
+      "attribute": "attributeslib:mining_speed",
+      "value": 0.8,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "composite_material:etherite_pickaxe": [
+    {
+      "attribute": "attributeslib:mining_speed",
+      "value": 0.8,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "composite_material:etherite_shovel": [
+    {
+      "attribute": "attributeslib:mining_speed",
+      "value": 0.8,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "composite_material:etherite_sword": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.24,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.16,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "composite_material:etherite_sword_reinforced": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.24,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.16,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "composite_material:obsidian_axe": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.055,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.045,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "composite_material:obsidian_hoe": [
+    {
+      "attribute": "attributeslib:mining_speed",
+      "value": 0.2,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "composite_material:obsidian_pickaxe": [
+    {
+      "attribute": "attributeslib:mining_speed",
+      "value": 0.2,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "composite_material:obsidian_shovel": [
+    {
+      "attribute": "attributeslib:mining_speed",
+      "value": 0.2,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "composite_material:obsidian_sword": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.06,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "composite_material:primitive_axe": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.22,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.18,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "composite_material:primitive_hoe": [
+    {
+      "attribute": "attributeslib:mining_speed",
+      "value": 0.8,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "composite_material:primitive_pickaxe": [
+    {
+      "attribute": "attributeslib:mining_speed",
+      "value": 0.8,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "composite_material:primitive_shovel": [
+    {
+      "attribute": "attributeslib:mining_speed",
+      "value": 0.8,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "composite_material:primitive_sword": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.24,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.16,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "deeperdarker:resonarium_axe": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.055,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.045,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "deeperdarker:resonarium_hoe": [
+    {
+      "attribute": "attributeslib:mining_speed",
+      "value": 0.2,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "deeperdarker:resonarium_pickaxe": [
+    {
+      "attribute": "attributeslib:mining_speed",
+      "value": 0.2,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "deeperdarker:resonarium_shovel": [
+    {
+      "attribute": "attributeslib:mining_speed",
+      "value": 0.2,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "deeperdarker:resonarium_sword": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.06,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "deeperdarker:warden_axe": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.11,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.09,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "deeperdarker:warden_hoe": [
+    {
+      "attribute": "attributeslib:mining_speed",
+      "value": 0.4,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "deeperdarker:warden_pickaxe": [
+    {
+      "attribute": "attributeslib:mining_speed",
+      "value": 0.4,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "deeperdarker:warden_shovel": [
+    {
+      "attribute": "attributeslib:mining_speed",
+      "value": 0.4,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "deeperdarker:warden_sword": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "dungeonnowloading:life_stealer": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.06,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "dungeonnowloading:mendstone_pickaxe": [
+    {
+      "attribute": "attributeslib:mining_speed",
+      "value": 0.2,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "dungeonnowloading:spawner_sword": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.06,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "dungeonsdelight:diamond_cleaver": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.07,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:life_steal",
+      "value": 0.012,
+      "operation": "ADDITION"
+    }
+  ],
+  "dungeonsdelight:fiery_cleaver": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.14,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:life_steal",
+      "value": 0.024,
+      "operation": "ADDITION"
+    }
+  ],
+  "dungeonsdelight:fiery_knife": [
+    {
+      "attribute": "brutality:critical_strike_chance",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "dungeonsdelight:iron_cleaver": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.035,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:life_steal",
+      "value": 0.006,
+      "operation": "ADDITION"
+    }
+  ],
+  "dungeonsdelight:ironwood_cleaver": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.035,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:life_steal",
+      "value": 0.006,
+      "operation": "ADDITION"
+    }
+  ],
+  "dungeonsdelight:ironwood_knife": [
+    {
+      "attribute": "brutality:critical_strike_chance",
+      "value": 0.03,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.02,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "dungeonsdelight:knightmetal_cleaver": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.07,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:life_steal",
+      "value": 0.012,
+      "operation": "ADDITION"
+    }
+  ],
+  "dungeonsdelight:knightmetal_knife": [
+    {
+      "attribute": "brutality:critical_strike_chance",
+      "value": 0.06,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "dungeonsdelight:netherite_cleaver": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.14,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:life_steal",
+      "value": 0.024,
+      "operation": "ADDITION"
+    }
+  ],
+  "dungeonsdelight:stained_cleaver": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.175,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:life_steal",
+      "value": 0.03,
+      "operation": "ADDITION"
+    }
+  ],
+  "dungeonsdelight:stained_knife": [
+    {
+      "attribute": "brutality:critical_strike_chance",
+      "value": 0.15,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "dungeonsdelight:steeleaf_cleaver": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.07,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:life_steal",
+      "value": 0.012,
+      "operation": "ADDITION"
+    }
+  ],
+  "dungeonsdelight:steeleaf_knife": [
+    {
+      "attribute": "brutality:critical_strike_chance",
+      "value": 0.06,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "eeeabsmobs:buster_gauntlet": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "eeeabsmobs:chainsword": [
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.11,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "brutality:critical_strike_chance",
+      "value": 0.09,
+      "operation": "ADDITION"
+    }
+  ],
+  "eeeabsmobs:doombolt_battleaxe": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.14,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:life_steal",
+      "value": 0.024,
+      "operation": "ADDITION"
+    }
+  ],
+  "eeeabsmobs:guardian_axe": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.11,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.09,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "eeeabsmobs:immortal_axe": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.11,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.09,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "eeeabsmobs:immortal_sword": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "eeeabsmobs:netherworld_katana": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "eeeabsmobs:skyfall_hammer": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.14,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:life_steal",
+      "value": 0.024,
+      "operation": "ADDITION"
+    }
+  ],
+  "enigmaticaddons:astral_spear": [
+    {
+      "attribute": "forge:entity_reach",
+      "value": 0.3,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.08,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.06,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "enigmaticaddons:disaster_sword": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "enigmaticaddons:evil_dagger": [
+    {
+      "attribute": "brutality:critical_strike_chance",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "enigmaticdelicacy:curse_blade": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "enigmaticdelicacy:curse_crystal_knife": [
+    {
+      "attribute": "brutality:critical_strike_chance",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "enigmaticdelicacy:etherium_machete": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "enigmaticlegacy:astral_breaker": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.14,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:life_steal",
+      "value": 0.024,
+      "operation": "ADDITION"
+    }
+  ],
+  "enigmaticlegacy:eldritch_pan": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.18,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.12,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "enigmaticlegacy:ender_slayer": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "enigmaticlegacy:etherium_axe": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.11,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.09,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "enigmaticlegacy:etherium_pickaxe": [
+    {
+      "attribute": "attributeslib:mining_speed",
+      "value": 0.4,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "enigmaticlegacy:etherium_scythe": [
+    {
+      "attribute": "forge:entity_reach",
+      "value": 0.3,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.08,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.06,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "enigmaticlegacy:etherium_shovel": [
+    {
+      "attribute": "attributeslib:mining_speed",
+      "value": 0.4,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "enigmaticlegacy:etherium_sword": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.06,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    }
+  ]
+}

@@ -1,0 +1,317 @@
+
+#IMPORTANT: Every numeric setting is a decimal, so whole numbers are written with a trailing ".0" (e.g. 6 is shown as 6.0). Please be sure to leave the decimal number there when editing!
+#
+[General]
+	#Curios to DISABLE. Add the item IDs of any Odd Accessories curios you want turned off.
+	#A disabled curio can still be equipped but does nothing (all of its effects are skipped), and its in-game tooltip is marked as disabled.
+	#Disabled items are also removed from the Suspicious Bag and naturally-generated-chest reward pool, so they can no longer be obtained that way.
+	#The "oddaccessories:" namespace is assumed when omitted, so "poop" and "oddaccessories:poop" are equivalent.
+	#Example: ["oversized_magnet", "oddaccessories:poop"]
+	"Disabled Curios" = []
+	#Items to be blacklisted from the Suspicious Bag. These items are also excluded from naturally generated chests (the Odd Accessory Chest Chance reward pool)
+	"Item Blacklist (Suspicious Bag)" = ["oddaccessories:guts", "oddaccessories:homunculus", "oddaccessories:crown_of_nails", "oddaccessories:regret_of_a_salaryman", "oddaccessories:universal_attractor", "oddaccessories:heart_prop", "oddaccessories:unconditional_love", "oddaccessories:villager_mask", "oddaccessories:enlightening_tablet", "oddaccessories:malicious_tablet", "oddaccessories:clean_tablet", "oddaccessories:malicious_ring", "oddaccessories:enlightening_ring", "oddaccessories:mimic_ring"]
+	#The denominator in the chance for a Suspicious Bag to drop from any mob. Example: 100 would make the chance 1/100. If you set it to 150, then the chance is 1/150
+	"Suspicious Bag Drop Rate" = 130.0
+	#The percent chance for a Suspicious Bag to be added to any naturally generated Minecraft chest. Example: 5 is a 5% chance per chest. Set to 0 to disable chest spawns
+	"Suspicious Bag Chest Chance" = 3.0
+	#The percent chance for a random Suspicious Bag reward item (the same pool the bag itself drops) to appear directly in any naturally generated Minecraft chest. Example: 2 is a 2% chance per chest. Set to 0 to disable
+	"Odd Accessory Chest Chance" = 4.0
+	#The cooldown in ticks before a player can find another Suspicious Bag from killing a mob (applies after a mob-kill drop)
+	"Cooldown To Find A Bag From Killing A Mob" = 6000.0
+	#Per-item drop rarity for the Suspicious Bag and naturally-generated-chest reward pool. One entry per line, as "itemId, weight".
+	#The weight is a 1-in-N keep chance the first time the item is rolled: 1 = normal drop rate, 2 = half as likely, 4 = a quarter as likely, and so on. Items not listed drop at the normal rate.
+	#The "oddaccessories:" namespace is assumed when omitted, so "hourglass" and "oddaccessories:hourglass" are equivalent. Example: "loaded_dice, 2".
+	"Item Drop Rarity" = ["oddaccessories:loaded_dice, 2", "oddaccessories:portable_tv, 2", "oddaccessories:hourglass, 2", "oddaccessories:fiberglass_cloak, 2"]
+	#Curios that are DESTROYED when you take them out of a curio slot. Add the item IDs of any Odd Accessories curios that should break on unequip.
+	#Each curio in this list also gains an extra warning line in its in-game tooltip so the player knows it will break.
+	#The "oddaccessories:" namespace is assumed when omitted, so "cruel_fate" and "oddaccessories:cruel_fate" are equivalent.
+	#Example: ["cruel_fate", "oddaccessories:guts"]
+	"Destroyed On Unequip" = ["oddaccessories:cruel_fate"]
+	#Master switch for Suspicious Bags dropping from killing mobs. Set to false to stop mobs from ever dropping bags (chest spawns and Wandering Trader trades are unaffected).
+	"Suspicious Bags Drop From Mobs" = true
+	#Per-item drop COUNT for the Suspicious Bag and naturally-generated-chest reward pool: when the listed item is the rolled reward, this many copies drop instead of one. One entry per line, as "itemId, count".
+	#The "oddaccessories:" namespace is assumed when omitted. Example: "rusted_nail, 2" drops two Rusted Nails whenever a Rusted Nail is rolled. Items not listed drop a single copy.
+	"Item Drop Counts" = ["oddaccessories:rusted_nail, 3"]
+
+["Wandering Trader"]
+	#Master switch for the Wandering Trader trades below. Set to false to disable ALL of them at once (the list is ignored)
+	"Wandering Trader Sells Suspicious Bags" = true
+	#The trades the Wandering Trader can offer. One entry = one trade, in the form:
+	#   priceItem [xCOUNT] -> sellItem [xCOUNT], maxUses, villagerXp, priceMultiplier
+	#The 'xCOUNT' is optional and defaults to 1. priceMultiplier (0.0-1.0) is how strongly demand raises the price.
+	#Both items are any item ID (vanilla or modded), e.g. "minecraft:emerald" or "oddaccessories:pelmen".
+	#Example: "minecraft:emerald x10 -> oddaccessories:suspicious_bag, 3, 5, 0.1" sells a bag for 10 emeralds, 3 uses.
+	#Unknown item IDs or malformed lines are skipped with a warning in the log (they won't crash the game).
+	"Wandering Trader Trades" = ["minecraft:emerald x64 -> oddaccessories:suspicious_bag, 3, 5, 0.1", "minecraft:diamond x64 -> oddaccessories:suspicious_bag, 3, 5, 0.1", "minecraft:gold_ingot x64 -> oddaccessories:suspicious_bag, 3, 5, 0.5", "oddaccessories:pelmen -> oddaccessories:suspicious_bag, 1, 5, 0.05", "oddaccessories:oxygen_rock -> oddaccessories:suspicious_bag, 1, 5, 0.05", "oddaccessories:old_sock -> oddaccessories:suspicious_bag, 1, 5, 0.05", "oddaccessories:secondhand_gas_mask -> oddaccessories:suspicious_bag, 1, 5, 0.05", "oddaccessories:old_cross -> oddaccessories:suspicious_bag, 1, 5, 0.05"]
+
+[Effects]
+	# INFORMATION ON ALL EFFECTS:
+	#The (Freedom) effect grants 10% more max health, attack speed, damage, armor toughness, and movement speed.
+	#The (Happy) effect applies 25% more max health, movement speed, and attack speed.
+	#The (Sad) effect applies greater gravity.
+	#The (Tetanus) effect causes a certain percent of current HP to be removed on entity damage and applies Sepsis. While Sepsis is active, Tetanus does not reduce HP.
+	#The (Pelmany) effect is the full Pelmen set bonus, active while wearing Pelmen, Pelmen II, and Pelmen III. When the wearer is attacked, part of the hit is reflected to the attacker, part is subtracted from the damage taken, and part is granted as absorption for a few seconds. Each part has its own percent below.
+	"Explaining Effects" = "N/A"
+	#The strength of the Freedom effect, as a percent. Every Freedom bonus (max health, armor toughness, attack damage, movement speed, attack speed) scales with this. Example: 10 is the default; 20 doubles every bonus. Set to 0 to disable Freedom's stat boosts
+	"Freedom Effect Percent" = 5.0
+	#The strength of the Happy effect, as a percent. Every Happy bonus (max health, movement speed, attack speed) scales with this. Example: 25 is the default; 50 doubles every bonus. Set to 0 to disable Happy's stat boosts
+	"Happy Effect Percent" = 25.0
+	#The percent of current HP removed when you take damage while having Tetanus. Example: 20 removes 20% of current HP, 50 removes half, 100 removes all of it.
+	"Tetanus Percent Damage" = 7.0
+	#How many ticks of Sepsis the Tetanus effect applies 
+	"Sepsis Length" = 80.0
+	#Pelmany set bonus (see the effect explanation above): the percent of an incoming hit removed from the damage the wearer takes. Example: 30 means the wearer takes 30% less. Set to 0 to disable the reduction.
+	"Pelmany Damage Reduction Percent" = 30.0
+	#Pelmany set bonus: the percent of an incoming hit granted back to the wearer as absorption (one tick after the hit). Example: 20 means 20% of the hit as absorption. Set to 0 to disable the absorption.
+	"Pelmany Absorption Percent" = 20.0
+	#Pelmany set bonus: the percent of an incoming hit reflected back to the attacker. Example: 20 means the attacker takes 20% of the hit. Set to 0 to disable the reflect.
+	"Pelmany Reflect Percent" = 20.0
+	#How long (in seconds) the absorption granted by the Pelmany set bonus lasts. Note: the absorption amount is quantized to 2-heart steps (Minecraft's absorption works in whole levels).
+	"Pelmany Absorption Seconds" = 3.0
+
+["Anomalous Mirror"]
+	#Whether or not the damage inversion still applies if the damage would deal more than 100% of the holder's health
+	"Mirror Damage Scaling Cap" = false
+	#Only used when the Mirror Damage Scaling Cap is ON. The minimum damage a fully-inverted hit deals, as a percent of the holder's maximum health, so a capped hit (>= max health, e.g. /kill) is never reduced all the way to nothing. Example: 5 means such a hit still deals at least 5% of max health. Set to 0 to let capped hits fold to 0 damage.
+	"Mirror Cap Minimum Damage Percent" = 5.0
+
+["Armored Knight Doll"]
+	#The denominator in the chance for damage negation. Example: 3 would make the negation chance 1/3. If you set it to 4, then the negation chance is 1/4
+	"Armored Knight Doll" = 15.0
+
+["Broken Telephone"]
+	#How much XP is granted with the Broken Telephone
+	"Broken Telephone XP" = 5.0
+
+["Clay Vessel"]
+	#The denominator in the portion of food the Clay Vessel stores. Example: 3 would make the Clay Vessel store 1/3 of consumed food. If you set it to 4, then it would be 1/4 of consumed food
+	"Clay Vessel Portion" = 3.0
+
+["Collectible Meal Toy"]
+	#The block range at which baby zombies can be attracted with the Collectible Meal Toy
+	"Collectible Meal Toy Range" = 25.0
+
+["Crown Of Nails"]
+	#How many ticks of Tetanus the Crown of Nails applies 
+	"Crown Of Nails Tetanus Length" = 140.0
+	#The multiplier applied to Tetanus HP drain on the Crown of Nails wearer. Example: 3 means the wearer loses 3x the normal Tetanus percent per afflicted hit. Set to 1 for no extra self-damage
+	"Crown Of Nails Tetanus Self Damage Multiplier" = 3.0
+
+["Discipline Rod"]
+	#The level of potion speed granted when the holder uses the Discipline Rod
+	"Discipline Rod Speed Level" = 3.0
+
+["Emerald Nose"]
+	#The block range at which villagers can be attracted with the Emerald Nose
+	"Emerald Nose Range" = 16.0
+
+["Emergency Parachute"]
+	#The number of blocks the holder falls before the Emergency Parachute deploys.
+	"Emergency Parachute Fall Distance" = 12.0
+
+["Enlightening Ring"]
+	#The percent of incoming damage reduced by the Enlightening Ring. Example: 20 is a 20% damage reduction
+	"Enlightening Ring Percent Damage Reduction" = 8.0
+
+["Enlightening Tablet"]
+	#The percent of XP given (calculated from the XP remaining needed to gain a level). In this case, 0.01 would count towards 1 percent of the remaining XP needed to gain a level
+	"Enlightening Tablet Percent" = 0.01
+
+["Fiberglass Cloak"]
+	#The max amount of nearby mobs the holder of the fiberglass cloak can be around
+	"Fiberglass Cloak Max Mobs" = 2.0
+	#The multiplier applied to all incoming damage while wearing the Fiberglass Cloak. Example: 3 means the holder takes 3x damage. Set to 1 for no penalty
+	"Fiberglass Cloak Incoming Damage Multiplier" = 3.0
+
+["Flaying Tool"]
+	#The percent boost in damage provided by this item. Example: 10 is a 10% increased damage factor
+	"Flaying Tool Percent Damage Boost" = 7.0
+
+[Guts]
+	#The percent reduction in damage per death provided by Guts. Example: 0.1 is a 0.1% reduction in damage per death you have
+	"Guts Percent Damage Reduction" = 0.1
+	#The cap in damage reduction provided by Guts
+	"Guts Percent Damage Reduction Cap" = 15.5
+
+[Harmony]
+	#The percent boost in damage reduced by this item. Example: 10 is a 10% damage reduction
+	"Harmony Percent Damage Reduction" = 5.0
+
+["Heartfelt Confession"]
+	#The percent boost in healing provided by this item. Example: 10 is a 10% increased healing factor
+	"Heartfelt Confession Healing Boost Percent" = 10.0
+
+[Homunculus]
+	#How much damage the homunculus deals when it cures negative potion effects. 1 = Half a heart (so 2 = one full heart).
+	"Homunculus Damage" = 2.0
+	#How long (in seconds) the Homunculus cleansing window lasts. While it is active, the listed negative effects are stripped each tick (anything re-applied during the window is cleared for free).
+	"Homunculus Effect Length" = 5.0
+	#The negative effects the homunculus clears. NOTE: This is intended to clear all negative effects, including custom ones. If you have a modpack that has custom negative effects, feel free to include them in this list.
+	"Homunculus Negative Effects" = ["minecraft:wither", "minecraft:poison", "minecraft:slowness", "minecraft:weakness", "minecraft:darkness", "minecraft:hunger", "minecraft:mining_fatigue", "minecraft:blindness", "minecraft:nausea", "oddaccessories:tetanus", "oddaccessories:sad"]
+
+[Hourglass]
+	#Hourglass: the cycle length in seconds. A fresh HP snapshot is captured at the start of every cycle.
+	"Hourglass Rewind Interval" = 9.0
+	#Hourglass: how many seconds after a snapshot the health rolls back to it. Must be less than the interval.
+	"Hourglass Rewind Depth" = 7.0
+
+["Improvised Cross"]
+	#The block range in which the Improvised Cross burns undead
+	"Improvised Cross Range" = 10.0
+
+[Malice]
+	#The percent boost in damage provided by this item. Example: 30 is a 30% increased damage factor
+	"Malice Percent Damage Boost" = 30.0
+
+["Malicious Ring"]
+	#The percent boost in damage provided by this item. Example: 10 is a 10% increased damage factor
+	"Malicious Ring Percent Damage Boost" = 5.0
+
+["Malicious Tablet"]
+	#The percent boost in damage per kill provided by the Malicious Tablet. Example: 0.1 is a 0.1% increase in damage per kill you have
+	"Malicious Tablet Percent Damage Boost" = 0.01
+	#The cap in damage boost provided by the Malicious Tablet
+	"Malicious Tablet Percent Damage Boost Cap" = 16.6
+
+["Mimic Ring"]
+	#After Mimic death, how long the holder has to wait before being able to summon the Mimic again
+	"Mimic Cooldown" = 30.0
+	#Whether or not the holder can harm their own mimic
+	"Holder Harm Mimic" = false
+	#The percent of the holder's incoming damage the Player Mimic absorbs (takes onto itself). Example: 50 means the mimic takes half of each hit aimed at the holder
+	"Mimic Damage Absorb Percent" = 10.0
+	#Whether the Player Mimic scales its attack damage to the owner's own hits. The mimic remembers the owner's last hit (melee or bow, after all bonuses including other mods) with their current weapon. If that hit is harder than the weapon's base damage, the mimic strikes for that amount instead of its mirrored weapon damage. Switching weapons resets it until the owner lands a hit with the new one.
+	"Mimic Damage Scaling" = true
+
+["Old Sock"]
+	#The block range in which the Old Sock applies slowness and nausea
+	"Sock Range" = 6.0
+
+["Oversized Magnet"]
+	#The block range within which the Oversized Magnet pulls the holder toward nearby ores (capped at 16 for performance, since the magnet scans this radius periodically)
+	"Oversized Magnet Range" = 4.0
+	#The percent the Oversized Magnet slows the holder's movement speed. Example: 15 makes the holder 15% slower. Set to 0 for no slowness
+	"Oversized Magnet Slowness Percent" = 15.0
+	#The blocks the Oversized Magnet treats as ores (and pulls the holder toward). Add modded ore block IDs here, e.g. "create:zinc_ore".
+	"Oversized Magnet Ores" = ["minecraft:coal_ore", "minecraft:deepslate_coal_ore", "minecraft:iron_ore", "minecraft:deepslate_iron_ore", "minecraft:copper_ore", "minecraft:deepslate_copper_ore", "minecraft:gold_ore", "minecraft:deepslate_gold_ore", "minecraft:redstone_ore", "minecraft:deepslate_redstone_ore", "minecraft:lapis_ore", "minecraft:deepslate_lapis_ore", "minecraft:diamond_ore", "minecraft:deepslate_diamond_ore", "minecraft:emerald_ore", "minecraft:deepslate_emerald_ore", "minecraft:nether_gold_ore", "minecraft:nether_quartz_ore", "minecraft:ancient_debris"]
+
+["Oxygen Rock"]
+	#The mining-speed multiplier the Oxygen Rock grants while underwater (via the A Heavy Rock effect). Example: 5 means you mine 5x as fast. Set to 1 for no mining boost
+	"Oxygen Rock Mining Speed Multiplier" = 5.0
+
+[Pelmen]
+	#The Regeneration potion level the Pelmen grants the holder (1 = Regeneration I, 2 = Regeneration II, ...). Set to 0 for no Regeneration.
+	"Pelmen Regeneration Level" = 1.0
+	#The Strength potion level the Pelmen grants to entities that harm the holder (1 = Strength I, 2 = Strength II, ...). Set to 0 for no Strength.
+	"Pelmen Strength Level" = 1.0
+
+["Piece Of Love"]
+	#The Regeneration level Piece of Love grants when eaten. Example: 4 grants Regeneration IV
+	"Piece Of Love Regen Level" = 3.0
+
+["Pork Effigy"]
+	#The maximum number of bonus Porkchops a Pig drops when killed by the Pork Effigy wearer. The actual drop is a random amount from 1 up to this value. Example: 5 drops 1-5 Porkchops
+	"Pork Effigy Pig Meat Drops" = 5.0
+
+["Regret Of A Salaryman"]
+	#How much XP is granted with the Regret Of A Salaryman
+	"Regret Of A Salaryman XP" = 120.0
+
+[Rotgut]
+	#How often (in seconds) the Rotgut charm shuffles the wearer's selected hotbar slot while they are in combat.
+	#This is also the combat window: "in combat" means having dealt or taken damage within this many seconds.
+	"Rotgut Hotbar Shift Interval" = 5.0
+	#The Strength potion level the Rotgut charm grants at all times (1 = Strength I, 2 = Strength II, ...). Set to 0 to grant no Strength.
+	"Rotgut Strength Level" = 1.0
+
+["Shattered Tablet"]
+	#The percent of extra damage the holder of the Shattered Tablet takes. Example: 10 is 10% more damage taken
+	"Shattered Tablet Percent Extra Damage" = 10.0
+
+["Sifting Jar"]
+	#The denominator in the chance for a reward upon waking. Example: 3 would make the reward chance upon waking 1/3. If you set it to 4, then the reward chance upon waking is 1/4
+	"Sifting Jar Reward Chance" = 3.0
+
+["Tattered Belt"]
+	#The percent of maximum health the Tattered Belt removes from the holder. Example: 15 reduces max health by 15%. Set to 0 for no health penalty.
+	"Tattered Belt Max Health Reduction Percent" = 25.0
+	#The number of extra Charm curio slots the Tattered Belt grants the holder. Set to 0 for none.
+	"Tattered Belt Bonus Charm Slots" = 2.0
+
+[Tick]
+	#The Jump Boost potion level the Tick grants the holder (1 = Jump Boost I, 2 = Jump Boost II, ...). Set to 0 for no Jump Boost.
+	"Tick Jump Boost Level" = 2.0
+
+["Unconditional Love"]
+	#The percent boost in healing provided by this item. Example: 20 is a 20% increased healing factor
+	"Unconditional Love Healing Boost Percent" = 5.0
+
+["Universal Attractor"]
+	#The block range at which mobs can be attracted with the Universal Attractor
+	"Universal Attractor Range" = 16.0
+
+[Baby]
+	#The movement-speed bonus (as a percent) the Baby grants per kill in the current life. Example: 1 means +1% speed per kill.
+	"Baby Speed Percent Per Kill" = 1.0
+	#The cap (as a percent) on the Baby's accumulated speed bonus. Example: 25 caps the bonus at +25% movement speed.
+	"Baby Speed Percent Cap" = 25.0
+	#How much accumulated speed bonus (as a percent) the Baby loses each time the holder is hit. Example: 0.3 removes 0.3% per hit taken.
+	"Baby Speed Percent Lost Per Hit" = 0.3
+
+["Cruel Fate"]
+	#The Resistance potion level the Cruel Fate grants the holder in exchange for being unable to heal (1 = Resistance I, 3 = Resistance III, ...). Set to 0 for no Resistance.
+	"Cruel Fate Resistance Level" = 3.0
+
+[Flight]
+	#How long (in seconds) the Resistance and Speed from the Flight last after being hit from outside your view.
+	"Flight Effect Duration Seconds" = 2.0
+	#The Resistance potion level the Flight grants when you are hit while not facing the attacker (1 = Resistance I, 2 = Resistance II, ...). Set to 0 for no Resistance.
+	"Flight Resistance Level" = 2.0
+	#The Speed potion level the Flight grants when you are hit while not facing the attacker (1 = Speed I, 2 = Speed II, ...). Set to 0 for no Speed.
+	"Flight Speed Level" = 1.0
+	#How far (in degrees, 0-180) the attacker must be from the center of your view for the Flight to trigger, i.e. how clearly you must be "not facing" them. The effect only fires when you are hit from beyond this angle.
+	#Example: 60 means the attacker must be more than 60 degrees off-center (roughly to your side or behind). Lower values trigger more easily. 180 effectively disables the effect.
+	"Flight Facing Cone Degrees" = 60.0
+
+["Hunger Tablets"]
+	#How long (in seconds) the Soothed effect from eating Hunger Tablets lasts. While Soothed, all Nausea and Hunger effects are removed and prevented. Example: 300 is 5 minutes.
+	"Soothed Effect Duration Seconds" = 300.0
+
+[Innocence]
+	#The Regeneration potion level the Innocence grants the holder at all times (1 = Regeneration I, 2 = Regeneration II, ...). Set to 0 for no Regeneration.
+	"Innocence Regeneration Level" = 1.0
+
+["Kinetic Hand"]
+	#How many consecutive hits on a given enemy it takes for the Kinetic Hand's knockback to reach its maximum. Example: 6 means the 6th hit applies full knockback.
+	"Kinetic Hand Hits To Max" = 6.0
+	#The maximum knockback strength the Kinetic Hand builds up to, expressed as an equivalent Knockback enchantment level. Example: 3 means a fully ramped-up hit knocks back about as far as Knockback III.
+	"Kinetic Hand Max Knockback Level" = 3.0
+
+["Redheaded Doll"]
+	#The permanent Hunger potion level the Redheaded Doll inflicts on the holder (1 = Hunger I, 2 = Hunger II, ...). Set to 0 for no Hunger.
+	"Redheaded Doll Hunger Level" = 2.0
+	#The Speed potion level the Redheaded Doll grants the holder in exchange (1 = Speed I, 2 = Speed II, ...). Set to 0 for no Speed.
+	"Redheaded Doll Speed Level" = 1.0
+	#The Strength potion level the Redheaded Doll grants the holder in exchange (1 = Strength I, 2 = Strength II, ...). Set to 0 for no Strength.
+	"Redheaded Doll Strength Level" = 1.0
+
+["Homunculus II"]
+	#How much experience (in points) the Homunculus II drains each time it opens a cleansing window. This is the XP-cost variant of the Homunculus. The wearer must be able to afford the full cost or the cure does not fire (they stay afflicted); set to 0 to make it free.
+	"Homunculus II XP Cost" = 50.0
+	#How long (in seconds) the Homunculus II cleansing window lasts. Independent of the base Homunculus's window length. While it is active, the listed negative effects are stripped each tick (anything re-applied during the window is cleared for free).
+	"Homunculus II Effect Length" = 5.0
+	#The negative effects the Homunculus II clears. Independent of the base Homunculus's list, so the two variants can cleanse different effects. Custom/modpack effects may be added here too.
+	"Homunculus II Negative Effects" = ["minecraft:wither", "minecraft:poison", "minecraft:slowness", "minecraft:weakness", "minecraft:darkness", "minecraft:hunger", "minecraft:mining_fatigue", "minecraft:blindness", "minecraft:nausea", "oddaccessories:tetanus", "oddaccessories:sad"]
+
+["Pelmen II"]
+	#The Speed potion level the Pelmen II grants BOTH the holder (always) and entities that harm the holder (1 = Speed I, 3 = Speed III, ...). Set to 0 for no Speed.
+	"Pelmen II Speed Level" = 3.0
+
+["Pelmen III"]
+	#How hard the Pelmen III launches BOTH the holder and the attacker apart when the holder is hit. A normal melee hit is about 0.4; higher is stronger. Set to 0 to disable the knockback.
+	"Pelmen III Knockback Strength" = 2.0
+
+["Scar Tissue"]
+	#Any incoming hit that would deal LESS than this percent of the holder's MAXIMUM health is negated entirely (set to 0 damage). Measured after armor, enchants, and damage mitigation from curios.
+	"Scar Tissue Threshold Percent" = 20.0
+

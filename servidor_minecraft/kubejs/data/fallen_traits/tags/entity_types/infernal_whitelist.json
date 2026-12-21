@@ -1,0 +1,69 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#armageddon_mod:bosses",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:bringer_of_doom",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:bringer_of_doom_p_2",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:nyxaris_the_veil_of_oblivion",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:vaedricthe_fallen_wanderer",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:zoranth_newborn_of_the_zenith",
+      "required": false
+    },
+    {
+      "id": "cataclysm:ignis",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:accursed_lord_boss",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:chaos_monarch",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:day_stalker",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:draugr_boss",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:moonknight",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:night_prowler",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:night_shade",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:returning_knight",
+      "required": false
+    },
+    {
+      "id": "terramity:trial_guardian",
+      "required": false
+    }
+  ]
+}

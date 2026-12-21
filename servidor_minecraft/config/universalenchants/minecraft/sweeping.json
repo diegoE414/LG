@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 2,
+  "items": [
+    "$minecraft:weapon",
+    "industrialforegoing:infinity_hammer",
+    "traveloptics:trident_of_the_eternal_maelstrom",
+    "traveloptics:trident_of_the_eternal_maelstrom_level_one",
+    "traveloptics:trident_of_the_eternal_maelstrom_level_two",
+    "traveloptics:trident_of_the_eternal_maelstrom_level_three",
+    "cataclysm:the_incinerator",
+    "cataclysm:ancient_spear",
+    "biomancy:ravenous_claws",
+    "goety:dark_scythe",
+    "goety:dark_metal_scythe",
+    "goety:death_scythe",
+    "mowziesmobs:spear",
+    "goety_revelation:gungnir",
+    "enigmaticlegacy:the_infinitum",
+    "enigmaticlegacy:eldritch_pan",
+    "enigmaticaddons:astral_spear",
+    "enigmaticaddons:the_bless",
+    "enigmaticaddons:disaster_sword",
+    "legendary_monsters:mossy_hammer",
+    "legendary_monsters:fiery_jaw",
+    "legendary_monsters:withered_scythe",
+    "legendary_monsters:wand_of_clouds",
+    "legendary_monsters:axe_of_lightning",
+    "$minecraft:universal_enchants_axe",
+    "$minecraft:trident"
+  ],
+  "incompatible": [
+    "celestial_enchantments:void_chain"
+  ]
+}

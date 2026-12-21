@@ -1,0 +1,55 @@
+{
+  "entity": "armageddon_mod:the_famine",
+  "name": "The Famine, First Calamity",
+  "tier": 7,
+  "aliases": [
+    "armageddon_mod:famine_bullet"
+  ],
+  "phases": [
+    {
+      "name": "Weak spots",
+      "tips": [
+        "Weak to Fire and Holy, resists Nature.",
+        "A weakness takes 25 percent more, a resistance 25 percent less. The right weather or place makes it 50."
+      ]
+    },
+    {
+      "name": "The three calamities",
+      "tips": [
+        "You fight all three at once. Kill the Chaos first, it has the least armour and does the most from range. Then the Famine. The Discord last."
+      ]
+    },
+    {
+      "name": "How it fights",
+      "tips": [
+        "It is fast. Do not try to outrun it, parry and dash sideways.",
+        "Its blasts launch you and leave you Hungry. Eat before the fight and keep food on the hotbar.",
+        "It drops cobwebs on you within 9 blocks and shoots bullets that starve you. Break the web at once, being stuck in a web next to it is death."
+      ]
+    },
+    {
+      "name": "Parry and dodge",
+      "tips": [
+        "Parry (F) cancels a hit and everything it would put on you, but a boss never staggers from it. Parry to survive, not to punish.",
+        "A red ring is a heavy hit: it cannot be parried, dash or roll (R) through it. A blue ring is the opposite: rolling fails, parry it.",
+        "Nothing it does directly takes more than half your health in one hit. That first hit is your warning to get out."
+      ]
+    },
+    {
+      "name": "Hostility traits",
+      "tips": [
+        "Hostility level 260: +182% health and +130% damage over its base. Once your own level passes 130 it climbs with you, and every death drops your level by a third.",
+        "Slowness V on every landed hit for 8 seconds: you can barely move, and the next hit lands too. The first hit must be parried, there is no recovering from it.",
+        "Cursed: 6 seconds of no healing after a hit. Counter Strike: after you hit it, it lunges at you. Hit and dash sideways.",
+        "Adaptive III: 10% less each time the same kind of damage lands, remembering three kinds. Rotate weapons and spells.",
+        "Reprint: it copies your enchantments and hits harder for every enchantment level you wear."
+      ]
+    },
+    {
+      "name": "Not recommended",
+      "tips": [
+        "Poison, wither, weakness, Chaos State and Void Flame are cleansed. Fire, lightning, anvils and wither do nothing."
+      ]
+    }
+  ]
+}

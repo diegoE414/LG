@@ -1,0 +1,40 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:glass_bottle"
+    },
+    [
+      {
+        "item": "minecraft:packed_ice"
+      },
+      {
+        "item": "born_in_chaos_v1:permafrost_shard"
+      },
+      {
+        "item": "ad_astra:ice_shard"
+      },
+      {
+        "item": "adamsarsplus:frost_soul"
+      }
+    ],
+    [
+      {
+        "item": "minecraft:packed_ice"
+      },
+      {
+        "item": "born_in_chaos_v1:permafrost_shard"
+      },
+      {
+        "item": "ad_astra:ice_shard"
+      },
+      {
+        "item": "adamsarsplus:frost_soul"
+      }
+    ]
+  ],
+  "result": {
+    "item": "linggango_tweaks:frost_imbuement",
+    "count": 2
+  }
+}

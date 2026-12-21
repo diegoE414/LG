@@ -1,0 +1,269 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "alexscaves:raygun",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:hemolymph_blaster",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:broken_sword_of_the_elements_grass",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:sword_ofthe_elements_grass",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:the_whisper_of_poison",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:the_wilting_virescence",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:ultimate_sword_of_the_elements_grass",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:intoxicating_dagger",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:spider_bite_sword",
+      "required": false
+    },
+    {
+      "id": "celestial_core:sakura_axe",
+      "required": false
+    },
+    {
+      "id": "celestial_core:sakura_hoe",
+      "required": false
+    },
+    {
+      "id": "celestial_core:sakura_pickaxe",
+      "required": false
+    },
+    {
+      "id": "celestial_core:sakura_shovel",
+      "required": false
+    },
+    {
+      "id": "celestial_core:sakura_sword",
+      "required": false
+    },
+    {
+      "id": "celestisynth:aquaflora",
+      "required": false
+    },
+    {
+      "id": "dungeonsdelight:steeleaf_cleaver",
+      "required": false
+    },
+    {
+      "id": "dungeonsdelight:steeleaf_knife",
+      "required": false
+    },
+    {
+      "id": "goety:wild_staff",
+      "required": false
+    },
+    {
+      "id": "goety_revelation:venomous_spider_whip",
+      "required": false
+    },
+    {
+      "id": "goetydelight:venomous_spider_knife",
+      "required": false
+    },
+    {
+      "id": "hazennstuff:blossom_of_the_enchantress",
+      "required": false
+    },
+    {
+      "id": "l2archery:gaia_bow",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:mossy_hammer",
+      "required": false
+    },
+    {
+      "id": "lethality:blighted_cleaver",
+      "required": false
+    },
+    {
+      "id": "lethality:broken_biome_blade",
+      "required": false
+    },
+    {
+      "id": "lethality:caustic_edge",
+      "required": false
+    },
+    {
+      "id": "lethality:defiled_greatsword",
+      "required": false
+    },
+    {
+      "id": "lethality:miasma",
+      "required": false
+    },
+    {
+      "id": "lethality:virentium_bafs",
+      "required": false
+    },
+    {
+      "id": "meetyourfight:twilights_thorn",
+      "required": false
+    },
+    {
+      "id": "mowziesmobs:naga_fang_dagger",
+      "required": false
+    },
+    {
+      "id": "simplymore:boas_fang",
+      "required": false
+    },
+    {
+      "id": "simplymore:great_slither",
+      "required": false
+    },
+    {
+      "id": "simplymore:myrmedge",
+      "required": false
+    },
+    {
+      "id": "simplymore:perforiscus",
+      "required": false
+    },
+    {
+      "id": "simplymore:serpentine_valour",
+      "required": false
+    },
+    {
+      "id": "simplymore:vipers_call",
+      "required": false
+    },
+    {
+      "id": "simplyswords:bramblethorn",
+      "required": false
+    },
+    {
+      "id": "simplyswords:hiveheart",
+      "required": false
+    },
+    {
+      "id": "simplyswords:toxic_longsword",
+      "required": false
+    },
+    {
+      "id": "somakespells:plague_dual_saber",
+      "required": false
+    },
+    {
+      "id": "somakespells:plague_light_saber",
+      "required": false
+    },
+    {
+      "id": "summonity:cherry_blossom_staff",
+      "required": false
+    },
+    {
+      "id": "terramity:plague_pistol",
+      "required": false
+    },
+    {
+      "id": "terramity:plaguebringer",
+      "required": false
+    },
+    {
+      "id": "terramity:virentium_axe",
+      "required": false
+    },
+    {
+      "id": "terramity:virentium_hoe",
+      "required": false
+    },
+    {
+      "id": "terramity:virentium_pickaxe",
+      "required": false
+    },
+    {
+      "id": "terramity:virentium_shovel",
+      "required": false
+    },
+    {
+      "id": "terramity:virentium_sword",
+      "required": false
+    },
+    {
+      "id": "too_many_bows:ancient_sage_bow",
+      "required": false
+    },
+    {
+      "id": "too_many_bows:verdant_vigor",
+      "required": false
+    },
+    {
+      "id": "too_many_bows:verdant_viper",
+      "required": false
+    },
+    {
+      "id": "too_many_bows:webstring",
+      "required": false
+    },
+    {
+      "id": "traveloptics:stellothorn",
+      "required": false
+    },
+    {
+      "id": "traveloptics:stellothorn_level_one",
+      "required": false
+    },
+    {
+      "id": "traveloptics:stellothorn_level_three",
+      "required": false
+    },
+    {
+      "id": "traveloptics:stellothorn_level_two",
+      "required": false
+    },
+    {
+      "id": "traveloptics:thorns_of_oblivion",
+      "required": false
+    },
+    {
+      "id": "traveloptics:thorns_of_oblivion_level_one",
+      "required": false
+    },
+    {
+      "id": "traveloptics:thorns_of_oblivion_level_three",
+      "required": false
+    },
+    {
+      "id": "traveloptics:thorns_of_oblivion_level_two",
+      "required": false
+    },
+    {
+      "id": "opposing_force:umber_dagger",
+      "required": false
+    },
+    {
+      "id": "opposing_force:vile_staff",
+      "required": false
+    },
+    {
+      "id": "simplyswords:chompolotl",
+      "required": false
+    },
+    {
+      "id": "roacw:belladonna_spirit_staff",
+      "required": false
+    }
+  ]
+}

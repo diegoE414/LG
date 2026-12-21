@@ -1,0 +1,12 @@
+#Mobs wiggle along the hit and squash a little when they take a hit.
+enabled = true
+#How big the wiggle is. 1 is normal, 0 turns it off.
+#Range: 0.0 ~ 2.0
+intensity = 2.0
+#The head snaps away from the hit and springs back.
+head_flinch = true
+#Mobs fall away from the killing blow instead of always tipping to the same side.
+death_topple = true
+#Critical hits and sprint hits wiggle harder.
+strong_hits = true
+

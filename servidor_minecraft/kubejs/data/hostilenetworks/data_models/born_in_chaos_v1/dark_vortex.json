@@ -1,0 +1,25 @@
+{
+  "entity": "born_in_chaos_v1:dark_vortex",
+  "name": "entity.born_in_chaos_v1.dark_vortex",
+  "gui_scale": 1.0,
+  "gui_x_offset": 0.0,
+  "gui_y_offset": 0.0,
+  "gui_z_offset": 0.0,
+  "sim_cost": 512,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "item": "hostilenetworks:end_prediction"
+  },
+  "fabricator_drops": [
+    {
+      "item": "born_in_chaos_v1:ethereal_spirit",
+      "count": 16
+    },
+    {
+      "item": "born_in_chaos_v1:dark_rod",
+      "count": 16
+    }
+  ]
+}

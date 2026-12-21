@@ -1,0 +1,6 @@
+{
+  "spawnWind": true,
+  "minimumWindHeight": 83,
+  "windMustSeeSky": false,
+  "spawnRateMultiplier": 1.3
+}

@@ -1,0 +1,15 @@
+{
+  "type": "mekanism:metallurgic_infusing",
+  "chemicalInput": {
+    "amount": 40,
+    "tag": "mekanism:refined_obsidian"
+  },
+  "itemInput": {
+    "ingredient": {
+      "item": "bloodmagic:reinforcedslate"
+    }
+  },
+  "output": {
+    "item": "bloodmagic:infusedslate"
+  }
+}

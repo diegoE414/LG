@@ -1,0 +1,40 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:glass_bottle"
+    },
+    [
+      {
+        "item": "minecraft:amethyst_shard"
+      },
+      {
+        "item": "irons_spellbooks:arcane_essence"
+      },
+      {
+        "item": "ars_nouveau:source_gem"
+      },
+      {
+        "item": "bloodmagic:arcaneashes"
+      }
+    ],
+    [
+      {
+        "item": "minecraft:amethyst_shard"
+      },
+      {
+        "item": "irons_spellbooks:arcane_essence"
+      },
+      {
+        "item": "ars_nouveau:source_gem"
+      },
+      {
+        "item": "bloodmagic:arcaneashes"
+      }
+    ]
+  ],
+  "result": {
+    "item": "linggango_tweaks:arcane_imbuement",
+    "count": 2
+  }
+}

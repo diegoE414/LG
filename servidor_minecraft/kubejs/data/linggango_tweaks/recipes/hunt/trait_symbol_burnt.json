@@ -1,0 +1,11 @@
+{
+  "type": "l2complements:burnt",
+  "chance": 1,
+  "ingredient": {
+    "tag": "l2hostility:trait_item"
+  },
+  "result": {
+    "item": "linggango_tweaks:hostile_core",
+    "count": 2
+  }
+}

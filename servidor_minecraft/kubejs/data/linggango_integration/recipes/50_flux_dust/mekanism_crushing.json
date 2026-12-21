@@ -1,0 +1,21 @@
+{
+  "type": "mekanism:crushing",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "fluxnetworks"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mekanism"
+    }
+  ],
+  "input": {
+    "ingredient": {
+      "item": "minecraft:redstone"
+    }
+  },
+  "output": {
+    "item": "fluxnetworks:flux_dust"
+  }
+}

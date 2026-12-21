@@ -1,0 +1,27 @@
+{
+  "type": "ars_nouveau:enchanting_apparatus",
+  "keepNbtOfReagent": false,
+  "output": {
+    "item": "linggango_tweaks:purified_shard_of_compressed_mana"
+  },
+  "pedestalItems": [
+    {
+      "item": "linggango_tweaks:fading_shard_of_compressed_mana"
+    },
+    {
+      "item": "linggango_tweaks:fartinium_ingot"
+    },
+    {
+      "item": "animus:blood_orb_transcendent"
+    },
+    {
+      "item": "ars_elemental:necrotic_focus"
+    }
+  ],
+  "reagent": [
+    {
+      "item": "linggango_tweaks:magic_vessel"
+    }
+  ],
+  "sourceCost": 10000
+}

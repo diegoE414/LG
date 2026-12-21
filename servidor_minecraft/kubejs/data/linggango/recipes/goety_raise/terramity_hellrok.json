@@ -1,0 +1,31 @@
+{
+  "type": "goety:ritual",
+  "ritual_type": "goety:summon_tamed",
+  "activation_item": {
+    "item": "goety:animation_core"
+  },
+  "craftType": "geoturgy",
+  "entity_to_summon": "terramity:hellrok",
+  "soulCost": 30,
+  "duration": 15,
+  "ingredients": [
+    {
+      "item": "terramity:magma_stone"
+    },
+    {
+      "item": "minecraft:blaze_rod"
+    },
+    {
+      "item": "terramity:magma_stone"
+    },
+    {
+      "item": "terramity:igneostone"
+    },
+    {
+      "item": "minecraft:blaze_rod"
+    }
+  ],
+  "result": {
+    "item": "goety:jei_dummy/none"
+  }
+}

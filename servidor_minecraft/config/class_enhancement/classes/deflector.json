@@ -1,0 +1,57 @@
+{
+  "name": "Deflector",
+  "description": "You gave up the trade of blows. Nothing lands that you do not let land.",
+  "icon": "simplyswords:iron_katana",
+  "order": 200,
+  "growth": 0.06,
+  "stats": [
+    "&aPerfect parries from the start",
+    "&aBare-hand parry from the start",
+    "&aProjectile parry from the start",
+    "&aMissed parries recover 1.5x faster",
+    "&a+5% Speed",
+    "&a+20% Stagger Duration",
+    "&aDeathblow: kills an Exposed enemy under 30% health",
+    "&aDeathblow on bosses: 10% of their max health, every 5 seconds",
+    "&c-15% Melee Damage",
+    "&c-25% Critical Damage",
+    "&c-2 Hearts"
+  ],
+  "attributes": [
+    "minecraft:generic.attack_damage=-0.15:multiply_base",
+    "linggango_tweaks:stun_duration=0.2:multiply_base",
+    "attributeslib:crit_damage=-0.25:multiply_base",
+    "minecraft:generic.max_health=-4.0:addition",
+    "minecraft:generic.movement_speed=0.05:multiply_base"
+  ],
+  "main_hand": "minecraft:stone_sword=1",
+  "commands": [
+    "scale set pehkui:height 1.0 %player%",
+    "scale set pehkui:width 0.95 %player%",
+    "scale persist set true %player%"
+  ],
+  "skill": {
+    "id": "linggango_tweaks:mikiri",
+    "name": "Mikiri",
+    "cooldown": "2m",
+    "description": "Every parry counts as perfect for 6 seconds, and each perfect parry adds 1 second. While it recharges, each perfect parry cuts 10 seconds off the cooldown."
+  },
+  "passives": [
+    {
+      "name": "Unbinding",
+      "icon": "minecraft:netherite_chestplate",
+      "description": "The Study Lectern grants you Cold Read 1, Ironhand 1 and Deflection 2 for free, and opens a fourth Unbinding rank only you can take, which parries every kind of damage including fall damage, but cuts your max health by 95%."
+    },
+    {
+      "id": "linggango_tweaks:attunement",
+      "name": "Attuned: Dark",
+      "icon": "minecraft:ink_sac",
+      "description": "Every parry builds 35 Dark on the attacker, 70 on a perfect parry. At 100 it bursts into Dread: the mob deals 30% less damage, then takes back 25% of the damage it took.",
+      "params": {
+        "kind": "dark",
+        "strength": 0.0,
+        "parry": 35
+      }
+    }
+  ]
+}

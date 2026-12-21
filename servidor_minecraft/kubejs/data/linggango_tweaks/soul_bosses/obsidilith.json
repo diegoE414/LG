@@ -1,0 +1,13 @@
+{
+  "tier": "cataclysm",
+  "color": "4A2A6A",
+  "soul": "bosses_of_mass_destruction:obsidilith",
+  "entities": {
+    "bosses_of_mass_destruction:obsidilith": {
+      "health": 2400,
+      "armor": 40,
+      "damage": 0.95,
+      "drops": true
+    }
+  }
+}

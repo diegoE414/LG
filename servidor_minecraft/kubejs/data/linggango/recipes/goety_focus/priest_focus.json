@@ -1,0 +1,30 @@
+{
+  "type": "goety:ritual",
+  "ritual_type": "goety:craft",
+  "activation_item": {
+    "item": "goety:empty_focus"
+  },
+  "craftType": "magic",
+  "soulCost": 15,
+  "duration": 10,
+  "ingredients": [
+    {
+      "item": "irons_spellbooks:holy_rune"
+    },
+    {
+      "item": "irons_spellbooks:divine_pearl"
+    },
+    {
+      "item": "irons_spellbooks:magic_cloth"
+    },
+    {
+      "item": "minecraft:golden_apple"
+    },
+    {
+      "item": "irons_spellbooks:divine_pearl"
+    }
+  ],
+  "result": {
+    "item": "linggango_tweaks:priest_focus"
+  }
+}

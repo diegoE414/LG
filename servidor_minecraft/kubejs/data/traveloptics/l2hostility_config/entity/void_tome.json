@@ -1,0 +1,28 @@
+{
+  "list": [
+    {
+      "entities": [
+        "traveloptics:void_tome"
+      ],
+      "healthScale": 0.1,
+      "attackScale": 0.1,
+      "presetTraitsOnly": true,
+      "traits": [],
+      "blacklist": [],
+      "difficulty": {
+        "apply_chance": 1.0,
+        "base": 0,
+        "min": 0,
+        "scale": 0.0,
+        "suppression": 0.0,
+        "trait_chance": 0.0,
+        "variation": 0.0
+      },
+      "maxLevel": 0,
+      "maxTraitCount": 0,
+      "minSpawnLevel": 0,
+      "specialConditions": [],
+      "items": []
+    }
+  ]
+}

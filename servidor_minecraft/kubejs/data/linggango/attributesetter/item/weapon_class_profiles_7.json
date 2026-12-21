@@ -1,0 +1,1161 @@
+{
+  "opposing_force:bone_pickaxe": [
+    {
+      "attribute": "attributeslib:mining_speed",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "opposing_force:bone_shovel": [
+    {
+      "attribute": "attributeslib:mining_speed",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "opposing_force:bone_sword": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.03,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.02,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "opposing_force:brown_laser_blade": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.06,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "opposing_force:cyan_laser_blade": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.06,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "opposing_force:gray_laser_blade": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.06,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "opposing_force:green_laser_blade": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.06,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "opposing_force:inferno_staff": [
+    {
+      "attribute": "irons_spellbooks:fire_spell_power",
+      "value": 0.07,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:cooldown_reduction",
+      "value": 0.02,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "opposing_force:lapis_axe": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.0275,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.0225,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "opposing_force:lapis_hoe": [
+    {
+      "attribute": "attributeslib:mining_speed",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "opposing_force:lapis_pickaxe": [
+    {
+      "attribute": "attributeslib:mining_speed",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "opposing_force:lapis_shovel": [
+    {
+      "attribute": "attributeslib:mining_speed",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "opposing_force:lapis_sword": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.03,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.02,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "opposing_force:laser_blade": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.06,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "opposing_force:light_blue_laser_blade": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.06,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "opposing_force:light_gray_laser_blade": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.06,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "opposing_force:lime_laser_blade": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.06,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "opposing_force:magenta_laser_blade": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.06,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "opposing_force:orange_laser_blade": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.06,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "opposing_force:pink_laser_blade": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.06,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "opposing_force:purple_laser_blade": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.06,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "opposing_force:rainbow_laser_blade": [
+    {
+      "attribute": "attributeslib:arrow_damage",
+      "value": 0.065,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:draw_speed",
+      "value": 0.035,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "opposing_force:red_laser_blade": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.06,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "opposing_force:sawblade": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.03,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.02,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "opposing_force:spark_blade": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.06,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "opposing_force:tomahawk": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.0275,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.0225,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "opposing_force:umber_dagger": [
+    {
+      "attribute": "brutality:critical_strike_chance",
+      "value": 0.03,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.02,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "opposing_force:vile_boulder": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.03,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.02,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "opposing_force:vile_staff": [
+    {
+      "attribute": "irons_spellbooks:spell_power",
+      "value": 0.035,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:cooldown_reduction",
+      "value": 0.01,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "opposing_force:white_laser_blade": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.06,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "opposing_force:yellow_laser_blade": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.06,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "peyroscythe:captain_greg": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.06,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "peyroscythe:captain_greg_lance": [
+    {
+      "attribute": "forge:entity_reach",
+      "value": 0.15,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.04,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.03,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "peyroscythe:captain_greg_lance_pa": [
+    {
+      "attribute": "forge:entity_reach",
+      "value": 0.15,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.04,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.03,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "peyroscythe:captain_greg_pa": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.06,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "peyroscythe:captain_greg_transformable": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.06,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "peyroscythe:ice_judgment": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.06,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "roacw:high_ruler_sword": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "saintsdragons:blood_tempest_katana": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "saintsdragons:dragonlord_sword": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.15,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "saintsdragons:worldroot_axe": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.055,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.045,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "saintsdragons:worldroot_hoe": [
+    {
+      "attribute": "attributeslib:mining_speed",
+      "value": 0.2,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "saintsdragons:worldroot_pickaxe": [
+    {
+      "attribute": "attributeslib:mining_speed",
+      "value": 0.2,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "saintsdragons:worldroot_shovel": [
+    {
+      "attribute": "attributeslib:mining_speed",
+      "value": 0.2,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "saintsdragons:worldroot_sword": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.06,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplymore:ascended_idol": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplymore:black_pearl": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.06,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplymore:boas_fang": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplymore:brassturn": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplymore:cindergorge": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplymore:culterex": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplymore:darksent": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplymore:deaths_eyrie": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplymore:diamond_backhand_blade": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.06,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplymore:diamond_dagger": [
+    {
+      "attribute": "brutality:critical_strike_chance",
+      "value": 0.06,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplymore:diamond_deer_horns": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.06,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplymore:diamond_grandsword": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.06,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplymore:diamond_great_katana": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.06,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplymore:diamond_great_spear": [
+    {
+      "attribute": "forge:entity_reach",
+      "value": 0.15,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.04,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.03,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplymore:diamond_khopesh": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.06,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplymore:diamond_lance": [
+    {
+      "attribute": "forge:entity_reach",
+      "value": 0.15,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.04,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.03,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplymore:diamond_pernach": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.06,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplymore:diamond_quarterstaff": [
+    {
+      "attribute": "irons_spellbooks:spell_power",
+      "value": 0.07,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:cooldown_reduction",
+      "value": 0.02,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplymore:earthshatter": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplymore:exedrill": [
+    {
+      "attribute": "attributeslib:mining_speed",
+      "value": 0.4,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplymore:glimmerstep": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplymore:gold_backhand_blade": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.06,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplymore:gold_dagger": [
+    {
+      "attribute": "brutality:critical_strike_chance",
+      "value": 0.06,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplymore:gold_deer_horns": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.06,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplymore:gold_grandsword": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.06,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplymore:gold_great_katana": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.06,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplymore:gold_great_spear": [
+    {
+      "attribute": "forge:entity_reach",
+      "value": 0.15,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.04,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.03,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplymore:gold_khopesh": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.06,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplymore:gold_lance": [
+    {
+      "attribute": "forge:entity_reach",
+      "value": 0.15,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.04,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.03,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplymore:gold_pernach": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.06,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplymore:gold_quarterstaff": [
+    {
+      "attribute": "irons_spellbooks:spell_power",
+      "value": 0.07,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:cooldown_reduction",
+      "value": 0.02,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplymore:grandfrost": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplymore:great_slither": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.06,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplymore:holylight": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplymore:iron_backhand_blade": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.03,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.02,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplymore:iron_dagger": [
+    {
+      "attribute": "brutality:critical_strike_chance",
+      "value": 0.03,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.02,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplymore:iron_deer_horns": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.03,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.02,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplymore:iron_grandsword": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.03,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.02,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplymore:iron_great_katana": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.03,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.02,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplymore:iron_great_spear": [
+    {
+      "attribute": "forge:entity_reach",
+      "value": 0.075,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.02,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.015,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplymore:iron_khopesh": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.03,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.02,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplymore:iron_lance": [
+    {
+      "attribute": "forge:entity_reach",
+      "value": 0.075,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.02,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.015,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplymore:iron_pernach": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.03,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.02,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplymore:iron_quarterstaff": [
+    {
+      "attribute": "irons_spellbooks:spell_power",
+      "value": 0.035,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:cooldown_reduction",
+      "value": 0.01,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplymore:jester_penetrate": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplymore:lustrous_moxie": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplymore:matterbane": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.06,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplymore:mimicry_backhand_blade": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplymore:mimicry_chakram": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplymore:mimicry_claymore": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.14,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:life_steal",
+      "value": 0.024,
+      "operation": "ADDITION"
+    }
+  ],
+  "simplymore:mimicry_cutlass": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "simplymore:mimicry_dagger": [
+    {
+      "attribute": "brutality:critical_strike_chance",
+      "value": 0.12,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.08,
+      "operation": "MULTIPLY_BASE"
+    }
+  ]
+}

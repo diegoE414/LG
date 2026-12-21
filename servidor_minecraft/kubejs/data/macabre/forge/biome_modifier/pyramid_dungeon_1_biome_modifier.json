@@ -1,0 +1,11 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "macabre:deathless_valley",
+    "macabre:lifeless_pits",
+    "macabre:mortem_marsh",
+    "macabre:mountain_maw"
+  ],
+  "features": "macabre:pyramid_dungeon_1",
+  "step": "surface_structures"
+}

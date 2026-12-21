@@ -1,0 +1,23 @@
+{
+  "type": "mekanism:nucleosynthesizing",
+  "duration": 500,
+  "itemInput": {
+    "amount": 4,
+    "ingredient": {
+      "item": "armageddon_mod:bloody_ingot"
+    }
+  },
+  "gasInput": {
+    "amount": 100,
+    "gas": "mekanism:antimatter"
+  },
+  "output": {
+    "item": "armageddon_mod:the_sun_emblem"
+  },
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mekanism"
+    }
+  ]
+}

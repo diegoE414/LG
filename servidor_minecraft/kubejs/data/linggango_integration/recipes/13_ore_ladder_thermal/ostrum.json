@@ -1,0 +1,29 @@
+{
+  "type": "thermal:pulverizer",
+  "conditions": [
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "forge:ores/ostrum"
+      }
+    },
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "forge:raw_materials/ostrum"
+      }
+    }
+  ],
+  "ingredient": {
+    "tag": "forge:ores/ostrum"
+  },
+  "result": [
+    {
+      "item": "ad_astra:raw_ostrum",
+      "chance": 2.0
+    }
+  ],
+  "experience": 0.2
+}

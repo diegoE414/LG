@@ -1,0 +1,134 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "lithoform:amber_wood",
+      "required": false
+    },
+    {
+      "id": "lithoform:aspen_grove",
+      "required": false
+    },
+    {
+      "id": "lithoform:birch_carr",
+      "required": false
+    },
+    {
+      "id": "lithoform:bloom_flats",
+      "required": false
+    },
+    {
+      "id": "lithoform:blossom_scarp",
+      "required": false
+    },
+    {
+      "id": "lithoform:bluebell_wood",
+      "required": false
+    },
+    {
+      "id": "lithoform:bluebonnet_creek",
+      "required": false
+    },
+    {
+      "id": "lithoform:beech_hanger",
+      "required": false
+    },
+    {
+      "id": "lithoform:cano_cristales",
+      "required": false
+    },
+    {
+      "id": "lithoform:chocolate_hills",
+      "required": false
+    },
+    {
+      "id": "lithoform:cypress_hills",
+      "required": false
+    },
+    {
+      "id": "lithoform:granite_domes",
+      "required": false
+    },
+    {
+      "id": "lithoform:hornbeam_wood",
+      "required": false
+    },
+    {
+      "id": "lithoform:laurel_hollow",
+      "required": false
+    },
+    {
+      "id": "lithoform:lupine_fields",
+      "required": false
+    },
+    {
+      "id": "lithoform:outcrop_woods",
+      "required": false
+    },
+    {
+      "id": "lithoform:red_maple_wood",
+      "required": false
+    },
+    {
+      "id": "lithoform:scree_hills",
+      "required": false
+    },
+    {
+      "id": "lithoform:tepui_plateau",
+      "required": false
+    },
+    {
+      "id": "lithoform:wisteria_vale",
+      "required": false
+    },
+    {
+      "id": "lithoform:moss_lava_field",
+      "required": false
+    },
+    {
+      "id": "lithoform:ash_volcano",
+      "required": false
+    },
+    {
+      "id": "lithoform:paradise_meadow",
+      "required": false
+    },
+    {
+      "id": "lithoform:cascade_lakes",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:allium_shrubland",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:amaranth_grassland",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:coconino_meadow",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:crimson_tundra",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:prairie",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:pumpkin_valley",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:rose_fields",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:temperate_grove",
+      "required": false
+    },
+    "minecraft:cherry_grove"
+  ]
+}

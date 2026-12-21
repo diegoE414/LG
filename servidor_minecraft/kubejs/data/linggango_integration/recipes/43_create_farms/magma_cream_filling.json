@@ -1,0 +1,18 @@
+{
+  "type": "create:filling",
+  "ingredients": [
+    {
+      "item": "minecraft:slime_ball"
+    },
+    {
+      "fluid": "minecraft:lava",
+      "amount": 250,
+      "nbt": {}
+    }
+  ],
+  "results": [
+    {
+      "item": "minecraft:magma_cream"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "tier": "blood",
+  "color": "4FB6FF",
+  "soul": "cataclysm:ignis",
+  "entities": {
+    "cataclysm:ignis": {
+      "health": 3200,
+      "armor": 45,
+      "damage": 1.143,
+      "drops": true
+    }
+  }
+}

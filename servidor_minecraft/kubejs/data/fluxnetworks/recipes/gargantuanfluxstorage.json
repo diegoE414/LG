@@ -1,0 +1,37 @@
+{
+  "type": "fluxnetworks:flux_storage_recipe",
+  "group": "fluxnetworks",
+  "pattern": [
+    "bbb",
+    "gpg",
+    "bbb"
+  ],
+  "key": {
+    "b": {
+      "item": "fluxnetworks:herculean_flux_storage"
+    },
+    "g": {
+      "tag": "forge:glass_panes"
+    },
+    "p": [
+      {
+        "item": "mekanism:elite_control_circuit"
+      },
+      {
+        "item": "immersiveengineering:capacitor_hv"
+      },
+      {
+        "item": "ae2:dense_energy_cell"
+      },
+      {
+        "item": "thermal:enderium_gear"
+      },
+      {
+        "item": "create_new_age:fluxuated_magnetite"
+      }
+    ]
+  },
+  "result": {
+    "item": "fluxnetworks:gargantuan_flux_storage"
+  }
+}

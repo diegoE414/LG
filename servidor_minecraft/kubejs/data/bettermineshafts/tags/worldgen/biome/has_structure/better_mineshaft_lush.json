@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "lithoform:doline_caverns",
+      "required": false
+    },
+    {
+      "id": "lithoform:lichen_hollows",
+      "required": false
+    }
+  ]
+}

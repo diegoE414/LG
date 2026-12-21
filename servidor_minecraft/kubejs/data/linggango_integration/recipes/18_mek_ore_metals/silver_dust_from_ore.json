@@ -1,0 +1,28 @@
+{
+  "type": "mekanism:enriching",
+  "conditions": [
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "forge:ores/silver"
+      }
+    },
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "forge:dusts/silver"
+      }
+    }
+  ],
+  "input": {
+    "ingredient": {
+      "tag": "forge:ores/silver"
+    }
+  },
+  "output": {
+    "count": 2,
+    "item": "thermal:silver_dust"
+  }
+}

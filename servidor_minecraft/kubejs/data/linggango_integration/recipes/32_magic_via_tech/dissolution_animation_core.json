@@ -1,0 +1,23 @@
+{
+  "type": "industrialforegoing:dissolution_chamber",
+  "input": [
+    {
+      "item": "minecraft:minecart"
+    },
+    {
+      "tag": "goety:boats"
+    },
+    {
+      "tag": "forge:leather"
+    },
+    {
+      "tag": "forge:feathers"
+    }
+  ],
+  "inputFluid": "{Amount:250,FluidName:\"industrialforegoing:latex\"}",
+  "output": {
+    "count": 2,
+    "item": "goety:animation_core"
+  },
+  "processingTime": 200
+}

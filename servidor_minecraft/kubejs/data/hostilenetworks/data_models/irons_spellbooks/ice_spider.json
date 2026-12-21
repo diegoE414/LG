@@ -1,0 +1,25 @@
+{
+  "entity": "irons_spellbooks:ice_spider",
+  "name": "entity.irons_spellbooks.ice_spider",
+  "gui_scale": 0.85,
+  "gui_x_offset": 0.0,
+  "gui_y_offset": 0.0,
+  "gui_z_offset": 0.0,
+  "sim_cost": 256,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "item": "hostilenetworks:overworld_prediction"
+  },
+  "fabricator_drops": [
+    {
+      "item": "irons_spellbooks:arcane_essence",
+      "count": 16
+    },
+    {
+      "item": "irons_spellbooks:icy_fang",
+      "count": 16
+    }
+  ]
+}

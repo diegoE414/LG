@@ -1,0 +1,33 @@
+{
+  "type": "l2hostility:trait_scaled",
+  "chance": 0.02,
+  "conditions": [
+    {
+      "condition": "minecraft:killed_by_player"
+    },
+    {
+      "condition": "l2hostility:trait_and_level",
+      "maxLevel": 5,
+      "minLevel": 1,
+      "trait": "l2hostility:cursed"
+    }
+  ],
+  "rankBonus": 0.01,
+  "result": {
+    "Count": 1,
+    "id": "irons_spellbooks:scroll",
+    "tag": {
+      "irons_spellbooks:spell_container": {
+        "data": [
+          {
+            "id": "linggango_tweaks:curse",
+            "index": 0,
+            "level": 1
+          }
+        ],
+        "maxSpells": 1
+      }
+    }
+  },
+  "trait": "l2hostility:cursed"
+}

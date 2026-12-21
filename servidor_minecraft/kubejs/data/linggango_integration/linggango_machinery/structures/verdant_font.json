@@ -1,0 +1,45 @@
+{
+  "id": "linggango_integration:verdant_font",
+  "name": "Verdant Font",
+  "controllerIds": [
+    "linggango_tweaks:verdant_font"
+  ],
+  "layout": [
+    [
+      "GPG",
+      "PAP",
+      "GPG"
+    ],
+    [
+      "BIB",
+      "EBO",
+      "BCB"
+    ]
+  ],
+  "key": {
+    "G": {
+      "block": "naturesaura:gold_brick"
+    },
+    "P": {
+      "block": "naturesaura:ancient_planks"
+    },
+    "A": {
+      "block": "naturesaura:nature_altar"
+    },
+    "B": {
+      "block": "naturesaura:infused_brick"
+    },
+    "I": {
+      "port": "linggango_tweaks:verdant_font_item",
+      "input": true
+    },
+    "O": {
+      "port": "linggango_tweaks:verdant_font_item",
+      "input": false
+    },
+    "E": {
+      "port": "linggango_tweaks:verdant_font_energy",
+      "input": true
+    }
+  }
+}

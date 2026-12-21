@@ -1,0 +1,31 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:taiga",
+    "minecraft:snowy_taiga",
+    {
+      "id": "lithoform:moraine_taiga",
+      "required": false
+    },
+    {
+      "id": "lithoform:larch_tundra",
+      "required": false
+    },
+    {
+      "id": "lithoform:old_growth_taiga",
+      "required": false
+    },
+    {
+      "id": "lithoform:fir_colonnade",
+      "required": false
+    },
+    {
+      "id": "lithoform:ghost_pines",
+      "required": false
+    },
+    {
+      "id": "lithoform:patterned_tundra",
+      "required": false
+    }
+  ]
+}

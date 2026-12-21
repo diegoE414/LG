@@ -1,0 +1,42 @@
+{
+  "type": "create:crushing",
+  "conditions": [
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "forge:ores/ruby"
+      }
+    },
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "forge:gems/ruby"
+      }
+    }
+  ],
+  "ingredients": [
+    {
+      "tag": "forge:ores/ruby"
+    }
+  ],
+  "processingTime": 350,
+  "results": [
+    {
+      "item": "thermal:ruby"
+    },
+    {
+      "chance": 0.75,
+      "item": "thermal:ruby"
+    },
+    {
+      "chance": 0.75,
+      "item": "create:experience_nugget"
+    },
+    {
+      "chance": 0.125,
+      "item": "minecraft:cobblestone"
+    }
+  ]
+}

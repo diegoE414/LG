@@ -1,0 +1,17 @@
+{
+  "type": "mekanism:combining",
+  "mainInput": {
+    "ingredient": {
+      "item": "ae2:charged_certus_quartz_crystal"
+    }
+  },
+  "extraInput": {
+    "ingredient": {
+      "item": "ae2:certus_quartz_dust"
+    }
+  },
+  "output": {
+    "count": 2,
+    "item": "ae2:certus_quartz_crystal"
+  }
+}

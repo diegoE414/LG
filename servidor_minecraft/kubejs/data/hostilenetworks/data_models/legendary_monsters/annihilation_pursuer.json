@@ -1,0 +1,25 @@
+{
+  "entity": "legendary_monsters:annihilation_pursuer",
+  "name": "entity.legendary_monsters.annihilation_pursuer",
+  "gui_scale": 0.5,
+  "gui_x_offset": 0.0,
+  "gui_y_offset": 0.0,
+  "gui_z_offset": 0.0,
+  "sim_cost": 2560,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "item": "hostilenetworks:end_prediction"
+  },
+  "fabricator_drops": [
+    {
+      "item": "legendary_monsters:enderitium_gem",
+      "count": 16
+    },
+    {
+      "item": "legendary_monsters:eye_crystal",
+      "count": 16
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "unlock": "armageddon_mod:the_emerald_keeper",
+  "night": false,
+  "points": 110,
+  "max_alive": 22,
+  "color": "white",
+  "waves": [
+    {
+      "at": 0.0,
+      "mobs": [
+        {
+          "id": "goety:conquillager",
+          "weight": 10,
+          "points": 1
+        },
+        {
+          "id": "goety:inquillager",
+          "weight": 8,
+          "points": 1
+        },
+        {
+          "id": "goety:piker",
+          "weight": 6,
+          "points": 1
+        },
+        {
+          "id": "minecraft:pillager",
+          "weight": 8,
+          "points": 1
+        },
+        {
+          "id": "minecraft:vindicator",
+          "weight": 6,
+          "points": 2
+        }
+      ]
+    },
+    {
+      "at": 0.35,
+      "mobs": [
+        {
+          "id": "goety:envioker",
+          "weight": 4,
+          "points": 3
+        },
+        {
+          "id": "goety:crusher",
+          "weight": 4,
+          "points": 3
+        },
+        {
+          "id": "goety:storm_caster",
+          "weight": 3,
+          "points": 3
+        },
+        {
+          "id": "goety:cryologer",
+          "weight": 3,
+          "points": 3
+        },
+        {
+          "id": "goety:preacher",
+          "weight": 3,
+          "points": 2
+        },
+        {
+          "id": "minecraft:evoker",
+          "weight": 2,
+          "points": 4
+        }
+      ]
+    },
+    {
+      "at": 0.7,
+      "mobs": [
+        {
+          "id": "goety:trampler",
+          "weight": 2,
+          "points": 6
+        },
+        {
+          "id": "goety:envioker",
+          "weight": 3,
+          "points": 3
+        },
+        {
+          "id": "goety:storm_caster",
+          "weight": 3,
+          "points": 3
+        },
+        {
+          "id": "minecraft:ravager",
+          "weight": 1,
+          "points": 6
+        },
+        {
+          "id": "goety:minister",
+          "weight": 2,
+          "points": 8,
+          "tier": "veteran"
+        },
+        {
+          "id": "goety:hostile_redstone_golem",
+          "weight": 1,
+          "points": 12,
+          "tier": "chaos"
+        }
+      ]
+    }
+  ],
+  "finale": {
+    "id": "goety:vizier",
+    "health": 0.6,
+    "damage": 0.75
+  }
+}

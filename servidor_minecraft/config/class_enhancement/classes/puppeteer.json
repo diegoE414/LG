@@ -1,0 +1,86 @@
+{
+  "name": "Puppeteer",
+  "description": "You do not fight. You decide who does, and they never ask why.",
+  "icon": "summonity:leather_whip",
+  "order": 210,
+  "growth": 0.06,
+  "stats": [
+    "&a+2 Minion Slots",
+    "&a+25% Minion Damage",
+    "&a+15% Minion Attack Speed",
+    "&a+20% Minion Movement Speed",
+    "&a+50% Minion Range",
+    "&a+25% Summon Damage on every summon you own",
+    "&a+25% Whip Range",
+    "&c-40% Attack Damage",
+    "&c-30% Spell Power",
+    "&c-2 Hearts"
+  ],
+  "attributes": [
+    "summonity:minion_slots=2.0:addition",
+    "summonity:minion_damage=0.25:multiply_base",
+    "summonity:minion_attack_speed=0.15:multiply_base",
+    "summonity:minion_movement_speed=0.2:multiply_base",
+    "summonity:minion_range=0.5:multiply_base",
+    "summonity:whip_range=0.25:multiply_base",
+    "irons_spellbooks:summon_damage=0.25:multiply_base",
+    "minecraft:generic.attack_damage=-0.4:multiply_base",
+    "irons_spellbooks:spell_power=-0.3:multiply_base",
+    "minecraft:generic.max_health=-4.0:addition"
+  ],
+  "main_hand": "summonity:slime_staff=1",
+  "off_hand": "summonity:leather_whip=1",
+  "items": [
+    "minecraft:string=8"
+  ],
+  "commands": [
+    "scale set pehkui:height 1.0 %player%",
+    "scale set pehkui:width 1.0 %player%",
+    "scale persist set true %player%"
+  ],
+  "skill": {
+    "id": "linggango_tweaks:marionette",
+    "name": "Marionette",
+    "cooldown": "3m",
+    "description": "For 10 seconds your minions get +100% damage and +100% attack speed."
+  },
+  "passives": [
+    {
+      "name": "Free Hands",
+      "icon": "minecraft:string",
+      "description": "Your minions never lose damage for what you are holding, so you keep full strength with any weapon in hand."
+    },
+    {
+      "id": "linggango_tweaks:soul_harvest",
+      "name": "Soul Harvest",
+      "icon": "minecraft:soul_lantern",
+      "description": "Kills by your minions give you 2 Goety souls.",
+      "params": {
+        "souls": 2
+      }
+    },
+    {
+      "id": "linggango_tweaks:strings_attached",
+      "name": "Tether",
+      "icon": "minecraft:string",
+      "description": "20% of the damage you take is passed to your nearest minion within 8 blocks. Only minions above half health take it.",
+      "params": {
+        "range": 8.0,
+        "share": 0.2,
+        "min_health": 0.5
+      }
+    },
+    {
+      "id": "linggango_tweaks:attunement",
+      "name": "Attuned: Arcane",
+      "icon": "minecraft:amethyst_shard",
+      "description": "Your hits and your minions' hits count as Arcane at half strength: +12% against mobs weak to Arcane, +25% when boosted, never resisted. Unravel builds 50% faster.",
+      "params": {
+        "kind": "arcane",
+        "strength": 0.5,
+        "buildup": 1.5,
+        "minions": true
+      }
+    }
+  ]
+}

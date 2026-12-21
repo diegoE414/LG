@@ -1,0 +1,20 @@
+{
+  "type": "mekanism:reaction",
+  "duration": 400,
+  "itemInput": {
+    "ingredient": {
+      "item": "minecraft:gold_block"
+    }
+  },
+  "fluidInput": {
+    "amount": 1000,
+    "fluid": "minecraft:lava"
+  },
+  "gasInput": {
+    "amount": 500,
+    "gas": "mekanism:hydrogen"
+  },
+  "itemOutput": {
+    "item": "minecraft:netherite_scrap"
+  }
+}

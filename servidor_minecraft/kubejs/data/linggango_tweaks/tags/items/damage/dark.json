@@ -1,0 +1,1093 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "alexscaves:desolate_dagger",
+      "required": false
+    },
+    {
+      "id": "alexscaves:dreadbow",
+      "required": false
+    },
+    {
+      "id": "alexscaves:totem_of_possession",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:ghostly_pickaxe",
+      "required": false
+    },
+    {
+      "id": "animus:hand_of_death",
+      "required": false
+    },
+    {
+      "id": "animus:sentient_bow",
+      "required": false
+    },
+    {
+      "id": "animus:spear_bound",
+      "required": false
+    },
+    {
+      "id": "animus:spear_sentient",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:anathema_gauntlet",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:broken_sword_of_the_element_schulk",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:cleaver_of_the_starved",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:echo_of_discord",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:eclipsium_edge",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:eclipsium_reaper",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:fork_of_lamentations",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:hollow_axe",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:hollow_pickaxe",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:hollow_shovel",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:lance_of_the_veil",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:scytheofthe_withered_shadow",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:staff_of_the_abyss",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:sword_of_the_element_schulk",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:thalassar",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:the_chaos_saber",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:the_chaosphere_blade",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:the_lost_voidblade",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:the_oathbreaker_of_chaos",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:the_sword_of_the_starved",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:the_teleportation_dagger",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:the_voidfang_saber",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:the_warden_slayer",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:ultimate_sword_of_the_element_schulk",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:voiderite_axe",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:voiderite_hoe",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:voiderite_paxel",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:voiderite_pickaxe",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:voiderite_scythe",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:voiderite_shovel",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:voiderite_sword",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:voiderite_throwing_dagger",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:withered_spineblade",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:woe_splitter",
+      "required": false
+    },
+    {
+      "id": "bloodmagic:soulaxe",
+      "required": false
+    },
+    {
+      "id": "bloodmagic:soulpickaxe",
+      "required": false
+    },
+    {
+      "id": "bloodmagic:soulscythe",
+      "required": false
+    },
+    {
+      "id": "bloodmagic:soulshovel",
+      "required": false
+    },
+    {
+      "id": "bloodmagic:soulsword",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:bonescaller_staff",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:dark_ritual_dagger",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:dark_rod",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:darkwarblade",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:great_reaper_axe",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:nightmare_claw",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:nightmare_scythe",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:sharpened_dark_metal_sword",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:soul_cutlass",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:soulbane",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:spiritual_sword",
+      "required": false
+    },
+    {
+      "id": "brutality:darkin_blade",
+      "required": false
+    },
+    {
+      "id": "brutality:darkin_scythe",
+      "required": false
+    },
+    {
+      "id": "brutality:event_horizon",
+      "required": false
+    },
+    {
+      "id": "brutality:sculk_grenade",
+      "required": false
+    },
+    {
+      "id": "brutality:shadowflame_scissor_blade",
+      "required": false
+    },
+    {
+      "id": "brutality:shadowstep",
+      "required": false
+    },
+    {
+      "id": "brutality:tsukuyomi",
+      "required": false
+    },
+    {
+      "id": "brutality:void_knife",
+      "required": false
+    },
+    {
+      "id": "cataclysm:athame",
+      "required": false
+    },
+    {
+      "id": "cataclysm:cursed_bow",
+      "required": false
+    },
+    {
+      "id": "cataclysm:soul_render",
+      "required": false
+    },
+    {
+      "id": "cataclysm:the_annihilator",
+      "required": false
+    },
+    {
+      "id": "cataclysm:void_forge",
+      "required": false
+    },
+    {
+      "id": "celestisynth:poltergeist",
+      "required": false
+    },
+    {
+      "id": "composite_material:abyss_blade",
+      "required": false
+    },
+    {
+      "id": "composite_material:disc_axe",
+      "required": false
+    },
+    {
+      "id": "composite_material:disc_mace",
+      "required": false
+    },
+    {
+      "id": "composite_material:disc_sword",
+      "required": false
+    },
+    {
+      "id": "composite_material:echoium_axe",
+      "required": false
+    },
+    {
+      "id": "composite_material:echoium_hoe",
+      "required": false
+    },
+    {
+      "id": "composite_material:echoium_pickaxe",
+      "required": false
+    },
+    {
+      "id": "composite_material:echoium_shovel",
+      "required": false
+    },
+    {
+      "id": "composite_material:echoium_sword",
+      "required": false
+    },
+    {
+      "id": "composite_material:echoium_sword_reinforced",
+      "required": false
+    },
+    {
+      "id": "composite_material:sonic_boom_wand",
+      "required": false
+    },
+    {
+      "id": "darkermagic:whisper_staff",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:resonarium_axe",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:resonarium_hoe",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:resonarium_pickaxe",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:resonarium_shovel",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:resonarium_sword",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:sonorous_staff",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:warden_axe",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:warden_hoe",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:warden_pickaxe",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:warden_shovel",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:warden_sword",
+      "required": false
+    },
+    {
+      "id": "dungeonnowloading:scepter_of_sealed_chaos",
+      "required": false
+    },
+    {
+      "id": "dungeonnowloading:spawner_blade",
+      "required": false
+    },
+    {
+      "id": "dungeonnowloading:spawner_sword",
+      "required": false
+    },
+    {
+      "id": "enigmaticaddons:annihilating_sword",
+      "required": false
+    },
+    {
+      "id": "enigmaticaddons:disaster_sword",
+      "required": false
+    },
+    {
+      "id": "enigmaticaddons:evil_dagger",
+      "required": false
+    },
+    {
+      "id": "enigmaticdelicacy:curse_blade",
+      "required": false
+    },
+    {
+      "id": "enigmaticdelicacy:curse_crystal_knife",
+      "required": false
+    },
+    {
+      "id": "enigmaticdice:kyomu",
+      "required": false
+    },
+    {
+      "id": "enigmaticdice:soul_eater",
+      "required": false
+    },
+    {
+      "id": "enigmaticlegacy:eldritch_pan",
+      "required": false
+    },
+    {
+      "id": "enigmaticlegacy:forbidden_axe",
+      "required": false
+    },
+    {
+      "id": "enigmaticlegacy:the_infinitum",
+      "required": false
+    },
+    {
+      "id": "enigmaticlegacy:the_twist",
+      "required": false
+    },
+    {
+      "id": "goety:abyss_staff",
+      "required": false
+    },
+    {
+      "id": "goety:dark_axe",
+      "required": false
+    },
+    {
+      "id": "goety:dark_hoe",
+      "required": false
+    },
+    {
+      "id": "goety:dark_metal_scythe",
+      "required": false
+    },
+    {
+      "id": "goety:dark_pickaxe",
+      "required": false
+    },
+    {
+      "id": "goety:dark_scythe",
+      "required": false
+    },
+    {
+      "id": "goety:dark_shovel",
+      "required": false
+    },
+    {
+      "id": "goety:dark_sword",
+      "required": false
+    },
+    {
+      "id": "goety:dark_wand",
+      "required": false
+    },
+    {
+      "id": "goety:death_scythe",
+      "required": false
+    },
+    {
+      "id": "goety:eerie_pickaxe",
+      "required": false
+    },
+    {
+      "id": "goety:fanged_dagger",
+      "required": false
+    },
+    {
+      "id": "goety:fell_blade",
+      "required": false
+    },
+    {
+      "id": "goety:nameless_staff",
+      "required": false
+    },
+    {
+      "id": "goety:necro_staff",
+      "required": false
+    },
+    {
+      "id": "goety:ominous_staff",
+      "required": false
+    },
+    {
+      "id": "goety:void_staff",
+      "required": false
+    },
+    {
+      "id": "goety_revelation:eerie_axe",
+      "required": false
+    },
+    {
+      "id": "goety_revelation:spectre_whip",
+      "required": false
+    },
+    {
+      "id": "goetydelight:cursed_ingot_knife",
+      "required": false
+    },
+    {
+      "id": "goetydelight:dark_knife",
+      "required": false
+    },
+    {
+      "id": "goetydelight:false_proverbs",
+      "required": false
+    },
+    {
+      "id": "goetydelight:spectre_knife",
+      "required": false
+    },
+    {
+      "id": "hazennstuff:insania_aeternus",
+      "required": false
+    },
+    {
+      "id": "hazennstuff:legionnaire_warlock_axe",
+      "required": false
+    },
+    {
+      "id": "hazennstuff:the_devourer",
+      "required": false
+    },
+    {
+      "id": "hazennstuff:umbranova",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:decrepit_scythe",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:misery",
+      "required": false
+    },
+    {
+      "id": "justdirethings:bow_eclipsealloy",
+      "required": false
+    },
+    {
+      "id": "justdirethings:eclipsealloy_axe",
+      "required": false
+    },
+    {
+      "id": "justdirethings:eclipsealloy_hoe",
+      "required": false
+    },
+    {
+      "id": "justdirethings:eclipsealloy_paxel",
+      "required": false
+    },
+    {
+      "id": "justdirethings:eclipsealloy_pickaxe",
+      "required": false
+    },
+    {
+      "id": "justdirethings:eclipsealloy_shovel",
+      "required": false
+    },
+    {
+      "id": "justdirethings:eclipsealloy_sword",
+      "required": false
+    },
+    {
+      "id": "l2archery:void_bow",
+      "required": false
+    },
+    {
+      "id": "l2complements:sculkium_axe",
+      "required": false
+    },
+    {
+      "id": "l2complements:sculkium_hoe",
+      "required": false
+    },
+    {
+      "id": "l2complements:sculkium_pickaxe",
+      "required": false
+    },
+    {
+      "id": "l2complements:sculkium_shovel",
+      "required": false
+    },
+    {
+      "id": "l2complements:sculkium_sword",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:somber_key_blade",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:soul_great_sword",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:void_sword",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:withered_scythe",
+      "required": false
+    },
+    {
+      "id": "lethality:forbidden_oathblade",
+      "required": false
+    },
+    {
+      "id": "lethality:gaels_greatsword",
+      "required": false
+    },
+    {
+      "id": "lethality:horseless_headless_horsemanns_headtaker",
+      "required": false
+    },
+    {
+      "id": "lethality:nightfall",
+      "required": false
+    },
+    {
+      "id": "lethality:nightmare_sword",
+      "required": false
+    },
+    {
+      "id": "lethality:nyxium_bafs",
+      "required": false
+    },
+    {
+      "id": "lethality:tainted_blade",
+      "required": false
+    },
+    {
+      "id": "lethality:violence",
+      "required": false
+    },
+    {
+      "id": "lethality:void_bafs",
+      "required": false
+    },
+    {
+      "id": "macabre:fearmonger",
+      "required": false
+    },
+    {
+      "id": "mob_grinding_utils:null_sword",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:creative_soulium_dagger",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:hostile_soulium_dagger",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:passive_soulium_dagger",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:soulium_dagger",
+      "required": false
+    },
+    {
+      "id": "mythsandlegends:umbras_whisper",
+      "required": false
+    },
+    {
+      "id": "netherexp:banshee_rod",
+      "required": false
+    },
+    {
+      "id": "relics:shadow_glaive",
+      "required": false
+    },
+    {
+      "id": "simplymore:blade_of_the_grotesque",
+      "required": false
+    },
+    {
+      "id": "simplymore:darksent",
+      "required": false
+    },
+    {
+      "id": "simplymore:deaths_eyrie",
+      "required": false
+    },
+    {
+      "id": "simplymore:ruptured_idol",
+      "required": false
+    },
+    {
+      "id": "simplymore:smouldering_ruin",
+      "required": false
+    },
+    {
+      "id": "simplymore:soul_foreseer",
+      "required": false
+    },
+    {
+      "id": "simplymore:tarnished_idol",
+      "required": false
+    },
+    {
+      "id": "simplyswords:awakened_lichblade",
+      "required": false
+    },
+    {
+      "id": "simplyswords:decaying_relic",
+      "required": false
+    },
+    {
+      "id": "simplyswords:harbinger",
+      "required": false
+    },
+    {
+      "id": "simplyswords:shadowsting",
+      "required": false
+    },
+    {
+      "id": "simplyswords:slumbering_lichblade",
+      "required": false
+    },
+    {
+      "id": "simplyswords:soulkeeper",
+      "required": false
+    },
+    {
+      "id": "simplyswords:soulpyre",
+      "required": false
+    },
+    {
+      "id": "simplyswords:soulrender",
+      "required": false
+    },
+    {
+      "id": "simplyswords:soulstealer",
+      "required": false
+    },
+    {
+      "id": "simplyswords:tainted_relic",
+      "required": false
+    },
+    {
+      "id": "simplyswords:twisted_blade",
+      "required": false
+    },
+    {
+      "id": "simplyswords:waking_lichblade",
+      "required": false
+    },
+    {
+      "id": "somakespells:forbidden_hammer",
+      "required": false
+    },
+    {
+      "id": "somakespells:last_mourning",
+      "required": false
+    },
+    {
+      "id": "somakespells:scorn",
+      "required": false
+    },
+    {
+      "id": "somakespells:sculkborne_axe",
+      "required": false
+    },
+    {
+      "id": "somakespells:witherite_glaive",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:darkin_blade",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:darkin_scythe",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:darkin_scythe_pre",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:forlorn_scythe",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:mehrunes_razor",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:nightfall",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:nightlords_sword",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:nights_edge_item",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:shadow_assassin_scythe",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:soul_reaper",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:withered_wabbajack",
+      "required": false
+    },
+    {
+      "id": "species:spectralibur",
+      "required": false
+    },
+    {
+      "id": "summonity:sculk_mite_staff",
+      "required": false
+    },
+    {
+      "id": "summonity:soul_whip",
+      "required": false
+    },
+    {
+      "id": "terramity:axe_of_unholy_divinity",
+      "required": false
+    },
+    {
+      "id": "terramity:blasphemic_rapture",
+      "required": false
+    },
+    {
+      "id": "terramity:duskrok_greatsword",
+      "required": false
+    },
+    {
+      "id": "terramity:famine_gauntlet",
+      "required": false
+    },
+    {
+      "id": "terramity:gauntlet_of_decay",
+      "required": false
+    },
+    {
+      "id": "terramity:nihility",
+      "required": false
+    },
+    {
+      "id": "terramity:nyxium_axe",
+      "required": false
+    },
+    {
+      "id": "terramity:nyxium_greatsword",
+      "required": false
+    },
+    {
+      "id": "terramity:nyxium_hoe",
+      "required": false
+    },
+    {
+      "id": "terramity:nyxium_pickaxe",
+      "required": false
+    },
+    {
+      "id": "terramity:nyxium_shovel",
+      "required": false
+    },
+    {
+      "id": "terramity:perish_staff",
+      "required": false
+    },
+    {
+      "id": "terramity:requiem",
+      "required": false
+    },
+    {
+      "id": "terramity:unholy_lance",
+      "required": false
+    },
+    {
+      "id": "terramity:void_axe",
+      "required": false
+    },
+    {
+      "id": "terramity:void_hoe",
+      "required": false
+    },
+    {
+      "id": "terramity:void_pickaxe",
+      "required": false
+    },
+    {
+      "id": "terramity:void_shovel",
+      "required": false
+    },
+    {
+      "id": "terramity:void_sword",
+      "required": false
+    },
+    {
+      "id": "terramity:yoru",
+      "required": false
+    },
+    {
+      "id": "too_many_bows:dark_bow",
+      "required": false
+    },
+    {
+      "id": "too_many_bows:demons_grasp",
+      "required": false
+    },
+    {
+      "id": "too_many_bows:dusk_reaper",
+      "required": false
+    },
+    {
+      "id": "too_many_bows:spectral_whisper",
+      "required": false
+    },
+    {
+      "id": "too_many_bows:twin_shadows",
+      "required": false
+    },
+    {
+      "id": "traveloptics:abyssal_tidecaller",
+      "required": false
+    },
+    {
+      "id": "traveloptics:abyssal_tidecaller_level_one",
+      "required": false
+    },
+    {
+      "id": "traveloptics:abyssal_tidecaller_level_three",
+      "required": false
+    },
+    {
+      "id": "traveloptics:abyssal_tidecaller_level_two",
+      "required": false
+    },
+    {
+      "id": "traveloptics:cursed_wraithblade",
+      "required": false
+    },
+    {
+      "id": "traveloptics:cursed_wraithblade_level_one",
+      "required": false
+    },
+    {
+      "id": "traveloptics:cursed_wraithblade_level_three",
+      "required": false
+    },
+    {
+      "id": "traveloptics:cursed_wraithblade_level_two",
+      "required": false
+    },
+    {
+      "id": "traveloptics:gauntlet_of_extinction",
+      "required": false
+    },
+    {
+      "id": "traveloptics:gauntlet_of_extinction_level_one",
+      "required": false
+    },
+    {
+      "id": "traveloptics:gauntlet_of_extinction_level_three",
+      "required": false
+    },
+    {
+      "id": "traveloptics:gauntlet_of_extinction_level_two",
+      "required": false
+    },
+    {
+      "id": "traveloptics:harbingers_wrath",
+      "required": false
+    },
+    {
+      "id": "traveloptics:harbingers_wrath_level_one",
+      "required": false
+    },
+    {
+      "id": "traveloptics:harbingers_wrath_level_three",
+      "required": false
+    },
+    {
+      "id": "traveloptics:harbingers_wrath_level_two",
+      "required": false
+    },
+    {
+      "id": "traveloptics:mechanized_wraithblade",
+      "required": false
+    },
+    {
+      "id": "traveloptics:mechanized_wraithblade_level_one",
+      "required": false
+    },
+    {
+      "id": "traveloptics:mechanized_wraithblade_level_three",
+      "required": false
+    },
+    {
+      "id": "traveloptics:mechanized_wraithblade_level_two",
+      "required": false
+    },
+    {
+      "id": "traveloptics:the_obliterator",
+      "required": false
+    },
+    {
+      "id": "traveloptics:the_obliterator_level_one",
+      "required": false
+    },
+    {
+      "id": "traveloptics:the_obliterator_level_three",
+      "required": false
+    },
+    {
+      "id": "traveloptics:the_obliterator_level_two",
+      "required": false
+    },
+    {
+      "id": "traveloptics:voidstrike_reaper",
+      "required": false
+    },
+    {
+      "id": "traveloptics:voidstrike_reaper_level_one",
+      "required": false
+    },
+    {
+      "id": "traveloptics:voidstrike_reaper_level_three",
+      "required": false
+    },
+    {
+      "id": "traveloptics:voidstrike_reaper_level_two",
+      "required": false
+    },
+    {
+      "id": "simplyswords:wraithfang",
+      "required": false
+    },
+    {
+      "id": "simplyswords:wraithmaw",
+      "required": false
+    },
+    {
+      "id": "simplyswords:dreadtide",
+      "required": false
+    },
+    {
+      "id": "simplyswords:soulstalker",
+      "required": false
+    },
+    {
+      "id": "simplyswords:gloampiercer",
+      "required": false
+    },
+    {
+      "id": "simplyswords:the_devourer",
+      "required": false
+    },
+    {
+      "id": "simplyswords:dreadwhisper",
+      "required": false
+    },
+    {
+      "id": "cataclysm:wrath_of_the_desert",
+      "required": false
+    }
+  ]
+}

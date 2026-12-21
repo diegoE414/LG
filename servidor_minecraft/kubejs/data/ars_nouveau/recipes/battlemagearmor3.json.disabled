@@ -1,0 +1,39 @@
+{
+  "type": "ars_nouveau:enchanting_apparatus",
+  "keepNbtOfReagent": false,
+  "output": {
+    "item": "knightsnmages:elite_mage_leggings"
+  },
+  "pedestalItems": [
+    {
+      "item": "linggango_tweaks:linggangoonium_ingot"
+    },
+    {
+      "item": "goety_revelation:apocalyptium_ingot"
+    },
+    {
+      "item": "minecraft:stick"
+    },
+    {
+      "item": "cataclysm:dying_ember"
+    },
+    {
+      "item": "cataclysm:dying_ember"
+    },
+    {
+      "item": "minecraft:stick"
+    },
+    {
+      "item": "goety_revelation:apocalyptium_ingot"
+    },
+    {
+      "item": "linggango_tweaks:linggangoonium_ingot"
+    }
+  ],
+  "reagent": [
+    {
+      "item": "goety_revelation:spectre_darkmage_leggings"
+    }
+  ],
+  "sourceCost": 1000
+}

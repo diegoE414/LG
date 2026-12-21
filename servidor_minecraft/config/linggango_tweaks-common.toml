@@ -1,0 +1,1123 @@
+#Percentage of campfire smoke particles to eliminate (0.01 = 1%, 1.0 = 100%) to js remove it.
+#Range: 0.0 ~ 1.0
+campfire_smoke_elimination = 0.65
+#Indexes recipes so crafting grids, furnaces and every other recipe lookup only test recipes that could match.
+#Furnaces also remember their recipe until the input changes, and a craft refreshes the grid once instead of once per ingredient.
+#Results are identical to vanilla. Turn this off only to rule it out while chasing a recipe bug.
+fast_recipes = true
+
+[armageddon_bosses]
+	#Range: 0.0 ~ 10.0
+	nyxaris_multiplier = 1.0
+	#Range: 0.0 ~ 10.0
+	zoranth_newborn_multiplier = 1.0
+	#Range: 0.0 ~ 10.0
+	zoranth_multiplier = 1.0
+	#Range: 0.0 ~ 10.0
+	discord_multiplier = 1.0
+	#Range: 0.0 ~ 10.0
+	arion_ravager_multiplier = 1.0
+	#Range: 0.0 ~ 10.0
+	arion_soldat_multiplier = 1.0
+	#Range: 0.0 ~ 10.0
+	bringer_of_doom_multiplier = 1.0
+	#Range: 0.0 ~ 10.0
+	eldorath_multiplier = 1.0
+	#Range: 0.0 ~ 10.0
+	elvenite_paladin_multiplier = 1.0
+	#Range: 0.0 ~ 10.0
+	sanghor_multiplier = 1.0
+	#Range: 0.0 ~ 10.0
+	sanghor_p2_multiplier = 1.0
+	#Range: 0.0 ~ 10.0
+	chaos_multiplier = 1.0
+	#Range: 0.0 ~ 10.0
+	famine_multiplier = 1.0
+	#Range: 0.0 ~ 10.0
+	gobelin_lord_multiplier = 1.0
+	#Range: 0.0 ~ 10.0
+	iron_colossus_multiplier = 1.0
+	#Range: 0.0 ~ 10.0
+	vaedric_multiplier = 1.0
+
+[parry_system]
+	#Range: 1 ~ 100
+	parry_startup_ticks = 1
+	#Base parry window before the Study Lectern's Footwork ranks are added.
+	#Range: 1 ~ 100
+	parry_active_window = 3
+	#Range: 1 ~ 100
+	parry_perfect_ticks = 1
+	#Range: 1 ~ 100
+	parry_success_ticks = 5
+	#Range: 1 ~ 100
+	parry_recovery = 5
+	debug_mode = false
+	#Size of the parry burst: how far the rays reach and how fast the sparks fly.
+	#1.0 is the Terramity style screen crossing burst on a perfect parry, 0.5 keeps it near the weapon.
+	#Range: 0.1 ~ 3.0
+	parry_burst_scale = 1.0
+	projectile_deflect_enabled = true
+	#Base odds of returning a projectile, before Deflection ranks are added.
+	#Range: 0.0 ~ 1.0
+	projectile_deflect_chance = 0.0
+	#Range: 0.1 ~ 10.0
+	projectile_deflect_speed = 2.5
+	#Health healed by a successful parry before Mend ranks are added.
+	#Range: 0.0 ~ 100.0
+	parry_heal_amount = 0.0
+	#Range: 0 ~ 100
+	parry_hitstop_ticks = 6
+	camera_shake_enabled = true
+	#Range: 0.0 ~ 10.0
+	camera_shake_intensity = 3.0
+	#Push the player backwards on a successful parry.
+	recoil_enabled = true
+	#Incoming damage below this deals no recoil at all.
+	#Range: 0.0 ~ 1000.0
+	recoil_min_damage = 6.0
+	#Backward velocity applied the moment the damage threshold is met.
+	#Range: 0.0 ~ 5.0
+	recoil_base_strength = 0.18
+	#Extra backward velocity per point of damage above the threshold.
+	#Range: 0.0 ~ 1.0
+	recoil_damage_scale = 0.0035
+	#Recoil multiplier against an attacker with full knockback resistance.
+	#Scales linearly from 1.0 (no resistance) to this value (immovable).
+	#Range: 1.0 ~ 5.0
+	recoil_heavy_attacker_multiplier = 1.75
+	#Hard cap on the resulting horizontal speed, so heavy hits cannot fling players into terrain.
+	#Range: 0.0 ~ 5.0
+	recoil_max_velocity = 0.75
+	#Upward hop added on recoil while grounded, so friction does not eat it.
+	#Range: 0.0 ~ 1.0
+	recoil_lift = 0.14
+	#Fallback armour points that count as diamond grade for Ironhand,
+	#used when a set carries none of the forge:*_armor tier tags.
+	#Range: 0.0 ~ 1024.0
+	parry_bare_armor_points = 20.0
+	#Base radius of the Shockwave pulse. Each rank adds 1.25 blocks.
+	#Range: 0.0 ~ 32.0
+	parry_shockwave_radius = 2.5
+	#Fraction of the parried hit the pulse deals, per rank.
+	#Range: 0.0 ~ 5.0
+	parry_shockwave_factor = 0.2
+	#Hard ceiling on pulse damage, so parrying a boss does not delete the room.
+	#Range: 0.0 ~ 10000.0
+	parry_shockwave_cap = 40.0
+	#Width of the arc in front of you that a parry covers, in degrees.
+	#Attacks from outside it cannot be parried. Peripheral ranks add 30 degrees each.
+	#Range: 10.0 ~ 360.0
+	parry_arc_degrees = 120.0
+	#Require something in hand to parry at all. Bare hands cannot.
+	parry_require_weapon = true
+	#Very heavy hits are only partly turned aside rather than fully negated.
+	parry_partial_enabled = true
+	#A hit counts as heavy once it would take this fraction of your maximum health.
+	#Range: 0.0 ~ 10.0
+	parry_partial_threshold = 0.25
+	#Fraction of a heavy hit that still gets through a normal parry.
+	#Braced ranks cut this, and a perfect parry ignores it entirely.
+	#Range: 0.0 ~ 1.0
+	parry_partial_leak = 0.3
+	#Hard ceiling on what leaks through, as a fraction of your maximum health.
+	#This is what stops a 500 damage hit from killing you through a correct parry.
+	#Range: 0.0 ~ 1.0
+	parry_partial_leak_cap = 0.15
+	#Freeze the player as well as the attacker on a parry.
+	#Off by default: in a crowd it costs you reaction time you cannot spare.
+	parry_hitstop_self = false
+	#Top Stagger rank can knock a plain weapon out of a mob's hand.
+	#Only fires on unenchanted weapons a mob spawned with, never on gear granted by L2Hostility.
+	parry_disarm = true
+	#Largest share of your live parry window that can count as a perfect parry.
+	#Cold Read ranks are clamped to this, so a maxed Cold Read can never make every parry perfect.
+	#0.5 means at most half the window, rounded up. Lower this to make perfect parries rarer.
+	#Range: 0.05 ~ 1.0
+	parry_perfect_window_share = 0.5
+	#Lockout for a missed parry. Each miss in a row adds this again, up to parry_miss_lockout_max.
+	#A successful parry, or 5 seconds without a miss, resets the count. Recovery ranks shorten each step.
+	#Range: 1 ~ 1000
+	parry_miss_lockout_step = 20
+	#The longest a string of missed parries can lock you out for. Recovery ranks lower it.
+	#Range: 1 ~ 1000
+	parry_miss_lockout_max = 100
+	#A parried mob stumbles back for this many ticks after the knockback. A perfect parry adds half again.
+	#Never on bosses. Needs Hit Indicator.
+	#Range: 0 ~ 600
+	parry_stagger_ticks = 14
+	#After the stumble a parried mob is Exposed for this long: it fights on, but every hit you land makes it flinch
+	#and it takes extra damage. Stagger ranks add 20 ticks each, a perfect parry adds half again.
+	#Range: 0 ~ 600
+	parry_exposed_ticks = 60
+	#Exposed inflicted on a mob whose red heavy attack you rolled through. Opening ranks stretch it.
+	#Needs Hit Indicator with heavy attacks enabled.
+	#Range: 0 ~ 600
+	heavy_dodge_exposed_ticks = 80
+
+[perfect_hit_system]
+	#Chance for a jump/falling crit to become a Perfect Hit (0.0 to 1.0)
+	#Range: 0.0 ~ 1.0
+	perfect_hit_chance = 0.05
+	#Additional damage multiplier on top of the standard critical hit
+	#Range: 1.0 ~ 10.0
+	perfect_hit_damage_mult = 1.5
+	#Knockback multiplier for the perfect hit
+	#Range: 1.0 ~ 20.0
+	perfect_hit_knockback_mult = 4.0
+
+[goety]
+	#Re-enforce Apostle's damage cap after all LivingDamageEvent handlers run. Prevents items/traits from dealing more damage than the configured cap.
+	apostle_damage_cap_fix = true
+	#Life Essence added to the player's Blood Magic network for every soul that would be lost because their Totem of Souls or Arca is full. Capped at their bound orb's capacity. 0 turns it off.
+	#Range: 0 ~ 10000
+	soul_overflow_lp = 20
+	#Iron's Spellbooks mana spent per missing soul when a Goety staff or wand cast is short on Soul Energy. 0 makes the shortfall free.
+	#Range: 0.0 ~ 1000.0
+	soul_mana_cost = 2.0
+	#Mahou Tsukai mana spent per missing soul once Iron's mana runs out. 0 turns the Mahou route off.
+	#Range: 0 ~ 100000
+	soul_mahou_cost = 10
+
+[orbital_particles]
+	#List of item IDs that should have custom orbital particles when lying on the ground.
+	orbital_particle_items = ["lethality:nightmare_sword", "brutality:royal_guardian_sword"]
+
+[ring_selection]
+	#Item ID for the 'None' option. Usually linggango_tweaks:nothing
+	ring_none_id = "linggango_tweaks:nothing"
+	#Item ID for the Cursed Ring
+	ring_cursed_id = "enigmaticlegacy:cursed_ring"
+	#Item ID for the Virtue Ring
+	ring_virtue_id = "covenant_of_the_seven:virtue_ring"
+	#Sound played when selecting the None option
+	ring_none_sound = "create:confirm"
+	#Sound played when selecting the Cursed Ring
+	ring_cursed_sound = "legendary_monsters:ominous_windup"
+	#Sound played when selecting the Virtue Ring
+	ring_virtue_sound = "terramity:ascendedtop"
+
+[boss_hp_reset]
+	#List of mob entity IDs that should have HP reset when players who damaged them die or logout (if enabled).
+	#Format: "minecraft:zombie", "minecraft:skeleton", etc.
+	#Default: ["minecraft:wither", "minecraft:warden", "minecraft:elder_guardian"]
+	mob_to_reset_hp = ["minecraft:wither", "minecraft:ender_dragon", "minecraft:warden", "minecraft:elder_guardian"]
+	#List of mob entity IDs that should be despawned (silently removed) when players who damaged them die or logout (if enabled).
+	#Format: "minecraft:zombie", "minecraft:skeleton", etc.
+	#Default: [] (empty)
+	mob_to_despawn = []
+	#When should the mob reset its HP?
+	#ANY_PLAYER_DIES - Reset HP when any player who attacked the mob dies or logs out (if enabled)
+	#ALL_PLAYERS_DIE - Reset HP only when all players who attacked the mob die or log out (if enabled)
+	#Default: ALL_PLAYERS_DIE
+	#Allowed Values: ANY_PLAYER_DIES, ALL_PLAYERS_DIE
+	reset_mode = "ALL_PLAYERS_DIE"
+	#Combat timeout in seconds. After this time with no damage, player interactions are forgotten.
+	#-1 = No timeout (combat never expires)
+	#> 0 = Combat expires after X seconds of no damage
+	#Default: -1 (no timeout)
+	#Range: > -1
+	combat_timeout_seconds = -1
+	#Should HP reset only trigger if player dies in the same dimension where they fought the mob?
+	#true = Player must die in the same dimension as the combat
+	#false = Player death in any dimension triggers reset
+	#Default: true
+	same_dimension_only = true
+	#Should boss HP reset when a player logs out?
+	#true = Boss HP resets when player logs out (does not apply to singleplayer)
+	#false = Boss HP only resets on player death, not logout
+	#Default: false
+	reset_on_logout = false
+	#Enable debug logging for troubleshooting and monitoring.
+	#true = Log detailed information about capability attachments, player interactions, and resets
+	#false = Only log HP reset events (minimal logging)
+	#Default: false
+	enable_debug_logging = false
+	#Percentage of HP to restore when a reset is triggered.
+	#Value should be between 0 and 100.
+	#Default: 50
+	#Range: 0 ~ 100
+	percentage_restored = 50
+
+[utility]
+	#Enable smooth animated inventory slot highlight instead of vanilla.
+	slot_highlight_enabled = true
+	#Enable scaling up cursor-held floating items in the inventory.
+	floating_item_scale_enabled = true
+	#Enable the breathing animation for empty hands and held items. (Disables sway too)
+	item_breathing_enabled = true
+	#Enable hand/item shaking and speed changes when player is at low health.
+	low_health_shake_enabled = true
+	#Enable the atmospheric sky color tinting and dimming when looking near the sun.
+	sun_glare_sky_enabled = true
+	#Enable the scaling up of the sun's visual size when looking directly at it.
+	sun_radius_scale_enabled = true
+	#Enable the white screen flash visual effect on a Perfect Hit.
+	perfect_hit_flash_enabled = true
+	#Fade the crosshair out until you are aiming at something.
+	dynamic_crosshair_enabled = false
+	#Enable the first-person hand sway lagging (lazy hand) effect when turning the camera.
+	look_sway_enabled = true
+	#Block all toasts (advancements, recipe unlocks, tutorial hints, etc.) from ever appearing in the top-right corner.
+	hide_all_toasts = true
+	#Use the animated crosshair. Its brackets react to movement, weapon spread, attack cooldown, hits and things you can use.
+	animated_crosshair_enabled = true
+	#Move deleted worlds to the Recycle Bin instead of erasing them for good. Falls back to a normal delete when the system has no trash.
+	delete_worlds_to_trash = true
+	#Volume multiplier while the game window is not focused. 1.0 keeps the volume unchanged.
+	#Range: 0.0 ~ 1.0
+	unfocused_volume = 0.25
+	#Fade night vision out over its last second instead of flickering the screen for ten seconds.
+	night_vision_fade = true
+	#Merge a chat message that repeats back to back into one line with a count, like (3).
+	compact_chat = true
+	#Show a health bar over mobs and other players after a hit or while you aim at them, and restyle the boss bar to match.
+	health_bars_enabled = true
+
+[music]
+	#Enable custom interval delay for background music instead of vanilla delay.
+	enable_music_interval = true
+	#Minimum delay in seconds before the next track plays. (600 = 10 minutes)
+	#Range: 0 ~ 86400
+	min_music_delay_seconds = 600
+	#Maximum delay in seconds before the next track plays. (1800 = 30 minutes)
+	#Range: 0 ~ 86400
+	max_music_delay_seconds = 1800
+
+[sparse_structures]
+	#Multiplier for the spacing and separation of every structure set, vanilla, modded and datapack.
+	#2.0 = twice as far apart, 0.5 = twice as close, 1.0 = untouched vanilla placement.
+	#Applied once while the world data loads, so it costs nothing while playing.
+	#Needs a game restart, and only changes chunks that have not generated yet.
+	#Range: 0.05 ~ 10000.0
+	spread_factor = 2.2
+	#Give every structure set its own salt, hashed from its id.
+	#Stops structure mods that all ship the same salt from landing on the same chunks.
+	id_based_salt = true
+	#How hard sets that are already rare get spread.
+	#Sets spaced over 32 chunks become spread_factor x 32 x (spacing / 32) ^ exponent chunks apart.
+	#1.0 = plain multiply, where small filler stays far more common than big unique structures.
+	#0.5 = a spacing 100 set lands at 119 chunks instead of 210 with spread_factor 2.1.
+	#Sets at 32 or below and override lines always use the plain multiply.
+	#A spread_factor of 1.0 or more never pulls a set closer than its vanilla spacing,
+	#until rare_density is applied on top.
+	#Range: 0.0 ~ 1.0
+	rare_spacing_exponent = 0.5
+	#How many times as often sets spaced over 32 chunks spawn, applied after the spread above.
+	#1.5 = half again as many big structures. 1.0 = no change.
+	#Override lines ignore it.
+	#Range: 0.1 ~ 100.0
+	rare_density = 1.5
+	#Per structure overrides, one 'id=factor' per line.
+	#The id can be a structure set (minecraft:villages), a single structure
+	#(minecraft:village_plains, which moves its whole set), or a namespace wildcard (mymod:*).
+	#First matching line wins, so put the specific ones first.
+	#Example: minecraft:mansions=4.0
+	overrides = ["ae2:meteorite=8.0", "terramity:subterranean_shrine=7.3", "alexscaves:underground_cabin=5.1", "dungeonsdelight:rotten_dungeons=4.5", "ati_structures:aboveground_large=0.390", "ati_structures:aboveground_medium=0.548", "ati_structures:aboveground_small=0.830", "ati_structures:rare=0.449", "ati_structures:underground_small=1.210", "bosgoety:bosg_overworld=0.842", "bosgoety:bosg_overworld_small=1.228", "dungeons_arise:major_structures=0.392", "dungeons_arise:minor_structures=1.194", "idas:idas_common=0.686", "idas:idas_rare=0.516", "idas:idas_small=0.430", "mos:ocean_ruins=1.135", "structory:outcast_villager=0.647", "dungeons_arise_seven_seas:minor_structures=1.0", "mos:ship_wrecks=1.0", "mos:ocean_wrecks=1.0", "mos:long_ship=1.0", "mos:wanderer_raft=1.0", "mvs:small_ship=1.0", "mvs:*=3.3", "bettermineshafts:mineshafts=1.0"]
+
+[not_so_shrimple]
+	#Let crayfish spawn naturally from biome spawn rules.
+	#Bucket of Bait summoning ignores this setting.
+	natural_crayfish_spawning = true
+	#Cooldown in ticks after a natural crayfish spawn before the same area may spawn another.
+	#0 disables the cooldown. 24000 is one Minecraft day.
+	#Range: > 0
+	crayfish_spawn_cooldown_ticks = 24000
+	#Width and length in blocks of the area covered by one crayfish spawn cooldown.
+	#Range: > 1
+	crayfish_spawn_cooldown_area = 64
+	#Roll count for crayfish spawns. A higher number means a lower chance to spawn.
+	#Range: > 0
+	crayfish_spawn_rolls = 4
+	#Roll count for maneater shell spawns. A higher number means a lower chance to spawn.
+	#Range: > 0
+	maneater_spawn_rolls = 2
+	#Percent chance for a dropped Bucket of Bait to summon a crayfish.
+	#Range: 0 ~ 100
+	crayfish_bait_summon_chance = 80
+	#Play the blue lobster sound when a blue crayfish appears.
+	blue_lobster_sound = true
+	#Highest attack damage bonus somber smithing stones can stack onto one item.
+	#Each stone is worth 0.5, so the default of 10 is reached after 20 stones.
+	#-1 removes the cap. Any other value is raised to at least 1.
+	#Range: > -1
+	somber_stone_cap = 10
+	#Highest bonus durability a smithing stone can stack onto one item.
+	#-1 removes the cap. Any other value is raised to at least 10.
+	#Range: > -1
+	smithing_stone_cap = -1
+
+[hostile_networks]
+	#FE/t the Simulator Modeling burns per point of the model's sim_cost.
+	#Extra Hostile Networks charges one flat rate, so a chicken costs the same as a Warden.
+	#30 keeps a common mob affordable and makes a boss model roughly twenty times dearer.
+	#0 leaves the flat rate from the extrahnn config untouched.
+	#Range: > 0
+	sim_modeling_energy_per_sim_cost = 30
+	#Data a Hostile Networks model gains per Simulator Modeling cycle.
+	#A Simulation Chamber run grants 1, so 1 keeps the two machines in step.
+	#Extra Data Models keep their own data per kill, which is what an Ultimate Simulation Chamber grants them.
+	#Range: > 0
+	sim_modeling_data_per_cycle = 1
+	#What Upgrade: Tier does now. It multiplies both the data gained and the energy burned,
+	#instead of skipping a whole tier every cycle.
+	#Range: > 1
+	sim_modeling_tier_upgrade_multiplier = 5
+	#Highest tier the Simulator Modeling may train a Hostile Networks model to.
+	#Data beyond that tier's threshold has to be earned by kills or simulations,
+	#which keeps Self-Aware models, and therefore the Merger Camera, behind real play.
+	#One of FAULTY, BASIC, ADVANCED, SUPERIOR, SELF_AWARE.
+	sim_modeling_hnn_ceiling = "SUPERIOR"
+	#Highest tier the Simulator Modeling may train an Extra Data Model to.
+	#One of AUTONOMOUS, INTELLIGENT, ADAPTIVE, SYNTHETIC, OMNIPOTENT.
+	sim_modeling_extra_ceiling = "SYNTHETIC"
+
+[terramity_slot_machine]
+	#Replace Terramity's slot machine payout with the balanced one.
+	#Turn this off to get the mod's own behaviour back, which can pay out more than you bet.
+	enabled = true
+	#Expected return of the luckiest machine that can be rolled, per item bet.
+	#0.95 means even the best machine in the world pays back 95 items for every 100 you feed it.
+	#Anything at 1.0 or above turns slot machines into an item duplicator.
+	#Range: 0.0 ~ 1.0
+	max_return = 0.95
+	#Hard ceiling on the return once Luck is added on top. Never let this reach 1.0.
+	#Range: 0.0 ~ 1.0
+	luck_ceiling_return = 0.99
+	#Win chance of the worst machine that can be rolled.
+	#Range: 0.0 ~ 1.0
+	min_win_chance = 0.05
+	#How heavily machines cluster at the bad end. 1.0 spreads them evenly,
+	#3.0 makes most machines poor and a good one genuinely rare. Higher is meaner.
+	#Range: 1.0 ~ 10.0
+	skew = 3.0
+	#Win chance gained per point of Luck, as a fraction of the machine's own odds.
+	#0.03 means Luck III from a Gambler's Ring is worth 9% better odds.
+	#Range: 0.0 ~ 1.0
+	luck_per_point = 0.03
+	#Most items one pull will take out of your off-hand. The rest stay put.
+	#Range: 1 ~ 64
+	max_bet = 64
+	#Allow betting damaged items, enchanted gear and filled containers.
+	#The machine pays out plain copies, so leaving this off is what stops it eating a full shulker box.
+	allow_nbt_items = false
+	#Sneak and right click a machine with an empty off-hand to read roughly how generous it is.
+	reveal_odds = true
+
+[nether_roof]
+	#Bury a sealed lake of core lava in the bedrock floor of the Nether.
+	#The lava is static, it never flows, and it is capped by a layer of nethertuff.
+	#Off by default: this digs through netherrack and basalt as well as bedrock,
+	#so on a world you have already played it can eat a tunnel dug along the floor.
+	core_lava = false
+	#Lay rolling netherrack dunes over the roof so the top of the Nether is
+	#landscape instead of one flat plane, weathered with ash and everlasting fire.
+	#The dunes are patchy on purpose: bare roof shows through between them.
+	above_roof_dunes = true
+	#Float a layer of ragged islands high above the roof, netherrack over an upstrate
+	#core, with glowstone showing through their undersides. They only exist where the terrain
+	#noise runs positive, so there is open sky to fly through between them.
+	above_roof_islands = true
+	#Height the island layer is centred on.
+	#Clamped at runtime to leave flying room above the roof and headroom under the world ceiling.
+	#Range: 130 ~ 300
+	island_layer_y = 200
+	#Stop mobs spawning naturally anywhere above the roof.
+	#The flat roof is an ideal spawning platform and quietly fills with mobs you never see,
+	#which costs you both entity budget and frame rate. Spawners, spawn eggs and structure
+	#spawns still work up there, so nothing you build yourself is affected.
+	suppress_above_roof_spawns = true
+	#Let the core lava pass run on Nether chunks that already generated.
+	#Turn this off to leave old chunks alone and only carve freshly generated ones.
+	core_lava_retrogen = true
+	#Raise huge upstrate spires out of the roof, roughly one every few hundred blocks.
+	#Upstrate is hard enough to need a diamond pickaxe, so a spire is worth mining rather than
+	#just scenery to walk around.
+	above_roof_spires = true
+
+[summonity]
+	#When a mob hurts you, your idle Summonity minions focus that mob, the same way a whip hit does.
+	#Minions that already have a whip focus keep it.
+	minion_retaliation = true
+	#Only retaliate against attackers within this many blocks of you.
+	#Range: 1.0 ~ 128.0
+	minion_retaliation_range = 24.0
+	#Iron's Spellbooks summons, Goety servants and raised undead scale with your Summonity Minion Damage.
+	#The Summonity no-staff penalty is ignored for them, so a mage with no Summonity gear is unaffected.
+	#Goety servants and raised undead also attack your whip or laser pointer focus, and every Minion Slot above your base adds one to each Goety summon limit.
+	#The other direction, Summon Damage on Summonity minions, is SummonDamageEvent and has been in since 6.6.
+	summon_bridge = true
+	#Cap on the Minion Damage multiplier applied to spell summons.
+	#Range: 1.0 ~ 10.0
+	summon_bridge_max_multiplier = 2.0
+	#Base damage of the Prismatic Lantern minion. Summonity hard codes it at 6 with no config key.
+	#0 leaves the mod's own value alone.
+	#Range: 0.0 ~ 100000.0
+	prismatic_lantern_damage = 10.8
+
+[terramity_accessory_stacking]
+	#Terramity accessories are sorted into Power, Edge and Guard sets, and only the best one
+	#you are wearing from a set works in full. This is how much of its effect the second best keeps.
+	#0.5 means it works at half strength, both its upside and whatever it costs you.
+	#Set this and third_factor to 0.0 to switch every outranked accessory off, which is how this used to behave.
+	#Range: 0.0 ~ 1.0
+	second_factor = 0.5
+	#How much the third best accessory in a set keeps. Everything below it is switched off.
+	#Range: 0.0 ~ 1.0
+	third_factor = 0.25
+
+[damage_floor]
+	#Share of an incoming hit that always reaches a player, whatever their armour,
+	#protection, resistance and accessories add up to. 0.13 leaves a little over an eighth of
+	#every hit standing, so stacking more mitigation past that point stops making you numb.
+	#Armour here has no ceiling, so without this a late game player takes a couple of percent
+	#of what a mob swings for. Set to 0.0 to switch the floor off.
+	#A parry, a dodge and anything else that cancels the hit outright still cancels it: the
+	#floor only holds up damage that is on its way through.
+	#Range: 0.0 ~ 1.0
+	fraction = 0.13
+	#Most damage the floor will ever force through on one hit. 0.0 means no ceiling.
+	#Raise this off zero if a boss that swings for hundreds starts landing more through the
+	#floor than a fully geared player should ever eat.
+	#Range: 0.0 ~ 4096.0
+	cap = 0.0
+	#Only floor damage that something dealt you. Leaving this on keeps falling, drowning,
+	#suffocating and starving exactly as they are, so gear built to shrug those off still does.
+	only_from_attackers = true
+	#Most of a player's max health one hit from an attacker may take after armour, as a
+	#share of max health. 0.5 means nothing one-shots a full health player. Follows
+	#only_from_attackers, so falls and lava are untouched. 0.0 switches the cap off.
+	#Range: 0.0 ~ 1.0
+	hit_cap_fraction = 0.5
+
+[ladder_difficulty]
+	#Hostility levels a player carries once every boss keeper on the list below is theirs.
+	#Without this, mob level answers only to how many mobs you have killed, so clearing a
+	#tier of the ladder changes nothing about what the world sends at you.
+	#The bonus follows the cube of how far up the ladder you are, so the first keepers barely
+	#move it and the last ones move it a lot: at the default 200 and ten keepers, the first is
+	#worth no levels at all, the fifth 25, the eighth 102 and the last 200.
+	#Each level is worth one percent more health and damage, and the overworld passes a little
+	#over a level of mob for each one of these. Set to 0 to leave mob level on kills alone.
+	#Range: 0 ~ 2000
+	levels_at_full_ladder = 200
+	#The boss keepers, weakest first. A player's rung is the highest one they hold,
+	#so this has to stay in the same order as the tier tags the keepers unlock.
+	boss_keeper_advancements = ["armageddon_mod:the_iron_keeper", "armageddon_mod:the_gold_keeper", "armageddon_mod:the_emerald_keeper", "armageddon_mod:the_diamond_keeper", "armageddon_mod:the_netherite_keeper", "armageddon_mod:the_elvenite_keeper", "armageddon_mod:the_voiderite_keeper", "armageddon_mod:the_blood_keeper", "armageddon_mod:the_sun_keeper", "armageddon_mod:the_shadow_keeper"]
+	#Extra hostility levels a player carries once they hold the hardmode advancement below,
+	#on top of the keeper ladder. Hardmode gear outpaced the mobs after the Dragon, so this
+	#makes the world push back. 30 is about a third more health and damage on overworld mobs.
+	#Set to 0 to turn it off.
+	#Range: 0 ~ 2000
+	hardmode_bonus_levels = 30
+	#The advancement that starts hardmode for a player.
+	hardmode_advancement = "minecraft:end/kill_dragon"
+
+[food_buffs]
+	#Eating real food gives a timed buff, sized by the meal. Well Fed, Plenty Satisfied and
+	#Exquisitely Stuffed raise attack, spell, summon and arrow damage and movement speed by
+	#5, 10 and 15 percent, plus a little mining speed. Higher tiers replace lower ones and a
+	#lower meal never overwrites a higher buff that is still running.
+	#Only items with food values count, so a relic that feeds you gives nothing.
+	enabled = true
+	#A meal's score is nutrition plus the saturation it restores, which is nutrition times
+	#saturation modifier times two. Cooked chicken is 13, steak 21, a sandwich 26, a stew 31,
+	#a roast 35. Bread is 11 and an apple 6. This is the lowest score that earns Well Fed.
+	#Range: 0.0 ~ 200.0
+	well_fed_score = 12.0
+	#Lowest score that earns Plenty Satisfied.
+	#Range: 0.0 ~ 200.0
+	plenty_satisfied_score = 24.0
+	#Lowest score that earns Exquisitely Stuffed. 30 is every bowl and plate out of a cooking pot.
+	#Range: 0.0 ~ 200.0
+	exquisitely_stuffed_score = 30.0
+	#How long Well Fed lasts, in ticks. 12000 is ten minutes.
+	#Range: 20 ~ 240000
+	well_fed_ticks = 12000
+	#How long Plenty Satisfied lasts, in ticks.
+	#Range: 20 ~ 240000
+	plenty_satisfied_ticks = 18000
+	#How long Exquisitely Stuffed lasts, in ticks.
+	#Range: 20 ~ 240000
+	exquisitely_stuffed_ticks = 24000
+
+[roll]
+	#Seconds a charge takes to come back after a full roll, at the base Roll Recharge attribute of 20.
+	#One press of the roll key is a short dash. A second press during the dash or shortly after it chains into the full roll.
+	#These are the untrained numbers. The Study Lectern's Tumble tab buys them back.
+	#Range: 0.1 ~ 60.0
+	roll_cooldown_seconds = 3.2
+	#How long the roll animation and its movement last.
+	#Range: 2 ~ 40
+	roll_ticks = 8
+	#Ticks from the roll starting during which every hit on you is dodged.
+	#Range: 0 ~ 40
+	roll_invulnerable_ticks = 4
+	#Hunger exhaustion added per roll.
+	#Range: 0.0 ~ 10.0
+	roll_exhaustion = 0.1
+	#You need more food than this to dash or roll. 6 is the same bar sprinting uses.
+	#Range: 0 ~ 20
+	roll_food_required = 6
+	#Recharge ticks given back when a dodge negates a hit, before the Momentum skill adds its own.
+	#Range: 0 ~ 400
+	roll_dodge_refund_ticks = 0
+	#Rolling with no movement key held steps backwards at this share of the roll distance.
+	#Range: 0.1 ~ 2.0
+	roll_backstep_scale = 0.6
+	#With Bash or Flashstep learned, keeping the roll key held this many ticks after a dash starts charging it.
+	#Range: 1 ~ 40
+	bash_hold_ticks = 6
+	#Minimum charge in ticks for Bash and Flashstep. Letting go before this cancels, a full charge takes 40 ticks.
+	#Range: 1 ~ 60
+	bash_windup_ticks = 12
+	#Base bash length in ticks. A quick hold lasts 0.75x this, a full hold 2x. Distance comes from the rank and the hold.
+	#Range: 2 ~ 60
+	bash_ticks = 14
+	#The rank 3 bash breaks blocks in its path: anything softer than obsidian, never claimed or protected blocks, drops included.
+	#Turn off on servers where a charging player must never touch terrain.
+	bash_breaks_blocks = true
+	#Sound event played when a roll starts.
+	roll_sound = "minecraft:entity.player.attack.sweep"
+	#Sound event played when a roll dodges a hit.
+	roll_dodge_sound = "minecraft:entity.illusioner.mirror_move"
+	#A dash travels this share of the Roll Distance attribute, on top of the speed you already had.
+	#Range: 0.1 ~ 2.0
+	dash_distance_share = 0.7
+	#Ticks the dash step lasts. The settle animation after it takes about as long again.
+	#Range: 2 ~ 40
+	dash_ticks = 5
+	#Ticks from the dash starting during which every hit on you is dodged.
+	#Range: 0 ~ 40
+	dash_invulnerable_ticks = 3
+	#Seconds a charge takes to come back after a dash that was not turned into a roll.
+	#Range: 0.1 ~ 60.0
+	dash_cooldown_seconds = 1.3
+	#Ticks after the dash step ends during which a second press chains into the full roll.
+	#A press during the step itself is kept and the roll starts the moment the step ends.
+	#Range: 1 ~ 40
+	roll_chain_ticks = 10
+	#The full roll stops you attacking and using items for all but its last 3 ticks. The dash never does.
+	roll_locks_attack = false
+	#Sound event played when a dash starts.
+	dash_sound = "minecraft:entity.player.attack.sweep"
+	#Sound event played when an air step kicks off.
+	air_step_sound = "minecraft:entity.ender_dragon.flap"
+
+[nightmare_altar]
+	#Hostility levels a nightmare boss gains for every trait item placed on the altar.
+	#Most bosses in this pack scale health at a tenth of the normal rate, so the traits
+	#themselves are the real difficulty and this mostly moves the level shown over the boss.
+	#Range: 0 ~ 1000
+	levels_per_trait = 25
+	#Extra copies of everything the boss drops, per trait item placed on the altar.
+	#Range: 0 ~ 10
+	rolls_per_trait = 1
+	#How many of the altar's eight offering slots accept a trait item.
+	#Range: 1 ~ 8
+	max_traits = 8
+	#Every player within this many blocks of a dying boss is credited with beating it.
+	#Range: 8 ~ 256
+	credit_radius = 64
+	#Bosses that die into a second entity, written first>second. The nightmare carries over
+	#to the second phase, and killing the second phase counts as beating the first.
+	phase_successors = ["armageddon_mod:arion_tyrantofthe_emerald_wrath_ravager>armageddon_mod:arion_tyrant_of_the_emerald_wrath_soldat", "armageddon_mod:bringer_of_doom>armageddon_mod:bringer_of_doom_p_2", "armageddon_mod:sanghor_lord_of_blood>armageddon_mod:sanghor_lord_of_bloodp_2", "macabre:morphegor>macabre:morphegor_split", "soulsweapons:draugr_boss>soulsweapons:night_shade"]
+
+[boss_intake]
+	#Shortest time, in seconds, a boss can be taken from full health to dead. Each second it
+	#can lose at most that share of its max health, whoever is hitting it and with whatever.
+	#Player damage here multiplies without limit while boss health only adds up, so past the
+	#middle of the ladder every boss was dying to the first swing. This is the ceiling that
+	#makes the fight exist again without touching a single player stat: below it, everything
+	#about your build still counts; above it, more damage buys nothing.
+	#Healing the boss does refunds its budget, so a regenerating boss stays exactly as killable.
+	#Applies to the nightmare altar roster, their second phases and the Ender Dragon. 0 switches it off.
+	#Range: 0 ~ 3600
+	min_fight_seconds = 30
+	#How many seconds of budget a boss can bank while nobody is hitting it, so a slow heavy
+	#weapon is not punished against a fast one. 3 means one hit can never take more than a
+	#tenth of a boss with min_fight_seconds at 30.
+	#Range: 0.05 ~ 60.0
+	burst_seconds = 3.0
+	#Once you have beaten a boss, your hits ignore its ceiling, so farming it later is quick.
+	#Bosses summoned at the Nightmare Altar always keep the ceiling. Set false to keep it
+	#on every boss forever.
+	until_beaten = true
+	#Bosses that get their own shortest fight, as "entity id=seconds". The id is the boss's first
+	#phase; later phases use the same number. Every other boss uses min_fight_seconds.
+	#The bosses after Vaedric are slower than him, so they get a longer fight to make up for it.
+	per_boss_seconds = ["armageddon_mod:zoranth_newborn_of_the_zenith=45", "armageddon_mod:sanghor_lord_of_blood=40", "armageddon_mod:nyxaris_the_veil_of_oblivion=50", "minecraft:ender_dragon=60"]
+
+[progression_gates]
+	#Lock machines, gadgets and magic behind the boss keepers.
+	#An item in the tag linggango_tweaks:gated/<tier> cannot be taken out of a crafting grid,
+	#placed, used or equipped until the player holds that tier's keeper advancement.
+	#Creative players, spectators and fake players are never locked. Blocks already placed keep working.
+	enabled = true
+	#One gate per line, weakest first: tier|advancement|boss name translation key|optional gear item tags.
+	#The tier names the item tag linggango_tweaks:gated/<tier>.
+	gates = ["iron|armageddon_mod:the_iron_keeper|entity.armageddon_mod.the_iron_colossus|forge:iron_tools,forge:iron_armor", "gold|armageddon_mod:the_gold_keeper|entity.armageddon_mod.the_gobelin_lord|forge:golden_tools,forge:golden_armor", "emerald|armageddon_mod:the_emerald_keeper|entity.armageddon_mod.arion_tyrant_of_the_emerald_wrath_soldat|forge:emerald_tools,forge:emerald_armor", "diamond|armageddon_mod:the_diamond_keeper|entity.armageddon_mod.eldoraththe_ancient_builder|forge:diamond_tools,forge:diamond_armor", "netherite|armageddon_mod:the_netherite_keeper|entity.armageddon_mod.zoranththe_forgotten_one|forge:netherite_tools,forge:netherite_armor", "elvenite|armageddon_mod:the_elvenite_keeper|entity.armageddon_mod.the_elvenite_paladin|forge:elvenite_tools,forge:elvenite_armor", "voiderite|armageddon_mod:the_voiderite_keeper|entity.armageddon_mod.vaedricthe_fallen_wanderer|forge:voiderite_tools,forge:voiderite_armor", "cataclysm|armageddon_mod:the_cataclysm_keeper|linggango_tweaks.gate.boss.calamities", "blood|armageddon_mod:the_blood_keeper|entity.armageddon_mod.sanghor_lord_of_blood|forge:bloody_tools,forge:bloody_armor", "sun|armageddon_mod:the_sun_keeper|entity.armageddon_mod.zoranth_newborn_of_the_zenith|forge:helionite_tools,forge:helionite_armor"]
+	#Quest book chapters that stay dimmed and closed until a gate opens, one tier per line:
+	#tier|chapter file name,chapter file name. Chapters not listed are always open.
+	chapters = ["iron|act_2,goety,mahou_tsukai,immersive_engineering,modular_routers,enigmatic_scrolls,enigmatic_spellstones,composite_materials,research,primordal_caves,abyssal_chasm,magnetic_caves,toxic_caves,candy_cavity,forlorn_caves,celestial_enchantments,goety_foci,goety_gear,goety_world,goety_rites", "gold|act_3,thermal_series,create_new_age,enigmatic_charms,just_dire_things,saints_dragons,goety_rituals,goety_servants", "emerald|act_4,mekanism,mekanism_gear,mekanism_storage,powah,industrial_foregoing,ae2,biomancy,cognitin,advanced_progression,terramity_structures,terramity_arsenal,summonity,kilovetomboysr,lethality,goety_schools", "diamond|act_5,flux_networks,hostile_network,enigmatic_arsenal,the_undergarden,deeper_and_darker_2,goety_cataclysm", "netherite|act_6,mekanism_pro,c_celestisynth,goety_lichdom,goety_revelation", "elvenite|act_7,ad_astra", "voiderite|act_8,mekanism__this_is_to_go_even_further_beyond,mekanism_evolved_tiers", "cataclysm|act_9", "blood|act_10", "sun|act_11,false_prophets"]
+
+[damage_affinity]
+	#Weapons, spells and projectiles deal a damage type: slash, pierce, blunt, fire, frost,
+	#lightning, holy, dark, blood, nature or arcane. Mobs listed in the linggango_tweaks:weak_to/<type>
+	#entity tags take more from that type, mobs in linggango_tweaks:resists/<type> take less.
+	#Weapons are sorted by the linggango_tweaks:damage/<type> item tags, damage sources by the
+	#linggango_tweaks:kind/<type> damage type tags. Everything is data, the numbers are here.
+	enabled = true
+	#Damage multiplier against a weakness.
+	#Range: 1.0 ~ 10.0
+	weak = 1.25
+	#Against a weakness while the type is boosted: rain for lightning, hot places for fire,
+	#cold for frost, daylight for holy, darkness for dark, wounded targets for blood, poisoned
+	#targets for nature, the End or a full moon for arcane, unarmoured targets for slash, targets in
+	#the air for pierce, heavily armoured targets for blunt.
+	#Range: 1.0 ~ 10.0
+	weak_boosted = 1.5
+	#Damage multiplier against a resistance.
+	#Range: 0.0 ~ 1.0
+	resist = 0.75
+	#Against a resistance while the type is boosted. The same weather that makes a weakness
+	#bleed makes a resistance hold.
+	#Range: 0.0 ~ 1.0
+	resist_boosted = 0.5
+	#The first time a player hits a mob type's weakness or resistance with a type, the action
+	#bar names it once.
+	announce = true
+	#Player hits fill a status meter per damage type on the target. A full meter goes off: Hemorrhage for
+	#blood, Frostbite for frost, Rend for slash, and so on, each with its own effect. Bosses fill at half speed,
+	#take smaller bursts and are never stunned or rooted.
+	statuses = true
+	#Multiplier on how fast the meters fill. At 1.0 a normal sword fills an element meter in about five hits,
+	#a physical one in about nine.
+	#Range: 0.0 ~ 10.0
+	status_buildup = 1.0
+
+[mob_stages]
+	#Hold back tougher mobs until the nearest player has beaten the right boss.
+	#A mob in the entity tag linggango_tweaks:spawn_stage/<stage> does not spawn naturally near a
+	#player without that stage's advancement. The spawn goes to the other mobs of the biome instead.
+	#Spawners, structures, eggs, rituals and summons are never held back.
+	enabled = true
+	#One stage per line: stage|advancement. The stage names the tag linggango_tweaks:spawn_stage/<stage>.
+	#Earning the advancement prints linggango_tweaks.mob_stage.<stage> in chat.
+	stages = ["mid|armageddon_mod:the_emerald_keeper", "hard|minecraft:end/kill_dragon"]
+
+[invasions]
+	#Terraria style invasions: waves of themed mobs come for a player, a boss bar fills with
+	#every kill and a finale boss shows up at the end. Each one lives in data/<namespace>/invasions/<id>.json
+	#and unlocks with a boss advancement. Summon items start one on purpose.
+	enabled = true
+	#Chance at every nightfall that a player gets a random invasion they have unlocked. 0 turns random invasions off.
+	#Range: 0.0 ~ 1.0
+	random_chance = 0.08
+	#Days after any invasion before a random one can roll for that player again.
+	#Range: 0 ~ 1000
+	random_cooldown_days = 3
+	#Chance every real minute that a player in the End, after the dragon, gets an Erasure. 0 turns random Erasures off.
+	#Range: 0.0 ~ 1.0
+	erasure_chance = 0.05
+	#Days after an Erasure before another can roll for that player.
+	#Range: 0 ~ 1000
+	erasure_cooldown_days = 2
+	#Blocks around the centre of the End where an Erasure never starts on its own.
+	#Range: 0 ~ 100000
+	erasure_clearance = 400
+	#Seconds a player can stand in an Erasure storm without cover before Erosion starts.
+	#Range: 0 ~ 600
+	erosion_grace_seconds = 12
+	#Seconds of exposure for each further Erosion level (4 levels at most, 8% max health each).
+	#Range: 1 ~ 600
+	erosion_step_seconds = 20
+	#A solid block this many blocks above a player's head counts as cover from an Erasure storm.
+	#Range: 1 ~ 64
+	erosion_shelter_blocks = 8
+	#How far, in chunks, an Erasure storm looks for an anomaly structure to light up.
+	#Range: 8 ~ 400
+	anomaly_search_chunks = 100
+	#Blocks from an anomaly structure at which a player claims its bonus reward.
+	#Range: 8 ~ 256
+	anomaly_claim_radius = 40
+
+[trait_hunt]
+	#L2 Hostility hunting: traited mobs drop Hostile Remnants, Trait Lures call a pack carrying one trait,
+	#and every trait builds mastery as you kill mobs that carry it.
+	enabled = true
+	#Trait ranks on a killed mob per Hostile Remnant dropped, rounded up. A mob with Tank II and Speedy III has 5 ranks.
+	#Range: 1 ~ 100
+	ranks_per_remnant = 2
+	#Mobs a Trait Lure calls.
+	#Range: 1 ~ 8
+	lure_pack_size = 3
+	#Mastery points needed for each tier. A kill gives every trait on the mob its rank in points.
+	mastery_points = [30, 120, 400]
+	#Damage bonus per tier, averaged over the traits a mob carries: less damage from it, more damage to it.
+	mastery_bonus = [0.05, 0.1, 0.15]
+
+[wilds]
+	#Mobs in the entity tag linggango_tweaks:predators hunt the nearest player on sight, day or night.
+	#Tamed and baby ones leave you alone.
+	predators_hunt = true
+	#Max health multiplier for predators.
+	#Range: 1.0 ~ 10.0
+	predator_health_multiplier = 1.5
+	#Attack damage multiplier for predators.
+	#Range: 1.0 ~ 10.0
+	predator_damage_multiplier = 1.5
+	#Chance that a mob in linggango_tweaks:sunproof_candidates spawns without burning in daylight.
+	#Range: 0.0 ~ 1.0
+	sunproof_chance = 0.35
+	#Extra predators find players in the Overworld, day or night. Only predators that live in
+	#the biome they spawn in, so plains stay calm and forests do not. They wander off when nobody is near.
+	stalkers = true
+	#Seconds between tries per player.
+	#Range: 5 ~ 600
+	stalker_interval_seconds = 30
+	#No new predator while this many are already within 64 blocks.
+	#Range: 1 ~ 16
+	stalker_max_nearby = 2
+	#Chance per try.
+	#Range: 0.0 ~ 1.0
+	stalker_chance = 0.4
+	#After you kill a predator or a stalker, no new stalker comes for you for this many seconds.
+	#Range: 0 ~ 3600
+	stalker_breather_seconds = 240
+
+[stone_age]
+	#Logs cannot be broken without something that chops like an axe.
+	logs_need_axe = true
+	#Blocks that need a better tool cannot be broken with a weaker one. Flint tools
+	#(item tag linggango_tweaks:flint_tools) cannot break anything that needs a tool and chip when they try.
+	tool_limits = true
+	#Mining speed multiplier for flint tools.
+	#Range: 0.05 ~ 1.0
+	flint_speed_multiplier = 0.5
+
+[darkness]
+	#Overworld nights and caves are truly dark and the brightness slider does nothing. Night Vision still works.
+	#Visual only, spawning still uses the real light level.
+	enabled = true
+	#How much sky light a full moon gives back. A new moon gives none.
+	#Range: 0.0 ~ 1.0
+	moon_light = 0.3
+
+[caves]
+	#Hanging pointed dripstone can snap off above players who walk or mine under it.
+	stalactites = true
+	#Chance per check while a stalactite hangs over a player.
+	#Range: 0.0 ~ 1.0
+	stalactite_chance = 0.25
+	#Mining underground draws idle monsters toward the sound.
+	mining_noise = true
+	#How far the sound carries, in blocks.
+	#Range: 4 ~ 96
+	mining_noise_range = 32
+	#Cave gas explodes when a flame gets near it: a placed light, a lit item carried or thrown into it, flint and steel,
+	#or anything burning that flies or walks through it.
+	gas_pockets = true
+	#Stalkers also come for players underground, spawning out of sight in total darkness. Uses the wilds stalker timing.
+	cave_stalkers = true
+	#No new cave stalker while this many monsters are already within 32 blocks.
+	#Range: 1 ~ 16
+	cave_stalker_max_nearby = 3
+
+[arena_tiers]
+	#Sky Arena waves only pick mobs the fighting player has reached on the ladder.
+	#A mob held back by mob_stages is held back in the arena too, and so is a mob in the entity tag
+	#linggango_tweaks:arena_tier/<tier> until the player holds that tier's advancement.
+	#Creative and spectator players see every mob.
+	enabled = true
+	#One tier per line: tier|advancement. The tier names the tag linggango_tweaks:arena_tier/<tier>.
+	tiers = ["gold|armageddon_mod:the_gold_keeper", "emerald|armageddon_mod:the_emerald_keeper", "diamond|armageddon_mod:the_diamond_keeper", "dragon|minecraft:end/kill_dragon"]
+
+[item_balance]
+	#Cooldown on Brutality's The Cloud after it loads stored data back.
+	#Range: 0 ~ 3600
+	cloud_cooldown_seconds = 120
+
+[structure_templates]
+	#Vanilla keeps every structure piece it ever loaded in memory until the world closes. With this pack's
+	#structure mods that can pass several gigabytes. This keeps the most recently used ones up to the budget below
+	#and lets the rest go once nothing in the world still uses them. Takes effect on the next world load.
+	bounded_cache = true
+	#Memory budget for loaded structure pieces, in MB. 0 = a tenth of max memory, between 256 and 768.
+	#Range: 0 ~ 65536
+	cache_budget_mb = 0
+	#A structure piece used within this many seconds is never let go, even over budget.
+	#Range: 0 ~ 3600
+	min_idle_seconds = 30
+	#When structure pieces used within the time above push memory past this percent of the budget, the
+	#least recently used ones are let go anyway, as long as they sat unused for at least two seconds. They are loaded
+	#again from the same files if something needs them later.
+	#Range: 100 ~ 1000
+	hard_limit_percent = 125
+	#Loading a structure piece first looks for a saved copy in the world's generated folder. If the folder
+	#does not exist, remember that for a couple of seconds instead of asking the disk for every piece.
+	cache_generated_folder_check = true
+	#The first time a structure piece is needed in a session, the game unpacks its whole file into millions of
+	#small objects, builds the piece from them and throws them away. The big pieces are what causes the stutter
+	#while you walk into new land. With this on, each piece is also saved in a small ready-to-use form under
+	#local/linggango_tweaks/templates, and later sessions read that instead. A piece is read the normal way again
+	#whenever its file or one of the mods that change pieces while loading them is updated. Needs bounded_cache.
+	disk_cache = true
+	#Disk space the saved structure pieces may use, in MB. The least recently used ones are deleted past this.
+	#Range: 16 ~ 65536
+	disk_cache_max_mb = 1024
+	#Working out where a big structure starts only needs its size, but the game unpacks the whole piece to find it.
+	#With this on, sizes are remembered in local/linggango_tweaks/template_sizes.bin, keyed on the file's pack, size and
+	#date, so a piece that is not loaded is never opened just to measure it. Sizes are learned the first time a piece loads,
+	#or all at once by the structure step of the first launch setup.
+	size_index = true
+
+[world_generation]
+	#Writes the stone, water and lava of new chunks straight into the chunk instead of one block at a time
+	#through the full block setter. Same terrain, block for block.
+	fast_noise_fill = true
+
+[body_sounds]
+	#Thud when a player takes fall damage without a breakfall, using the roll landing sounds.
+	fall_thud = true
+	#Quiet clink of worn armor on each footstep, for players and mobs. Leather stays silent.
+	armor_clinks = true
+	#Soft rustle when walking through tall grass, flowers, crops and bushes.
+	#Anyone with footsteps turned on in the ambience config hears the footstep foliage sounds instead.
+	foliage_rustle = true
+
+[items]
+	#Hold the drop key to wind up and release to throw the item further. A quick tap drops it like vanilla.
+	charged_throw = true
+
+[end_director]
+	#Fill the End with the mobs of the roster below once the nearest player has beaten the dragon.
+	#The roster joins the End's own monster spawns at spawn time, so other spawn tuning cannot thin it out.
+	enabled = true
+	#The advancement the nearest player needs before the roster and the riders start.
+	advancement = "minecraft:end/kill_dragon"
+	#One mob per line: entity id|weight|min group|max group. Missing mods are skipped.
+	roster = ["eeeabsmobs:immortal_skeleton|6|1|2", "eeeabsmobs:immortal_archer|6|1|2", "eeeabsmobs:immortal_mage|4|1|1", "eeeabsmobs:immortal_shaman|3|1|1", "mythsandlegends:possessed_armor_archer|5|1|2", "adamsarsplus:void_mage|4|1|1", "traveloptics:fading_mage|4|1|1", "cataclysm:endermaptera|6|1|3", "minecraft:illusioner|3|1|1", "minecraft:phantom|10|1|2", "minecraft:vex|5|2|4", "somakespells:ender_ghost|4|1|1"]
+	#Chance that a natural spawn of a mount below comes with a rider.
+	#Range: 0.0 ~ 1.0
+	rider_chance = 0.35
+	#Mobs that can carry a rider in the End.
+	rider_mounts = ["minecraft:phantom", "minecraft:vex"]
+	#Riders, one per line: entity id|weight. Pick ranged mobs and casters, a melee rider cannot reach anything.
+	riders = ["minecraft:skeleton|5", "eeeabsmobs:immortal_archer|4", "mythsandlegends:possessed_armor_archer|3", "minecraft:pillager|3", "minecraft:illusioner|2", "minecraft:witch|2", "adamsarsplus:void_mage|2", "traveloptics:fading_mage|2"]
+	#Draw mobs in the entity tag linggango_tweaks:erased as pale glowing ghosts while they are in the End.
+	#Only the client reads this.
+	erased_look = true
+	#How much white is laid over an erased mob. 0 shows the mob untouched, 1 hides its texture.
+	#Range: 0.0 ~ 1.0
+	erased_strength = 0.4
+
+[chunk_saving]
+	#Clean up chunks you left behind a few at a time instead of all in one tick, so flying fast does not stutter.
+	#If more than 2000 chunks are waiting they are all cleaned up at once, like vanilla. Server.
+	smooth_unloads = true
+	#Milliseconds per tick spent cleaning up chunks you left behind. Lower is smoother, higher clears the queue faster.
+	#Range: 1 ~ 50
+	unload_budget_ms = 5
+	#Save chunks that never stop changing, like farms and machines, once they have gone unsaved for too long.
+	#A few are saved per tick so it never lands as one stutter. Server.
+	busy_chunk_saves = true
+	#Longest a changed chunk may go without being saved. This is the most a crash can lose.
+	#Range: 10 ~ 600
+	busy_chunk_max_age_seconds = 120
+	#The five minute autosave stops saving every changed chunk at once; busy_chunk_saves keeps them fresh instead.
+	#Players, mobs and world data still save as normal, and /save-all, backups and leaving the world still save everything.
+	#Does nothing while busy_chunk_saves is off. Server.
+	spread_autosave = true
+
+[tech_defense]
+	#Share of a mob's max health added to every hit from a damage type in the linggango_tweaks:tech_defense tag
+	#(Immersive Engineering tesla coil and turrets by default). Flat turret damage never grows with difficulty, mob
+	#levels or hardmode, so without this a defended base stops mattering. Players, tamed pets and bosses are skipped. 0 turns it off.
+	#Range: 0.0 ~ 1.0
+	max_health_share = 0.05
+
+[elder_guardian]
+	#Give the Elder Guardian its boss fight: sweeping beam, spike volley, ram, tidal pull, enrage at half HP,
+	#a boss bar, and Mining Fatigue only on players it is fighting.
+	enabled = true
+	#Base max health of the Elder Guardian while the fight is enabled. Vanilla is 80.
+	#Range: 1.0 ~ 100000.0
+	max_health = 300.0
+
+[placement]
+	#Small blocks like flowers, torches, buttons and levers share one block space, up to four at a time.
+	#Place one beside another and both shift aside. A torch, lever or button also fits in the free space beside a fence, wall, pane or gate post.
+	shared_spaces = true
+	#Two different slabs can fill one block, like an oak bottom with a stone top. Works with vertical slabs too.
+	mixed_slabs = true
+
+[player_speed]
+	#Player speed above this counts for less. Sprinting with no gear is 0.13.
+	#Range: 0.05 ~ 10.0
+	soft_cap = 0.17
+	#Share of the speed above soft_cap that still counts. 1 turns the cap off.
+	#Range: 0.0 ~ 1.0
+	share_above = 0.25
+
+[guardians]
+	#Opening a structure chest for the first time can wake a guardian that locks the chest until it dies.
+	enabled = true
+	#Chance per unopened structure chest that a guardian wakes up.
+	#Range: 0.0 ~ 1.0
+	chance = 0.05
+	#Blocks between two guardian spawns in the same dimension. Remembers the last 32 spawns until the server restarts.
+	#Range: 0 ~ 4096
+	min_distance = 96
+	#Multiplier on every guardian's health.
+	#Range: 0.1 ~ 100.0
+	health_multiplier = 1.0
+	#Multiplier on every guardian's damage.
+	#Range: 0.1 ~ 100.0
+	damage_multiplier = 1.0
+	#Extra health and damage multiplier for guardians once Armageddon hardmode is on.
+	#Range: 1.0 ~ 100.0
+	hardmode_multiplier = 1.5
+	#Loot tables that never wake a guardian. An entry ending in * matches every table starting with it.
+	blocked_loot_tables = ["minecraft:chests/spawn_bonus_chest", "minecraft:chests/jungle_temple_dispenser"]
+
+[gun_traits]
+	#The Adaptive trait cuts repeated hits of one damage type a little more each hit, without limit.
+	#A gun only has one damage type and fires fast, so its damage went to nothing in seconds.
+	#Gun hits never drop below this share of their damage because of Adaptive. 0 switches it off.
+	#Range: 0.0 ~ 1.0
+	gun_adaptive_floor = 0.5
+
+[spell_mobs]
+	#Once Armageddon hardmode is on, newly spawned mobs can roll Iron's spells. Bosses, summons and owned mobs never do.
+	enabled = true
+	#Chance a mob rolls spells when it spawns in hardmode.
+	#Range: 0.0 ~ 1.0
+	chance = 0.125
+	#Chance a spellcasting mob drops one ink when it dies, by any cause.
+	#Range: 0.0 ~ 1.0
+	ink_chance = 0.2
+	#Weights for common, uncommon, rare, epic, legendary. Picks both the ink rarity and the rarity of each rolled spell.
+	rarity_weights = [30, 15, 35, 7, 13]
+	#L2 Hostility mob levels per extra spell level. Spells start at level 1 and never pass their max level.
+	#Range: 1 ~ 10000
+	levels_per_spell_level = 25
+	#Mob spell cooldown as a multiple of the spell's player cooldown.
+	#Range: 0.1 ~ 100.0
+	cooldown_multiplier = 2.0
+	#Spell ids mobs never roll. Disabled spells and Ars proxy spells are always skipped, and any spell caught summoning a mob is skipped until restart.
+	excluded_spells = ["irons_spellbooks:recall", "irons_spellbooks:portal", "irons_spellbooks:pocket_dimension", "irons_spellbooks:planar_sight", "irons_spellbooks:touch_dig", "irons_spellbooks:wololo", "irons_spellbooks:sacrifice", "irons_spellbooks:summon_ender_chest", "irons_spellbooks:summon_horse", "irons_spellbooks:summon_polar_bear", "irons_spellbooks:summon_swords", "irons_spellbooks:summon_vex", "irons_spellbooks:raise_dead", "refined_mod:summon_wolves", "somakespells:summon_drowned", "gtbcs_geomancy_plus:solar_chorus", "traveloptics:astral_sense", "traveloptics:axe_of_the_doomed", "traveloptics:call_forth_the_dead_king", "traveloptics:conjure_void_tomes", "traveloptics:cursed_revenants", "traveloptics:echo_of_the_abyss", "traveloptics:eternal_sentinel", "traveloptics:herald_of_acropolis", "traveloptics:ignited_onslaught", "traveloptics:magnetron_deployment", "traveloptics:mechanized_predator", "traveloptics:nocturnal_swarm", "traveloptics:primal_pack", "traveloptics:primordial_steed", "traveloptics:sticky_steed_summon", "traveloptics:sword_of_the_ancients", "traveloptics:the_forgotten_beast"]
+
+[chunk_sending]
+	#Send chunks to each player a few per tick, nearest and facing first, instead of every loaded chunk at once.
+	#Keeps joining, teleporting and fast flying from flooding the connection. Server.
+	queue_chunk_sends = true
+	#Chunks sent to one player per tick. Singleplayer sends three times this.
+	#Range: 1 ~ 256
+	chunks_per_tick = 15
+	#Chunks sent per tick to all players together. When more than this are waiting, players share it evenly, at least one each.
+	#Range: 1 ~ 4096
+	chunks_per_tick_all_players = 80
+	#Send a map in an item frame only to players who can see that frame, and send it the moment they first see it.
+	#Vanilla pushes every framed map to everyone in the dimension twice a second. Server.
+	framed_maps_to_watchers_only = true
+
+[crash_guards]
+	#Write an error to the log instead of crashing when: a registry entry is still pointed at after its mod was removed,
+	#a feature throws while a chunk generates, a structure's start pool is missing, or a mod adds an entity from the wrong thread.
+	log_instead_of_crash = true
+	#When a command fails with an error, write the whole error to the log and show its first lines when hovering the chat message.
+	#Vanilla only says an unexpected error occurred.
+	log_command_errors = true
+
+[connection]
+	#Remove the 1 MiB cap on mod sync payloads and the 8 MiB cap on a single packet. A pack this size can pass both on login.
+	#Also lets a packet over 2 MiB after compression be sent, which the other side accepts when Krypton has permitOversizedPackets on.
+	#Has to be on for both the client and the server. Packets over half a vanilla cap are named once in the log with their size.
+	lift_packet_limits = true
+	#Seconds a player may take to log in before the server drops them. Vanilla 30. Server.
+	#Range: 30 ~ 600
+	login_timeout_seconds = 120
+	#Seconds a connection may stay silent before it is dropped, so a client that freezes while loading is not kicked. Vanilla 30.
+	#The server side is read once at startup.
+	#Range: 30 ~ 600
+	read_timeout_seconds = 60
+	#Stay connected when a chat message fails its signature check instead of leaving the server. Client.
+	ignore_chat_validation = true
+
+[entity_ticking]
+	#Every mob, item and player checks each block it touches for water, lava or modded fluids every tick. When none of the
+	#16x16x16 sections around it holds any fluid at all, skip the block by block check. Same result, no lookups.
+	skip_dry_fluid_checks = true
+
+[structure_grid]
+	#Place overworld structures on one shared grid instead of each set rolling its own spacing.
+	#Every cell gets at most one structure, picked from everything that fits the biome there,
+	#so density is one number and every mod gets a fair turn. Sets listed in native_sets,
+	#boss arenas with their own placement types and strongholds keep the sparse_structures spread.
+	#Only changes chunks that have not generated yet.
+	enabled = true
+	#Size of a surface cell in chunks. One surface structure per cell at most.
+	#Halving it gives four times as many structures.
+	#Range: 4 ~ 256
+	surface_cell_chunks = 20
+	#Size of an underground cell in chunks, for dungeons, mines and anything below the surface.
+	#Range: 4 ~ 256
+	underground_cell_chunks = 16
+	#Share of cells that roll a big structure from major_structures instead of a small one,
+	#once you are major_ramp_blocks from the world origin. 0.2 = one cell in five.
+	#Range: 0.0 ~ 1.0
+	major_share = 0.2
+	#Distance from the world origin, in blocks, over which major_share fades in.
+	#Near spawn almost every cell is a small structure, so the first trips do not hand out big loot.
+	#Range: 0 ~ 1000000
+	major_ramp_blocks = 1500
+	#Structures that count as big: castles, dungeons, temples and other loot-heavy sites.
+	#A structure id, its set id, or a pattern with *. Everything else is small.
+	#The default list is every grid structure measured at 50x50 blocks or more, or 15 pieces or more.
+	major_structures = ["adamsarsplus:frozen_library", "adamsarsplus:nimbostratic_ruins", "adamsarsplus:overgrown_barracks", "ars_additions:arcane_library", "ars_nouveau:guardian_wilden_den", "ati_structures:ancient_temple", "ati_structures:arachnid_dwelling", "ati_structures:desert_outpost", "ati_structures:granite_fort", "ati_structures:herobrine_stronghold", "ati_structures:ice_tribe", "ati_structures:jungle_grotto", "ati_structures:jungle_settlement", "ati_structures:lighthouse", "ati_structures:manor", "ati_structures:marble_chateau", "ati_structures:nomadic_camp", "ati_structures:old_fort", "ati_structures:overgrown_outpost", "ati_structures:spider_nest", "ati_structures:tavern", "ati_structures:underground_monument", "ati_structures:villager_inn", "ati_structures:warden_monument", "ati_structures:woodland_keep", "betterdungeons:spider_dungeon", "betterdungeons:zombie_dungeon", "born_in_chaos_v1:clown_caravan_plains", "bosgoety:raider_camp", "boslm:frosted_fjorn", "boslm:overgrown_site", "darkermagic:old_mage_house", "dungeoncrawl:dungeon", "dungeonnowloading:labyrinth", "dungeonnowloading:temple_of_duality", "dungeons_arise:aviary", "dungeons_arise:bandit_towers", "dungeons_arise:ceryneian_hind", "dungeons_arise:desert_hall", "dungeons_arise:greenwood_pub", "dungeons_arise:infested_temple", "dungeons_arise:keep_kayra", "dungeons_arise:kisegi_sanctuary", "dungeons_arise:mechanical_nest", "dungeons_arise:mining_complex", "dungeons_arise:plague_asylum", "dungeons_arise:typhon", "dungeons_arise_seven_seas:corsair_corvette", "dungeons_arise_seven_seas:pirate_junk", "dungeons_arise_seven_seas:unicorn_galleon", "eeeabsmobs:coreforge_ruins", "goety:crypt", "goety:ominous_blacksmith", "goety:royal_tribute", "goety:ruined_monastery", "goety:spider_den", "goety:wrecked_mansion", "goetyawaken:chaos_prison", "goetyawaken:gauntlet_of_howling", "goetyawaken:glacial_ghost_house", "goetyawaken:greatsword_burial_site", "goetyawaken:mirage", "goetyawaken:nocturnal_rite", "goetyawaken:secluded_cottage", "goetyawaken:shelter", "goetyawaken:the_mausoleum", "idas:ancient_mines", "idas:ancient_portal/ancient_portal", "idas:beekeepers_house", "idas:castle", "idas:collectors_museum", "idas:desert_pyramid", "idas:iceandfire/dread_citadel", "idas:mason_house", "idas:nexus", "idas:pillager_fortress", "idas:sunken_ship/sunken_ship", "idas:tinkers_citadel", "idas:tinkers_workshop", "idas:windswept_shrine", "lost_architects:artificers_workshop", "lost_architects:brawlers_guild", "minecraft:mansion", "minecraft:monument", "minecraft:trail_ruins", "mos:atlantis_tribune", "mos:long_ship", "mss:arena", "mss:diorite_house", "mss:large_tower", "mss:volcano", "mss:white_house", "mtr:desert_temple", "mtr:jungle_temple", "mtr:ocean_temple", "mvs:cathedral", "mvs:large_warped_tower", "mythsandlegends:ancient_vestiges", "saintsdragons:ignivorus_roost", "soulsweapons:cathedral_of_resurrection", "species:spectralibur_chamber", "structory:abandoned_chapel", "terramity:infested_laboratory", "terramity:overgrown_facility", "terramity:trial_spire"]
+	#Sets that stay off the grid and keep their own placement with the sparse_structures spread.
+	#Villages stay native so there is always somewhere to rest, boss arenas so progression finds them.
+	#A set id, a structure id in the set, or a namespace wildcard.
+	native_sets = ["minecraft:villages", "biomeswevegone:villages", "joshie:village_ocean", "alexscaves:*", "bosses_of_mass_destruction:*", "fdbosses:*", "block_factorys_bosses:*", "legendary_monsters:*", "irons_spellbooks:*", "mowziesmobs:*", "cataclysm:*", "ae2:*"]
+	#How often a structure is picked compared to the others, one 'id=multiplier' per line.
+	#A structure id, its set id, or a pattern with *. 0 takes it off the grid entirely.
+	#* matches anything, so mss:tree* covers every Soaring Structures tree. First matching line wins.
+	weights = ["mss:tree*=0.2", "mvs:*tree*=0.2", "mss:*=0.5"]
+
+[threat]
+	#Hostile mobs hurt by more than one attacker go for whoever dealt them the most damage over the last
+	#memory_seconds instead of whoever hit last. Summons, pets and allies count as attackers in their own right,
+	#so one of them can hold a mob. Bosses with their own targeting logic, owned minions, neutral mobs and the
+	#entity tag linggango_tweaks:threat_ignore keep their own targeting. Also switches off Provocation and Baiting.
+	enabled = true
+	#How long damage counts toward threat. It fades away linearly over this time.
+	#Range: 1 ~ 600
+	memory_seconds = 30
+	#Provocation: extra threat per level on top of the damage dealt, so level 3 at 0.75 counts every hit 3.25 times.
+	#Range: 0.0 ~ 10.0
+	provocation_per_level = 0.75
+	#Baiting: blocks of radius per enchantment level.
+	#Range: 1 ~ 32
+	baiting_radius_per_level = 5
+	#Baiting: ticks before the same player can bait again.
+	#Range: 0 ~ 12000
+	baiting_cooldown_ticks = 200
+
+[bone_meal]
+	#Bone meal also grows sugar cane and cactus by one block (up to three tall), nether wart by one stage and chorus flowers by one step of their natural growth.
+	universal = true
+
+[summon_ladder]
+	#Extra base health a player's spell summon gets for each boss keeper on the ladder above
+	#that its owner holds. Iron's Spellbooks and every addon set a summon's health from the spell
+	#level alone, so without this a summon from the first act has the same body at the last boss.
+	#At the default 0.4 and ten keepers, the last keeper makes a summon five times as tough.
+	#Set to 0 to turn it off.
+	#Range: 0.0 ~ 100.0
+	health_per_keeper = 0.4
+	#Flat armour a player's spell summon gets for each boss keeper its owner holds.
+	#Set to 0 to turn it off.
+	#Range: 0.0 ~ 1000.0
+	armor_per_keeper = 3.0
+

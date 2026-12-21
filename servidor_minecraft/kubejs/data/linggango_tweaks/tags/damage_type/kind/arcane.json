@@ -1,0 +1,101 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "alexsmobs:farseer",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:spell",
+      "required": false
+    },
+    {
+      "id": "brutality:dematerialize",
+      "required": false
+    },
+    {
+      "id": "brutality:last_prism",
+      "required": false
+    },
+    {
+      "id": "celestial_core:magic",
+      "required": false
+    },
+    {
+      "id": "celestisynth:erasure",
+      "required": false
+    },
+    {
+      "id": "celestisynth:pulsation",
+      "required": false
+    },
+    {
+      "id": "goety:dismissed",
+      "required": false
+    },
+    {
+      "id": "goety:magic_bolt",
+      "required": false
+    },
+    {
+      "id": "goety:summon",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:dragon_breath_pool",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:ender_magic",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:evocation_magic",
+      "required": false
+    },
+    {
+      "id": "l2archery:arrow-bypass_armor-bypass_magic",
+      "required": false
+    },
+    {
+      "id": "l2archery:arrow-bypass_magic",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:gravity",
+      "required": false
+    },
+    {
+      "id": "lethality:hex_flames",
+      "required": false
+    },
+    {
+      "id": "minecraft:dragon_breath",
+      "required": false
+    },
+    {
+      "id": "minecraft:indirect_magic",
+      "required": false
+    },
+    {
+      "id": "minecraft:magic",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:magic_damage_bypass_cooldown",
+      "required": false
+    },
+    {
+      "id": "terramity:divergent",
+      "required": false
+    },
+    {
+      "id": "traveloptics:nullflare_blast",
+      "required": false
+    },
+    {
+      "id": "traveloptics:reversal",
+      "required": false
+    }
+  ]
+}

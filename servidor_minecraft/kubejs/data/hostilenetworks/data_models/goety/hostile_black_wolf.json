@@ -1,0 +1,29 @@
+{
+  "entity": "goety:hostile_black_wolf",
+  "name": "entity.goety.hostile_black_wolf",
+  "gui_scale": 1.0,
+  "gui_x_offset": 0.0,
+  "gui_y_offset": 0.0,
+  "gui_z_offset": 0.0,
+  "sim_cost": 256,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "item": "hostilenetworks:overworld_prediction"
+  },
+  "fabricator_drops": [
+    {
+      "item": "minecraft:iron_nugget",
+      "count": 16
+    },
+    {
+      "item": "minecraft:chain",
+      "count": 16
+    },
+    {
+      "item": "goety:savage_tooth",
+      "count": 16
+    }
+  ]
+}

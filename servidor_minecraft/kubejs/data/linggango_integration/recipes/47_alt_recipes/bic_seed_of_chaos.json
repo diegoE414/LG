@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:nether_wart"
+    },
+    {
+      "item": "minecraft:fermented_spider_eye"
+    },
+    {
+      "item": "minecraft:ender_pearl"
+    },
+    {
+      "item": "born_in_chaos_v1:spiritual_dust"
+    }
+  ],
+  "result": {
+    "item": "born_in_chaos_v1:seedof_chaos"
+  }
+}

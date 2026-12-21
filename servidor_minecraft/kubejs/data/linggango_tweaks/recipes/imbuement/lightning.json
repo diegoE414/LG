@@ -1,0 +1,40 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:glass_bottle"
+    },
+    [
+      {
+        "item": "minecraft:lightning_rod"
+      },
+      {
+        "item": "irons_spellbooks:lightning_bottle"
+      },
+      {
+        "item": "cataclysm:essence_of_the_storm"
+      },
+      {
+        "item": "thermal:lightning_charge"
+      }
+    ],
+    [
+      {
+        "item": "minecraft:lightning_rod"
+      },
+      {
+        "item": "irons_spellbooks:lightning_bottle"
+      },
+      {
+        "item": "cataclysm:essence_of_the_storm"
+      },
+      {
+        "item": "thermal:lightning_charge"
+      }
+    ]
+  ],
+  "result": {
+    "item": "linggango_tweaks:lightning_imbuement",
+    "count": 2
+  }
+}

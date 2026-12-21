@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "linggango_tweaks:hostile_core"
+    },
+    {
+      "item": "linggango_tweaks:hostile_core"
+    },
+    {
+      "item": "l2hostility:miracle_powder"
+    }
+  ],
+  "result": {
+    "item": "fallen_traits:transcendent_dust",
+    "count": 2
+  }
+}

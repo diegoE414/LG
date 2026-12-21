@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:birch_forest",
+    "minecraft:old_growth_birch_forest",
+    {
+      "id": "lithoform:birch_carr",
+      "required": false
+    },
+    {
+      "id": "lithoform:aspen_grove",
+      "required": false
+    }
+  ]
+}

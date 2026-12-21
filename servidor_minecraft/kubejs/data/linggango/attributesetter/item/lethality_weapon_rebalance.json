@@ -1,0 +1,60 @@
+{
+  "lethality:nightfall": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 32,
+      "operation": "ADDITION"
+   }
+  ],
+
+  "lethality:gamblers_blade": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 11,
+      "operation": "ADDITION"
+   }
+  ],
+
+  "lethality:midas_touch": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 23,
+      "operation": "ADDITION"
+   }
+  ],
+   "lethality:vehemence": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 8,
+      "operation": "ADDITION"
+   }
+  ],
+  "lethality:grievance": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 5,
+      "operation": "ADDITION"
+   }
+  ],
+  "lethality:real_knife": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 18,
+      "operation": "ADDITION"
+   }
+  ],
+  "lethality:hf_meowrasama": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 14,
+      "operation": "ADDITION"
+   }
+  ],
+  "lethality:horseless_headless_horsemanns_headtaker": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": -6,
+      "operation": "ADDITION"
+   }
+  ]
+}

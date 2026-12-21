@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "linggango_tweaks:block/base_ports/fluid_input"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "entity": "goety:crone",
+  "name": "The Crone",
+  "tier": 3,
+  "phases": [
+    {
+      "name": "Weak spots",
+      "tips": [
+        "Weak to Fire and Pierce, resists Arcane and Nature.",
+        "A weakness takes 25 percent more, a resistance 25 percent less. The right weather or place makes it 50."
+      ]
+    },
+    {
+      "name": "How it fights",
+      "tips": [
+        "Every hit you land on it pricks you back for 2 damage, 4 on Hard. Big hits are better than many small ones.",
+        "It throws brews: poison, slowness, weakness, curses, sapping, freezing and worse. Keep a cure ready and do not stand in the clouds.",
+        "Get more than 16 blocks away or break line of sight and it teleports right next to you.",
+        "Below a quarter health it throws twice as fast. Finish it quickly from there."
+      ]
+    },
+    {
+      "name": "Tricks",
+      "tips": [
+        "A single hit of 15 or more makes it drink its potions twice as fast for 15 seconds. Spread your damage if it keeps healing.",
+        "It heals raiders near it. Kill the other witches first."
+      ]
+    },
+    {
+      "name": "Parry and dodge",
+      "tips": [
+        "Parry (F) cancels a hit and everything it would put on you, but a boss never staggers from it. Parry to survive, not to punish.",
+        "A red ring is a heavy hit: it cannot be parried, dash or roll (R) through it. A blue ring is the opposite: rolling fails, parry it."
+      ]
+    },
+    {
+      "name": "Not recommended",
+      "tips": [
+        "Below 10 health it ignores most magic damage and cactus or berry bush tricks. Finish it with a weapon."
+      ]
+    }
+  ]
+}

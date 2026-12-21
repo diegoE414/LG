@@ -1,0 +1,17 @@
+{
+  "type": "mekanism:purifying",
+  "chemicalInput": {
+    "amount": 1,
+    "gas": "mekanism:oxygen"
+  },
+  "itemInput": {
+    "amount": 2,
+    "ingredient": {
+      "item": "create:crushed_raw_lead"
+    }
+  },
+  "output": {
+    "count": 3,
+    "item": "mekanism:clump_lead"
+  }
+}

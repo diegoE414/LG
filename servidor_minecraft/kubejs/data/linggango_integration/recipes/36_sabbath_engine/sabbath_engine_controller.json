@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SSS",
+    "SCS",
+    "SSS"
+  ],
+  "key": {
+    "S": {
+      "item": "goety:crypt_bricks"
+    },
+    "C": {
+      "item": "goety:dark_altar"
+    }
+  },
+  "result": {
+    "item": "linggango_tweaks:sabbath_engine",
+    "count": 1
+  }
+}

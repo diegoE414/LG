@@ -1,0 +1,39 @@
+{
+  "structureId": "linggango_integration:sanguine_alembic",
+  "ticks": 100,
+  "inputs": [
+    {
+      "type": "linggango_tweaks:input/consume",
+      "ingredient": {
+        "type": "linggango_tweaks:item",
+        "item": "minecraft:gilded_blackstone",
+        "count": 1
+      }
+    },
+    {
+      "type": "linggango_tweaks:input/consume",
+      "ingredient": {
+        "type": "linggango_tweaks:fluid",
+        "fluid": "bloodmagic:life_essence_fluid",
+        "amount": 200
+      }
+    },
+    {
+      "type": "linggango_tweaks:input/consume",
+      "ingredient": {
+        "type": "linggango_tweaks:energy",
+        "amount": 5000
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "type": "linggango_tweaks:output/simple",
+      "ingredient": {
+        "type": "linggango_tweaks:item",
+        "item": "minecraft:gold_nugget",
+        "count": 9
+      }
+    }
+  ]
+}

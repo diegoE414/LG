@@ -1,0 +1,64 @@
+{
+  "entity": "armageddon_mod:bringer_of_doom",
+  "name": "Bringer of Doom",
+  "tier": 7,
+  "aliases": [
+    "armageddon_mod:bringer_of_doom_p_2",
+    "armageddon_mod:bo_d_meteor",
+    "armageddon_mod:harmful_schulk_projectile"
+  ],
+  "final": "armageddon_mod:bringer_of_doom_p_2",
+  "phases": [
+    {
+      "name": "Weak spots",
+      "tips": [
+        "Weak to Holy and Pierce, resists Dark.",
+        "A weakness takes 25 percent more, a resistance 25 percent less. The right weather or place makes it 50."
+      ]
+    },
+    {
+      "name": "On the ground",
+      "tips": [
+        "It opens by blinding everyone within 15 blocks with Darkness and slowing them. Know where the arena walls are before it goes dark.",
+        "The slam knocks you up and stops you mining for eight seconds. Keep your feet on flat ground.",
+        "Its sweeps reach 8 to 12 blocks. It freezes before each one, and that freeze is your cue to dash.",
+        "One attack lifts everyone within 12 blocks into the air for six seconds. Have a way to land: slow falling, a totem, or a feather."
+      ]
+    },
+    {
+      "name": "In the sky",
+      "tips": [
+        "When it dies it comes back flying, and while it flies it cannot be hurt at all. Stop shooting.",
+        "About every forty seconds it lands and kneels for ten seconds. That is the only time it takes damage. Save everything for that window.",
+        "In the air it rains meteors, fires shulker bolts and calls zombies, skeletons and wither skeletons. Clear the mobs, keep moving, and stand under something solid when meteors fall.",
+        "Its shockwaves come in rings, 8 then 12 then 15 blocks. Start running outward as soon as the first one lands."
+      ]
+    },
+    {
+      "name": "Parry and dodge",
+      "tips": [
+        "Parry (F) cancels a hit and everything it would put on you, but a boss never staggers from it. Parry to survive, not to punish.",
+        "A red ring is a heavy hit: it cannot be parried, dash or roll (R) through it. A blue ring is the opposite: rolling fails, parry it.",
+        "Nothing it does directly takes more than half your health in one hit. That first hit is your warning to get out."
+      ]
+    },
+    {
+      "name": "Hostility traits",
+      "tips": [
+        "Hostility level 240: +48% health and +79% damage over its base. Once your own level passes 120 it climbs with you, and every death drops your level by a third.",
+        "On the ground it is Repelling: it shoves you away within 10 blocks. Melee keeps getting pushed out, so bows, guns and spells do the work here.",
+        "Speedy V: more than twice your speed. Nobody outruns it, so parry and dash.",
+        "Regenerating IV: 4% of its health back every second. Chip damage never wins this. A Cursed Blade or an Arrow of Cursed is the only thing that stops the healing.",
+        "One landed hit gives Slowness III, Wither III, Soul Burning III, Frost and 18 seconds of blindness, and eats durability off two armour pieces. Parry every hit you can.",
+        "Adaptive II: it takes 10% less each time the same kind of damage lands, remembering two kinds. Alternate melee and magic.",
+        "In the sky it swaps to Grenade V: five exploding homing bullets at a time. It heals 5% a second the whole time it flies, so the kneel is the whole fight."
+      ]
+    },
+    {
+      "name": "Not recommended",
+      "tips": [
+        "Poison, wither, weakness, Void Flame and thrown potions do nothing. Neither do fire, explosions or wither skulls."
+      ]
+    }
+  ]
+}

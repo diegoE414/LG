@@ -1,0 +1,46 @@
+{
+  "type": "create:mechanical_crafting",
+  "acceptMirrored": false,
+  "pattern": [
+    "ABCA",
+    "DSE ",
+    " FGD",
+    "AHIA"
+  ],
+  "key": {
+    "S": {
+      "item": "minecraft:echo_shard"
+    },
+    "A": {
+      "item": "thermal:enderium_ingot"
+    },
+    "B": {
+      "item": "immersiveengineering:heavy_engineering"
+    },
+    "C": {
+      "item": "create:precision_mechanism"
+    },
+    "D": {
+      "item": "mekanism:elite_control_circuit"
+    },
+    "E": {
+      "item": "mekanism:alloy_atomic"
+    },
+    "F": {
+      "item": "ae2:engineering_processor"
+    },
+    "G": {
+      "item": "industrialforegoing:machine_frame_advanced"
+    },
+    "H": {
+      "item": "createaddition:electric_motor"
+    },
+    "I": {
+      "item": "ad_astra:desh_ingot"
+    }
+  },
+  "result": {
+    "count": 1,
+    "item": "linggango_tweaks:fading_shard_of_compressed_mana"
+  }
+}

@@ -1,0 +1,29 @@
+#Characters revealed per second. Around 220 keeps up with normal aiming.
+typewriterSpeed = 220.0
+#Dip the overlay's opacity for a moment when the target changes, so the new
+#content fades in rather than replacing the old one on a single frame.
+swapFade = true
+#Multiplier on how fast the entrance plays. Higher is faster.
+entranceSpeed = 0.95
+#Scale the overlay starts at. 1.0 disables the zoom part of the entrance.
+entranceScale = 0.94
+#Head start, in entrance progress, that each line has over the next one.
+staggerStep = 0.12
+#Let each line settle into place a moment after the one above it.
+stagger = true
+#Drain health hearts and armour icons towards their new value instead of
+#snapping. Progress bars are already eased by the overlay and ignore this.
+smoothValues = true
+#Reveal the text left to right instead of showing it all at once.
+#It restarts whenever you look at something new, and never delays the box itself.
+typewriter = false
+#Fade, rise and scale the overlay in when it appears, and reverse that when it goes.
+#Needs overlay.animation on in beryl-client.toml, which is the master switch.
+entrance = true
+#How many ticks the swap dip takes to recover.
+swapFadeTicks = 3.0
+#Fraction of the remaining distance covered per tick. Higher snaps sooner.
+smoothValuesSpeed = 0.25
+#How far, in pixels, the overlay rises from as it appears.
+entranceRise = 5.0
+

@@ -1,0 +1,12 @@
+{
+  "id": "coven_retort_item",
+  "name": "Coven Retort Item Port",
+  "controllerIds": [
+    "linggango_tweaks:coven_retort"
+  ],
+  "type": "linggango_tweaks:item",
+  "config": {
+    "rows": 2,
+    "columns": 4
+  }
+}

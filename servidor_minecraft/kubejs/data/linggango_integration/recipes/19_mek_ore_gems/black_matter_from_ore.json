@@ -1,0 +1,28 @@
+{
+  "type": "mekanism:enriching",
+  "conditions": [
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "forge:ores/black_matter"
+      }
+    },
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "forge:gems/black_matter"
+      }
+    }
+  ],
+  "input": {
+    "ingredient": {
+      "tag": "forge:ores/black_matter"
+    }
+  },
+  "output": {
+    "count": 2,
+    "item": "terramity:black_matter"
+  }
+}

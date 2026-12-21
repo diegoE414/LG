@@ -1,0 +1,1025 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "ad_astra:star_crawler",
+      "required": false
+    },
+    {
+      "id": "ad_astra:zombified_mogler",
+      "required": false
+    },
+    {
+      "id": "ad_astra:zombified_pygro",
+      "required": false
+    },
+    {
+      "id": "adamsarsplus:cade",
+      "required": false
+    },
+    {
+      "id": "adamsarsplus:frost_mage",
+      "required": false
+    },
+    {
+      "id": "alexscaves:candicorn",
+      "required": false
+    },
+    {
+      "id": "alexscaves:caniac",
+      "required": false
+    },
+    {
+      "id": "alexscaves:caramel_cube",
+      "required": false
+    },
+    {
+      "id": "alexscaves:gingerbread_man",
+      "required": false
+    },
+    {
+      "id": "alexscaves:gloomoth",
+      "required": false
+    },
+    {
+      "id": "alexscaves:gossamer_worm",
+      "required": false
+    },
+    {
+      "id": "alexscaves:gum_worm",
+      "required": false
+    },
+    {
+      "id": "alexscaves:gumbeeper",
+      "required": false
+    },
+    {
+      "id": "alexscaves:gummy_bear",
+      "required": false
+    },
+    {
+      "id": "alexscaves:licowitch",
+      "required": false
+    },
+    {
+      "id": "alexscaves:sweetish_fish",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:bunfungus",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:centipede_head",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:cockroach",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:crimson_mosquito",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:fly",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:froststalker",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:leafcutter_ant",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:mantis_shrimp",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:snow_leopard",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:void_worm",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:warped_mosco",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:little_mage_goblin",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:little_sword_goblin",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:sanghor_lord_of_blood",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:sanghor_lord_of_bloodp_2",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:the_famine",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:the_gobelin_lord",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:wilden_boss",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:wilden_guardian",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:wilden_hunter",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:wilden_stalker",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:pumpkin_warden",
+      "required": false
+    },
+    {
+      "id": "block_factorys_bosses:yeti",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:baby_spider",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:baby_spider_controlled",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:barrel_zombie",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:bloody_gadfly",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:corpse_fly",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:decaying_zombie",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:decaying_zombie_not_despawn",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:felsteed",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:krampus",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:krampus_henchman",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:lifestealer",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:lifestealer_true_form",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:lord_pumpkinhead",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:lord_pumpkinhead_head",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:lord_pumpkinhead_withouta_horse",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:lords_felsteed",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:maggot",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:mother_spider",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:mr_pumpkin",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:mr_pumpkin_controlled",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:mrs_pumpkin",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:pumpkin_bomb",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:pumpkin_bruiser",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:pumpkin_dunce",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:pumpkinhead",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:scarlet_persecutor",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:senor_pumpkin",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:sir_pumpkinhead",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:sir_pumpkinhead_without_horse",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:zombie_bruiser",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:zombie_clown",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:zombie_clown_not_despawn",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:zombie_fisherman",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:zombie_lumberjack",
+      "required": false
+    },
+    {
+      "id": "bosses_of_mass_destruction:void_blossom",
+      "required": false
+    },
+    {
+      "id": "cataclysm:draugr",
+      "required": false
+    },
+    {
+      "id": "cataclysm:elite_draugr",
+      "required": false
+    },
+    {
+      "id": "cataclysm:endermaptera",
+      "required": false
+    },
+    {
+      "id": "cataclysm:maledictus",
+      "required": false
+    },
+    {
+      "id": "cataclysm:royal_draugr",
+      "required": false
+    },
+    {
+      "id": "cnb:yeti",
+      "required": false
+    },
+    {
+      "id": "crittersandcompanions:jumping_spider",
+      "required": false
+    },
+    {
+      "id": "crittersandcompanions:leaf_insect",
+      "required": false
+    },
+    {
+      "id": "crittersandcompanions:stag_beetle",
+      "required": false
+    },
+    {
+      "id": "crittersandcompanions:stick_bug",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:sculk_centipede",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:sculk_leech",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:shriek_worm",
+      "required": false
+    },
+    {
+      "id": "dungeonnowloading:scuttle",
+      "required": false
+    },
+    {
+      "id": "dungeonsdelight:rotten_zombie",
+      "required": false
+    },
+    {
+      "id": "eeeabsmobs:corpse",
+      "required": false
+    },
+    {
+      "id": "eeeabsmobs:corpse_villager",
+      "required": false
+    },
+    {
+      "id": "eeeabsmobs:corpse_warlock",
+      "required": false
+    },
+    {
+      "id": "fdbosses:ice_malkuth_warrior",
+      "required": false
+    },
+    {
+      "id": "goety:brood_mother",
+      "required": false
+    },
+    {
+      "id": "goety:brood_mother_servant",
+      "required": false
+    },
+    {
+      "id": "goety:cairn_necromancer",
+      "required": false
+    },
+    {
+      "id": "goety:cairn_necromancer_servant",
+      "required": false
+    },
+    {
+      "id": "goety:carrion_fly",
+      "required": false
+    },
+    {
+      "id": "goety:carrion_maggot",
+      "required": false
+    },
+    {
+      "id": "goety:cave_spider_servant",
+      "required": false
+    },
+    {
+      "id": "goety:crone",
+      "required": false
+    },
+    {
+      "id": "goety:crypt_slime",
+      "required": false
+    },
+    {
+      "id": "goety:crypt_slime_servant",
+      "required": false
+    },
+    {
+      "id": "goety:frozen_zombie_servant",
+      "required": false
+    },
+    {
+      "id": "goety:grave_golem",
+      "required": false
+    },
+    {
+      "id": "goety:hostile_zombie_vindicator",
+      "required": false
+    },
+    {
+      "id": "goety:husk_servant",
+      "required": false
+    },
+    {
+      "id": "goety:ice_golem",
+      "required": false
+    },
+    {
+      "id": "goety:icy_spider",
+      "required": false
+    },
+    {
+      "id": "goety:icy_spider_servant",
+      "required": false
+    },
+    {
+      "id": "goety:jungle_zombie_servant",
+      "required": false
+    },
+    {
+      "id": "goety:mossy_necromancer",
+      "required": false
+    },
+    {
+      "id": "goety:mossy_necromancer_servant",
+      "required": false
+    },
+    {
+      "id": "goety:necromancer",
+      "required": false
+    },
+    {
+      "id": "goety:necromancer_servant",
+      "required": false
+    },
+    {
+      "id": "goety:poison_anemone",
+      "required": false
+    },
+    {
+      "id": "goety:poison_quill_vine",
+      "required": false
+    },
+    {
+      "id": "goety:polar_bear_servant",
+      "required": false
+    },
+    {
+      "id": "goety:quick_growing_vine",
+      "required": false
+    },
+    {
+      "id": "goety:spider_servant",
+      "required": false
+    },
+    {
+      "id": "goety:stray_servant",
+      "required": false
+    },
+    {
+      "id": "goety:web_spider",
+      "required": false
+    },
+    {
+      "id": "goety:web_spider_servant",
+      "required": false
+    },
+    {
+      "id": "goety:wight",
+      "required": false
+    },
+    {
+      "id": "goety:winter_wolf",
+      "required": false
+    },
+    {
+      "id": "goety:wither_necromancer",
+      "required": false
+    },
+    {
+      "id": "goety:wither_necromancer_servant",
+      "required": false
+    },
+    {
+      "id": "goety:zombie_servant",
+      "required": false
+    },
+    {
+      "id": "goety:zombie_villager_servant",
+      "required": false
+    },
+    {
+      "id": "goety:zombie_vindicator",
+      "required": false
+    },
+    {
+      "id": "goety:zpiglin_brute_servant",
+      "required": false
+    },
+    {
+      "id": "goety:zpiglin_servant",
+      "required": false
+    },
+    {
+      "id": "goety_cataclysm:draugr_necromancer",
+      "required": false
+    },
+    {
+      "id": "goety_cataclysm:draugr_necromancer_servant",
+      "required": false
+    },
+    {
+      "id": "goety_cataclysm:draugr_servant",
+      "required": false
+    },
+    {
+      "id": "goety_cataclysm:elite_draugr_servant",
+      "required": false
+    },
+    {
+      "id": "goety_cataclysm:ignited_revenant",
+      "required": false
+    },
+    {
+      "id": "goety_cataclysm:royal_draugr_servant",
+      "required": false
+    },
+    {
+      "id": "goetyhostility:frozen_zombie",
+      "required": false
+    },
+    {
+      "id": "goetyhostility:jungle_zombie",
+      "required": false
+    },
+    {
+      "id": "goetyhostility:zombified_piglin_brute",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:apothecarist",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:cryomancer",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:ice_spider",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:necromancer",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:frostbitten_golem",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:mossy_golem",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:overgrown_colossus",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:spiky_bug",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:warped_fungussus",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:withered_abomination",
+      "required": false
+    },
+    {
+      "id": "macabre:baal",
+      "required": false
+    },
+    {
+      "id": "macabre:biter",
+      "required": false
+    },
+    {
+      "id": "macabre:blindballoon",
+      "required": false
+    },
+    {
+      "id": "macabre:blood_breather",
+      "required": false
+    },
+    {
+      "id": "macabre:brainhemoth",
+      "required": false
+    },
+    {
+      "id": "macabre:brainjelly",
+      "required": false
+    },
+    {
+      "id": "macabre:brainmite",
+      "required": false
+    },
+    {
+      "id": "macabre:canine",
+      "required": false
+    },
+    {
+      "id": "macabre:cave_dweller",
+      "required": false
+    },
+    {
+      "id": "macabre:cave_maggot",
+      "required": false
+    },
+    {
+      "id": "macabre:cave_saliva",
+      "required": false
+    },
+    {
+      "id": "macabre:crack",
+      "required": false
+    },
+    {
+      "id": "macabre:crawler",
+      "required": false
+    },
+    {
+      "id": "macabre:desert_worm",
+      "required": false
+    },
+    {
+      "id": "macabre:fatty",
+      "required": false
+    },
+    {
+      "id": "macabre:fernrot",
+      "required": false
+    },
+    {
+      "id": "macabre:flesh_mount",
+      "required": false
+    },
+    {
+      "id": "macabre:fly",
+      "required": false
+    },
+    {
+      "id": "macabre:giant",
+      "required": false
+    },
+    {
+      "id": "macabre:gorebat",
+      "required": false
+    },
+    {
+      "id": "macabre:gorehound",
+      "required": false
+    },
+    {
+      "id": "macabre:handbush",
+      "required": false
+    },
+    {
+      "id": "macabre:handtree",
+      "required": false
+    },
+    {
+      "id": "macabre:hemor",
+      "required": false
+    },
+    {
+      "id": "macabre:hemoslime",
+      "required": false
+    },
+    {
+      "id": "macabre:hollow",
+      "required": false
+    },
+    {
+      "id": "macabre:hunchback_vil",
+      "required": false
+    },
+    {
+      "id": "macabre:incisor",
+      "required": false
+    },
+    {
+      "id": "macabre:infested",
+      "required": false
+    },
+    {
+      "id": "macabre:limbsplitter",
+      "required": false
+    },
+    {
+      "id": "macabre:limp",
+      "required": false
+    },
+    {
+      "id": "macabre:loose",
+      "required": false
+    },
+    {
+      "id": "macabre:maggot",
+      "required": false
+    },
+    {
+      "id": "macabre:molar",
+      "required": false
+    },
+    {
+      "id": "macabre:monolith",
+      "required": false
+    },
+    {
+      "id": "macabre:observer",
+      "required": false
+    },
+    {
+      "id": "macabre:saliva",
+      "required": false
+    },
+    {
+      "id": "macabre:scalper",
+      "required": false
+    },
+    {
+      "id": "macabre:skinmaw",
+      "required": false
+    },
+    {
+      "id": "macabre:skinned_vil",
+      "required": false
+    },
+    {
+      "id": "macabre:skinray_mount",
+      "required": false
+    },
+    {
+      "id": "macabre:smiley",
+      "required": false
+    },
+    {
+      "id": "macabre:smirk",
+      "required": false
+    },
+    {
+      "id": "macabre:spewer",
+      "required": false
+    },
+    {
+      "id": "macabre:spitter",
+      "required": false
+    },
+    {
+      "id": "macabre:split",
+      "required": false
+    },
+    {
+      "id": "macabre:stagnant",
+      "required": false
+    },
+    {
+      "id": "macabre:stich_vil",
+      "required": false
+    },
+    {
+      "id": "macabre:stinger",
+      "required": false
+    },
+    {
+      "id": "macabre:trunk",
+      "required": false
+    },
+    {
+      "id": "macabre:veintree_mid",
+      "required": false
+    },
+    {
+      "id": "macabre:victim_vil",
+      "required": false
+    },
+    {
+      "id": "macabre:witness",
+      "required": false
+    },
+    {
+      "id": "macabre:witness_maw",
+      "required": false
+    },
+    {
+      "id": "macabre:worm",
+      "required": false
+    },
+    {
+      "id": "meetyourfight:rosalyne",
+      "required": false
+    },
+    {
+      "id": "minecraft:bee",
+      "required": false
+    },
+    {
+      "id": "minecraft:cave_spider",
+      "required": false
+    },
+    {
+      "id": "minecraft:endermite",
+      "required": false
+    },
+    {
+      "id": "minecraft:husk",
+      "required": false
+    },
+    {
+      "id": "minecraft:polar_bear",
+      "required": false
+    },
+    {
+      "id": "minecraft:silverfish",
+      "required": false
+    },
+    {
+      "id": "minecraft:snow_golem",
+      "required": false
+    },
+    {
+      "id": "minecraft:spider",
+      "required": false
+    },
+    {
+      "id": "minecraft:stray",
+      "required": false
+    },
+    {
+      "id": "minecraft:zoglin",
+      "required": false
+    },
+    {
+      "id": "minecraft:zombie",
+      "required": false
+    },
+    {
+      "id": "minecraft:zombie_horse",
+      "required": false
+    },
+    {
+      "id": "minecraft:zombie_villager",
+      "required": false
+    },
+    {
+      "id": "minecraft:zombified_piglin",
+      "required": false
+    },
+    {
+      "id": "mowziesmobs:foliaath",
+      "required": false
+    },
+    {
+      "id": "mowziesmobs:frostmaw",
+      "required": false
+    },
+    {
+      "id": "mutantmonsters:mutant_snow_golem",
+      "required": false
+    },
+    {
+      "id": "mutantmonsters:mutant_zombie",
+      "required": false
+    },
+    {
+      "id": "mutantmonsters:spider_pig",
+      "required": false
+    },
+    {
+      "id": "mythsandlegends:amarok",
+      "required": false
+    },
+    {
+      "id": "mythsandlegends:black_charro",
+      "required": false
+    },
+    {
+      "id": "mythsandlegends:karakondjul",
+      "required": false
+    },
+    {
+      "id": "netherexp:carcass",
+      "required": false
+    },
+    {
+      "id": "netherexp:warphopper",
+      "required": false
+    },
+    {
+      "id": "primitive_mobs:baby_spider",
+      "required": false
+    },
+    {
+      "id": "primitive_mobs:mother_spider",
+      "required": false
+    },
+    {
+      "id": "primitive_mobs:yeti",
+      "required": false
+    },
+    {
+      "id": "revelationfix:ice_hermit",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:frost_giant",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:night_prowler",
+      "required": false
+    },
+    {
+      "id": "species:bewereager",
+      "required": false
+    },
+    {
+      "id": "species:ghoul",
+      "required": false
+    },
+    {
+      "id": "species:leaf_hanger",
+      "required": false
+    },
+    {
+      "id": "species:mammutilation",
+      "required": false
+    },
+    {
+      "id": "species:springling",
+      "required": false
+    },
+    {
+      "id": "species:treeper",
+      "required": false
+    },
+    {
+      "id": "terramity:echo_bug",
+      "required": false
+    },
+    {
+      "id": "terramity:gob",
+      "required": false
+    },
+    {
+      "id": "terramity:super_sniffer",
+      "required": false
+    },
+    {
+      "id": "terramity:uvogre",
+      "required": false
+    },
+    {
+      "id": "undergarden:rotbeast",
+      "required": false
+    },
+    {
+      "id": "undergarden:rotling",
+      "required": false
+    },
+    {
+      "id": "undergarden:rotwalker",
+      "required": false
+    },
+    {
+      "id": "opposing_force:frowzy",
+      "required": false
+    },
+    {
+      "id": "opposing_force:hanging_spider",
+      "required": false
+    },
+    {
+      "id": "opposing_force:ladybug",
+      "required": false
+    },
+    {
+      "id": "opposing_force:tart",
+      "required": false
+    },
+    {
+      "id": "opposing_force:umber_spider",
+      "required": false
+    }
+  ]
+}

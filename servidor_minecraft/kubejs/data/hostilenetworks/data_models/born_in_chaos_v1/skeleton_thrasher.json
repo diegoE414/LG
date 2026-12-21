@@ -1,0 +1,33 @@
+{
+  "entity": "born_in_chaos_v1:skeleton_thrasher",
+  "name": "entity.born_in_chaos_v1.skeleton_thrasher",
+  "gui_scale": 1.0,
+  "gui_x_offset": 0.0,
+  "gui_y_offset": 0.0,
+  "gui_z_offset": 0.0,
+  "sim_cost": 256,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "item": "hostilenetworks:overworld_prediction"
+  },
+  "fabricator_drops": [
+    {
+      "item": "minecraft:bone",
+      "count": 16
+    },
+    {
+      "item": "born_in_chaos_v1:pieceofdarkmetal",
+      "count": 16
+    },
+    {
+      "item": "born_in_chaos_v1:pileof_dark_metal",
+      "count": 16
+    },
+    {
+      "item": "born_in_chaos_v1:shattered_skull",
+      "count": 16
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "tier": "diamond",
+  "color": "8FD0FF",
+  "soul": "mowziesmobs:frostmaw",
+  "entities": {
+    "mowziesmobs:frostmaw": {
+      "health": 1000,
+      "armor": 22,
+      "damage": 1.733,
+      "drops": true
+    }
+  }
+}

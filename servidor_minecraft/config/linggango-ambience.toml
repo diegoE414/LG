@@ -1,0 +1,183 @@
+
+#Ambient sound layers driven by the biome and by features of the world around you.
+[general]
+	#Master switch for every ambience layer.
+	enabled = true
+	#Volume slider the ambience plays on.
+	#One of: music, record, weather, block, hostile, neutral, player, ambient, voice
+	channel = "ambient"
+
+#Looping background sound chosen by biome and time of day.
+[biome]
+	enabled = true
+	#Volume of every biome layer. 1.0 is full volume.
+	#Range: 0.0 ~ 1.0
+	volume = 0.55
+	#How far to look for a neighbouring biome so its sound fades in before you reach it.
+	#Set to zero to only use the biome you are standing in.
+	#Range: 0 ~ 128
+	blendRadius = 32
+	#Height above the ground at which biome ambience fades out.
+	#Set to zero to disable.
+	#Range: 0 ~ 256
+	cullAboveGround = 32
+	#Dimensions that play biome ambience.
+	dimensions = ["minecraft:overworld", "minecraft:the_end"]
+
+#Sound triggered by what is around you rather than by the biome.
+[world]
+	enabled = true
+	#Volume of every world layer. 1.0 is full volume.
+	#Range: 0.0 ~ 1.0
+	volume = 0.55
+	#Height above the ground at which surface world ambience fades out.
+	#Set to zero to disable.
+	#Range: 0 ~ 256
+	cullAboveGround = 32
+	#Dimensions that play cave ambience, meaning the drone and the deep cave layer.
+	caveDimensions = ["minecraft:overworld"]
+	#Light level at or above which cave ambience stops.
+	#Range: 0 ~ 15
+	caveLightLevel = 10
+	#Height below which the cave drone plays regardless of light level.
+	#Range: -64 ~ 256
+	caveDroneCutoff = 48
+
+	[world.layers]
+		#Distant calls anywhere in the End.
+		alien = true
+		#Cold wind and crows in cold or barren overworld biomes.
+		bleak = true
+		#Heavier cave tone below Y 0 in the dark.
+		caveDepth = true
+		#Low drone while underground.
+		caveDrone = true
+		#Settling stone near deepslate underground.
+		deepslate = true
+		#Cicadas in dry or hot overworld biomes.
+		dry = true
+		#Chimes from a nearby amethyst geode.
+		geode = true
+		#Shifting gravel underground.
+		gravel = true
+		#Wind high up in the overworld.
+		high = true
+		#Creaking timber inside a woodland mansion.
+		mansion = true
+		#Creaking timber near mineshaft rails.
+		mineshaft = true
+		#Night birds and crickets on plains and savanna.
+		nightPlains = true
+		#Driving wind in a cold biome during a storm.
+		snowstorm = true
+		#Dripping and trickling from water underground.
+		undergroundWater = true
+		#Village chatter in daylight.
+		village = true
+		#Quiet air of a room when you are indoors under a roof.
+		roomTone = true
+		#Grit sometimes trickles from a stone ceiling when a block breaks underground.
+		ceilingDebris = true
+
+#Looping rain and snowfall sound while it is raining, played on the weather slider.
+#Needs ogg files under assets/linggango_tweaks/sounds/ambience/weather; a layer without files stays silent.
+[weather]
+	enabled = true
+	#Volume of the rain and snow loops at full rain strength. 1.0 is full volume.
+	#Range: 0.0 ~ 1.0
+	volume = 0.5
+	#Rain sounds different on metal, glass, wool, leaves, water, lava, amethyst and note blocks, and duller under a roof.
+	surfaces = true
+
+#Small interface sounds for chat, the hotbar and inventory clicks, played on the master slider.
+[interface]
+	#Volume of every interface sound. 1.0 is full volume.
+	#Range: 0.0 ~ 1.0
+	volume = 1.0
+	#Soft tick when a chat message arrives.
+	chat = true
+	#Chime instead of the tick when another player writes your name in chat.
+	chatMention = true
+	#Sound of the selected item when you change hotbar slots or swap hands.
+	hotbar = true
+	#Sound of the item when you pick up, place, drag or shift click it in an inventory.
+	inventory = true
+	#Whoosh when you throw an item.
+	itemDrop = true
+
+#Thud of the block underneath when a dropped item hits the ground, played on the blocks slider.
+[itemLanding]
+	enabled = true
+	#Volume of the landing sound. 1.0 is full volume, higher values carry further.
+	#Range: 0.0 ~ 2.0
+	volume = 1.0
+	#Pitch of the landing sound. 1.0 is the block's own pitch.
+	#Range: 0.1 ~ 2.0
+	pitch = 1.0
+	#Random pitch spread on each landing, so a pile of drops doesn't sound identical.
+	#Range: 0.0 ~ 0.5
+	pitchVariation = 0.1
+	#Slowest fall in blocks per tick that still makes a sound.
+	#Range: 0.04 ~ 1.0
+	minSpeed = 0.04
+
+#Heartbeat you hear when your health runs low, on the players slider.
+[heartbeat]
+	enabled = true
+	#Share of max health below which the heartbeat starts. It speeds up as health drops.
+	#Range: 0.05 ~ 0.9
+	threshold = 0.2
+
+#How the space around you shapes every sound: echo in caves and halls, muffling through walls and underwater.
+#Needs an audio driver with OpenAL effects. Without one this section does nothing.
+[acoustics]
+	enabled = true
+	#How much echo enclosed spaces add. 0 turns echo off, 1.0 is the tuned amount.
+	#Range: 0.0 ~ 2.0
+	reverb = 1.0
+	#Sounds behind walls come through muffled. Wool muffles most, glass and leaves barely.
+	occlusion = true
+	#Everything goes low and dull with your head underwater, in lava or in powder snow.
+	underwater = true
+	#A close explosion leaves your ears ringing and the world muffled for a few seconds.
+	explosionRinging = true
+	#Loudness of the ringing at point blank.
+	#Range: 0.0 ~ 1.0
+	ringVolume = 0.5
+	#Explosions further away get a deep rumble under the bang, arriving a moment late.
+	explosionRumble = true
+	#Thunder arrives after the flash, later and deeper the further away the lightning struck.
+	thunderTravel = true
+	#A sound behind a wall seems to come from the doorway or gap it travels through, not straight through the wall.
+	soundDirection = true
+
+#Footsteps that sound like what you walk on: wood creaks, gravel crunches, grass and leaves rustle, wet ground splashes.
+#Players and mobs both use them, and the plain vanilla step sound is muted for anyone they cover.
+[footsteps]
+	enabled = true
+	#Volume of every footstep. 1.0 is full volume.
+	#Range: 0.0 ~ 1.0
+	volume = 0.7
+	#Volume of your own footsteps, on top of the main footstep volume.
+	#Range: 0.0 ~ 1.0
+	ownVolume = 1.0
+	#Volume of other players' footsteps, on top of the main footstep volume.
+	#Range: 0.0 ~ 1.0
+	otherPlayersVolume = 1.0
+	#How much louder footsteps get at full running speed. 0.5 makes a sprint 50% louder than a walk,
+	#and a negative value makes running quieter instead.
+	#Range: -1.0 ~ 1.0
+	runningBoost = 0.0
+	#Volume of the extra splash when you walk on wet ground or in the rain.
+	#Range: 0.0 ~ 1.0
+	wetVolume = 0.5
+	#Most mobs that get footsteps at once. The closest ones win, and players always count.
+	#Range: 1 ~ 256
+	maxEntities = 50
+	#How many blocks away footsteps can still be heard.
+	#Range: 4 ~ 48
+	range = 16
+	#Who gets footsteps.
+	#Allowed Values: ALL, PLAYERS_AND_HOSTILES, PLAYERS
+	targets = "ALL"
+

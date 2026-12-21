@@ -1,0 +1,75 @@
+{
+  "dungeonnowloading:spawner_helmet": [
+    {
+      "attribute": "irons_spellbooks:spell_power",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 2.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "irons_spellbooks:summon_damage",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+
+  "dungeonnowloading:spawner_chestplate": [
+    {
+      "attribute": "irons_spellbooks:spell_power",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 4.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "irons_spellbooks:summon_damage",
+      "value": 0.10,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+
+  "dungeonnowloading:spawner_leggings": [
+    {
+      "attribute": "irons_spellbooks:spell_power",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 2.0,
+      "operation": "ADDITION"
+    },
+    
+    {
+      "attribute": "irons_spellbooks:summon_damage",
+      "value": 0.10,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+
+  "dungeonnowloading:spawner_boots": [
+    {
+      "attribute": "irons_spellbooks:spell_power",
+      "value": 0.03,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 2.0,
+      "operation": "ADDITION"
+    },
+    
+    {
+      "attribute": "irons_spellbooks:summon_damage",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    }
+  ]
+}

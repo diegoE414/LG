@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "cable_facades:facade_wrench",
+      "required": false
+    }
+  ]
+}

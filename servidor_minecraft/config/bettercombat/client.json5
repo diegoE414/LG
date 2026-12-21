@@ -1,0 +1,17 @@
+{
+	"isHoldToAttackEnabled": true,
+	"isMiningWithWeaponsEnabled": true,
+	"isSwingThruGrassEnabled": true,
+	"isAttackInsteadOfMineWhenEnemiesCloseEnabled": true,
+	"isHighlightCrosshairEnabled": false,
+	"hudHighlightColor": 16711680,
+	"isShowingArmsInFirstPerson": true,
+	"isShowingOtherHandFirstPerson": true,
+	"isSweepingParticleEnabled": true,
+	"isTooltipAttackRangeEnabled": true,
+	"weaponSwingSoundVolume": 81,
+	"isDebugOBBEnabled": true,
+	"swingThruGrassBlacklist": "farmersdelight|goety:(wicked_boline|.*scythe)",
+	"mineWithWeaponBlacklist": "",
+	"firstPersonAnimations": "AUTO"
+}

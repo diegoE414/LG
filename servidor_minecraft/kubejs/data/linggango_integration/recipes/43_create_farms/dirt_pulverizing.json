@@ -1,0 +1,24 @@
+{
+  "type": "thermal:pulverizer",
+  "ingredient": {
+    "item": "minecraft:dirt"
+  },
+  "result": [
+    {
+      "item": "minecraft:wheat_seeds",
+      "chance": 0.05
+    },
+    {
+      "item": "minecraft:potato",
+      "chance": 0.03
+    },
+    {
+      "item": "minecraft:carrot",
+      "chance": 0.03
+    },
+    {
+      "item": "minecraft:pumpkin_seeds",
+      "chance": 0.02
+    }
+  ]
+}

@@ -1,0 +1,461 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "ad_astra:martian_raptor",
+      "required": false
+    },
+    {
+      "id": "adamsarsplus:flame_mage",
+      "required": false
+    },
+    {
+      "id": "adamsarsplus:ryan",
+      "required": false
+    },
+    {
+      "id": "alexscaves:atlatitan",
+      "required": false
+    },
+    {
+      "id": "alexscaves:boundroid",
+      "required": false
+    },
+    {
+      "id": "alexscaves:brainiac",
+      "required": false
+    },
+    {
+      "id": "alexscaves:corrodent",
+      "required": false
+    },
+    {
+      "id": "alexscaves:ferrouslime",
+      "required": false
+    },
+    {
+      "id": "alexscaves:gammaroach",
+      "required": false
+    },
+    {
+      "id": "alexscaves:grottoceratops",
+      "required": false
+    },
+    {
+      "id": "alexscaves:luxtructosaurus",
+      "required": false
+    },
+    {
+      "id": "alexscaves:magnetron",
+      "required": false
+    },
+    {
+      "id": "alexscaves:notor",
+      "required": false
+    },
+    {
+      "id": "alexscaves:nucleeper",
+      "required": false
+    },
+    {
+      "id": "alexscaves:radgill",
+      "required": false
+    },
+    {
+      "id": "alexscaves:raycat",
+      "required": false
+    },
+    {
+      "id": "alexscaves:relicheirus",
+      "required": false
+    },
+    {
+      "id": "alexscaves:subterranodon",
+      "required": false
+    },
+    {
+      "id": "alexscaves:teletor",
+      "required": false
+    },
+    {
+      "id": "alexscaves:tremorsaurus",
+      "required": false
+    },
+    {
+      "id": "alexscaves:tremorzilla",
+      "required": false
+    },
+    {
+      "id": "alexscaves:vallumraptor",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:alligator_snapping_turtle",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:anaconda",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:caiman",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:crocodile",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:komodo_dragon",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:laviathan",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:rattlesnake",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:straddler",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:stradpole",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:arion_tyrant_of_the_emerald_wrath_soldat",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:arion_tyrantofthe_emerald_wrath_ravager",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:the_chaos",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:zoranth_newborn_of_the_zenith",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:zoranththe_forgotten_one",
+      "required": false
+    },
+    {
+      "id": "block_factorys_bosses:dragon_guard_sword",
+      "required": false
+    },
+    {
+      "id": "block_factorys_bosses:infernal_dragon",
+      "required": false
+    },
+    {
+      "id": "block_factorys_bosses:sandworm",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:firelight",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:firelight_not_despawn",
+      "required": false
+    },
+    {
+      "id": "bosses_of_mass_destruction:gauntlet",
+      "required": false
+    },
+    {
+      "id": "cataclysm:ancient_remnant",
+      "required": false
+    },
+    {
+      "id": "cataclysm:ignis",
+      "required": false
+    },
+    {
+      "id": "cataclysm:ignited_berserker",
+      "required": false
+    },
+    {
+      "id": "cataclysm:ignited_revenant",
+      "required": false
+    },
+    {
+      "id": "cataclysm:modern_remnant",
+      "required": false
+    },
+    {
+      "id": "cataclysm:netherite_ministrosity",
+      "required": false
+    },
+    {
+      "id": "cataclysm:netherite_monstrosity",
+      "required": false
+    },
+    {
+      "id": "cataclysm:wadjet",
+      "required": false
+    },
+    {
+      "id": "cnb:cindershell",
+      "required": false
+    },
+    {
+      "id": "cnb:lizard",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:sludge",
+      "required": false
+    },
+    {
+      "id": "fdbosses:chesed",
+      "required": false
+    },
+    {
+      "id": "fdbosses:fire_malkuth_warrior",
+      "required": false
+    },
+    {
+      "id": "fromtheshadows:nehemoth",
+      "required": false
+    },
+    {
+      "id": "goety:apostle",
+      "required": false
+    },
+    {
+      "id": "goety:blaze_servant",
+      "required": false
+    },
+    {
+      "id": "goety:hellhound",
+      "required": false
+    },
+    {
+      "id": "goety:hostile_redstone_golem",
+      "required": false
+    },
+    {
+      "id": "goety:hostile_redstone_monstrosity",
+      "required": false
+    },
+    {
+      "id": "goety:inferno",
+      "required": false
+    },
+    {
+      "id": "goety:magma_cube_servant",
+      "required": false
+    },
+    {
+      "id": "goety:redstone_golem",
+      "required": false
+    },
+    {
+      "id": "goety:redstone_monstrosity",
+      "required": false
+    },
+    {
+      "id": "goety:slime_servant",
+      "required": false
+    },
+    {
+      "id": "goety:tropical_slime_servant",
+      "required": false
+    },
+    {
+      "id": "goety_revelation:apollyon",
+      "required": false
+    },
+    {
+      "id": "goetyhostility:inferno",
+      "required": false
+    },
+    {
+      "id": "goetyhostility:tropical_slime",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:fire_boss",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:pyromancer",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:cloud_golem",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:dark_cloud_golem",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:dune_sentinel",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:flame_drifter",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:lava_eater",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:skeloraptor",
+      "required": false
+    },
+    {
+      "id": "macabre:gomoria",
+      "required": false
+    },
+    {
+      "id": "macabre:ribserpent",
+      "required": false
+    },
+    {
+      "id": "meetyourfight:swampjaw",
+      "required": false
+    },
+    {
+      "id": "minecraft:blaze",
+      "required": false
+    },
+    {
+      "id": "minecraft:ghast",
+      "required": false
+    },
+    {
+      "id": "minecraft:magma_cube",
+      "required": false
+    },
+    {
+      "id": "minecraft:slime",
+      "required": false
+    },
+    {
+      "id": "minecraft:strider",
+      "required": false
+    },
+    {
+      "id": "mowziesmobs:umvuthana",
+      "required": false
+    },
+    {
+      "id": "mowziesmobs:umvuthana_crane",
+      "required": false
+    },
+    {
+      "id": "mowziesmobs:umvuthana_raptor",
+      "required": false
+    },
+    {
+      "id": "mowziesmobs:umvuthi",
+      "required": false
+    },
+    {
+      "id": "mythsandlegends:lampad",
+      "required": false
+    },
+    {
+      "id": "mythsandlegends:scorched_sentinel",
+      "required": false
+    },
+    {
+      "id": "netherexp:stampede",
+      "required": false
+    },
+    {
+      "id": "primitive_mobs:blazing_juggernaut",
+      "required": false
+    },
+    {
+      "id": "primitive_mobs:brain_slime",
+      "required": false
+    },
+    {
+      "id": "primitive_mobs:filch_lizard",
+      "required": false
+    },
+    {
+      "id": "primitive_mobs:flame_spewer",
+      "required": false
+    },
+    {
+      "id": "primitive_mobs:treasure_slime",
+      "required": false
+    },
+    {
+      "id": "saintsdragons:cindervane",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:accursed_lord_boss",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:chaos_monarch",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:day_stalker",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:warmth_entity",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:withered_demon",
+      "required": false
+    },
+    {
+      "id": "species:cruncher",
+      "required": false
+    },
+    {
+      "id": "species:quake",
+      "required": false
+    },
+    {
+      "id": "species:wraptor",
+      "required": false
+    },
+    {
+      "id": "terramity:hellrok",
+      "required": false
+    },
+    {
+      "id": "terramity:thunker",
+      "required": false
+    },
+    {
+      "id": "terramity:ultra_sniffer",
+      "required": false
+    },
+    {
+      "id": "opposing_force:fire_slime",
+      "required": false
+    },
+    {
+      "id": "opposing_force:guzzler",
+      "required": false
+    },
+    {
+      "id": "opposing_force:trembler",
+      "required": false
+    },
+    {
+      "id": "opposing_force:volt",
+      "required": false
+    }
+  ]
+}

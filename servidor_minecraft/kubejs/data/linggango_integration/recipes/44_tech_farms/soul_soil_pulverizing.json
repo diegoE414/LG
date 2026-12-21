@@ -1,0 +1,16 @@
+{
+  "type": "thermal:pulverizer",
+  "ingredient": {
+    "item": "minecraft:soul_soil"
+  },
+  "result": [
+    {
+      "item": "minecraft:bone",
+      "chance": 0.1
+    },
+    {
+      "item": "minecraft:spider_eye",
+      "chance": 0.08
+    }
+  ]
+}

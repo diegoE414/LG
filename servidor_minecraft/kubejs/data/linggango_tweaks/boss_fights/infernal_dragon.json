@@ -1,0 +1,39 @@
+{
+  "entities": [
+    "block_factorys_bosses:infernal_dragon"
+  ],
+  "busy": [
+    "DATA_spawn_animtime",
+    "DATA_attack_animtime",
+    "DATA_die_animtime",
+    "DATA_fly_animtime",
+    "DATA_dive_animtime",
+    "DATA_fall_animtime"
+  ],
+  "strike": {
+    "interval": 180,
+    "damage": 1.0,
+    "sure_share": 0.5
+  },
+  "phases": [
+    {
+      "below": 0.66,
+      "adds": [
+        {
+          "entity": "block_factorys_bosses:flaming_skeleton_guard_sword",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "below": 0.33,
+      "adds": [
+        {
+          "entity": "block_factorys_bosses:flaming_skeleton_guard_fireball",
+          "count": 2
+        }
+      ],
+      "enrage": 0.15
+    }
+  ]
+}

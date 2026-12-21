@@ -1,0 +1,12 @@
+{
+  "id": "sanguine_alembic_item",
+  "name": "Sanguine Alembic Item Port",
+  "controllerIds": [
+    "linggango_tweaks:sanguine_alembic"
+  ],
+  "type": "linggango_tweaks:item",
+  "config": {
+    "rows": 2,
+    "columns": 3
+  }
+}

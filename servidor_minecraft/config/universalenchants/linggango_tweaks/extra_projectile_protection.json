@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 2,
+  "items": [
+    "$minecraft:armor",
+    "mutantmonsters:mutant_skeleton_skull"
+  ],
+  "incompatible": [
+    "linggango_tweaks:extra_protection",
+    "minecraft:projectile_protection",
+    "linggango_tweaks:extra_blast_protection",
+    "linggango_tweaks:extra_fire_protection"
+  ]
+}

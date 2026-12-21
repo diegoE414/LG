@@ -1,0 +1,29 @@
+{
+  "type": "thermal:pulverizer",
+  "conditions": [
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "forge:ores/calorite"
+      }
+    },
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "forge:raw_materials/calorite"
+      }
+    }
+  ],
+  "ingredient": {
+    "tag": "forge:ores/calorite"
+  },
+  "result": [
+    {
+      "item": "ad_astra:raw_calorite",
+      "chance": 2.0
+    }
+  ],
+  "experience": 0.2
+}

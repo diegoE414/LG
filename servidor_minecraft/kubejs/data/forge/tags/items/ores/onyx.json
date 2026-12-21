@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "terramity:end_onyx_ore",
+      "required": false
+    }
+  ]
+}

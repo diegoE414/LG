@@ -1,0 +1,121 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "armageddon_mod:howling_tempest_damage_type",
+      "required": false
+    },
+    {
+      "id": "ars_elemental:spark",
+      "required": false
+    },
+    {
+      "id": "cataclysm:emp",
+      "required": false
+    },
+    {
+      "id": "cataclysm:lightning",
+      "required": false
+    },
+    {
+      "id": "cataclysm:storm_bringer",
+      "required": false
+    },
+    {
+      "id": "createaddition:tesla_coil",
+      "required": false
+    },
+    {
+      "id": "eeeabsmobs:overload_explode",
+      "required": false
+    },
+    {
+      "id": "fdbosses:chesed_vertical_ray",
+      "required": false
+    },
+    {
+      "id": "fdbosses:electric_sphere",
+      "required": false
+    },
+    {
+      "id": "goety:direct_shock",
+      "required": false
+    },
+    {
+      "id": "goety:indirect_shock",
+      "required": false
+    },
+    {
+      "id": "goety:lightning",
+      "required": false
+    },
+    {
+      "id": "goety:shock",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:railgun",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:railgun_turret",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:razor_shock",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:tesla",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:tesla_primary",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:wire_shock",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:lightning_magic",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:clouds",
+      "required": false
+    },
+    {
+      "id": "minecraft:lightning_bolt",
+      "required": false
+    },
+    {
+      "id": "runiclib:creative_shock",
+      "required": false
+    },
+    {
+      "id": "saintsdragons:raevyx_lightning",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:player_lightning",
+      "required": false
+    },
+    {
+      "id": "terramity:electric_shock",
+      "required": false
+    },
+    {
+      "id": "terramity:energy",
+      "required": false
+    },
+    {
+      "id": "opposing_force:electric",
+      "required": false
+    },
+    {
+      "id": "opposing_force:electrified",
+      "required": false
+    }
+  ]
+}

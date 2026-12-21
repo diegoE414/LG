@@ -1,0 +1,16 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "macabre:deathless_valley",
+    "macabre:decaying_meadow",
+    "macabre:lifeless_pits",
+    "macabre:rotting_field",
+    "macabre:valley_of_eyes",
+    "macabre:mortem_swamp",
+    "macabre:mortem_marsh",
+    "macabre:mountain_maw",
+    "macabre:teething_forest"
+  ],
+  "features": "macabre:tower_dungeon_1",
+  "step": "surface_structures"
+}

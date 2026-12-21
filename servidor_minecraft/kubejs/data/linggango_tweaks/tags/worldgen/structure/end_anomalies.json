@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {"id": "mes:mega_ship", "required": false},
+    {"id": "mes:mega_ship_basic", "required": false},
+    {"id": "mes:mega_ship_crashed", "required": false},
+    {"id": "mes:mega_ship_crashed_2", "required": false},
+    {"id": "mes:mega_ship_crashed_deepslate", "required": false},
+    {"id": "mes:mega_ship_deepslate", "required": false},
+    {"id": "mes:mega_ship_deepslate_2", "required": false},
+    {"id": "mes:mega_ship_deepslate_3", "required": false},
+    {"id": "mes:mythic_garden", "required": false},
+    {"id": "mes:phantom_citadel", "required": false},
+    {"id": "mes:astral_hideaway", "required": false},
+    {"id": "mes:starlight_voyager", "required": false},
+    {"id": "mes:enderkeep_courtyard", "required": false},
+    {"id": "dungeons_arise:heavenly_challenger", "required": false},
+    {"id": "dungeons_arise:heavenly_conqueror", "required": false},
+    {"id": "dungeons_arise:heavenly_rider", "required": false}
+  ]
+}

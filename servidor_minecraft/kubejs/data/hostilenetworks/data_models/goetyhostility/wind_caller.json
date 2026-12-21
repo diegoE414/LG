@@ -1,0 +1,29 @@
+{
+  "entity": "goetyhostility:wind_caller",
+  "name": "entity.goetyhostility.wind_caller",
+  "gui_scale": 1.0,
+  "gui_x_offset": 0.0,
+  "gui_y_offset": 0.0,
+  "gui_z_offset": 0.0,
+  "sim_cost": 512,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "item": "hostilenetworks:overworld_prediction"
+  },
+  "fabricator_drops": [
+    {
+      "item": "minecraft:emerald",
+      "count": 16
+    },
+    {
+      "item": "goety:jade",
+      "count": 16
+    },
+    {
+      "item": "goety:wind_core",
+      "count": 2
+    }
+  ]
+}

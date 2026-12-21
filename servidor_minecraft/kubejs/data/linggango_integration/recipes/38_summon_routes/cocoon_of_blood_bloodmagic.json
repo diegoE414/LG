@@ -1,0 +1,19 @@
+{
+  "type": "bloodmagic:altar",
+  "input": {
+    "item": "armageddon_mod:calamitous_core"
+  },
+  "upgradeLevel": 3,
+  "altarSyphon": 50000,
+  "consumptionRate": 40,
+  "drainRate": 40,
+  "output": {
+    "item": "armageddon_mod:cocoon_of_blood"
+  },
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "bloodmagic"
+    }
+  ]
+}

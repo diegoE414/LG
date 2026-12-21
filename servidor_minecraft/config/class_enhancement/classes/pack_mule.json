@@ -1,0 +1,65 @@
+{
+  "name": "Mule",
+  "description": "You can carry a lot. That's bout it!",
+  "icon": "minecraft:chest",
+  "order": 130,
+  "growth": 0.06,
+  "stats": [
+    "&6+10% Width",
+    "&a12 Inventory Rows",
+    "&a+30% Knockback Resistance",
+    "&c-5% Speed",
+    "&c-1 Heart",
+    "&c-100 Max Mana"
+  ],
+  "attributes": [
+    "linggango_tweaks:inventory_rows=6.0:addition",
+    "minecraft:generic.knockback_resistance=0.3:addition",
+    "minecraft:generic.movement_speed=-0.05:multiply_base",
+    "minecraft:generic.max_health=-2.0:addition",
+    "irons_spellbooks:max_mana=-100.0:addition",
+    "ars_nouveau:ars_nouveau.perk.max_mana=-100.0:addition"
+  ],
+  "items": [
+    "minecraft:chest=1",
+    "minecraft:bread=5"
+  ],
+  "commands": [
+    "scale set pehkui:height 1.0 %player%",
+    "scale set pehkui:width 1.1 %player%",
+    "scale persist set true %player%"
+  ],
+  "skill": {
+    "id": "linggango_tweaks:stash",
+    "name": "Stash",
+    "icon": "minecraft:ender_chest",
+    "cooldown": "30s",
+    "description": "Opens your ender chest wherever you are."
+  },
+  "passives": [
+    {
+      "name": "Big Inventory",
+      "icon": "minecraft:chest",
+      "description": "Your inventory holds 12 rows instead of 6. Scroll the bar beside it with the wheel or drag it."
+    },
+    {
+      "name": "Pack Weight",
+      "icon": "minecraft:barrel",
+      "description": "Every full row in your inventory cuts the damage you take by 1%, up to 12% with all 12 rows full. The hotbar does not count."
+    },
+    {
+      "name": "Provisions",
+      "icon": "minecraft:cooked_beef",
+      "description": "Anything you eat or drink has a 25% chance not to be used up. The chance grows with every keeper you defeat."
+    },
+    {
+      "id": "linggango_tweaks:attunement",
+      "name": "Well Supplied",
+      "icon": "minecraft:glass_bottle",
+      "description": "Imbuements you apply last twice as long: 3 minutes instead of 90 seconds.",
+      "params": {
+        "imbue": 2.0
+      }
+    }
+  ]
+}

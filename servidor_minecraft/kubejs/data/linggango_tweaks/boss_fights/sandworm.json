@@ -1,0 +1,16 @@
+{
+  "entities": [
+    "block_factorys_bosses:sandworm"
+  ],
+  "busy": [
+    "DATA_spawn_animtime",
+    "DATA_attack_animtime",
+    "DATA_die_animtime",
+    "DATA_dive_animtime"
+  ],
+  "strike": {
+    "interval": 140,
+    "damage": 1.0,
+    "sure_share": 0.7
+  }
+}

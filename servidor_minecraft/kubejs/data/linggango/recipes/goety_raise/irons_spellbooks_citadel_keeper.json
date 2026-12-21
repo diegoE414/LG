@@ -1,0 +1,34 @@
+{
+  "type": "goety:ritual",
+  "ritual_type": "goety:summon_tamed",
+  "activation_item": {
+    "item": "minecraft:netherite_scrap"
+  },
+  "craftType": "necroturgy",
+  "entity_to_summon": "irons_spellbooks:citadel_keeper",
+  "soulCost": 100,
+  "duration": 50,
+  "ingredients": [
+    {
+      "item": "goety:shadow_essence"
+    },
+    {
+      "item": "irons_spellbooks:mithril_ingot"
+    },
+    {
+      "item": "goety:ectoplasm"
+    },
+    {
+      "item": "minecraft:iron_block"
+    },
+    {
+      "item": "goety:ectoplasm"
+    },
+    {
+      "item": "irons_spellbooks:cinder_essence"
+    }
+  ],
+  "result": {
+    "item": "goety:jei_dummy/none"
+  }
+}

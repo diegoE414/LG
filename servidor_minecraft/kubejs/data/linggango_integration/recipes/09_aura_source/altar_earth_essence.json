@@ -1,0 +1,14 @@
+{
+  "type": "naturesaura:altar",
+  "input": {
+    "item": "ars_nouveau:source_gem"
+  },
+  "output": {
+    "item": "ars_nouveau:earth_essence"
+  },
+  "catalyst": {
+    "item": "naturesaura:conversion_catalyst"
+  },
+  "aura": 60000,
+  "time": 250
+}

@@ -1,0 +1,38 @@
+{
+  "type": "mysticalagriculture:infusion",
+  "input": {
+    "item": "minecraft:diamond"
+  },
+  "ingredients": [
+    {
+      "item": "undergarden:utherium_crystal"
+    },
+    {
+      "item": "undergarden:utherium_crystal"
+    },
+    {
+      "item": "undergarden:utherium_crystal"
+    },
+    {
+      "item": "minecraft:netherrack"
+    },
+    {
+      "item": "minecraft:netherrack"
+    },
+    {
+      "item": "minecraft:nether_wart"
+    },
+    {
+      "item": "mysticalagriculture:tertium_ingot"
+    }
+  ],
+  "result": {
+    "item": "armageddon_mod:fiery_wither_skull"
+  },
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mysticalagriculture"
+    }
+  ]
+}

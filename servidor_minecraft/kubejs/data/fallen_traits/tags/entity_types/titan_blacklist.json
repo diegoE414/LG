@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:ravager",
+    "minecraft:warden",
+    "minecraft:iron_golem",
+    "minecraft:ghast",
+    "minecraft:elder_guardian",
+    "minecraft:giant",
+    "minecraft:wither",
+    "minecraft:ender_dragon",
+    {
+      "id": "#forge:bosses",
+      "required": false
+    },
+    {
+      "id": "#c:bosses",
+      "required": false
+    },
+    {
+      "id": "#armageddon_mod:bosses",
+      "required": false
+    }
+  ]
+}

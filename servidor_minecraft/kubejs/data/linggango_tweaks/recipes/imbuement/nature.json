@@ -1,0 +1,40 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:glass_bottle"
+    },
+    [
+      {
+        "item": "minecraft:moss_block"
+      },
+      {
+        "item": "mysticalagriculture:nature_essence"
+      },
+      {
+        "item": "legendary_monsters:nature_crystal"
+      },
+      {
+        "item": "irons_spellbooks:nature_rune"
+      }
+    ],
+    [
+      {
+        "item": "minecraft:moss_block"
+      },
+      {
+        "item": "mysticalagriculture:nature_essence"
+      },
+      {
+        "item": "legendary_monsters:nature_crystal"
+      },
+      {
+        "item": "irons_spellbooks:nature_rune"
+      }
+    ]
+  ],
+  "result": {
+    "item": "linggango_tweaks:nature_imbuement",
+    "count": 2
+  }
+}

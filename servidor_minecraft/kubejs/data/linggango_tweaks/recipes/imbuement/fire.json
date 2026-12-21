@@ -1,0 +1,40 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:glass_bottle"
+    },
+    [
+      {
+        "item": "minecraft:blaze_powder"
+      },
+      {
+        "item": "ars_nouveau:fire_essence"
+      },
+      {
+        "item": "irons_spellbooks:cinder_essence"
+      },
+      {
+        "item": "celestial_core:fire_essence"
+      }
+    ],
+    [
+      {
+        "item": "minecraft:blaze_powder"
+      },
+      {
+        "item": "ars_nouveau:fire_essence"
+      },
+      {
+        "item": "irons_spellbooks:cinder_essence"
+      },
+      {
+        "item": "celestial_core:fire_essence"
+      }
+    ]
+  ],
+  "result": {
+    "item": "linggango_tweaks:fire_imbuement",
+    "count": 2
+  }
+}

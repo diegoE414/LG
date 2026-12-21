@@ -1,0 +1,24 @@
+{
+  "type": "goety:brazier",
+  "soulCost": 3000,
+  "ingredients": [
+    {
+      "item": "undergarden:utherium_crystal"
+    },
+    {
+      "item": "minecraft:diamond"
+    },
+    {
+      "item": "minecraft:nether_wart"
+    }
+  ],
+  "result": {
+    "item": "armageddon_mod:fiery_wither_skull"
+  },
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "goety"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+
+#Block animations. They switch off on their own while a shader pack is on or graphics are set to Fast.
+[blocks]
+	#A placed block grows out of the face you clicked and kicks up a little dust.
+	place_pop = true
+	#Each hit while mining nudges the block and knocks chips off the face you hit.
+	mining_pulse = true
+	#A broken block shrinks away quickly and sheds chips that move like its material.
+	break_burst = true
+	#How strong the grow, nudge and chips are. 1 is normal.
+	#Range: 0.5 ~ 1.5
+	intensity = 1.0
+	#Blocks broken together, like with FTB Ultimine or a tree feller, shrink away in a quick ripple from the block you mined. Off: they vanish like vanilla.
+	vein_ripple = true
+
+#Item animations.
+[items]
+	#Drops pop out of a broken block in a small fan instead of just appearing.
+	drops_fan = true
+	#Items you drop leave from your hand.
+	throw_spring = true
+	#Items squash and hop a little when they land.
+	landing_squash = true
+

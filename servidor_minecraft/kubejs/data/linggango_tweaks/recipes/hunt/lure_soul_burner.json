@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "linggango_tweaks:hostile_core"
+    },
+    {
+      "item": "minecraft:soul_campfire"
+    }
+  ],
+  "result": {
+    "item": "linggango_tweaks:trait_lure",
+    "count": 2,
+    "nbt": "{trait:\"l2hostility:soul_burner\"}"
+  }
+}

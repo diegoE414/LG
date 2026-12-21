@@ -1,0 +1,27 @@
+
+[echelon]
+
+	[echelon.client]
+		#Show the Reforge tab on the reforging table.
+		showReforgingTab = true
+		#Move Reforge tab left/right.
+		#Range: > -2147483648
+		xIconPosition = 0
+		#Move Reforge tab up/down.
+		#Range: > -2147483648
+		yIconPosition = 0
+		#Enable Echelon tooltip style.
+		tieredTooltip = true
+		#Show plates on item names.
+		showPlatesOnName = false
+		#Center item names in tooltips.
+		centerName = true
+		#Reserve space so JEI/EMI does not overlap Echelon panels.
+		jeiReserveExtraAreas = true
+		#Draw a frame around reforged items in inventory slots, coloured by the roll.
+		rarityFrames = true
+		#Lowest reforge band that gets a slot frame.
+		#0 common, 1 uncommon, 2 rare, 3 epic, 4 legendary, 5 mythic, 6 apex.
+		#Range: 0 ~ 6
+		rarityFrameMinBand = 0
+

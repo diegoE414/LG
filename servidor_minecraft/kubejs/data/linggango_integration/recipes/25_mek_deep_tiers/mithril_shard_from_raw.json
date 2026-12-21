@@ -1,0 +1,26 @@
+{
+  "type": "mekanism:injecting",
+  "conditions": [
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "forge:raw_materials/mithril"
+      }
+    }
+  ],
+  "chemicalInput": {
+    "amount": 1,
+    "gas": "mekanism:hydrogen_chloride"
+  },
+  "itemInput": {
+    "amount": 3,
+    "ingredient": {
+      "tag": "forge:raw_materials/mithril"
+    }
+  },
+  "output": {
+    "count": 8,
+    "item": "linggango_tweaks:shard_mithril"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "type": "naturesaura:altar",
+  "input": {
+    "tag": "forge:gunpowder"
+  },
+  "output": {
+    "item": "bloodmagic:arcaneashes"
+  },
+  "catalyst": {
+    "item": "naturesaura:conversion_catalyst"
+  },
+  "aura": 20000,
+  "time": 120
+}

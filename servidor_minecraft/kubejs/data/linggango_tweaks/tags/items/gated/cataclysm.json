@@ -1,0 +1,205 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "covenant_of_the_seven:false_salvation",
+      "required": false
+    },
+    {
+      "id": "covenant_of_the_seven:the_aeternum",
+      "required": false
+    },
+    {
+      "id": "enigmaticaddons:chaos_elytra",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:apt_casing",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:apt_port",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:qio_drive_boosted",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:quantum_alloying_factory",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:quantum_bin",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:quantum_chemical_tank",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:quantum_combining_factory",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:quantum_compressing_factory",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:quantum_crushing_factory",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:quantum_energy_cube",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:quantum_enriching_factory",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:quantum_fluid_tank",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:quantum_induction_cell",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:quantum_induction_provider",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:quantum_infusing_factory",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:quantum_injecting_factory",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:quantum_logistical_transporter",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:quantum_mechanical_pipe",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:quantum_personal_barrel",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:quantum_personal_chest",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:quantum_pressurized_tube",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:quantum_purifying_factory",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:quantum_sawing_factory",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:quantum_smelting_factory",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:quantum_solar_generator",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:quantum_thermodynamic_conductor",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:quantum_tier_installer",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:quantum_universal_cable",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:upgrade_radioactive",
+      "required": false
+    },
+    {
+      "id": "extrahnn:ultimate_loot_fabricator_v4",
+      "required": false
+    },
+    {
+      "id": "extrahnn:ultimate_sim_chamber_v4",
+      "required": false
+    },
+    {
+      "id": "extrahnn:upgrade_module_stack",
+      "required": false
+    },
+    {
+      "id": "goety_revelation:ascension_hard_candy",
+      "required": false
+    },
+    {
+      "id": "goety_revelation:bow_of_revelation",
+      "required": false
+    },
+    {
+      "id": "goety_revelation:broken_halo",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:gold_crown",
+      "required": false
+    },
+    {
+      "id": "mahoutsukai:kodoku",
+      "required": false
+    },
+    {
+      "id": "mahoutsukai:scroll_fallen_down",
+      "required": false
+    },
+    {
+      "id": "mahoutsukai:scroll_gandr",
+      "required": false
+    },
+    {
+      "id": "mahoutsukai:scroll_geas",
+      "required": false
+    },
+    {
+      "id": "mahoutsukai:scroll_presence_concealment",
+      "required": false
+    },
+    {
+      "id": "mahoutsukai:scroll_probability_alter",
+      "required": false
+    },
+    {
+      "id": "mahoutsukai:scroll_retribution",
+      "required": false
+    },
+    {
+      "id": "mahoutsukai:scroll_selective_displacement",
+      "required": false
+    },
+    {
+      "id": "mekanism:portable_qio_dashboard",
+      "required": false
+    },
+    {
+      "id": "mekanism:qio_drive_supermassive",
+      "required": false
+    },
+    {
+      "id": "mekanism:qio_drive_time_dilating",
+      "required": false
+    }
+  ]
+}

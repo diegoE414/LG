@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:diorite_stairs"
+    },
+    {
+      "item": "minecraft:diorite_stairs"
+    }
+  ],
+  "result": {
+    "item": "minecraft:diorite",
+    "count": 2
+  }
+}

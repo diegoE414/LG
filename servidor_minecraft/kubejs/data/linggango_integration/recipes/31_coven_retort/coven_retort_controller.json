@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SSS",
+    "SCS",
+    "SSS"
+  ],
+  "key": {
+    "S": {
+      "item": "hexerei:selenite_block"
+    },
+    "C": {
+      "item": "hexerei:mixing_cauldron"
+    }
+  },
+  "result": {
+    "item": "linggango_tweaks:coven_retort",
+    "count": 1
+  }
+}

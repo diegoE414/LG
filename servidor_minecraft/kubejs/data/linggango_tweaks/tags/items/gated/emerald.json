@@ -1,0 +1,365 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "animus:sanguine_diviner",
+      "required": false
+    },
+    {
+      "id": "animus:sentient_bow",
+      "required": false
+    },
+    {
+      "id": "animus:sigil_chains",
+      "required": false
+    },
+    {
+      "id": "animus:sigil_consumption",
+      "required": false
+    },
+    {
+      "id": "animus:sigil_remedium",
+      "required": false
+    },
+    {
+      "id": "animus:sigil_reparare",
+      "required": false
+    },
+    {
+      "id": "animus:sigil_storm",
+      "required": false
+    },
+    {
+      "id": "ars_additions:advanced_dominion_wand",
+      "required": false
+    },
+    {
+      "id": "ars_additions:source_spawner",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:enchanters_mirror",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:spell_bow",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:spell_crossbow",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:summon_focus",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:thread_air_focus",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:thread_earth_focus",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:thread_fire_focus",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:thread_summon_focus",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:thread_water_focus",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:wand",
+      "required": false
+    },
+    {
+      "id": "bloodmagic:demoncrucible",
+      "required": false
+    },
+    {
+      "id": "bloodmagic:demoncrystallizer",
+      "required": false
+    },
+    {
+      "id": "bloodmagic:demonpylon",
+      "required": false
+    },
+    {
+      "id": "bloodmagic:demonwillgauge",
+      "required": false
+    },
+    {
+      "id": "bloodmagic:masterroutingnode",
+      "required": false
+    },
+    {
+      "id": "covenant_of_the_seven:melodious_harmony",
+      "required": false
+    },
+    {
+      "id": "enigmaticaddons:adventure_charm",
+      "required": false
+    },
+    {
+      "id": "enigmaticlegacy:angel_blessing",
+      "required": false
+    },
+    {
+      "id": "goety:abyss_crown",
+      "required": false
+    },
+    {
+      "id": "goety:abyss_robe",
+      "required": false
+    },
+    {
+      "id": "goety:abyss_staff",
+      "required": false
+    },
+    {
+      "id": "goety:animator",
+      "required": false
+    },
+    {
+      "id": "goety:biomine_focus",
+      "required": false
+    },
+    {
+      "id": "goety:command_horn",
+      "required": false
+    },
+    {
+      "id": "goety:crystal_ball",
+      "required": false
+    },
+    {
+      "id": "goety:pale_crystal_ball",
+      "required": false
+    },
+    {
+      "id": "goety:frost_staff",
+      "required": false
+    },
+    {
+      "id": "goety:geo_staff",
+      "required": false
+    },
+    {
+      "id": "goety:grim_infuser",
+      "required": false
+    },
+    {
+      "id": "goety:guardian_focus",
+      "required": false
+    },
+    {
+      "id": "goety:hunters_bow",
+      "required": false
+    },
+    {
+      "id": "goety:necro_staff",
+      "required": false
+    },
+    {
+      "id": "goety:ominous_staff",
+      "required": false
+    },
+    {
+      "id": "goety:raiding_horn",
+      "required": false
+    },
+    {
+      "id": "goety:sculk_converter",
+      "required": false
+    },
+    {
+      "id": "goety:sculk_devourer",
+      "required": false
+    },
+    {
+      "id": "goety:sculk_grower",
+      "required": false
+    },
+    {
+      "id": "goety:sculk_relay",
+      "required": false
+    },
+    {
+      "id": "goety:sea_amulet",
+      "required": false
+    },
+    {
+      "id": "goety:soul_absorber",
+      "required": false
+    },
+    {
+      "id": "goety:soul_mender",
+      "required": false
+    },
+    {
+      "id": "goety:soul_transfer",
+      "required": false
+    },
+    {
+      "id": "goety:storm_staff",
+      "required": false
+    },
+    {
+      "id": "goety:tidal_focus",
+      "required": false
+    },
+    {
+      "id": "goety:trident_storm_focus",
+      "required": false
+    },
+    {
+      "id": "goety:wild_staff",
+      "required": false
+    },
+    {
+      "id": "goety:wind_blower",
+      "required": false
+    },
+    {
+      "id": "goety:wind_staff",
+      "required": false
+    },
+    {
+      "id": "goety_cataclysm:abyssal_beam_focus",
+      "required": false
+    },
+    {
+      "id": "goety_cataclysm:abyssal_mine_focus",
+      "required": false
+    },
+    {
+      "id": "goety_cataclysm:abyssal_orb_focus",
+      "required": false
+    },
+    {
+      "id": "goety_cataclysm:kakourgos_focus",
+      "required": false
+    },
+    {
+      "id": "goety_cataclysm:kyria_focus",
+      "required": false
+    },
+    {
+      "id": "goety_cataclysm:polemistis_focus",
+      "required": false
+    },
+    {
+      "id": "goety_cataclysm:sunken_current_focus",
+      "required": false
+    },
+    {
+      "id": "goety_cataclysm:sunken_tribune_focus",
+      "required": false
+    },
+    {
+      "id": "goetyawaken:assassin_glove",
+      "required": false
+    },
+    {
+      "id": "goetyawaken:dark_mender",
+      "required": false
+    },
+    {
+      "id": "goetyawaken:dark_soul_candle",
+      "required": false
+    },
+    {
+      "id": "goetyawaken:dauntless_gloves",
+      "required": false
+    },
+    {
+      "id": "goetyawaken:detonation_ring",
+      "required": false
+    },
+    {
+      "id": "goetyawaken:emerald_grimoire",
+      "required": false
+    },
+    {
+      "id": "goetyawaken:ender_access_lectern",
+      "required": false
+    },
+    {
+      "id": "goetyawaken:gatling_charm",
+      "required": false
+    },
+    {
+      "id": "goetyawaken:potato_staff",
+      "required": false
+    },
+    {
+      "id": "goetyawaken:shadow_shrieker",
+      "required": false
+    },
+    {
+      "id": "goetyawaken:wildfire_statue",
+      "required": false
+    },
+    {
+      "id": "hexerei:broom_waterproof_tip",
+      "required": false
+    },
+    {
+      "id": "hexerei:crow_ankh_amulet",
+      "required": false
+    },
+    {
+      "id": "hexerei:replacer_satchel",
+      "required": false
+    },
+    {
+      "id": "hexerei:witch_hazel_broom",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:chemthrower",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:lesser_spell_slot_upgrade",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:portal_frame",
+      "required": false
+    },
+    {
+      "id": "linggango_tweaks:mana_crystal",
+      "required": false
+    },
+    {
+      "id": "mahoutsukai:attuned_diamond",
+      "required": false
+    },
+    {
+      "id": "mahoutsukai:attuned_emerald",
+      "required": false
+    },
+    {
+      "id": "mahoutsukai:scroll_damage_exchange",
+      "required": false
+    },
+    {
+      "id": "mahoutsukai:scroll_immunity_exchange",
+      "required": false
+    },
+    {
+      "id": "mekaweapons:bow_riser",
+      "required": false
+    },
+    {
+      "id": "mekaweapons:magnetizer",
+      "required": false
+    }
+  ]
+}

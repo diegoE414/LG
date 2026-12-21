@@ -1,0 +1,85 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "ad_astra:cryo_fuel",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:frostbite_damage_type",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:frost",
+      "required": false
+    },
+    {
+      "id": "attributeslib:cold_damage",
+      "required": false
+    },
+    {
+      "id": "goety:bubble_stream",
+      "required": false
+    },
+    {
+      "id": "goety:direct_drench",
+      "required": false
+    },
+    {
+      "id": "goety:direct_freeze",
+      "required": false
+    },
+    {
+      "id": "goety:drench",
+      "required": false
+    },
+    {
+      "id": "goety:frost_breath",
+      "required": false
+    },
+    {
+      "id": "goety:ice_bouquet",
+      "required": false
+    },
+    {
+      "id": "goety:ice_spike",
+      "required": false
+    },
+    {
+      "id": "goety:indirect_drench",
+      "required": false
+    },
+    {
+      "id": "goety:indirect_freeze",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:ice_magic",
+      "required": false
+    },
+    {
+      "id": "l2complements:freeze",
+      "required": false
+    },
+    {
+      "id": "minecraft:freeze",
+      "required": false
+    },
+    {
+      "id": "traveloptics:aqua_magic",
+      "required": false
+    },
+    {
+      "id": "traveloptics:blizzard_damage",
+      "required": false
+    },
+    {
+      "id": "traveloptics:extended_water_bolt",
+      "required": false
+    },
+    {
+      "id": "traveloptics:nullflare_ice",
+      "required": false
+    }
+  ]
+}

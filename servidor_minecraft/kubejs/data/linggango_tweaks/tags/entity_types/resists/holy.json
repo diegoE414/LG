@@ -1,0 +1,45 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "adamsarsplus:matt",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:the_elvenite_paladin",
+      "required": false
+    },
+    {
+      "id": "fdbosses:geburah",
+      "required": false
+    },
+    {
+      "id": "goety:minister",
+      "required": false
+    },
+    {
+      "id": "mowziesmobs:umvuthi",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:day_stalker",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:moonknight",
+      "required": false
+    },
+    {
+      "id": "terramity:enchanter_merlin",
+      "required": false
+    },
+    {
+      "id": "terramity:virtue",
+      "required": false
+    },
+    {
+      "id": "roacw:earthen_paladin_knight",
+      "required": false
+    }
+  ]
+}

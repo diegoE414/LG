@@ -1,0 +1,74 @@
+{
+  "irons_spellbooks:tarnished_helmet": [
+    {
+      "attribute": "irons_spellbooks:fire_spell_power",
+      "value": 0.30,
+      "uuid": "7b936974-a8d3-11ef-9507-325096b39f47",
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:spell_power",
+      "value": 0.10,
+      "uuid": "7b936974-a8d3-11ef-9507-325096b39f47",
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:mana_regen",
+      "value": 0.30,
+      "uuid": "7b936974-a8d3-11ef-9507-325096b39f47",
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+
+  "irons_spellbooks:wandering_magician_helmet": [
+    {
+      "attribute": "irons_spellbooks:max_mana",
+      "value": 30.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "irons_spellbooks:spell_power",
+      "value": 0.01,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+
+  "irons_spellbooks:wandering_magician_chestplate": [
+    {
+      "attribute": "irons_spellbooks:max_mana",
+      "value": 40.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "irons_spellbooks:spell_power",
+      "value": 0.02,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+
+  "irons_spellbooks:wandering_magician_leggings": [
+    {
+      "attribute": "irons_spellbooks:max_mana",
+      "value": 35.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "irons_spellbooks:spell_power",
+      "value": 0.02,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+
+  "irons_spellbooks:wandering_magician_boots": [
+    {
+      "attribute": "irons_spellbooks:max_mana",
+      "value": 30.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "irons_spellbooks:spell_power",
+      "value": 0.01,
+      "operation": "MULTIPLY_BASE"
+    }
+  ]
+}

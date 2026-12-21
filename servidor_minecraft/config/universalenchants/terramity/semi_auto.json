@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 2,
+  "items": [
+    "$minecraft:terramity_semi_auto"
+  ],
+  "incompatible": [
+    "terramity:rapid_reload"
+  ]
+}

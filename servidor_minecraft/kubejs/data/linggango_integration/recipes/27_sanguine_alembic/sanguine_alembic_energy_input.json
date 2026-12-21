@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SSS",
+    "SCS",
+    "SSS"
+  ],
+  "key": {
+    "S": {
+      "item": "bloodmagic:largebloodstonebrick"
+    },
+    "C": {
+      "item": "create:electron_tube"
+    }
+  },
+  "result": {
+    "item": "linggango_tweaks:sanguine_alembic_energy_input",
+    "count": 2
+  }
+}

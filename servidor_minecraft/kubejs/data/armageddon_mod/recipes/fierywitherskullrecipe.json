@@ -1,0 +1,60 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ABA",
+    "CDC",
+    "PEA"
+  ],
+  "key": {
+    "A": {
+      "item": "undergarden:utherium_crystal"
+    },
+    "B": {
+      "item": "minecraft:lava_bucket"
+    },
+    "C": {
+      "item": "minecraft:netherrack"
+    },
+    "D": {
+      "item": "minecraft:nether_wart"
+    },
+    "E": {
+      "item": "minecraft:diamond"
+    },
+    "P": [
+      {
+        "type": "forge:partial_nbt",
+        "item": "linggango_tweaks:boss_soul",
+        "nbt": {
+          "boss": "meetyourfight:dame_fortuna"
+        }
+      },
+      {
+        "type": "forge:partial_nbt",
+        "item": "linggango_tweaks:boss_soul",
+        "nbt": {
+          "boss": "soulsweapons:draugr_boss"
+        }
+      },
+      {
+        "type": "forge:partial_nbt",
+        "item": "linggango_tweaks:boss_soul",
+        "nbt": {
+          "boss": "irons_spellbooks:dead_king"
+        }
+      },
+      {
+        "type": "forge:partial_nbt",
+        "item": "linggango_tweaks:boss_soul",
+        "nbt": {
+          "boss": "mowziesmobs:frostmaw"
+        }
+      }
+    ]
+  },
+  "result": {
+    "item": "armageddon_mod:fiery_wither_skull",
+    "count": 1
+  }
+}

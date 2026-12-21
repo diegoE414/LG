@@ -1,0 +1,7 @@
+{
+  "type": "linggango_tweaks:replace_items",
+  "conditions": [],
+  "replace": {
+    "l2archery:void_arrow": "minecraft:arrow"
+  }
+}

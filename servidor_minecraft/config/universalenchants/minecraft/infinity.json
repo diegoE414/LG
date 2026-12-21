@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 2,
+  "items": [
+    "$minecraft:bow",
+    "create_fantasizing:block_placer",
+    "brutality:thunderbolt",
+    "$minecraft:crossbow"
+  ],
+  "incompatible": []
+}

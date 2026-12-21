@@ -1,0 +1,29 @@
+{
+  "type": "thermal:pulverizer",
+  "conditions": [
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "forge:ores/desh"
+      }
+    },
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "forge:raw_materials/desh"
+      }
+    }
+  ],
+  "ingredient": {
+    "tag": "forge:ores/desh"
+  },
+  "result": [
+    {
+      "item": "ad_astra:raw_desh",
+      "chance": 2.0
+    }
+  ],
+  "experience": 0.2
+}

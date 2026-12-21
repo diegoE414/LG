@@ -1,0 +1,38 @@
+{
+  "type": "create:crushing",
+  "conditions": [
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "forge:ores/regalium"
+      }
+    },
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "forge:ingots/regalium"
+      }
+    }
+  ],
+  "ingredients": [
+    {
+      "tag": "forge:ores/regalium"
+    }
+  ],
+  "processingTime": 350,
+  "results": [
+    {
+      "item": "undergarden:regalium_crystal"
+    },
+    {
+      "chance": 0.75,
+      "item": "undergarden:regalium_crystal"
+    },
+    {
+      "chance": 0.75,
+      "item": "create:experience_nugget"
+    }
+  ]
+}

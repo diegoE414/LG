@@ -1,0 +1,459 @@
+{
+  "terramity:onyx_armor_helmet": [
+    {
+      "attribute": "minecraft:generic.armor_toughness",
+      "value": -1.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:dodge_chance",
+      "value": 0.05,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.03,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 2.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:crit_damage",
+      "value": 0.05,
+      "operation": "ADDITION"
+    }
+  ],
+  "terramity:onyx_armor_chestplate": [
+    {
+      "attribute": "minecraft:generic.armor",
+      "value": -1.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.armor_toughness",
+      "value": -1.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:dodge_chance",
+      "value": 0.05,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 2.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:crit_chance",
+      "value": 0.1,
+      "operation": "ADDITION"
+    }
+  ],
+  "terramity:onyx_armor_leggings": [
+    {
+      "attribute": "minecraft:generic.armor",
+      "value": -1.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.armor_toughness",
+      "value": -1.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:dodge_chance",
+      "value": 0.1,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "l2damagetracker:crit_rate",
+      "value": 0.1,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "terramity:onyx_armor_boots": [
+    {
+      "attribute": "minecraft:generic.armor",
+      "value": -1.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.armor_toughness",
+      "value": -1.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:dodge_chance",
+      "value": 0.05,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "linggango_tweaks:roll_count",
+      "value": 1.0,
+      "operation": "ADDITION"
+    }
+  ],
+  "terramity:ruby_armor_helmet": [
+    {
+      "attribute": "minecraft:generic.armor_toughness",
+      "value": -1.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 4.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.02,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:dodge_chance",
+      "value": 0.05,
+      "operation": "ADDITION"
+    }
+  ],
+  "terramity:ruby_armor_chestplate": [
+    {
+      "attribute": "minecraft:generic.armor",
+      "value": -1.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.armor_toughness",
+      "value": -1.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 4.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.knockback_resistance",
+      "value": 0.25,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.02,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:dodge_chance",
+      "value": 0.05,
+      "operation": "ADDITION"
+    }
+  ],
+  "terramity:ruby_armor_leggings": [
+    {
+      "attribute": "minecraft:generic.armor",
+      "value": -1.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.armor_toughness",
+      "value": -1.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 4.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.knockback_resistance",
+      "value": 0.25,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "terramity:ruby_armor_boots": [
+    {
+      "attribute": "minecraft:generic.armor",
+      "value": -1.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.armor_toughness",
+      "value": -1.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 2.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:dodge_chance",
+      "value": 0.1,
+      "operation": "ADDITION"
+    }
+  ],
+  "terramity:topaz_armor_helmet": [
+    {
+      "attribute": "minecraft:generic.armor_toughness",
+      "value": -1.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:crit_chance",
+      "value": 0.1,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 2.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:crit_damage",
+      "value": 0.1,
+      "operation": "ADDITION"
+    }
+  ],
+  "terramity:topaz_armor_chestplate": [
+    {
+      "attribute": "minecraft:generic.armor",
+      "value": -1.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.armor_toughness",
+      "value": -1.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:crit_chance",
+      "value": 0.2,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 4.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:crit_damage",
+      "value": 0.2,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.knockback_resistance",
+      "value": 0.2,
+      "operation": "ADDITION"
+    }
+  ],
+  "terramity:topaz_armor_leggings": [
+    {
+      "attribute": "minecraft:generic.armor",
+      "value": -1.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.armor_toughness",
+      "value": -1.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 2.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:crit_chance",
+      "value": 0.2,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:crit_damage",
+      "value": 0.25,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 1.0,
+      "operation": "ADDITION"
+    }
+  ],
+  "terramity:topaz_armor_boots": [
+    {
+      "attribute": "minecraft:generic.armor",
+      "value": -1.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.armor_toughness",
+      "value": -1.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 2.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:crit_chance",
+      "value": 0.1,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:crit_damage",
+      "value": 0.15,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "terramity:sapphire_armor_helmet": [
+    {
+      "attribute": "minecraft:generic.armor_toughness",
+      "value": -1.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 1.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:life_steal",
+      "value": 0.01,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 2.0,
+      "operation": "ADDITION"
+    }
+  ],
+  "terramity:sapphire_armor_chestplate": [
+    {
+      "attribute": "minecraft:generic.armor",
+      "value": -1.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.armor_toughness",
+      "value": -1.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 2.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:dodge_chance",
+      "value": 0.05,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 2.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:life_steal",
+      "value": 0.02,
+      "operation": "ADDITION"
+    }
+  ],
+  "terramity:sapphire_armor_leggings": [
+    {
+      "attribute": "minecraft:generic.armor",
+      "value": -1.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.armor_toughness",
+      "value": -1.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 2.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:life_steal",
+      "value": 0.02,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "l2damagetracker:crit_rate",
+      "value": 0.1,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "terramity:sapphire_armor_boots": [
+    {
+      "attribute": "minecraft:generic.armor",
+      "value": -1.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.armor_toughness",
+      "value": -1.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:life_steal",
+      "value": 0.01,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 1.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:dodge_chance",
+      "value": 0.1,
+      "operation": "ADDITION"
+    }
+  ]
+}

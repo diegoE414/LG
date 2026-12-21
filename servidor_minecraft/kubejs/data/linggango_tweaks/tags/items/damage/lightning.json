@@ -1,0 +1,349 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "ae2:charged_staff",
+      "required": false
+    },
+    {
+      "id": "alexscaves:galena_gauntlet",
+      "required": false
+    },
+    {
+      "id": "alexscaves:resistor_shield",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:broken_sword_of_the_elements_lightning",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:skyfang_tempest",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:sword_of_the_elements_lightning",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:the_titans_oath",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:ultimate_sword_of_the_elements_lightning",
+      "required": false
+    },
+    {
+      "id": "brutality:old_gpu",
+      "required": false
+    },
+    {
+      "id": "brutality:overclocked_toaster",
+      "required": false
+    },
+    {
+      "id": "brutality:thunderbolt",
+      "required": false
+    },
+    {
+      "id": "cataclysm:astrape",
+      "required": false
+    },
+    {
+      "id": "cataclysm:ceraunus",
+      "required": false
+    },
+    {
+      "id": "cataclysm:gauntlet_of_maelstrom",
+      "required": false
+    },
+    {
+      "id": "composite_material:amethyst_wand",
+      "required": false
+    },
+    {
+      "id": "eeeabsmobs:doombolt_battleaxe",
+      "required": false
+    },
+    {
+      "id": "goety:storm_staff",
+      "required": false
+    },
+    {
+      "id": "goety:stormlander",
+      "required": false
+    },
+    {
+      "id": "goety:trident_storm_focus",
+      "required": false
+    },
+    {
+      "id": "goety_cataclysm:lightning_spear_focus",
+      "required": false
+    },
+    {
+      "id": "hazennstuff:ionic_splitter",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:railgun",
+      "required": false
+    },
+    {
+      "id": "l2archery:storm_bow",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:axe_of_lightning",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:cloud_rod",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:wand_of_clouds",
+      "required": false
+    },
+    {
+      "id": "lethality:conductite_bafpb",
+      "required": false
+    },
+    {
+      "id": "lethality:skysplitter_sword",
+      "required": false
+    },
+    {
+      "id": "macabre:plasma_axe",
+      "required": false
+    },
+    {
+      "id": "macabre:plasma_dagger",
+      "required": false
+    },
+    {
+      "id": "macabre:plasma_hoe",
+      "required": false
+    },
+    {
+      "id": "macabre:plasma_mace",
+      "required": false
+    },
+    {
+      "id": "macabre:plasma_pickaxe",
+      "required": false
+    },
+    {
+      "id": "macabre:plasma_shovel",
+      "required": false
+    },
+    {
+      "id": "macabre:plasma_spear",
+      "required": false
+    },
+    {
+      "id": "macabre:plasma_sword",
+      "required": false
+    },
+    {
+      "id": "mekanism:electric_bow",
+      "required": false
+    },
+    {
+      "id": "mekaweapons:meka_gun",
+      "required": false
+    },
+    {
+      "id": "mekaweapons:mekabow",
+      "required": false
+    },
+    {
+      "id": "mekaweapons:mekatana",
+      "required": false
+    },
+    {
+      "id": "simplymore:stasis",
+      "required": false
+    },
+    {
+      "id": "simplyswords:mjolnir",
+      "required": false
+    },
+    {
+      "id": "simplyswords:stormbringer",
+      "required": false
+    },
+    {
+      "id": "simplyswords:storms_edge",
+      "required": false
+    },
+    {
+      "id": "simplyswords:tempest",
+      "required": false
+    },
+    {
+      "id": "simplyswords:thunderbrand",
+      "required": false
+    },
+    {
+      "id": "somakespells:boltcutter_dagger",
+      "required": false
+    },
+    {
+      "id": "somakespells:exo_dual_saber",
+      "required": false
+    },
+    {
+      "id": "somakespells:exo_light_saber",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:dragonslayer_swordspear",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:mjolnir",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:tonitrus",
+      "required": false
+    },
+    {
+      "id": "summonity:conductive_staff",
+      "required": false
+    },
+    {
+      "id": "terramity:conductite_axe",
+      "required": false
+    },
+    {
+      "id": "terramity:conductite_hoe",
+      "required": false
+    },
+    {
+      "id": "terramity:conductite_laser_rifle",
+      "required": false
+    },
+    {
+      "id": "terramity:conductite_pickaxe",
+      "required": false
+    },
+    {
+      "id": "terramity:conductite_shovel",
+      "required": false
+    },
+    {
+      "id": "terramity:conductite_sword",
+      "required": false
+    },
+    {
+      "id": "terramity:cosmic_storm",
+      "required": false
+    },
+    {
+      "id": "terramity:gaias_tempest",
+      "required": false
+    },
+    {
+      "id": "terramity:lightning_sceptre",
+      "required": false
+    },
+    {
+      "id": "terramity:lightning_staff",
+      "required": false
+    },
+    {
+      "id": "terramity:olympus",
+      "required": false
+    },
+    {
+      "id": "terramity:onyx_storm",
+      "required": false
+    },
+    {
+      "id": "terramity:stratus_storm_ruler",
+      "required": false
+    },
+    {
+      "id": "too_many_bows:arc_heavens",
+      "required": false
+    },
+    {
+      "id": "traveloptics:charged_sands",
+      "required": false
+    },
+    {
+      "id": "traveloptics:charged_sands_level_one",
+      "required": false
+    },
+    {
+      "id": "traveloptics:charged_sands_level_three",
+      "required": false
+    },
+    {
+      "id": "traveloptics:charged_sands_level_two",
+      "required": false
+    },
+    {
+      "id": "traveloptics:galenic_polarizer",
+      "required": false
+    },
+    {
+      "id": "traveloptics:galenic_polarizer_level_one",
+      "required": false
+    },
+    {
+      "id": "traveloptics:galenic_polarizer_level_three",
+      "required": false
+    },
+    {
+      "id": "traveloptics:galenic_polarizer_level_two",
+      "required": false
+    },
+    {
+      "id": "traveloptics:staff_of_the_storm_empress",
+      "required": false
+    },
+    {
+      "id": "traveloptics:trident_of_the_eternal_maelstrom",
+      "required": false
+    },
+    {
+      "id": "traveloptics:trident_of_the_eternal_maelstrom_level_one",
+      "required": false
+    },
+    {
+      "id": "traveloptics:trident_of_the_eternal_maelstrom_level_three",
+      "required": false
+    },
+    {
+      "id": "traveloptics:trident_of_the_eternal_maelstrom_level_two",
+      "required": false
+    },
+    {
+      "id": "opposing_force:spark_blade",
+      "required": false
+    },
+    {
+      "id": "opposing_force:strato_bow",
+      "required": false
+    },
+    {
+      "id": "opposing_force:tesla_cannon",
+      "required": false
+    },
+    {
+      "id": "simplyswords:stormscale",
+      "required": false
+    },
+    {
+      "id": "simplyswords:ionbound_stormscale",
+      "required": false
+    },
+    {
+      "id": "cataclysm:brontes",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "terramity:deepslate_iridium_ore",
+      "required": false
+    },
+    {
+      "id": "terramity:nether_iridium_ore",
+      "required": false
+    },
+    {
+      "id": "terramity:end_iridium_ore",
+      "required": false
+    }
+  ]
+}

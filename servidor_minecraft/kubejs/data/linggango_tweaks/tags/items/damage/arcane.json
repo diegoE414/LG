@@ -1,0 +1,853 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "animus:runic_sentient_scythe",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:indomita_furia",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:prismatic_axe",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:prismatic_hoe",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:prismatic_pickaxe",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:prismatic_shovel",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:prismatic_sword",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:rift_anchor",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:staff_of_the_cosmos",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:the_north_star",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:the_prismatic_blade",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:the_rift_piercer",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:yugure",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:apprentice_spell_book",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:archmage_spell_book",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:creative_spell_book",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:enchanters_shield",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:enchanters_sword",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:novice_spell_book",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:spell_bow",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:spell_crossbow",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:staff_of_magic_arrows",
+      "required": false
+    },
+    {
+      "id": "brutality:crease_of_creation",
+      "required": false
+    },
+    {
+      "id": "brutality:prismatic_greatsword",
+      "required": false
+    },
+    {
+      "id": "brutality:seventh_star",
+      "required": false
+    },
+    {
+      "id": "celestisynth:crescentia",
+      "required": false
+    },
+    {
+      "id": "celestisynth:rainfall_serenity",
+      "required": false
+    },
+    {
+      "id": "composite_material:amethyst_axe",
+      "required": false
+    },
+    {
+      "id": "composite_material:amethyst_hoe",
+      "required": false
+    },
+    {
+      "id": "composite_material:amethyst_pickaxe",
+      "required": false
+    },
+    {
+      "id": "composite_material:amethyst_shovel",
+      "required": false
+    },
+    {
+      "id": "composite_material:amethyst_sword",
+      "required": false
+    },
+    {
+      "id": "composite_material:etherite_axe",
+      "required": false
+    },
+    {
+      "id": "composite_material:etherite_hoe",
+      "required": false
+    },
+    {
+      "id": "composite_material:etherite_pickaxe",
+      "required": false
+    },
+    {
+      "id": "composite_material:etherite_shield",
+      "required": false
+    },
+    {
+      "id": "composite_material:etherite_shovel",
+      "required": false
+    },
+    {
+      "id": "composite_material:etherite_sword",
+      "required": false
+    },
+    {
+      "id": "composite_material:etherite_sword_reinforced",
+      "required": false
+    },
+    {
+      "id": "composite_material:etherite_wand",
+      "required": false
+    },
+    {
+      "id": "eeeabsmobs:guardian_axe",
+      "required": false
+    },
+    {
+      "id": "enigmaticaddons:astral_spear",
+      "required": false
+    },
+    {
+      "id": "enigmaticaddons:extradimensional_scepter",
+      "required": false
+    },
+    {
+      "id": "enigmaticaddons:quartz_scepter",
+      "required": false
+    },
+    {
+      "id": "enigmaticdelicacy:etherium_machete",
+      "required": false
+    },
+    {
+      "id": "enigmaticlegacy:astral_breaker",
+      "required": false
+    },
+    {
+      "id": "enigmaticlegacy:end_anchor",
+      "required": false
+    },
+    {
+      "id": "enigmaticlegacy:ender_rod",
+      "required": false
+    },
+    {
+      "id": "enigmaticlegacy:ender_slayer",
+      "required": false
+    },
+    {
+      "id": "enigmaticlegacy:etherium_axe",
+      "required": false
+    },
+    {
+      "id": "enigmaticlegacy:etherium_pickaxe",
+      "required": false
+    },
+    {
+      "id": "enigmaticlegacy:etherium_scythe",
+      "required": false
+    },
+    {
+      "id": "enigmaticlegacy:etherium_shovel",
+      "required": false
+    },
+    {
+      "id": "enigmaticlegacy:etherium_sword",
+      "required": false
+    },
+    {
+      "id": "enigmaticlegacy:the_acknowledgment",
+      "required": false
+    },
+    {
+      "id": "goety:blade_of_ender",
+      "required": false
+    },
+    {
+      "id": "goety:sword_focus",
+      "required": false
+    },
+    {
+      "id": "goety_revelation:ender_keeper_sword",
+      "required": false
+    },
+    {
+      "id": "hazennstuff:enderconic_scepter",
+      "required": false
+    },
+    {
+      "id": "hazennstuff:grimoire_staff",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:amethyst_rapier",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:graybeard_staff",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:spellbreaker",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:staff_of_the_nines",
+      "required": false
+    },
+    {
+      "id": "l2archery:ender_aim_bow",
+      "required": false
+    },
+    {
+      "id": "l2complements:shulkerate_axe",
+      "required": false
+    },
+    {
+      "id": "l2complements:shulkerate_hoe",
+      "required": false
+    },
+    {
+      "id": "l2complements:shulkerate_pickaxe",
+      "required": false
+    },
+    {
+      "id": "l2complements:shulkerate_shovel",
+      "required": false
+    },
+    {
+      "id": "l2complements:shulkerate_sword",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:chorus_blade",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:chorus_cannon",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:ender_anchor",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:enderitium_axe",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:enderitium_hoe",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:enderitium_pickaxe",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:enderitium_shovel",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:enderitium_sickle",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:enderitium_sword",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:the_tesseract",
+      "required": false
+    },
+    {
+      "id": "lethality:cosmilite_bafs",
+      "required": false
+    },
+    {
+      "id": "lethality:dimlite_bafs",
+      "required": false
+    },
+    {
+      "id": "lethality:exodium_bafs",
+      "required": false
+    },
+    {
+      "id": "lethality:reverium_bafs",
+      "required": false
+    },
+    {
+      "id": "lethality:starlight",
+      "required": false
+    },
+    {
+      "id": "lethality:vehemence",
+      "required": false
+    },
+    {
+      "id": "mahoutsukai:dagger",
+      "required": false
+    },
+    {
+      "id": "mahoutsukai:mystic_staff",
+      "required": false
+    },
+    {
+      "id": "mahoutsukai:scroll_mystic_staff",
+      "required": false
+    },
+    {
+      "id": "mahoutsukai:spatial_disorientation_staff",
+      "required": false
+    },
+    {
+      "id": "mahoutsukai:treasury_projection_gauntlet",
+      "required": false
+    },
+    {
+      "id": "mahoutsukai:weapon_projectile_bow",
+      "required": false
+    },
+    {
+      "id": "meetyourfight:depth_star",
+      "required": false
+    },
+    {
+      "id": "moreartifacts:ender_dragon_claw",
+      "required": false
+    },
+    {
+      "id": "simplymore:glimmerstep",
+      "required": false
+    },
+    {
+      "id": "simplymore:matterbane",
+      "required": false
+    },
+    {
+      "id": "simplymore:runic_backhand_blade",
+      "required": false
+    },
+    {
+      "id": "simplymore:runic_dagger",
+      "required": false
+    },
+    {
+      "id": "simplymore:runic_deer_horns",
+      "required": false
+    },
+    {
+      "id": "simplymore:runic_grandsword",
+      "required": false
+    },
+    {
+      "id": "simplymore:runic_great_katana",
+      "required": false
+    },
+    {
+      "id": "simplymore:runic_great_spear",
+      "required": false
+    },
+    {
+      "id": "simplymore:runic_khopesh",
+      "required": false
+    },
+    {
+      "id": "simplymore:runic_lance",
+      "required": false
+    },
+    {
+      "id": "simplymore:runic_pernach",
+      "required": false
+    },
+    {
+      "id": "simplymore:runic_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "simplymore:timekeeper",
+      "required": false
+    },
+    {
+      "id": "simplyswords:arcanethyst",
+      "required": false
+    },
+    {
+      "id": "simplyswords:enigma",
+      "required": false
+    },
+    {
+      "id": "simplyswords:magiblade",
+      "required": false
+    },
+    {
+      "id": "simplyswords:magiscythe",
+      "required": false
+    },
+    {
+      "id": "simplyswords:magispear",
+      "required": false
+    },
+    {
+      "id": "simplyswords:runic_chakram",
+      "required": false
+    },
+    {
+      "id": "simplyswords:runic_claymore",
+      "required": false
+    },
+    {
+      "id": "simplyswords:runic_cutlass",
+      "required": false
+    },
+    {
+      "id": "simplyswords:runic_glaive",
+      "required": false
+    },
+    {
+      "id": "simplyswords:runic_greataxe",
+      "required": false
+    },
+    {
+      "id": "simplyswords:runic_greathammer",
+      "required": false
+    },
+    {
+      "id": "simplyswords:runic_halberd",
+      "required": false
+    },
+    {
+      "id": "simplyswords:runic_katana",
+      "required": false
+    },
+    {
+      "id": "simplyswords:runic_longsword",
+      "required": false
+    },
+    {
+      "id": "simplyswords:runic_rapier",
+      "required": false
+    },
+    {
+      "id": "simplyswords:runic_sai",
+      "required": false
+    },
+    {
+      "id": "simplyswords:runic_scythe",
+      "required": false
+    },
+    {
+      "id": "simplyswords:runic_spear",
+      "required": false
+    },
+    {
+      "id": "simplyswords:runic_twinblade",
+      "required": false
+    },
+    {
+      "id": "simplyswords:runic_warglaive",
+      "required": false
+    },
+    {
+      "id": "simplyswords:stars_edge",
+      "required": false
+    },
+    {
+      "id": "simplyswords:watcher_claymore",
+      "required": false
+    },
+    {
+      "id": "simplyswords:watching_warglaive",
+      "required": false
+    },
+    {
+      "id": "somakespells:centauri",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:bluemoon_greatsword",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:bluemoon_shortsword",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:comet_spear",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:dark_moon_greatsword",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:darkmoon_longbow",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:lich_bane",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:moonlight_greatsword",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:moonlight_shortsword",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:moonstone_axe",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:moonstone_hoe",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:moonstone_pickaxe",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:moonstone_shovel",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:moonveil",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:pure_moonlight_greatsword",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:translucent_double_greatsword",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:translucent_glaive",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:translucent_sword",
+      "required": false
+    },
+    {
+      "id": "summonity:amethyst_whip",
+      "required": false
+    },
+    {
+      "id": "summonity:crystal_scepter",
+      "required": false
+    },
+    {
+      "id": "summonity:fairy_staff",
+      "required": false
+    },
+    {
+      "id": "summonity:magic_mirror",
+      "required": false
+    },
+    {
+      "id": "summonity:shulkling_staff",
+      "required": false
+    },
+    {
+      "id": "summonity:stardust_dragon_staff",
+      "required": false
+    },
+    {
+      "id": "terramity:cosmilite_axe",
+      "required": false
+    },
+    {
+      "id": "terramity:cosmilite_hoe",
+      "required": false
+    },
+    {
+      "id": "terramity:cosmilite_pickaxe",
+      "required": false
+    },
+    {
+      "id": "terramity:cosmilite_shovel",
+      "required": false
+    },
+    {
+      "id": "terramity:cosmilite_sword",
+      "required": false
+    },
+    {
+      "id": "terramity:crescent_moonblade",
+      "required": false
+    },
+    {
+      "id": "terramity:dimlite_axe",
+      "required": false
+    },
+    {
+      "id": "terramity:dimlite_hoe",
+      "required": false
+    },
+    {
+      "id": "terramity:dimlite_pickaxe",
+      "required": false
+    },
+    {
+      "id": "terramity:dimlite_shovel",
+      "required": false
+    },
+    {
+      "id": "terramity:dimlite_sword",
+      "required": false
+    },
+    {
+      "id": "terramity:divergency_gauntlet",
+      "required": false
+    },
+    {
+      "id": "terramity:enderswap_sceptre",
+      "required": false
+    },
+    {
+      "id": "terramity:exodium_hoe",
+      "required": false
+    },
+    {
+      "id": "terramity:exodium_pickaxe",
+      "required": false
+    },
+    {
+      "id": "terramity:exodium_shovel",
+      "required": false
+    },
+    {
+      "id": "terramity:exodium_sword",
+      "required": false
+    },
+    {
+      "id": "terramity:exodium_waraxe",
+      "required": false
+    },
+    {
+      "id": "terramity:experience_sapping_gauntlet",
+      "required": false
+    },
+    {
+      "id": "terramity:gravity_gauntlet",
+      "required": false
+    },
+    {
+      "id": "terramity:guiding_moonlight",
+      "required": false
+    },
+    {
+      "id": "terramity:moondrill_cannon",
+      "required": false
+    },
+    {
+      "id": "terramity:orders_end",
+      "required": false
+    },
+    {
+      "id": "terramity:planet_buster",
+      "required": false
+    },
+    {
+      "id": "terramity:prismatic_gauntlet",
+      "required": false
+    },
+    {
+      "id": "terramity:reverium_axe",
+      "required": false
+    },
+    {
+      "id": "terramity:reverium_hoe",
+      "required": false
+    },
+    {
+      "id": "terramity:reverium_pickaxe",
+      "required": false
+    },
+    {
+      "id": "terramity:reverium_shovel",
+      "required": false
+    },
+    {
+      "id": "terramity:reverium_sword",
+      "required": false
+    },
+    {
+      "id": "too_many_bows:aethers_call",
+      "required": false
+    },
+    {
+      "id": "too_many_bows:arcane_bow",
+      "required": false
+    },
+    {
+      "id": "too_many_bows:astral_bound",
+      "required": false
+    },
+    {
+      "id": "too_many_bows:ethereal_hunter",
+      "required": false
+    },
+    {
+      "id": "too_many_bows:shulker_blast",
+      "required": false
+    },
+    {
+      "id": "traveloptics:kyrexi_claws",
+      "required": false
+    },
+    {
+      "id": "weapon:magicgun",
+      "required": false
+    },
+    {
+      "id": "weapon:magicsword",
+      "required": false
+    },
+    {
+      "id": "opposing_force:rainbow_laser_blade",
+      "required": false
+    },
+    {
+      "id": "composite_material:allay_steel_sword_reinforced",
+      "required": false
+    },
+    {
+      "id": "composite_material:obsidian_sword_reinforced",
+      "required": false
+    },
+    {
+      "id": "composite_material:vanitatium_sword",
+      "required": false
+    },
+    {
+      "id": "composite_material:vanitatium_sword_reinforced",
+      "required": false
+    },
+    {
+      "id": "composite_material:vanitatium_axe",
+      "required": false
+    },
+    {
+      "id": "composite_material:vanitatium_hoe",
+      "required": false
+    },
+    {
+      "id": "composite_material:vanitatium_pickaxe",
+      "required": false
+    },
+    {
+      "id": "composite_material:vanitatium_shovel",
+      "required": false
+    },
+    {
+      "id": "simplyswords:riftmane",
+      "required": false
+    },
+    {
+      "id": "somakespells:mirrored_edge",
+      "required": false
+    },
+    {
+      "id": "traveloptics:reckoning_of_the_eternal_hunger",
+      "required": false
+    },
+    {
+      "id": "traveloptics:reckoning_of_the_eternal_hunger_level_one",
+      "required": false
+    },
+    {
+      "id": "traveloptics:reckoning_of_the_eternal_hunger_level_two",
+      "required": false
+    },
+    {
+      "id": "traveloptics:reckoning_of_the_eternal_hunger_level_three",
+      "required": false
+    },
+    {
+      "id": "traveloptics:lament_of_the_moon",
+      "required": false
+    },
+    {
+      "id": "traveloptics:lament_of_the_moon_level_one",
+      "required": false
+    },
+    {
+      "id": "traveloptics:lament_of_the_moon_level_two",
+      "required": false
+    },
+    {
+      "id": "traveloptics:lament_of_the_moon_level_three",
+      "required": false
+    },
+    {
+      "id": "roacw:high_ruler_sword",
+      "required": false
+    }
+  ]
+}

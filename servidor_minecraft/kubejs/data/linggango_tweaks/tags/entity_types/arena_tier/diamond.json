@@ -1,0 +1,57 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "deeperdarker:shattered",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:sculk_leech",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:sludge",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:stalker",
+      "required": false
+    },
+    {
+      "id": "undergarden:forgotten",
+      "required": false
+    },
+    {
+      "id": "undergarden:muncher",
+      "required": false
+    },
+    {
+      "id": "undergarden:nargoyle",
+      "required": false
+    },
+    {
+      "id": "undergarden:rotling",
+      "required": false
+    },
+    {
+      "id": "undergarden:rotwalker",
+      "required": false
+    },
+    {
+      "id": "undergarden:rotbeast",
+      "required": false
+    },
+    {
+      "id": "undergarden:sploogie",
+      "required": false
+    },
+    {
+      "id": "undergarden:stoneborn",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:ancient_allay",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "entity": "goetyhostility:wildfire",
+  "name": "entity.goetyhostility.wildfire",
+  "gui_scale": 0.5,
+  "gui_x_offset": 0.0,
+  "gui_y_offset": 0.0,
+  "gui_z_offset": 0.0,
+  "sim_cost": 2560,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "item": "hostilenetworks:nether_prediction"
+  },
+  "fabricator_drops": [
+    {
+      "item": "minecraft:blaze_rod",
+      "count": 16
+    },
+    {
+      "item": "minecraft:netherite_scrap",
+      "count": 2
+    }
+  ]
+}

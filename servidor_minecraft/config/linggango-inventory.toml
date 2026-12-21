@@ -1,0 +1,49 @@
+
+#Sorting. Middle-click, or press the Sort Inventory key, over your inventory or a container.
+#The sort happens on the server in one step, so nothing can get lost on the way.
+[sorting]
+	#Turn sorting on or off.
+	enabled = true
+	#CREATIVE sorts like the creative menu, NAME sorts alphabetically, ID sorts by item id.
+	#Allowed Values: CREATIVE, NAME, ID
+	order = "CREATIVE"
+	#Show a small sort button on chests and other storage.
+	sort_button = true
+
+#Shortcuts for moving items around. None of them run while Inventory Essentials is installed.
+[shortcuts]
+	#Ctrl + click moves a single item to the other side.
+	move_one = true
+	#Shift + Ctrl + click moves every stack of that item to the other side.
+	move_type = true
+	#Hold Space and click to move everything from that side to the other.
+	move_all = true
+	#Hold Space and right-click to move one of every stack from that side.
+	move_one_of_each = true
+	#Shift + Ctrl + Q over a slot drops every stack of that item.
+	drop_type = true
+	#Shift + click outside the window while holding a stack drops it along with every matching stack you carry.
+	drop_carried = true
+	#Hold Space and click a piece of armor in your inventory to put on the whole matching set.
+	armor_sets = true
+
+#Little animations in inventories and on the hotbar.
+[effects]
+	#How fast the animations play. 1 is normal, 0 turns them all off.
+	#Range: 0.0 ~ 3.0
+	animation_speed = 1.0
+	#After a sort, the items that moved pop into place in a quick wave.
+	sort_pop = true
+	#A soft sound when a sort finishes.
+	sort_sound = true
+	#Items you move, swap, shift-click, split or that the server moves fly to their new slot.
+	item_flight = true
+	#A stack bumps when its count changes.
+	count_bump = true
+	#A slot shakes when it refuses what you tried to put in or take out.
+	refuse_shake = true
+	#A hotbar slot pops when it gets refilled after running out.
+	refill_pop = true
+	#Your character in the inventory hops when you put on armor.
+	armor_hop = true
+

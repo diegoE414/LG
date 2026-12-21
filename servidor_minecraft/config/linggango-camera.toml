@@ -1,0 +1,74 @@
+
+#The over-the-shoulder camera. It takes the place of the back view in the F5 cycle.
+[shoulder]
+	#Turn the back view of F5 into an over-the-shoulder camera. Off gives you the vanilla back view.
+	enabled = true
+	#How far behind you the camera sits, in blocks. Walls still pull it closer.
+	#Range: 1.0 ~ 8.0
+	distance = 3.0
+	#How far to the side the camera sits, in blocks. 0 puts it straight behind your head.
+	#Range: 0.0 ~ 2.0
+	side_offset = 0.75
+	#How far above your eyes the camera sits, in blocks.
+	#Range: -0.5 ~ 1.0
+	height_offset = 0.15
+	#Start on the left shoulder instead of the right. The swap shoulder key flips it in game.
+	left_shoulder = false
+	#Move the camera behind your head while you hold a pickaxe, axe, shovel or hoe, so mining hits
+	#exactly what you aim at.
+	center_with_tools = true
+	#Move the camera behind your head while you hold blocks, so building lands exactly where you aim.
+	center_with_blocks = true
+	#Fade your character out when your body hides what you aim at, or when a wall pushes the camera
+	#into your back.
+	fade_player = true
+	#How visible your character stays while faded. 0 is invisible, 1 is solid.
+	#Range: 0.0 ~ 1.0
+	fade_opacity = 0.3
+	#In tunnels and narrow caves the camera moves in behind your head instead of scraping the walls.
+	tight_spaces = true
+	#When a wall blocks your shoulder for a moment, the camera moves to the open side. It moves back
+	#once your own side is clear again. Swapping by hand pauses this for a few seconds.
+	auto_swap = true
+	#While a boss is close, the camera pulls back so you and the boss both fit on screen.
+	boss_framing = true
+
+#How the camera reacts to what your character does.
+[motion]
+	#How far the shoulder camera eases back while you sprint, in blocks. 0 turns it off.
+	#Range: 0.0 ~ 1.5
+	sprint_pullback = 0.4
+	#The camera dips and settles when you land from a fall.
+	landing_dip = true
+	#The view widens with your speed while gliding, and the shoulder camera falls back a little.
+	#Follows the FOV Effects slider in Accessibility.
+	elytra_effects = true
+	#The camera glides instead of snapping when you get on or off a mount, boat or minecart, or
+	#arrive from an ender pearl or another short teleport. Trips over 64 blocks still snap.
+	smooth_arrivals = true
+	#How softly the shoulder camera trails your body when you jump, drop, take stairs or strafe.
+	#0 locks it to you, 1 is the loosest. Turning the mouse is never delayed.
+	#Range: 0.0 ~ 1.0
+	follow_lag = 0.5
+	#How much the shoulder camera sways while you walk. It replaces vanilla view bobbing in the
+	#shoulder view, so the crosshair stays on what you aim at. Off when View Bobbing is off.
+	#Range: 0.0 ~ 2.0
+	walk_sway = 1.0
+	#The camera gets knocked away from hits you take in the shoulder view (instead of the vanilla
+	#tilt) and punches in a little on your critical hits. Follows the Damage Tilt slider.
+	hit_reactions = true
+	#In the shoulder view, the camera floats up over your bed while you sleep and eases back when
+	#you wake.
+	sleep_camera = true
+
+#Free look, the free camera and the tripod camera. Their keys are under Controls.
+[free]
+	#How fast the free camera flies, in blocks per second. Hold sprint to go faster, scroll to change it.
+	#Range: 1.0 ~ 40.0
+	freecam_speed = 8.0
+
+[death]
+	#When you die the camera turns to whatever killed you, then pulls back over your body before the
+	#death screen opens. Any key or click opens the death screen right away.
+	enabled = true
+

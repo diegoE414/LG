@@ -1,0 +1,51 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "Pa ",
+    "aba",
+    " a "
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:emerald"
+    },
+    "b": {
+      "item": "minecraft:raw_gold"
+    },
+    "P": [
+      {
+        "type": "forge:partial_nbt",
+        "item": "linggango_tweaks:boss_soul",
+        "nbt": {
+          "boss": "meetyourfight:bellringer"
+        }
+      },
+      {
+        "type": "forge:partial_nbt",
+        "item": "linggango_tweaks:boss_soul",
+        "nbt": {
+          "boss": "legendary_monsters:dune_sentinel"
+        }
+      },
+      {
+        "type": "forge:partial_nbt",
+        "item": "linggango_tweaks:boss_soul",
+        "nbt": {
+          "boss": "block_factorys_bosses:sandworm"
+        }
+      },
+      {
+        "type": "forge:partial_nbt",
+        "item": "linggango_tweaks:boss_soul",
+        "nbt": {
+          "boss": "legendary_monsters:frostbitten_golem"
+        }
+      }
+    ]
+  },
+  "result": {
+    "item": "armageddon_mod:emerald_totem",
+    "count": 1
+  }
+}

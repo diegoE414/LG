@@ -1,0 +1,39 @@
+{
+  "type": "ars_nouveau:enchanting_apparatus",
+  "keepNbtOfReagent": false,
+  "output": {
+    "item": "create:precision_mechanism"
+  },
+  "pedestalItems": [
+    {
+      "item": "create:cogwheel"
+    },
+    {
+      "item": "create:cogwheel"
+    },
+    {
+      "item": "create:cogwheel"
+    },
+    {
+      "item": "create:cogwheel"
+    },
+    {
+      "item": "create:large_cogwheel"
+    },
+    {
+      "item": "create:large_cogwheel"
+    },
+    {
+      "item": "create:large_cogwheel"
+    },
+    {
+      "item": "create:large_cogwheel"
+    }
+  ],
+  "reagent": [
+    {
+      "tag": "forge:plates/gold"
+    }
+  ],
+  "sourceCost": 2500
+}

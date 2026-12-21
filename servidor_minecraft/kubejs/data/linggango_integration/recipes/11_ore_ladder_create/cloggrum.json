@@ -1,0 +1,38 @@
+{
+  "type": "create:crushing",
+  "conditions": [
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "forge:ores/cloggrum"
+      }
+    },
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "forge:raw_materials/cloggrum"
+      }
+    }
+  ],
+  "ingredients": [
+    {
+      "tag": "forge:ores/cloggrum"
+    }
+  ],
+  "processingTime": 350,
+  "results": [
+    {
+      "item": "undergarden:raw_cloggrum"
+    },
+    {
+      "chance": 0.75,
+      "item": "undergarden:raw_cloggrum"
+    },
+    {
+      "chance": 0.75,
+      "item": "create:experience_nugget"
+    }
+  ]
+}

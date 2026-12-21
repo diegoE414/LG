@@ -1,0 +1,40 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:glass_bottle"
+    },
+    [
+      {
+        "item": "minecraft:glistering_melon_slice"
+      },
+      {
+        "item": "covenant_of_the_seven:holy_essence"
+      },
+      {
+        "item": "confluence:holy_water"
+      },
+      {
+        "item": "irons_spellbooks:holy_rune"
+      }
+    ],
+    [
+      {
+        "item": "minecraft:glistering_melon_slice"
+      },
+      {
+        "item": "covenant_of_the_seven:holy_essence"
+      },
+      {
+        "item": "confluence:holy_water"
+      },
+      {
+        "item": "irons_spellbooks:holy_rune"
+      }
+    ]
+  ],
+  "result": {
+    "item": "linggango_tweaks:holy_imbuement",
+    "count": 2
+  }
+}

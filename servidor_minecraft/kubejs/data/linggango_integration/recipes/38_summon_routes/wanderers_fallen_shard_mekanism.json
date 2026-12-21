@@ -1,0 +1,24 @@
+{
+  "type": "mekanism:combining",
+  "mainInput": {
+    "amount": 4,
+    "ingredient": {
+      "item": "minecraft:ender_pearl"
+    }
+  },
+  "extraInput": {
+    "amount": 1,
+    "ingredient": {
+      "item": "armageddon_mod:elvenite_ingot"
+    }
+  },
+  "output": {
+    "item": "armageddon_mod:wanderers_fallen_shard"
+  },
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mekanism"
+    }
+  ]
+}

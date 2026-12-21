@@ -1,0 +1,45 @@
+{
+  "entity": "goety:warlock",
+  "name": "entity.goety.warlock",
+  "gui_scale": 1.0,
+  "gui_x_offset": 0.0,
+  "gui_y_offset": 0.0,
+  "gui_z_offset": 0.0,
+  "sim_cost": 512,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "item": "hostilenetworks:nether_prediction"
+  },
+  "fabricator_drops": [
+    {
+      "item": "minecraft:crimson_fungus",
+      "count": 16
+    },
+    {
+      "item": "minecraft:warped_fungus",
+      "count": 16
+    },
+    {
+      "item": "minecraft:red_mushroom",
+      "count": 16
+    },
+    {
+      "item": "minecraft:brown_mushroom",
+      "count": 16
+    },
+    {
+      "item": "minecraft:spider_eye",
+      "count": 16
+    },
+    {
+      "item": "minecraft:shroomlight",
+      "count": 16
+    },
+    {
+      "item": "minecraft:nether_wart",
+      "count": 16
+    }
+  ]
+}

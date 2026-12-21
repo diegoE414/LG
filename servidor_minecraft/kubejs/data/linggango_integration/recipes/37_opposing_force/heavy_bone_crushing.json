@@ -1,0 +1,24 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "opposing_force:heavy_bone"
+    }
+  ],
+  "processingTime": 150,
+  "results": [
+    {
+      "item": "minecraft:bone_meal",
+      "count": 6
+    },
+    {
+      "item": "minecraft:bone_meal",
+      "count": 3,
+      "chance": 0.5
+    },
+    {
+      "item": "create:experience_nugget",
+      "chance": 0.25
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "type": "naturesaura:altar",
+  "input": {
+    "tag": "forge:ingots/copper"
+  },
+  "output": {
+    "item": "create:copper_sheet"
+  },
+  "catalyst": {
+    "item": "naturesaura:crushing_catalyst"
+  },
+  "aura": 2000,
+  "time": 40
+}

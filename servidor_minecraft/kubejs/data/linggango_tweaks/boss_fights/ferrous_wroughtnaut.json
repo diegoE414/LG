@@ -1,0 +1,9 @@
+{
+  "entities": [
+    "mowziesmobs:ferrous_wroughtnaut"
+  ],
+  "pull": {
+    "after": 140,
+    "strength": 1.2
+  }
+}

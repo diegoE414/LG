@@ -1,0 +1,53 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "immersiveengineering:tesla",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:tesla_primary",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:revolver_armorpiercing_turret",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:revolver_buckshot_turret",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:revolver_casull_turret",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:revolver_dragonsbreath_turret",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:revolver_homing_turret",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:revolver_potion_turret",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:revolver_silver_turret",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:revolver_wolfpack_turret",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:railgun_turret",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:sawblade_turret",
+      "required": false
+    }
+  ]
+}

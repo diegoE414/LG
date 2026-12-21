@@ -1,0 +1,11 @@
+{
+  "preventSearchIgnoredItems": true,
+  "ingredientDedupe": false,
+  "resourceLocationDedupe": false,
+  "debugItemStackModifications": false,
+  "logIntervalInMinutes": 20,
+  "showSummaryOnDebugScreen": false,
+  "memoryUsageWarningPercentage": 0,
+  "debugThreadsStuck": false,
+  "skipMods": []
+}

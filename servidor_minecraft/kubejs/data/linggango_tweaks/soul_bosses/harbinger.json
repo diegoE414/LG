@@ -1,0 +1,13 @@
+{
+  "tier": "elvenite",
+  "color": "C23A3A",
+  "soul": "cataclysm:the_harbinger",
+  "entities": {
+    "cataclysm:the_harbinger": {
+      "health": 1700,
+      "armor": 34,
+      "damage": 1.032,
+      "drops": true
+    }
+  }
+}

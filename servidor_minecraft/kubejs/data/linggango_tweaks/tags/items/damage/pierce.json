@@ -1,0 +1,1593 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "ad_astra:zip_gun",
+      "required": false
+    },
+    {
+      "id": "ae2:certus_quartz_pickaxe",
+      "required": false
+    },
+    {
+      "id": "ae2:fluix_pickaxe",
+      "required": false
+    },
+    {
+      "id": "ae2:nether_quartz_pickaxe",
+      "required": false
+    },
+    {
+      "id": "alexscaves:dreadbow",
+      "required": false
+    },
+    {
+      "id": "alexscaves:extinction_spear",
+      "required": false
+    },
+    {
+      "id": "alexscaves:extinction_spear_inventory",
+      "required": false
+    },
+    {
+      "id": "alexscaves:frostmint_spear",
+      "required": false
+    },
+    {
+      "id": "alexscaves:frostmint_spear_inventory",
+      "required": false
+    },
+    {
+      "id": "alexscaves:limestone_spear",
+      "required": false
+    },
+    {
+      "id": "alexscaves:limestone_spear_inventory",
+      "required": false
+    },
+    {
+      "id": "alexscaves:ortholance",
+      "required": false
+    },
+    {
+      "id": "alexscaves:raygun",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:ghostly_pickaxe",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:hemolymph_blaster",
+      "required": false
+    },
+    {
+      "id": "animus:hellforged_bow",
+      "required": false
+    },
+    {
+      "id": "animus:sentient_bow",
+      "required": false
+    },
+    {
+      "id": "animus:spear_bound",
+      "required": false
+    },
+    {
+      "id": "animus:spear_diamond",
+      "required": false
+    },
+    {
+      "id": "animus:spear_iron",
+      "required": false
+    },
+    {
+      "id": "animus:spear_sentient",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:bloody_pickaxe",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:diamond_pike",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:dragons_fang",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:elvenite_pickaxe",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:emerald_pike",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:fork_of_lamentations",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:gilded_pickaxe",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:gilded_pike",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:golden_pike",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:helionite_pickaxe",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:hellforged_bident",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:hollow_pickaxe",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:iron_pike",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:lament_of_khyros",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:lance_of_the_veil",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:primitive_pike",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:prismatic_pickaxe",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:skyfang_tempest",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:spear_of_longinus",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:stone_pike",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:the_gale_piercer",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:the_hungery_pickaxe",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:the_rift_piercer",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:unstable_pickaxe",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:voiderite_pickaxe",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:spell_bow",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:spell_crossbow",
+      "required": false
+    },
+    {
+      "id": "bloodmagic:soulpickaxe",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:trident_hayfork",
+      "required": false
+    },
+    {
+      "id": "bosses_of_mass_destruction:earthdive_spear",
+      "required": false
+    },
+    {
+      "id": "brutality:apple_core",
+      "required": false
+    },
+    {
+      "id": "brutality:gungnir",
+      "required": false
+    },
+    {
+      "id": "brutality:providence",
+      "required": false
+    },
+    {
+      "id": "brutality:rhongomyniad",
+      "required": false
+    },
+    {
+      "id": "brutality:thunderbolt",
+      "required": false
+    },
+    {
+      "id": "brutality:whisperwaltz",
+      "required": false
+    },
+    {
+      "id": "cataclysm:ancient_spear",
+      "required": false
+    },
+    {
+      "id": "cataclysm:astrape",
+      "required": false
+    },
+    {
+      "id": "cataclysm:black_steel_pickaxe",
+      "required": false
+    },
+    {
+      "id": "cataclysm:coral_bardiche",
+      "required": false
+    },
+    {
+      "id": "cataclysm:coral_spear",
+      "required": false
+    },
+    {
+      "id": "cataclysm:cursed_bow",
+      "required": false
+    },
+    {
+      "id": "cataclysm:infernal_forge",
+      "required": false
+    },
+    {
+      "id": "cataclysm:laser_gatling",
+      "required": false
+    },
+    {
+      "id": "cataclysm:void_forge",
+      "required": false
+    },
+    {
+      "id": "celestial_core:guardian_ocean_pickaxe",
+      "required": false
+    },
+    {
+      "id": "celestial_core:sakura_pickaxe",
+      "required": false
+    },
+    {
+      "id": "celestial_core:virtual_gold_pickaxe",
+      "required": false
+    },
+    {
+      "id": "celestisynth:rainfall_serenity",
+      "required": false
+    },
+    {
+      "id": "cnb:cactem_spear",
+      "required": false
+    },
+    {
+      "id": "composite_material:allay_steel_pickaxe",
+      "required": false
+    },
+    {
+      "id": "composite_material:amethyst_pickaxe",
+      "required": false
+    },
+    {
+      "id": "composite_material:copper_pickaxe",
+      "required": false
+    },
+    {
+      "id": "composite_material:echoium_pickaxe",
+      "required": false
+    },
+    {
+      "id": "composite_material:etherite_pickaxe",
+      "required": false
+    },
+    {
+      "id": "composite_material:flint_pickaxe",
+      "required": false
+    },
+    {
+      "id": "composite_material:obsidian_pickaxe",
+      "required": false
+    },
+    {
+      "id": "composite_material:primitive_pickaxe",
+      "required": false
+    },
+    {
+      "id": "composite_material:rusted_copper_pickaxe",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:resonarium_pickaxe",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:warden_pickaxe",
+      "required": false
+    },
+    {
+      "id": "dungeonnowloading:mendstone_pickaxe",
+      "required": false
+    },
+    {
+      "id": "dungeonnowloading:vertex_bow",
+      "required": false
+    },
+    {
+      "id": "enigmaticaddons:astral_spear",
+      "required": false
+    },
+    {
+      "id": "enigmaticaddons:dragon_bow",
+      "required": false
+    },
+    {
+      "id": "enigmaticaddons:ichor_spear",
+      "required": false
+    },
+    {
+      "id": "enigmaticdice:fire_crystal_spear",
+      "required": false
+    },
+    {
+      "id": "enigmaticlegacy:etherium_pickaxe",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:better_gold_pickaxe",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:plaslitherite_pickaxe",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:refined_redstone_pickaxe",
+      "required": false
+    },
+    {
+      "id": "experienceobelisk:cognitive_bow",
+      "required": false
+    },
+    {
+      "id": "experienceobelisk:cognitive_pickaxe",
+      "required": false
+    },
+    {
+      "id": "goety:dark_pickaxe",
+      "required": false
+    },
+    {
+      "id": "goety:eerie_pickaxe",
+      "required": false
+    },
+    {
+      "id": "goety:hunters_bow",
+      "required": false
+    },
+    {
+      "id": "goety:trident_storm_focus",
+      "required": false
+    },
+    {
+      "id": "goety_cataclysm:lightning_spear_focus",
+      "required": false
+    },
+    {
+      "id": "goety_cataclysm:water_spear_focus",
+      "required": false
+    },
+    {
+      "id": "goety_revelation:bow_of_revelation",
+      "required": false
+    },
+    {
+      "id": "goety_revelation:gungnir",
+      "required": false
+    },
+    {
+      "id": "hazennstuff:fireblossom_rapier",
+      "required": false
+    },
+    {
+      "id": "hazennstuff:ice_pike",
+      "required": false
+    },
+    {
+      "id": "immersive_aircraft:heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:drill",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:gunpart_hammer",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:pickaxe_steel",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:railgun",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:revolver",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:turret_gun",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:amethyst_rapier",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:autoloader_crossbow",
+      "required": false
+    },
+    {
+      "id": "justdirethings:blazegold_pickaxe",
+      "required": false
+    },
+    {
+      "id": "justdirethings:bow_blazegold",
+      "required": false
+    },
+    {
+      "id": "justdirethings:bow_celestigem",
+      "required": false
+    },
+    {
+      "id": "justdirethings:bow_eclipsealloy",
+      "required": false
+    },
+    {
+      "id": "justdirethings:bow_ferricore",
+      "required": false
+    },
+    {
+      "id": "justdirethings:celestigem_pickaxe",
+      "required": false
+    },
+    {
+      "id": "justdirethings:eclipsealloy_pickaxe",
+      "required": false
+    },
+    {
+      "id": "justdirethings:ferricore_pickaxe",
+      "required": false
+    },
+    {
+      "id": "l2archery:eagle_bow",
+      "required": false
+    },
+    {
+      "id": "l2archery:earth_bow",
+      "required": false
+    },
+    {
+      "id": "l2archery:ender_aim_bow",
+      "required": false
+    },
+    {
+      "id": "l2archery:explosion_bow",
+      "required": false
+    },
+    {
+      "id": "l2archery:flame_bow",
+      "required": false
+    },
+    {
+      "id": "l2archery:froze_bow",
+      "required": false
+    },
+    {
+      "id": "l2archery:gaia_bow",
+      "required": false
+    },
+    {
+      "id": "l2archery:glow_aim_bow",
+      "required": false
+    },
+    {
+      "id": "l2archery:iron_bow",
+      "required": false
+    },
+    {
+      "id": "l2archery:magnify_bow",
+      "required": false
+    },
+    {
+      "id": "l2archery:master_bow",
+      "required": false
+    },
+    {
+      "id": "l2archery:slow_bow",
+      "required": false
+    },
+    {
+      "id": "l2archery:starter_bow",
+      "required": false
+    },
+    {
+      "id": "l2archery:storm_bow",
+      "required": false
+    },
+    {
+      "id": "l2archery:sun_bow",
+      "required": false
+    },
+    {
+      "id": "l2archery:turtle_bow",
+      "required": false
+    },
+    {
+      "id": "l2archery:void_bow",
+      "required": false
+    },
+    {
+      "id": "l2archery:wind_bow",
+      "required": false
+    },
+    {
+      "id": "l2archery:winter_bow",
+      "required": false
+    },
+    {
+      "id": "l2complements:eternium_pickaxe",
+      "required": false
+    },
+    {
+      "id": "l2complements:poseidite_pickaxe",
+      "required": false
+    },
+    {
+      "id": "l2complements:sculkium_pickaxe",
+      "required": false
+    },
+    {
+      "id": "l2complements:shulkerate_pickaxe",
+      "required": false
+    },
+    {
+      "id": "l2complements:totemic_gold_pickaxe",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:enderitium_pickaxe",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:resurrected_javelin",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:sharp_sai",
+      "required": false
+    },
+    {
+      "id": "lethality:starlight",
+      "required": false
+    },
+    {
+      "id": "lethality:violence",
+      "required": false
+    },
+    {
+      "id": "linggango_tweaks:emerald_pickaxe",
+      "required": false
+    },
+    {
+      "id": "macabre:abhorrent_pickaxe",
+      "required": false
+    },
+    {
+      "id": "macabre:abhorrent_spear",
+      "required": false
+    },
+    {
+      "id": "macabre:blaster",
+      "required": false
+    },
+    {
+      "id": "macabre:blood_clot_pickaxe",
+      "required": false
+    },
+    {
+      "id": "macabre:blood_clot_spear",
+      "required": false
+    },
+    {
+      "id": "macabre:brittle_pickaxe",
+      "required": false
+    },
+    {
+      "id": "macabre:drenched_pickaxe",
+      "required": false
+    },
+    {
+      "id": "macabre:dried_pickaxe",
+      "required": false
+    },
+    {
+      "id": "macabre:ferrum_pickaxe",
+      "required": false
+    },
+    {
+      "id": "macabre:ferrum_spear",
+      "required": false
+    },
+    {
+      "id": "macabre:needle",
+      "required": false
+    },
+    {
+      "id": "macabre:plasma_pickaxe",
+      "required": false
+    },
+    {
+      "id": "macabre:plasma_spear",
+      "required": false
+    },
+    {
+      "id": "macabre:soaked_pickaxe",
+      "required": false
+    },
+    {
+      "id": "macabre:spearplunder",
+      "required": false
+    },
+    {
+      "id": "macabre:teething_pickaxe",
+      "required": false
+    },
+    {
+      "id": "macabre:wasted_pickaxe",
+      "required": false
+    },
+    {
+      "id": "mahoutsukai:weapon_projectile_bow",
+      "required": false
+    },
+    {
+      "id": "mekanism:atomic_disassembler",
+      "required": false
+    },
+    {
+      "id": "mekanism:electric_bow",
+      "required": false
+    },
+    {
+      "id": "mekanism:meka_tool",
+      "required": false
+    },
+    {
+      "id": "mekanismtools:bronze_pickaxe",
+      "required": false
+    },
+    {
+      "id": "mekanismtools:lapis_lazuli_pickaxe",
+      "required": false
+    },
+    {
+      "id": "mekanismtools:osmium_pickaxe",
+      "required": false
+    },
+    {
+      "id": "mekanismtools:refined_glowstone_pickaxe",
+      "required": false
+    },
+    {
+      "id": "mekanismtools:refined_obsidian_pickaxe",
+      "required": false
+    },
+    {
+      "id": "mekanismtools:steel_pickaxe",
+      "required": false
+    },
+    {
+      "id": "mekaweapons:meka_gun",
+      "required": false
+    },
+    {
+      "id": "mekaweapons:mekabow",
+      "required": false
+    },
+    {
+      "id": "minecraft:bow",
+      "required": false
+    },
+    {
+      "id": "minecraft:crossbow",
+      "required": false
+    },
+    {
+      "id": "minecraft:diamond_pickaxe",
+      "required": false
+    },
+    {
+      "id": "minecraft:golden_pickaxe",
+      "required": false
+    },
+    {
+      "id": "minecraft:iron_pickaxe",
+      "required": false
+    },
+    {
+      "id": "minecraft:netherite_pickaxe",
+      "required": false
+    },
+    {
+      "id": "minecraft:stone_pickaxe",
+      "required": false
+    },
+    {
+      "id": "minecraft:trident",
+      "required": false
+    },
+    {
+      "id": "minecraft:wooden_pickaxe",
+      "required": false
+    },
+    {
+      "id": "mob_weapon_api:laser_gatling",
+      "required": false
+    },
+    {
+      "id": "mowziesmobs:naga_fang_dagger",
+      "required": false
+    },
+    {
+      "id": "mowziesmobs:spear",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:awakened_supremium_bow",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:awakened_supremium_crossbow",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:awakened_supremium_pickaxe",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:imperium_bow",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:imperium_crossbow",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:imperium_pickaxe",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:inferium_bow",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:inferium_crossbow",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:inferium_pickaxe",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:prudentium_bow",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:prudentium_crossbow",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:prudentium_pickaxe",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:supremium_bow",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:supremium_crossbow",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:supremium_pickaxe",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:tertium_bow",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:tertium_crossbow",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:tertium_pickaxe",
+      "required": false
+    },
+    {
+      "id": "naturesaura:depth_pickaxe",
+      "required": false
+    },
+    {
+      "id": "naturesaura:infused_iron_pickaxe",
+      "required": false
+    },
+    {
+      "id": "naturesaura:sky_pickaxe",
+      "required": false
+    },
+    {
+      "id": "netherexp:pump_charge_shotgun",
+      "required": false
+    },
+    {
+      "id": "netherexp:shotgun_fist",
+      "required": false
+    },
+    {
+      "id": "peyroscythe:captain_greg_lance",
+      "required": false
+    },
+    {
+      "id": "peyroscythe:captain_greg_lance_pa",
+      "required": false
+    },
+    {
+      "id": "quark:pickarang",
+      "required": false
+    },
+    {
+      "id": "refined_mod:hunters_bow",
+      "required": false
+    },
+    {
+      "id": "simplymore:boas_fang",
+      "required": false
+    },
+    {
+      "id": "simplymore:diamond_great_spear",
+      "required": false
+    },
+    {
+      "id": "simplymore:diamond_lance",
+      "required": false
+    },
+    {
+      "id": "simplymore:exedrill",
+      "required": false
+    },
+    {
+      "id": "simplymore:glimmerstep",
+      "required": false
+    },
+    {
+      "id": "simplymore:gold_great_spear",
+      "required": false
+    },
+    {
+      "id": "simplymore:gold_lance",
+      "required": false
+    },
+    {
+      "id": "simplymore:iron_great_spear",
+      "required": false
+    },
+    {
+      "id": "simplymore:iron_lance",
+      "required": false
+    },
+    {
+      "id": "simplymore:jester_penetrate",
+      "required": false
+    },
+    {
+      "id": "simplymore:mimicry_great_spear",
+      "required": false
+    },
+    {
+      "id": "simplymore:mimicry_lance",
+      "required": false
+    },
+    {
+      "id": "simplymore:mimicry_rapier",
+      "required": false
+    },
+    {
+      "id": "simplymore:mimicry_sai",
+      "required": false
+    },
+    {
+      "id": "simplymore:mimicry_spear",
+      "required": false
+    },
+    {
+      "id": "simplymore:netherite_great_spear",
+      "required": false
+    },
+    {
+      "id": "simplymore:netherite_lance",
+      "required": false
+    },
+    {
+      "id": "simplymore:perforiscus",
+      "required": false
+    },
+    {
+      "id": "simplymore:runic_great_spear",
+      "required": false
+    },
+    {
+      "id": "simplymore:runic_lance",
+      "required": false
+    },
+    {
+      "id": "simplymore:serpentine_valour",
+      "required": false
+    },
+    {
+      "id": "simplyswords:bramblethorn",
+      "required": false
+    },
+    {
+      "id": "simplyswords:diamond_rapier",
+      "required": false
+    },
+    {
+      "id": "simplyswords:diamond_sai",
+      "required": false
+    },
+    {
+      "id": "simplyswords:diamond_spear",
+      "required": false
+    },
+    {
+      "id": "simplyswords:gold_rapier",
+      "required": false
+    },
+    {
+      "id": "simplyswords:gold_sai",
+      "required": false
+    },
+    {
+      "id": "simplyswords:gold_spear",
+      "required": false
+    },
+    {
+      "id": "simplyswords:iron_rapier",
+      "required": false
+    },
+    {
+      "id": "simplyswords:iron_sai",
+      "required": false
+    },
+    {
+      "id": "simplyswords:iron_spear",
+      "required": false
+    },
+    {
+      "id": "simplyswords:magispear",
+      "required": false
+    },
+    {
+      "id": "simplyswords:netherite_rapier",
+      "required": false
+    },
+    {
+      "id": "simplyswords:netherite_sai",
+      "required": false
+    },
+    {
+      "id": "simplyswords:netherite_spear",
+      "required": false
+    },
+    {
+      "id": "simplyswords:runic_rapier",
+      "required": false
+    },
+    {
+      "id": "simplyswords:runic_sai",
+      "required": false
+    },
+    {
+      "id": "simplyswords:runic_spear",
+      "required": false
+    },
+    {
+      "id": "simplyswords:shadowsting",
+      "required": false
+    },
+    {
+      "id": "simplyswords:wickpiercer",
+      "required": false
+    },
+    {
+      "id": "somakespells:tide_piercer",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:blunderbuss",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:comet_spear",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:darkmoon_longbow",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:dragonslayer_swordspear",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:draupnir_spear",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:galeforce",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:gatling_gun",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:hunter_pistol",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:kraken_slayer",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:kraken_slayer_crossbow",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:moonstone_pickaxe",
+      "required": false
+    },
+    {
+      "id": "species:harpoon",
+      "required": false
+    },
+    {
+      "id": "terramity:advanced_automatic_rifle",
+      "required": false
+    },
+    {
+      "id": "terramity:advanced_burst_rifle",
+      "required": false
+    },
+    {
+      "id": "terramity:advanced_pistol",
+      "required": false
+    },
+    {
+      "id": "terramity:anti_material_rifle",
+      "required": false
+    },
+    {
+      "id": "terramity:antimatter_rifle",
+      "required": false
+    },
+    {
+      "id": "terramity:asphodel",
+      "required": false
+    },
+    {
+      "id": "terramity:basic_pistol",
+      "required": false
+    },
+    {
+      "id": "terramity:basic_rifle",
+      "required": false
+    },
+    {
+      "id": "terramity:big_iron",
+      "required": false
+    },
+    {
+      "id": "terramity:blasphemic_rapture",
+      "required": false
+    },
+    {
+      "id": "terramity:blunderbuss",
+      "required": false
+    },
+    {
+      "id": "terramity:celestial_sixty",
+      "required": false
+    },
+    {
+      "id": "terramity:conductite_laser_rifle",
+      "required": false
+    },
+    {
+      "id": "terramity:conductite_pickaxe",
+      "required": false
+    },
+    {
+      "id": "terramity:cosmic_storm",
+      "required": false
+    },
+    {
+      "id": "terramity:cosmilite_pickaxe",
+      "required": false
+    },
+    {
+      "id": "terramity:davy_jones",
+      "required": false
+    },
+    {
+      "id": "terramity:dimlite_pickaxe",
+      "required": false
+    },
+    {
+      "id": "terramity:divine_intervention",
+      "required": false
+    },
+    {
+      "id": "terramity:elite_rifle",
+      "required": false
+    },
+    {
+      "id": "terramity:exodium_pickaxe",
+      "required": false
+    },
+    {
+      "id": "terramity:five_thousand_magnum",
+      "required": false
+    },
+    {
+      "id": "terramity:flare_gun",
+      "required": false
+    },
+    {
+      "id": "terramity:flintlock_pistol",
+      "required": false
+    },
+    {
+      "id": "terramity:fortunes_favor",
+      "required": false
+    },
+    {
+      "id": "terramity:gaias_tempest",
+      "required": false
+    },
+    {
+      "id": "terramity:handcannon",
+      "required": false
+    },
+    {
+      "id": "terramity:hellfire_flurry",
+      "required": false
+    },
+    {
+      "id": "terramity:hellspec_pickaxe",
+      "required": false
+    },
+    {
+      "id": "terramity:iridium_pickaxe",
+      "required": false
+    },
+    {
+      "id": "terramity:nihility",
+      "required": false
+    },
+    {
+      "id": "terramity:nyxium_pickaxe",
+      "required": false
+    },
+    {
+      "id": "terramity:olympus",
+      "required": false
+    },
+    {
+      "id": "terramity:onyx_pickaxe",
+      "required": false
+    },
+    {
+      "id": "terramity:onyx_storm",
+      "required": false
+    },
+    {
+      "id": "terramity:overclocked_microwave",
+      "required": false
+    },
+    {
+      "id": "terramity:plague_pistol",
+      "required": false
+    },
+    {
+      "id": "terramity:plaguebringer",
+      "required": false
+    },
+    {
+      "id": "terramity:planet_buster",
+      "required": false
+    },
+    {
+      "id": "terramity:pump_action_shotgun",
+      "required": false
+    },
+    {
+      "id": "terramity:railgun",
+      "required": false
+    },
+    {
+      "id": "terramity:requiem",
+      "required": false
+    },
+    {
+      "id": "terramity:reverium_pickaxe",
+      "required": false
+    },
+    {
+      "id": "terramity:rocket_launcher",
+      "required": false
+    },
+    {
+      "id": "terramity:ruby_pickaxe",
+      "required": false
+    },
+    {
+      "id": "terramity:sapphire_pickaxe",
+      "required": false
+    },
+    {
+      "id": "terramity:sawed_off_shotgun",
+      "required": false
+    },
+    {
+      "id": "terramity:six_shooter",
+      "required": false
+    },
+    {
+      "id": "terramity:stairway_to_heaven",
+      "required": false
+    },
+    {
+      "id": "terramity:suppressed_advanced_pistol",
+      "required": false
+    },
+    {
+      "id": "terramity:titanomachy",
+      "required": false
+    },
+    {
+      "id": "terramity:topaz_pickaxe",
+      "required": false
+    },
+    {
+      "id": "terramity:unholy_lance",
+      "required": false
+    },
+    {
+      "id": "terramity:virentium_pickaxe",
+      "required": false
+    },
+    {
+      "id": "terramity:void_pickaxe",
+      "required": false
+    },
+    {
+      "id": "terramity:vulcan",
+      "required": false
+    },
+    {
+      "id": "too_many_bows:aethers_call",
+      "required": false
+    },
+    {
+      "id": "too_many_bows:ancient_sage_bow",
+      "required": false
+    },
+    {
+      "id": "too_many_bows:arc_heavens",
+      "required": false
+    },
+    {
+      "id": "too_many_bows:arcane_bow",
+      "required": false
+    },
+    {
+      "id": "too_many_bows:astral_bound",
+      "required": false
+    },
+    {
+      "id": "too_many_bows:auroras_grace",
+      "required": false
+    },
+    {
+      "id": "too_many_bows:burnt_relic",
+      "required": false
+    },
+    {
+      "id": "too_many_bows:crimson_nexus",
+      "required": false
+    },
+    {
+      "id": "too_many_bows:cyroheart_bow",
+      "required": false
+    },
+    {
+      "id": "too_many_bows:dark_bow",
+      "required": false
+    },
+    {
+      "id": "too_many_bows:demons_grasp",
+      "required": false
+    },
+    {
+      "id": "too_many_bows:dragons_breath",
+      "required": false
+    },
+    {
+      "id": "too_many_bows:dusk_reaper",
+      "required": false
+    },
+    {
+      "id": "too_many_bows:emerald_sage_bow",
+      "required": false
+    },
+    {
+      "id": "too_many_bows:ethereal_hunter",
+      "required": false
+    },
+    {
+      "id": "too_many_bows:flame_bow",
+      "required": false
+    },
+    {
+      "id": "too_many_bows:frostbite",
+      "required": false
+    },
+    {
+      "id": "too_many_bows:hunter_bow",
+      "required": false
+    },
+    {
+      "id": "too_many_bows:ironclad_bow",
+      "required": false
+    },
+    {
+      "id": "too_many_bows:necro_flame_bow",
+      "required": false
+    },
+    {
+      "id": "too_many_bows:radiance",
+      "required": false
+    },
+    {
+      "id": "too_many_bows:scatter_bow",
+      "required": false
+    },
+    {
+      "id": "too_many_bows:sentinels_wrath",
+      "required": false
+    },
+    {
+      "id": "too_many_bows:shulker_blast",
+      "required": false
+    },
+    {
+      "id": "too_many_bows:solar_bow",
+      "required": false
+    },
+    {
+      "id": "too_many_bows:spectral_whisper",
+      "required": false
+    },
+    {
+      "id": "too_many_bows:tidal_bow",
+      "required": false
+    },
+    {
+      "id": "too_many_bows:torchbearer",
+      "required": false
+    },
+    {
+      "id": "too_many_bows:twin_shadows",
+      "required": false
+    },
+    {
+      "id": "too_many_bows:verdant_vigor",
+      "required": false
+    },
+    {
+      "id": "too_many_bows:verdant_viper",
+      "required": false
+    },
+    {
+      "id": "too_many_bows:vitality_weaver",
+      "required": false
+    },
+    {
+      "id": "too_many_bows:webstring",
+      "required": false
+    },
+    {
+      "id": "too_many_bows:wind_bow",
+      "required": false
+    },
+    {
+      "id": "traveloptics:trident_of_the_eternal_maelstrom",
+      "required": false
+    },
+    {
+      "id": "traveloptics:trident_of_the_eternal_maelstrom_level_one",
+      "required": false
+    },
+    {
+      "id": "traveloptics:trident_of_the_eternal_maelstrom_level_three",
+      "required": false
+    },
+    {
+      "id": "traveloptics:trident_of_the_eternal_maelstrom_level_two",
+      "required": false
+    },
+    {
+      "id": "undergarden:cloggrum_pickaxe",
+      "required": false
+    },
+    {
+      "id": "undergarden:forgotten_pickaxe",
+      "required": false
+    },
+    {
+      "id": "undergarden:froststeel_pickaxe",
+      "required": false
+    },
+    {
+      "id": "undergarden:slingshot",
+      "required": false
+    },
+    {
+      "id": "undergarden:utherium_pickaxe",
+      "required": false
+    },
+    {
+      "id": "weapon:magicgun",
+      "required": false
+    },
+    {
+      "id": "opposing_force:black_blaster",
+      "required": false
+    },
+    {
+      "id": "opposing_force:blaster",
+      "required": false
+    },
+    {
+      "id": "opposing_force:blue_blaster",
+      "required": false
+    },
+    {
+      "id": "opposing_force:bone_pickaxe",
+      "required": false
+    },
+    {
+      "id": "opposing_force:brown_blaster",
+      "required": false
+    },
+    {
+      "id": "opposing_force:cyan_blaster",
+      "required": false
+    },
+    {
+      "id": "opposing_force:emerald_pickaxe",
+      "required": false
+    },
+    {
+      "id": "opposing_force:gray_blaster",
+      "required": false
+    },
+    {
+      "id": "opposing_force:green_blaster",
+      "required": false
+    },
+    {
+      "id": "opposing_force:lapis_pickaxe",
+      "required": false
+    },
+    {
+      "id": "opposing_force:light_blue_blaster",
+      "required": false
+    },
+    {
+      "id": "opposing_force:light_gray_blaster",
+      "required": false
+    },
+    {
+      "id": "opposing_force:lime_blaster",
+      "required": false
+    },
+    {
+      "id": "opposing_force:magenta_blaster",
+      "required": false
+    },
+    {
+      "id": "opposing_force:orange_blaster",
+      "required": false
+    },
+    {
+      "id": "opposing_force:pink_blaster",
+      "required": false
+    },
+    {
+      "id": "opposing_force:purple_blaster",
+      "required": false
+    },
+    {
+      "id": "opposing_force:red_blaster",
+      "required": false
+    },
+    {
+      "id": "opposing_force:strato_bow",
+      "required": false
+    },
+    {
+      "id": "opposing_force:umber_dagger",
+      "required": false
+    },
+    {
+      "id": "opposing_force:white_blaster",
+      "required": false
+    },
+    {
+      "id": "opposing_force:yellow_blaster",
+      "required": false
+    },
+    {
+      "id": "composite_material:vanitatium_pickaxe",
+      "required": false
+    },
+    {
+      "id": "simplyswords:gloampiercer",
+      "required": false
+    },
+    {
+      "id": "cataclysm:wrath_of_the_desert",
+      "required": false
+    }
+  ]
+}

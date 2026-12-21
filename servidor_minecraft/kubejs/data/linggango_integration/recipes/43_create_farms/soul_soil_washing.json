@@ -1,0 +1,18 @@
+{
+  "type": "create:splashing",
+  "ingredients": [
+    {
+      "item": "minecraft:soul_soil"
+    }
+  ],
+  "results": [
+    {
+      "item": "minecraft:spider_eye",
+      "chance": 0.08
+    },
+    {
+      "item": "minecraft:bone",
+      "chance": 0.1
+    }
+  ]
+}

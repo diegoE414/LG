@@ -1,0 +1,28 @@
+{
+  "type": "goety:ritual",
+  "ritual_type": "goety:summon_tamed",
+  "activation_item": {
+    "item": "minecraft:iron_axe"
+  },
+  "craftType": "necroturgy",
+  "entity_to_summon": "macabre:marauder",
+  "soulCost": 10,
+  "duration": 10,
+  "ingredients": [
+    {
+      "item": "goety:ectoplasm"
+    },
+    {
+      "item": "macabre:flesh"
+    },
+    {
+      "item": "macabre:bone"
+    },
+    {
+      "item": "macabre:flesh"
+    }
+  ],
+  "result": {
+    "item": "goety:jei_dummy/none"
+  }
+}

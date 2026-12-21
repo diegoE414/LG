@@ -1,0 +1,29 @@
+{
+  "type": "thermal:pulverizer",
+  "conditions": [
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "forge:ores/froststeel"
+      }
+    },
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "forge:raw_materials/froststeel"
+      }
+    }
+  ],
+  "ingredient": {
+    "tag": "forge:ores/froststeel"
+  },
+  "result": [
+    {
+      "item": "undergarden:raw_froststeel",
+      "chance": 2.0
+    }
+  ],
+  "experience": 0.2
+}

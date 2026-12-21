@@ -1,0 +1,23 @@
+{
+  "type": "mekanism:combining",
+  "mainInput": {
+    "amount": 4,
+    "ingredient": {
+      "item": "armageddon_mod:khyros_tear"
+    }
+  },
+  "extraInput": {
+    "ingredient": {
+      "item": "armageddon_mod:ancient_blueprint"
+    }
+  },
+  "output": {
+    "item": "armageddon_mod:titan_insigna"
+  },
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mekanism"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+
+[hit_soft_cap]
+	#Every accessory mod multiplies your hit on its own, and nothing ever multiplied them
+	#together sensibly, so a full set of charms could turn one swing into a thousand.
+	#This watches how much all of them together grew a hit you dealt, after your weapon and
+	#crit already counted. Up to this many times the swing is kept as it is. Past it, the
+	#extra only grows by its square root: at 3.0, x10 lands as x5.5 and x1000 as x55.
+	#Hits your summons land are left alone. Set to 0.0 to switch this off.
+	#Range: 0.0 ~ 1000.0
+	knee = 3.0
+
+[lifesteal_cap]
+	#Most health you can heal from the hits you deal in one tick, as a share of your max
+	#health. Covers every lifesteal there is: charms, amulets, gloves, relics and weapons.
+	#Potions, regeneration, food and anything else that heals you on its own are untouched.
+	#Set to 0.0 to switch this off.
+	#Range: 0.0 ~ 10.0
+	per_hit_fraction = 0.1
+
+[zeroed_hit_floor]
+	#Some accessories set a hit that already got past your armour to exactly zero, which
+	#the damage floor used to read as the hit being negated on purpose. With this on, those
+	#hits still land the floor share set in [damage_floor]. Parries, dodges, totems and
+	#anything that cancels the hit outright still cancel it.
+	enabled = true
+

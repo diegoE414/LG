@@ -1,0 +1,235 @@
+
+[foliage]
+	#Master switch for every foliage overlay below. Turning this off leaves the world with plain vanilla blocks and costs nothing, not even at startup: no block model is touched at all.
+	#Because of that, changing this one reloads your resource packs, the same as pressing F3 and T. The switches below take effect straight away.
+	enabled = true
+
+[leaves]
+	#Draws a puffy round shape over every leaf block. The overlay texture is generated from that tree's own leaf texture, so resource packs and modded trees are picked up without any setup.
+	enabled = true
+	#Draws a second, snow covered shape over leaves that have snow sitting on them.
+	snowEnabled = true
+	#Draws the round shape on the outermost layer of a tree only. Everything behind it keeps plain cubes, which you cannot see anyway, because the round shapes in front are wider than a block. This is the cheapest setting and it is what the mod this is based on does by default.
+	#Turn it off to keep the round shape on as many layers as leaf culling keeps faces for, set by leafCullingDepth. That looks fuller when you peer into a tree through a gap in the leaf texture, and it costs framerate rather than saving it.
+	shellOnly = true
+	#How far each leaf shape leans sideways from the block it belongs to.
+	#Range: 0.0 ~ 0.4
+	hOffset = 0.2
+	#How far each leaf shape drifts up or down from the block it belongs to.
+	#Range: 0.0 ~ 0.4
+	vOffset = 0.1
+	#How wide each leaf shape is, in blocks. Larger looks fuller and costs more to draw, because the shapes overlap more.
+	#Range: 0.75 ~ 2.5
+	size = 1.4
+	#Which modded trees also get the round shape. Vanilla trees always do; nothing else does unless it is listed here, because the shape is built out of the tree's own texture and there is no telling in advance whether that will suit it.
+	#Entries are either one block, "somemod:cherry_leaves", or a whole mod, "somemod:*", which takes every block in it whose name says leaves. "*" on its own takes every modded block whose name says leaves, which is what this did before and is worth a try if you want to see what breaks.
+	moddedLeaves = ["biomeswevegone:*", "hexerei:*", "quark:*", "lithoform:*", "opposing_force:*", "goety:*"]
+	#Blocks that never get the round shape, whatever the list above says. Put anything here that came out looking wrong.
+	excludedLeaves = ["regions_unexplored:joshua_leaves", "biomeswevegone:leaf_pile"]
+
+[short_grass]
+	#Grows a tuft of grass out of the top of grass and podzol blocks.
+	enabled = true
+	#Keeps the tufts on grass blocks that have snow on top, poking up through it.
+	snowEnabled = true
+	#Grows tufts out of mycelium as well, in mycelium's own colours.
+	myceliumEnabled = true
+	#How far each tuft leans sideways from the block it belongs to.
+	#Range: 0.0 ~ 0.4
+	hOffset = 0.2
+	#Shortest a tuft can be, in blocks.
+	#Range: 0.1 ~ 2.5
+	heightMin = 0.6
+	#Tallest a tuft can be, in blocks.
+	#Range: 0.1 ~ 2.5
+	heightMax = 0.8
+	#How wide a tuft is.
+	#Range: 0.5 ~ 1.5
+	size = 1.0
+	#How many grass blocks out of 64 get a tuft. Lower this first if grassland costs you framerate.
+	#Range: 0 ~ 64
+	population = 1
+
+[algae]
+	#Grows seaweed out of the dirt on the deep ocean floor.
+	enabled = true
+	#How far each strand leans sideways.
+	#Range: 0.0 ~ 0.25
+	hOffset = 0.1
+	#Shortest a strand can be, in blocks.
+	#Range: 0.1 ~ 1.5
+	heightMin = 0.5
+	#Tallest a strand can be, in blocks.
+	#Range: 0.1 ~ 1.5
+	heightMax = 1.0
+	#How wide a strand is.
+	#Range: 0.5 ~ 1.5
+	size = 1.0
+	#How many sea floor blocks out of 64 grow seaweed.
+	#Range: 0 ~ 64
+	population = 48
+
+[reed]
+	#Grows reeds up out of shallow water, in warm and wet biomes.
+	enabled = true
+	#How far each reed leans sideways.
+	#Range: 0.0 ~ 0.4
+	hOffset = 0.2
+	#Shortest a reed can be, in blocks.
+	#Range: 1.5 ~ 3.5
+	heightMin = 1.7
+	#Tallest a reed can be, in blocks.
+	#Range: 1.5 ~ 3.5
+	heightMax = 2.2
+	#How many eligible water floor blocks out of 64 grow a reed.
+	#Range: 0 ~ 64
+	population = 32
+
+[coral]
+	#Grows coral on the sides of sand blocks that sit under water.
+	enabled = true
+	#Also grows coral on faces touching water that is only one block deep. It looks odd right at the shoreline, which is why it is off.
+	shallowWater = false
+	#How far each coral tuft leans sideways.
+	#Range: 0.0 ~ 0.4
+	hOffset = 0.2
+	#How far the flat coral crust stands out from the sand.
+	#Range: 0.0 ~ 0.4
+	vOffset = 0.1
+	#How large each coral tuft is.
+	#Range: 0.5 ~ 1.5
+	size = 0.7
+	#How large the flat coral crust is.
+	#Range: 0.5 ~ 1.5
+	crustSize = 1.4
+	#How many of the four sides of an eligible sand block out of 64 grow coral.
+	#Range: 0 ~ 64
+	chance = 32
+	#How many underwater sand blocks out of 64 are eligible at all.
+	#Range: 0 ~ 64
+	population = 48
+
+[lilypad]
+	#Hangs roots below lily pads, and sometimes a flower on top.
+	enabled = true
+	#How far the roots and the flower lean sideways.
+	#Range: 0.0 ~ 0.25
+	hOffset = 0.1
+	#How many lily pads out of 64 also get a flower.
+	#Range: 0 ~ 64
+	population = 16
+
+[netherrack]
+	#Hangs vines from netherrack ceilings.
+	enabled = true
+	#How far each vine leans sideways.
+	#Range: 0.0 ~ 0.4
+	hOffset = 0.2
+	#Shortest a vine can be, in blocks.
+	#Range: 0.1 ~ 1.5
+	heightMin = 0.6
+	#Longest a vine can be, in blocks.
+	#Range: 0.1 ~ 1.5
+	heightMax = 0.8
+	#How wide a vine is.
+	#Range: 0.5 ~ 1.5
+	size = 1.0
+
+[packed_ice]
+	#Hangs icicles from packed ice ceilings.
+	enabled = true
+	#How far each icicle leans sideways.
+	#Range: 0.0 ~ 0.4
+	hOffset = 0.1
+	#Shortest an icicle can be, in blocks.
+	#Range: 0.1 ~ 1.5
+	heightMin = 1.0
+	#Longest an icicle can be, in blocks.
+	#Range: 0.1 ~ 1.5
+	heightMax = 1.5
+	#How many packed ice ceiling blocks out of 64 grow an icicle.
+	#Range: 0 ~ 64
+	population = 16
+
+[falling_leaves]
+	#Drops leaf particles out of the trees around you.
+	enabled = true
+	#How fast a leaf falls.
+	#Range: 0.01 ~ 0.15
+	speed = 0.05
+	#How hard the wind pushes falling leaves sideways.
+	#Range: 0.1 ~ 2.0
+	windStrength = 0.5
+	#Extra sideways push while it is raining.
+	#Range: 0.1 ~ 2.0
+	stormStrength = 0.8
+	#How large a falling leaf is.
+	#Range: 0.25 ~ 1.5
+	size = 0.75
+	#How likely a leaf block that gets checked is to drop a leaf. Lower this if particles cost you framerate.
+	#Range: 0.001 ~ 1.0
+	chance = 0.05
+	#How much a leaf drifts on its own, apart from the wind.
+	#Range: 0.01 ~ 1.0
+	perturb = 0.25
+	#How many seconds a leaf lasts before it fades out.
+	#Range: 1.0 ~ 15.0
+	lifetime = 5.0
+
+[rising_souls]
+	#Sends wisps drifting up out of soul sand. This only looks for soul sand in the Nether, so the fossils and the ancient cities in the overworld stay quiet, and no time is spent hunting for them.
+	enabled = false
+	#How likely a soul sand block that gets checked is to release a wisp.
+	#Range: 0.001 ~ 1.0
+	chance = 0.02
+	#How widely a wisp spirals as it rises.
+	#Range: 0.01 ~ 0.25
+	perturb = 0.05
+	#How large the head of a wisp is.
+	#Range: 0.25 ~ 1.5
+	headSize = 1.0
+	#How large the trail behind a wisp is.
+	#Range: 0.25 ~ 1.5
+	trailSize = 0.75
+	#How solid a wisp looks.
+	#Range: 0.05 ~ 1.0
+	opacity = 0.5
+	#How quickly the trail narrows behind the head.
+	#Range: 0.5 ~ 1.0
+	sizeDecay = 0.97
+	#How quickly the trail fades behind the head.
+	#Range: 0.5 ~ 1.0
+	opacityDecay = 0.97
+	#How many seconds a wisp lasts before it fades out.
+	#Range: 1.0 ~ 15.0
+	lifetime = 4.0
+	#How many ticks of the wisp's path are remembered for the trail.
+	#Range: 2 ~ 128
+	trailLength = 48
+	#Draws every Nth remembered point. Raise this to make the trail cheaper and more beaded.
+	#Range: 1 ~ 16
+	trailDensity = 3
+
+[critters]
+	#Sends crows flocking over forests by day. They land on the treetops and scatter when you come close.
+	birds = true
+	#Moths flutter around bright lights out under the open sky at night.
+	moths = true
+	#Little spiders crawl out of cobwebs onto the blocks around them.
+	spiders = true
+	#On a new moon, someone might be standing at the foot of your bed when you go to sleep.
+	hatMan = true
+	#How many birds can be around at once.
+	#Range: 0 ~ 200
+	maxBirds = 12
+	#How many moths can be around at once.
+	#Range: 0 ~ 64
+	maxMoths = 4
+	#How many spiders can be around at once.
+	#Range: 0 ~ 64
+	maxSpiders = 6
+	#Biomes birds show up in. Entries are biome ids, or biome tags starting with #.
+	birdBiomes = ["#c:is_forest", "#c:is_taiga", "#c:is_jungle", "#minecraft:is_forest", "#minecraft:is_taiga", "#minecraft:is_jungle"]
+	#Blocks birds spawn on. Entries are block ids, or block tags starting with #.
+	birdPerches = ["#minecraft:leaves"]
+

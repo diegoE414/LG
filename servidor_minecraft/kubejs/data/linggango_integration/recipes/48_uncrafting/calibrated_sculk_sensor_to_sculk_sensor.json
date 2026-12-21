@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:calibrated_sculk_sensor"
+    }
+  ],
+  "result": {
+    "item": "minecraft:sculk_sensor"
+  }
+}

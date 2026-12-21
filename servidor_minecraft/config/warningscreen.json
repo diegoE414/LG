@@ -1,0 +1,12 @@
+{
+  "warnings": [
+{
+      "title": "PHOTOSENSITIVITY WARNING",
+      "warning": "Linggango contains intense flashing lights, high-contrast patterns, and rapid visual sequences.",
+      "smallText": "User discretion is advised. By proceeding, you acknowledge the potential risks; no liability is assumed for adverse health effects or incidents resulting from exposure to these stimuli.",
+      "fadeInMs": 1000,
+      "displayMs": 1500,
+      "fadeOutMs": 1000
+    }
+  ]
+}

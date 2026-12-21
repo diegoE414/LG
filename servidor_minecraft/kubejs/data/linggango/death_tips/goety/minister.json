@@ -1,0 +1,39 @@
+{
+  "entity": "goety:minister",
+  "name": "The Minister",
+  "tier": 2,
+  "aliases": [
+    "goety:vicious_tooth"
+  ],
+  "phases": [
+    {
+      "name": "Weak spots",
+      "tips": [
+        "Weak to Dark and Pierce, resists Holy.",
+        "A weakness takes 25 percent more, a resistance 25 percent less. The right weather or place makes it 50."
+      ]
+    },
+    {
+      "name": "How it fights",
+      "tips": [
+        "It keeps its distance and shoots. Its laugh weakens you if it can see you, break line of sight.",
+        "It gives speeches that rally every illager nearby: faster and harder hitting. Kill the Minister first in a raid.",
+        "Hit it and it orders the whole raid to turn on you. Clear the small fry or come with a group.",
+        "It raises rows of vicious teeth from the ground. Step out of the line."
+      ]
+    },
+    {
+      "name": "Parry and dodge",
+      "tips": [
+        "Parry (F) cancels a hit and everything it would put on you, but a boss never staggers from it. Parry to survive, not to punish.",
+        "A red ring is a heavy hit: it cannot be parried, dash or roll (R) through it. A blue ring is the opposite: rolling fails, parry it."
+      ]
+    },
+    {
+      "name": "Not recommended",
+      "tips": [
+        "It resists holy damage."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "plugin": "linggango",
+  "expanded": {
+    "catalysts": [
+      {
+        "type": "normal_item",
+        "item": "naturesaura:gold_leaf",
+        "effect": "naturesaura:breathless",
+        "soulCost": 20,
+        "duration": 1200
+      }
+    ]
+  }
+}

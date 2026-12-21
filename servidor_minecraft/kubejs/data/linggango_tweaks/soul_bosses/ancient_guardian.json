@@ -1,0 +1,13 @@
+{
+  "tier": "emerald",
+  "color": "5AA9A0",
+  "soul": "legendary_monsters:ancient_guardian",
+  "entities": {
+    "legendary_monsters:ancient_guardian": {
+      "health": 750,
+      "armor": 18,
+      "damage": 0.38,
+      "drops": true
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "armageddon_mod:little_sword_goblin",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:little_mage_goblin",
+      "required": false
+    }
+  ]
+}

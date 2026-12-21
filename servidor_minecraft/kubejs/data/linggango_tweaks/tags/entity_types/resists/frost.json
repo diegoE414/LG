@@ -1,0 +1,169 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "adamsarsplus:cade",
+      "required": false
+    },
+    {
+      "id": "adamsarsplus:frost_mage",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:froststalker",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:snow_leopard",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:wilden_boss",
+      "required": false
+    },
+    {
+      "id": "block_factorys_bosses:yeti",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:krampus",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:krampus_henchman",
+      "required": false
+    },
+    {
+      "id": "bosses_of_mass_destruction:lich",
+      "required": false
+    },
+    {
+      "id": "cataclysm:aptrgangr",
+      "required": false
+    },
+    {
+      "id": "cnb:yeti",
+      "required": false
+    },
+    {
+      "id": "fdbosses:ice_malkuth_warrior",
+      "required": false
+    },
+    {
+      "id": "fdbosses:malkuth",
+      "required": false
+    },
+    {
+      "id": "goety:frozen_zombie_servant",
+      "required": false
+    },
+    {
+      "id": "goety:ice_golem",
+      "required": false
+    },
+    {
+      "id": "goety:icy_spider",
+      "required": false
+    },
+    {
+      "id": "goety:icy_spider_servant",
+      "required": false
+    },
+    {
+      "id": "goety:polar_bear_servant",
+      "required": false
+    },
+    {
+      "id": "goety:stray_servant",
+      "required": false
+    },
+    {
+      "id": "goety:winter_wolf",
+      "required": false
+    },
+    {
+      "id": "goetyhostility:frozen_zombie",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:cryomancer",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:dead_king",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:dead_king_corpse",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:ice_spider",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:frostbitten_golem",
+      "required": false
+    },
+    {
+      "id": "minecraft:polar_bear",
+      "required": false
+    },
+    {
+      "id": "minecraft:snow_golem",
+      "required": false
+    },
+    {
+      "id": "minecraft:stray",
+      "required": false
+    },
+    {
+      "id": "mowziesmobs:frostmaw",
+      "required": false
+    },
+    {
+      "id": "mutantmonsters:mutant_snow_golem",
+      "required": false
+    },
+    {
+      "id": "mythsandlegends:amarok",
+      "required": false
+    },
+    {
+      "id": "primitive_mobs:yeti",
+      "required": false
+    },
+    {
+      "id": "revelationfix:ice_hermit",
+      "required": false
+    },
+    {
+      "id": "somakespells:ice_ghost",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:frost_giant",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:rime_spectre",
+      "required": false
+    },
+    {
+      "id": "species:mammutilation",
+      "required": false
+    },
+    {
+      "id": "traveloptics:enraged_dead_king",
+      "required": false
+    },
+    {
+      "id": "traveloptics:the_nightwarden",
+      "required": false
+    },
+    {
+      "id": "opposing_force:skyvern",
+      "required": false
+    }
+  ]
+}

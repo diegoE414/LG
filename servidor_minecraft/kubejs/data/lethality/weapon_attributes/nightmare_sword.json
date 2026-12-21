@@ -1,0 +1,47 @@
+{
+  "attributes": {
+    "attack_range": 14.0,
+    "category": "greatsword",
+    "pose": "lethality:greatsword_pose",
+    "two_handed": true,
+    "attacks": [
+      {
+        "hitbox": "HORIZONTAL_PLANE",
+        "damage_multiplier": 1.5,
+        "angle": 150,
+        "upswing": 0.5,
+        "animation": "bettercombat:two_handed_slash_horizontal_right",
+        "swing_sound": {
+          "id": "enigmaticdice:crucible_of_rile_preattack",
+          "pitch": 0.8
+        }
+      },
+      {
+        "hitbox": "HORIZONTAL_PLANE",
+        "damage_multiplier": 2,
+        "angle": 150,
+        "upswing": 0.5,
+        "animation": "bettercombat:two_handed_slash_horizontal_left",
+        "swing_sound": {
+          "id": "enigmaticdice:crucible_of_rile_preattack",
+          "pitch": 0.76
+        }
+      },
+      {
+        "hitbox": "FORWARD_BOX",
+        "damage_multiplier": 2,
+        "angle": 90,
+        "upswing": 0.5,
+        "animation": "bettercombat:two_handed_slam",
+        "swing_sound": {
+          "id": "lethality:nightfall_shield_use",
+          "pitch": 0.2
+        },
+        "spell": "irons_spellbooks:stomp",
+        "level": 5,
+        "target": "TARGET",
+        "trigger": "on_attack"
+      }
+    ]
+  }
+}

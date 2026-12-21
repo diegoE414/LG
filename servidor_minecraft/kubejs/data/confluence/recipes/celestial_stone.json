@@ -1,0 +1,14 @@
+{
+    "type": "confluence:workshop",
+    "ingredients": [
+        {
+            "item": "uniqueaccessories:sun_stone"
+        },
+        {
+            "item": "uniqueaccessories:moon_stone"
+        }
+    ],
+    "result": {
+        "item": "confluence:celestial_stone"
+    }
+}

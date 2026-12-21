@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 2,
+  "items": [
+    "$minecraft:trident",
+    "cnb:cactem_spear",
+    "cataclysm:coral_spear",
+    "cataclysm:coral_bardiche",
+    "irons_spellbooks:twilight_gale",
+    "goety_revelation:gungnir",
+    "legendary_monsters:resurrected_javelin",
+    "supplementaries:slingshot"
+  ],
+  "incompatible": [
+    "minecraft:riptide"
+  ]
+}

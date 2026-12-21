@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "terramity:deepslate_iridescent_ore",
+      "required": false
+    }
+  ]
+}

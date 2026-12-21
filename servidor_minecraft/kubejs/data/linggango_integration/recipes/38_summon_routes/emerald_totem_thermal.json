@@ -1,0 +1,30 @@
+{
+  "type": "thermal:smelter",
+  "ingredients": [
+    {
+      "item": "minecraft:raw_gold",
+      "count": 1
+    },
+    {
+      "item": "minecraft:emerald",
+      "count": 4
+    },
+    {
+      "item": "thermal:signalum_ingot",
+      "count": 1
+    }
+  ],
+  "energy": 20000,
+  "result": [
+    {
+      "item": "armageddon_mod:emerald_totem",
+      "count": 1
+    }
+  ],
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "thermal"
+    }
+  ]
+}

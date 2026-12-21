@@ -1,0 +1,10 @@
+{
+  "type": "l2complements:burnt",
+  "chance": 256,
+  "ingredient": {
+    "item": "dungeonnowloading:spawner_fragment"
+  },
+  "result": {
+    "item": "l2complements:life_essence"
+  }
+}

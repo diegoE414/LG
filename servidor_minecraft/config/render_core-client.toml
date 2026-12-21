@@ -1,0 +1,9 @@
+#Keep one CPU core for the thread that draws the game. World generation, chunk meshing, lighting and every other background thread of the game stay on the other cores, so they never share a core with the frame being drawn. Windows only.
+enabled = true
+#Only do this on processors with at least this many physical cores. With fewer cores, taking one away from world generation costs more than it gives.
+#Range: 2 ~ 256
+minimumCores = 6
+#Which physical core to keep free, counted from 0. -1 picks one automatically.
+#Range: -1 ~ 255
+core = -1
+

@@ -1,0 +1,81 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "ad_astra:lunarian_wandering_trader",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:eldoraththe_ancient_builder",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:missionary_raider",
+      "required": false
+    },
+    {
+      "id": "cataclysm:scylla",
+      "required": false
+    },
+    {
+      "id": "fdbosses:chesed",
+      "required": false
+    },
+    {
+      "id": "goety:conquillager",
+      "required": false
+    },
+    {
+      "id": "goety:inquillager",
+      "required": false
+    },
+    {
+      "id": "goety:pillager_servant",
+      "required": false
+    },
+    {
+      "id": "goety:stone_ministrosity",
+      "required": false
+    },
+    {
+      "id": "goety:vindicator_chef_servant",
+      "required": false
+    },
+    {
+      "id": "goety:vindicator_servant",
+      "required": false
+    },
+    {
+      "id": "goetyhostility:vindicator_chef",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:ancient_guardian",
+      "required": false
+    },
+    {
+      "id": "macabre:marauder",
+      "required": false
+    },
+    {
+      "id": "minecraft:piglin",
+      "required": false
+    },
+    {
+      "id": "minecraft:pillager",
+      "required": false
+    },
+    {
+      "id": "minecraft:vindicator",
+      "required": false
+    },
+    {
+      "id": "mowziesmobs:sculptor",
+      "required": false
+    },
+    {
+      "id": "undergarden:stoneborn",
+      "required": false
+    }
+  ]
+}

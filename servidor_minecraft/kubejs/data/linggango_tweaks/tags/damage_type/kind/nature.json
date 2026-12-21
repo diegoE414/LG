@@ -1,0 +1,109 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "ad_astra:acid_rain",
+      "required": false
+    },
+    {
+      "id": "alexscaves:acid",
+      "required": false
+    },
+    {
+      "id": "alexscaves:radiation",
+      "required": false
+    },
+    {
+      "id": "alexscaves:raygun",
+      "required": false
+    },
+    {
+      "id": "alexscaves:tremorzilla_beam",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:toxins_kiss_damage_type",
+      "required": false
+    },
+    {
+      "id": "ars_elemental:poison",
+      "required": false
+    },
+    {
+      "id": "dungeonsdelight:raw_creeper",
+      "required": false
+    },
+    {
+      "id": "goety:acid",
+      "required": false
+    },
+    {
+      "id": "goety:rot",
+      "required": false
+    },
+    {
+      "id": "goety:swarm",
+      "required": false
+    },
+    {
+      "id": "goety:venom",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:acid",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:nature_magic",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:poison_cloud",
+      "required": false
+    },
+    {
+      "id": "l2complements:emerald",
+      "required": false
+    },
+    {
+      "id": "lethality:acid_venom",
+      "required": false
+    },
+    {
+      "id": "mekanism:radiation",
+      "required": false
+    },
+    {
+      "id": "minecraft:cactus",
+      "required": false
+    },
+    {
+      "id": "minecraft:sting",
+      "required": false
+    },
+    {
+      "id": "minecraft:sweet_berry_bush",
+      "required": false
+    },
+    {
+      "id": "runiclib:venom",
+      "required": false
+    },
+    {
+      "id": "traveloptics:lingering_strain",
+      "required": false
+    },
+    {
+      "id": "undergarden:blisterberry_bush",
+      "required": false
+    },
+    {
+      "id": "undergarden:goo_ball",
+      "required": false
+    },
+    {
+      "id": "opposing_force:gloom_toxin",
+      "required": false
+    }
+  ]
+}

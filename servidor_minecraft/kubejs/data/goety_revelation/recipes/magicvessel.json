@@ -1,0 +1,44 @@
+{
+  "type": "goety:ritual",
+  "ritual_type": "goety:craft",
+  "activation_item": {
+    "item": "linggango_tweaks:shard_of_compressed_mana"
+  },
+  "craftType": "expert_nether",
+  "research": "forbidden",
+  "entity_to_sacrifice": {
+    "tag": "minecraft:raiders",
+    "display_name": "entity.goety.apostle"
+  },
+  "soulCost": 666,
+  "duration": 40,
+  "ingredients": [
+    {
+      "item": "armageddon_mod:shadowed_ingot"
+    },
+    {
+      "item": "armageddon_mod:shadowed_ingot"
+    },
+    {
+      "item": "armageddon_mod:absorbtion_stone"
+    },
+    {
+      "item": "covenant_of_the_seven:sacred_ingot"
+    },
+    {
+      "item": "goety:unholy_fabric"
+    },
+    {
+      "item": "confluence:celestial_stone"
+    },
+    {
+      "item": "terramity:ultra_sniffer_fur"
+    },
+    {
+      "item": "linggango_tweaks:fartinium_ingot"
+    }
+  ],
+  "result": {
+    "item": "linggango_tweaks:magic_vessel"
+  }
+}

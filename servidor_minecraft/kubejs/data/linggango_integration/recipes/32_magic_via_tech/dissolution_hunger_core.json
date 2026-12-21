@@ -1,0 +1,26 @@
+{
+  "type": "industrialforegoing:dissolution_chamber",
+  "input": [
+    {
+      "item": "goety:savage_tooth"
+    },
+    {
+      "item": "minecraft:rotten_flesh"
+    },
+    {
+      "tag": "minecraft:soul_fire_base_blocks"
+    },
+    {
+      "tag": "goety:meat"
+    },
+    {
+      "item": "minecraft:rotten_flesh"
+    }
+  ],
+  "inputFluid": "{Amount:250,FluidName:\"industrialforegoing:latex\"}",
+  "output": {
+    "count": 2,
+    "item": "goety:hunger_core"
+  },
+  "processingTime": 200
+}

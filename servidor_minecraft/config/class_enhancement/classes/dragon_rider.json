@@ -1,0 +1,81 @@
+{
+  "name": "Dragon Rider",
+  "description": "On foot you are just another fighter. In the saddle, you and your mount fight as one.",
+  "icon": "minecraft:saddle",
+  "color": "#E0632B",
+  "order": 250,
+  "growth": 0.06,
+  "stats": [
+    "&aStarts with a tamed, saddled horse",
+    "&a+10% Melee Damage",
+    "&a+10% Ranged Damage",
+    "&c-10% Walking Speed"
+  ],
+  "attributes": [
+    "puffish_attributes:melee_damage=0.1:multiply_base",
+    "puffish_attributes:ranged_damage=0.1:multiply_base",
+    "minecraft:generic.movement_speed=-0.1:multiply_base"
+  ],
+  "main_hand": "minecraft:stone_sword=1",
+  "items": [
+    "minecraft:saddle=1",
+    "minecraft:lead=2",
+    "minecraft:golden_carrot=4",
+    "minecraft:bread=5"
+  ],
+  "commands": [
+    "scale set pehkui:height 1.0 %player%",
+    "scale set pehkui:width 1.0 %player%",
+    "scale persist set true %player%",
+    "execute at %player% run summon minecraft:horse ~ ~ ~ {Tame:1b,SaddleItem:{id:\"minecraft:saddle\",Count:1b}}"
+  ],
+  "skill": {
+    "id": "linggango_tweaks:charge",
+    "name": "Whistle and Charge",
+    "icon": "minecraft:blaze_powder",
+    "cooldown": "5m",
+    "description": "On foot: whistles the last mount you rode to your side, with no cooldown. If it died in the last 5 minutes, the whistle brings it back to life with everything it carried, and the skill goes on a 5 minute cooldown. Riding: for 10s your mount moves 25% faster, and both you and your mount hit 25% harder. Those hits set mobs on fire and build Scorch. Afterwards you are winded: 10% more damage taken for 10s. Charge recharges in 60s.",
+    "params": {
+      "ticks": 200,
+      "damage": 0.25,
+      "speed": 0.25,
+      "scorch": 20.0,
+      "winded_ticks": 200,
+      "winded": 0.1,
+      "charge_cooldown": 1200,
+      "revive_window": 6000
+    }
+  },
+  "passives": [
+    {
+      "id": "linggango_tweaks:saddle_bond",
+      "name": "Saddle Bond",
+      "icon": "minecraft:leather_horse_armor",
+      "description": "While you ride anything: you take 15% less damage, your mount takes 20% less damage and moves 15% faster. On a Saint's Dragon the mount gets 35% less damage and 30% more speed. Your own 15% lasts 15s after you dismount.",
+      "params": {
+        "reduction": 0.15,
+        "mount_reduction": 0.2,
+        "dragon_mount_reduction": 0.35,
+        "speed": 0.15,
+        "dragon_speed": 0.3,
+        "linger_ticks": 300
+      }
+    },
+    {
+      "id": "linggango_tweaks:dragon_kin",
+      "name": "Dragon Kin",
+      "icon": "minecraft:dragon_breath",
+      "description": "Wild Saint's Dragons won't attack you unless you hit them first. Mobs going for your mount come for you instead."
+    },
+    {
+      "id": "linggango_tweaks:attunement",
+      "name": "Attuned: Fire",
+      "description": "Your hits also count as Fire at half strength: +12% against mobs weak to Fire, +25% when boosted, never resisted. Scorch builds 50% faster for you.",
+      "params": {
+        "kind": "fire",
+        "strength": 0.5,
+        "buildup": 1.5
+      }
+    }
+  ]
+}

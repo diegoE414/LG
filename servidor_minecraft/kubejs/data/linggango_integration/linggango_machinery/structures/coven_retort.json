@@ -1,0 +1,56 @@
+{
+  "id": "linggango_integration:coven_retort",
+  "name": "Coven Retort",
+  "controllerIds": [
+    "linggango_tweaks:coven_retort"
+  ],
+  "layout": [
+    [
+      "SWS",
+      "WMW",
+      "SDS"
+    ],
+    [
+      "FIP",
+      "EHO",
+      "PCP"
+    ]
+  ],
+  "key": {
+    "S": {
+      "block": "hexerei:selenite_block"
+    },
+    "W": {
+      "block": "hexerei:witch_hazel_planks"
+    },
+    "M": {
+      "block": "hexerei:mixing_cauldron"
+    },
+    "P": {
+      "block": "hexerei:mahogany_planks"
+    },
+    "H": {
+      "block": "minecraft:magma_block"
+    },
+    "I": {
+      "port": "linggango_tweaks:coven_retort_item",
+      "input": true
+    },
+    "O": {
+      "port": "linggango_tweaks:coven_retort_item",
+      "input": false
+    },
+    "F": {
+      "port": "linggango_tweaks:coven_retort_fluid",
+      "input": true
+    },
+    "D": {
+      "port": "linggango_tweaks:coven_retort_fluid",
+      "input": false
+    },
+    "E": {
+      "port": "linggango_tweaks:coven_retort_energy",
+      "input": true
+    }
+  }
+}

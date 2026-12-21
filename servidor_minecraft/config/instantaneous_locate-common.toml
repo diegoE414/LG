@@ -1,0 +1,25 @@
+
+[search]
+	#Worker threads for structure and biome searches. 0 picks one less than the number of CPU threads, at least 1.
+	#Range: 0 ~ 64
+	threads = 0
+	#Every structure search reaches at least this many blocks out, whatever radius the caller asked for.
+	#Covers /locate, explorer maps, eyes of ender, cartographer trades and mods.
+	#Range: 0 ~ 1000000
+	minimum_structure_radius = 32000
+	#Longest a search may hold the server thread, in milliseconds. Applies to searches that must answer at once:
+	#maps from loot chests and trades, eyes of ender, command blocks, functions and mods. A search that runs out of time reports the
+	#nearest result it already confirmed, or nothing.
+	#Range: 100 ~ 600000
+	wait_limit_millis = 5000
+	#/locate typed by a player searches in the background and answers in chat when done, so the server keeps running.
+	#Command blocks and functions always get the answer at once.
+	background_player_locate = true
+	#How far /locate biome looks when a player types it, in blocks. Vanilla 6400.
+	#Range: 64 ~ 100000
+	locate_biome_radius = 12800
+	#Structures whose placement is neither a vanilla spread nor rings are found by checking every chunk.
+	#This caps how far that goes, in blocks. Vanilla /locate never finds them at all.
+	#Range: 0 ~ 100000
+	unusual_placement_radius = 8000
+

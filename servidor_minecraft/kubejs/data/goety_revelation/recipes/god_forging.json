@@ -1,0 +1,52 @@
+{
+  "type": "goety:ritual",
+  "ritual_type": "goety:craft",
+  "activation_item": {
+    "item": "goety_revelation:ascension_halo"
+  },
+  "craftType": "expert_nether",
+  "research": "forbidden",
+  "soulCost": 670,
+  "duration": 10,
+  "ingredients": [
+    {
+      "item": "covenant_of_the_seven:brightest_scroll"
+    },
+    {
+      "item": "goety:unholy_blood"
+    },
+    {
+      "item": "enigmaticlegacy:darkest_scroll"
+    },
+    {
+      "item": "goety:unholy_blood"
+    },
+    {
+      "item": "goety:unholy_blood"
+    },
+    {
+      "item": "goety:unholy_blood"
+    },
+    {
+      "item": "goety:unholy_blood"
+    },
+    {
+      "item": "goety:unholy_blood"
+    },
+    {
+      "item": "goety:unholy_blood"
+    },
+    {
+      "item": "goety:unholy_blood"
+    },
+    {
+      "item": "goety:unholy_blood"
+    },
+    {
+      "item": "goety:unholy_blood"
+    }
+  ],
+  "result": {
+    "item": "goety_revelation:god_forging_scroll"
+  }
+}

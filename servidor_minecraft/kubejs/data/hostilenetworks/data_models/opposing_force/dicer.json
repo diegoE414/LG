@@ -1,0 +1,25 @@
+{
+  "entity": "opposing_force:dicer",
+  "name": "entity.opposing_force.dicer",
+  "gui_scale": 1.0,
+  "gui_x_offset": 0.0,
+  "gui_y_offset": 0.0,
+  "gui_z_offset": 0.0,
+  "sim_cost": 512,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "item": "hostilenetworks:overworld_prediction"
+  },
+  "fabricator_drops": [
+    {
+      "item": "opposing_force:dicer_lens",
+      "count": 16
+    },
+    {
+      "item": "minecraft:redstone",
+      "count": 16
+    }
+  ]
+}

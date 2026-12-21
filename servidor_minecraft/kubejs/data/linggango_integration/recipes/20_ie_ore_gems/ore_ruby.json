@@ -1,0 +1,30 @@
+{
+  "type": "immersiveengineering:crusher",
+  "conditions": [
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "forge:ores/ruby"
+      }
+    },
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "forge:gems/ruby"
+      }
+    }
+  ],
+  "energy": 6000,
+  "input": {
+    "tag": "forge:ores/ruby"
+  },
+  "result": {
+    "base_ingredient": {
+      "tag": "forge:gems/ruby"
+    },
+    "count": 2
+  },
+  "secondaries": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "tartaric_foundry_energy",
+  "name": "Tartaric Foundry Energy Port",
+  "controllerIds": [
+    "linggango_tweaks:tartaric_foundry"
+  ],
+  "type": "linggango_tweaks:energy",
+  "config": {
+    "capacity": 200000,
+    "maxReceive": 5000,
+    "maxExtract": 5000
+  }
+}

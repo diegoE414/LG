@@ -1,0 +1,30 @@
+{
+  "type": "immersiveengineering:crusher",
+  "conditions": [
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "forge:ores/ostrum"
+      }
+    },
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "forge:raw_materials/ostrum"
+      }
+    }
+  ],
+  "energy": 6000,
+  "input": {
+    "tag": "forge:ores/ostrum"
+  },
+  "result": {
+    "base_ingredient": {
+      "tag": "forge:raw_materials/ostrum"
+    },
+    "count": 2
+  },
+  "secondaries": []
+}

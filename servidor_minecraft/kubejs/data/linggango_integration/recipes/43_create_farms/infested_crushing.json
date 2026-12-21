@@ -1,0 +1,35 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    [
+      {
+        "item": "minecraft:infested_stone"
+      },
+      {
+        "item": "minecraft:infested_cobblestone"
+      },
+      {
+        "item": "minecraft:infested_stone_bricks"
+      },
+      {
+        "item": "minecraft:infested_mossy_stone_bricks"
+      },
+      {
+        "item": "minecraft:infested_cracked_stone_bricks"
+      },
+      {
+        "item": "minecraft:infested_chiseled_stone_bricks"
+      },
+      {
+        "item": "minecraft:infested_deepslate"
+      }
+    ]
+  ],
+  "results": [
+    {
+      "item": "create:experience_nugget",
+      "chance": 0.8
+    }
+  ],
+  "processingTime": 250
+}

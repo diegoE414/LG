@@ -1,0 +1,7 @@
+{
+  "parent": "bettercombat:double_axe",
+   "attributes": {
+    "pose": "lethality:greatsword_pose",
+    "attack_speed": 0.7
+}
+}

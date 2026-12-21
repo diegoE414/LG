@@ -1,0 +1,22 @@
+{
+  "type": "immersiveengineering:alloy",
+  "input0": {
+    "item": "armageddon_mod:colossal_iron_ingot"
+  },
+  "input1": {
+    "base_ingredient": {
+      "item": "immersiveengineering:ingot_steel"
+    },
+    "count": 4
+  },
+  "time": 400,
+  "result": {
+    "item": "armageddon_mod:strange_coin"
+  },
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "immersiveengineering"
+    }
+  ]
+}

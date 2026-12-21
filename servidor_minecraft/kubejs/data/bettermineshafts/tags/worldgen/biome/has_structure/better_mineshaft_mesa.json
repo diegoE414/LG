@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "lithoform:rust_terraces",
+      "required": false
+    },
+    {
+      "id": "lithoform:sulfur_pans",
+      "required": false
+    }
+  ]
+}

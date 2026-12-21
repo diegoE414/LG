@@ -1,0 +1,29 @@
+{
+  "type": "thermal:pulverizer",
+  "conditions": [
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "forge:ores/regalium"
+      }
+    },
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "forge:ingots/regalium"
+      }
+    }
+  ],
+  "ingredient": {
+    "tag": "forge:ores/regalium"
+  },
+  "result": [
+    {
+      "item": "undergarden:regalium_crystal",
+      "chance": 2.0
+    }
+  ],
+  "experience": 0.2
+}

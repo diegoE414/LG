@@ -1,0 +1,38 @@
+{
+  "type": "create:crushing",
+  "conditions": [
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "forge:ores/froststeel"
+      }
+    },
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "forge:raw_materials/froststeel"
+      }
+    }
+  ],
+  "ingredients": [
+    {
+      "tag": "forge:ores/froststeel"
+    }
+  ],
+  "processingTime": 350,
+  "results": [
+    {
+      "item": "undergarden:raw_froststeel"
+    },
+    {
+      "chance": 0.75,
+      "item": "undergarden:raw_froststeel"
+    },
+    {
+      "chance": 0.75,
+      "item": "create:experience_nugget"
+    }
+  ]
+}

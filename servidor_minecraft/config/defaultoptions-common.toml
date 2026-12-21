@@ -1,0 +1,8 @@
+#The default difficulty selected for newly created worlds.
+#Allowed Values: PEACEFUL, EASY, NORMAL, HARD
+defaultDifficulty = "NORMAL"
+#Set to true if the difficulty for new world's should be locked to the specific default. This cannot be unlocked by players without external tools! Probably a bad idea. I don't recommend. Why am I adding this option?
+lockDifficulty = false
+#Resource pack IDs to have enabled by default on the first run.
+defaultResourcePacks = ["linggango_machinery_resources", "vanilla", "Moonlight Mods Dynamic Assets", "netherexp:jne_emissive", "netherexp:jne_retextures", "mod_resources", "mod/punchy:punchy", "resources/MCA_resourcepack-V3.1.1.zip", "file/Terraria GUI 1.20-1.20.1.zip", "file/Mob Grinding Utils Vanillafied.zip", "file/Cataclysm Reimagined v1.3.5 for Forge.zip", "file/T.O Magic Reimagined v1.1.zip", "file/CoffeeGUI_1.20.1_release_v2.2.1.zip", "file/ModdedCoffeeGUI_Release_v1.16.0.zip", "file/Soot's MCGC.zip", "file/EBE_1.20.x_v1.1.zip", "file/Bibliophilia 1.17 (1.20.1).zip", "file/LinggangoTextures.zip", "supplementaries:darker_ropes", "unique_nether_wood", "file/Linggango FTB Quest Theme.zip", "file/FA+Player-v1.1.zip", "file/Desloppified-Dimensions-of-Alex-s-Caves.zip", "betterfoliage:generated", "prettier_water_stylized", "file/Enhanced Audio r7.zip"]
+

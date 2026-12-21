@@ -1,0 +1,303 @@
+{
+  "list": [
+    {
+      "attackScale": 0.8,
+      "blacklist": [],
+      "difficulty": {
+        "apply_chance": 1.0,
+        "base": 80,
+        "min": 165,
+        "scale": 0.0,
+        "suppression": 0.0,
+        "trait_chance": 1.0,
+        "variation": 0.0
+      },
+      "entities": [
+        "terramity:super_sniffer"
+      ],
+      "healthScale": 0.8,
+      "items": [
+        {
+          "chance": 1.0,
+          "entries": [
+            {
+              "stack": {
+                "item": "traveloptics:gauntlet_of_extinction",
+                "nbt": "{Enchantments:[{id:\"tonsofenchants:webbing\",lvl:1s},{id:\"minecraft:sharpness\",lvl:3s},{id:\"l2hostility:vanish\",lvl:1s},{id:\"minecraft:vanishing_curse\",lvl:1s}]}"
+              },
+              "weight": 100
+            }
+          ],
+          "level": 100,
+          "slot": "equipment/mainhand"
+        },
+           {
+    "chance": 1.0,
+          "entries": [
+            {
+              "stack": {
+                "item": "brutality:butter_gauntlets",
+                "nbt": "{Enchantments:[{id:\"minecraft:vanishing_curse\",lvl:1s},{id:\"l2hostility:vanish\",lvl:1s}]}"
+              },
+              "weight": 100
+            }
+          ],
+          "level": 25,
+          "slot": "curios/hands"
+        },
+         {
+    "chance": 1.0,
+          "entries": [
+            {
+              "stack": {
+                "item": "morerelics:sentient_rust",
+                "nbt": "{Enchantments:[{id:\"minecraft:vanishing_curse\",lvl:1s},{id:\"l2hostility:vanish\",lvl:1s}]}"
+              },
+              "weight": 100
+            }
+          ],
+          "level": 25,
+          "slot": "curios/hands/1"
+        },
+         {
+    "chance": 1.0,
+          "entries": [
+            {
+              "stack": {
+                "item": "terramity:stygian_safety_talisman",
+                "nbt": "{Enchantments:[{id:\"minecraft:vanishing_curse\",lvl:1s},{id:\"l2hostility:vanish\",lvl:1s}]}"
+              },
+              "weight": 100
+            }
+          ],
+          "level": 25,
+          "slot": "curios/charm"
+        },
+        {
+    "chance": 1.0,
+          "entries": [   
+         {
+              "stack": {
+                "item": "terramity:iridium_armor_helmet",
+                "nbt": "{Enchantments:[{id:\"minecraft:vanishing_curse\",lvl:1s},{id:\"l2hostility:vanish\",lvl:1s},{id:\"minecraft:projectile_protection\",lvl:4s}]}"
+              },
+              "weight": 100
+            }
+          ],
+          "level": 25,
+          "slot": "equipment/head"
+        },
+        {
+    "chance": 1.0,
+          "entries": [   
+         {
+              "stack": {
+                "item": "terramity:iridium_armor_chestplate",
+                "nbt": "{Enchantments:[{id:\"minecraft:vanishing_curse\",lvl:1s},{id:\"l2hostility:vanish\",lvl:1s},{id:\"minecraft:projectile_protection\",lvl:4s}]}"
+              },
+              "weight": 100
+            }
+          ],
+          "level": 25,
+          "slot": "equipment/chest"
+        },
+          {
+    "chance": 1.0,
+          "entries": [
+         {
+              "stack": {
+                "item": "terramity:iridium_armor_leggings",
+                "nbt": "{Enchantments:[{id:\"minecraft:vanishing_curse\",lvl:1s},{id:\"l2hostility:vanish\",lvl:1s},{id:\"tonsofenchants:enhanced_protection\",lvl:2s}]}"
+              },
+              "weight": 100
+            }
+          ],
+          "level": 25,
+          "slot": "equipment/legs"
+        },
+        {
+    "chance": 1.0,
+          "entries": [   
+         {
+              "stack": {
+                "item": "terramity:iridium_armor_boots",
+                "nbt": "{Enchantments:[{id:\"minecraft:vanishing_curse\",lvl:1s},{id:\"l2hostility:vanish\",lvl:1s},{id:\"tonsofenchants:enhanced_protection\",lvl:2s}]}"
+              },
+              "weight": 100
+            }
+          ],
+          "level": 25,
+          "slot": "equipment/feet"
+        },
+         {
+    "chance": 1.0,
+          "entries": [
+            {
+              "stack": {
+                "item": "cataclysm:blazing_grips",
+                "nbt": "{Enchantments:[{id:\"minecraft:vanishing_curse\",lvl:1s},{id:\"l2hostility:vanish\",lvl:1s}]}"
+              },
+              "weight": 100
+            }
+          ],
+          "level": 25,
+          "slot": "curios/hands"
+        },
+         {
+    "chance": 1.0,
+          "entries": [
+            {
+              "stack": {
+                "item": "terramity:die_of_revival",
+                "nbt": "{Enchantments:[{id:\"minecraft:vanishing_curse\",lvl:1s},{id:\"l2hostility:vanish\",lvl:1s}]}"
+              },
+              "weight": 100
+            }
+          ],
+          "level": 25,
+          "slot": "curios/charm/1"
+        },
+            {
+    "chance": 1.0,
+          "entries": [
+            {
+              "stack": {
+                "item": "terramity:projectile_defense_talisman",
+                "nbt": "{Enchantments:[{id:\"minecraft:vanishing_curse\",lvl:1s},{id:\"l2hostility:vanish\",lvl:1s}]}"
+              },
+              "weight": 100
+            }
+          ],
+          "level": 25,
+          "slot": "curios/charm/2"
+        },
+        {
+    "chance": 1.0,
+          "entries": [
+            {
+              "stack": {
+                "item": "brutality:self_repair_nexus",
+                "nbt": "{Enchantments:[{id:\"minecraft:vanishing_curse\",lvl:1s},{id:\"l2hostility:vanish\",lvl:1s}]}"
+              },
+              "weight": 100
+            }
+          ],
+          "level": 200,
+          "slot": "curios/charm/3"
+        },
+         {
+    "chance": 1.0,
+          "entries": [
+            {
+              "stack": {
+                "item": "terramity:nullifying_dice",
+                "nbt": "{Enchantments:[{id:\"minecraft:vanishing_curse\",lvl:1s},{id:\"l2hostility:vanish\",lvl:1s}]}"
+              },
+              "weight": 100
+            }
+          ],
+          "level": 250,
+          "slot": "curios/charm/4"
+        },
+          {
+    "chance": 1.0,
+          "entries": [
+            {
+              "stack": {
+                "item": "brutality:sloth",
+                "nbt": "{Enchantments:[{id:\"minecraft:vanishing_curse\",lvl:1s},{id:\"l2hostility:vanish\",lvl:1s}]}"
+              },
+              "weight": 100
+            }
+          ],
+          "level": 250,
+          "slot": "curios/charm/5"
+        },
+         {
+    "chance": 1.0,
+          "entries": [
+            {
+              "stack": {
+                "item": "brutality:knights_pendant",
+                "nbt": "{Enchantments:[{id:\"minecraft:vanishing_curse\",lvl:1s},{id:\"l2hostility:vanish\",lvl:1s}]}"
+              },
+              "weight": 100
+            }
+          ],
+          "level": 250,
+          "slot": "curios/necklace"
+        },
+           {
+    "chance": 1.0,
+          "entries": [
+            {
+              "stack": {
+                "item": "meetyourfight:caged_heart",
+                "nbt": "{Enchantments:[{id:\"minecraft:vanishing_curse\",lvl:1s},{id:\"l2hostility:vanish\",lvl:1s}]}"
+              },
+              "weight": 100
+            }
+          ],
+          "level": 250,
+          "slot": "curios/body"
+        },
+                {
+    "chance": 1.0,
+          "entries": [
+            {
+              "stack": {
+                "item": "brutality:warpslice_scabbard",
+                "nbt": "{Enchantments:[{id:\"minecraft:vanishing_curse\",lvl:1s},{id:\"l2hostility:vanish\",lvl:1s}]}"
+              },
+              "weight": 100
+            }
+          ],
+          "level": 250,
+          "slot": "curios/belt"
+        }
+        
+  
+      ],
+      "maxLevel": 0,
+      "maxTraitCount": -1,
+      "minSpawnLevel": 165,
+      "specialConditions": [],
+      "traits": [
+        {
+          "cap": false,
+          "free": 2,
+          "min": 0,
+          "trait": "l2hostility:adaptive"
+        },
+         {
+          "cap": false,
+          "free": 1,
+          "min": 0,
+          "trait": "l2hostility:counter_strike"
+        },
+        {
+          "cap": false,
+          "free": 1,
+          "min": 0,
+          "trait": "l2hostility:weakness"
+        },
+          {
+          "cap": false,
+          "free": 0,
+          "min": 1,
+          "trait": "l2hostility:nausea"
+        },
+        {
+          "cap": false,
+          "free": 0,
+          "min": 1,
+          "trait": "l2hostility:teleport"
+        }
+
+
+
+        
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 2,
+  "items": [
+    "$minecraft:armor",
+    "mutantmonsters:mutant_skeleton_skull"
+  ],
+  "incompatible": [
+    "celestial_enchantments:trauma_absorption",
+    "celestial_enchantments:void_protection",
+    "celestial_enchantments:echo_effect",
+    "celestial_enchantments:solid_armor",
+    "celestial_enchantments:celestial_shelter"
+  ]
+}

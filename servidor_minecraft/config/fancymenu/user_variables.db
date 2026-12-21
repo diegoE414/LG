@@ -1,0 +1,14 @@
+type = user_variables
+
+variable {
+  name = dynamic_biome_bg
+  value = default_background.png
+  reset_on_launch = false
+}
+
+variable {
+  name = zoom
+  value = 1.1
+  reset_on_launch = false
+}
+

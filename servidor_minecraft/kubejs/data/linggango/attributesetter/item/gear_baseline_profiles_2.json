@@ -1,0 +1,938 @@
+{
+  "immersive_armors:warrior_boots": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 1.2,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.0175,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.0125,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "immersive_armors:warrior_chestplate": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 1.2,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.0175,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.0125,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "immersive_armors:warrior_leggings": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 1.2,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.0175,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.0125,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "l2complements:shulkerate_leggings": [
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.15,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:dodge_chance",
+      "value": 0.05,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "linggango_tweaks:roll_count",
+      "value": 0.5,
+      "operation": "ADDITION"
+    }
+  ],
+  "l2complements:shulkerate_boots": [
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.15,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:dodge_chance",
+      "value": 0.05,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "linggango_tweaks:roll_count",
+      "value": 0.5,
+      "operation": "ADDITION"
+    }
+  ],
+  "l2complements:shulkerate_chestplate": [
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.15,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:dodge_chance",
+      "value": 0.05,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "linggango_tweaks:roll_count",
+      "value": 0.5,
+      "operation": "ADDITION"
+    }
+  ],
+  "l2complements:shulkerate_helmet": [
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.15,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:dodge_chance",
+      "value": 0.05,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "linggango_tweaks:roll_count",
+      "value": 0.5,
+      "operation": "ADDITION"
+    }
+  ],
+  "lethality:battle_maid_helmet": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.1013,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:critical_strike_chance",
+      "value": 0.0563,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.0675,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "lethality:battle_maid_leggings": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.1013,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:critical_strike_chance",
+      "value": 0.0563,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.0675,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "lethality:battle_maid_chestplate": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.1013,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:critical_strike_chance",
+      "value": 0.0563,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.0675,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "lethality:battle_maid_boots": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.1013,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:critical_strike_chance",
+      "value": 0.0563,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.0675,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "mekanismtools:lapis_lazuli_leggings": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.0175,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.015,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.0175,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "mekanismtools:lapis_lazuli_chestplate": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.0175,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.015,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.0175,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "mekanismtools:lapis_lazuli_boots": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.0175,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.015,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.0175,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "mekanismtools:lapis_lazuli_helmet": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.0175,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.015,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.0175,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "mekanismtools:osmium_boots": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.0277,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.0238,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.0277,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "mekanismtools:osmium_helmet": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.0277,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.0238,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.0277,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "mekanismtools:osmium_leggings": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.0277,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.0238,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.0277,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "mekanismtools:osmium_chestplate": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.0277,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.0238,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.0277,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "mekanismtools:refined_obsidian_leggings": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 3.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.0438,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.0312,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "mekanismtools:refined_obsidian_chestplate": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 3.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.0438,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.0312,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "mekanismtools:refined_obsidian_boots": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 3.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.0438,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.0312,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "mekanismtools:refined_obsidian_helmet": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 3.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.0438,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.0312,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "minecraft:diamond_leggings": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 0.47,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.0069,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.0049,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "minecraft:diamond_helmet": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 0.47,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.0069,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.0049,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "minecraft:diamond_chestplate": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 0.47,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.0069,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.0049,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "minecraft:diamond_boots": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 0.47,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.0069,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.0049,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "minecraft:iron_chestplate": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 0.4,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.0058,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.0042,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "minecraft:iron_leggings": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 0.4,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.0058,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.0042,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "minecraft:iron_helmet": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 0.4,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.0058,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.0042,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "minecraft:iron_boots": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 0.4,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.0058,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.0042,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "mutantmonsters:mutant_skeleton_chestplate": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.03,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:critical_strike_chance",
+      "value": 0.0167,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.02,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "mutantmonsters:mutant_skeleton_boots": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.03,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:critical_strike_chance",
+      "value": 0.0167,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.02,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "mutantmonsters:mutant_skeleton_leggings": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.03,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:critical_strike_chance",
+      "value": 0.0167,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.02,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "mythsandlegends:ironshade_boots": [
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.0323,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:dodge_chance",
+      "value": 0.0179,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "linggango_tweaks:roll_count",
+      "value": 0.215,
+      "operation": "ADDITION"
+    }
+  ],
+  "mythsandlegends:ironshade_chestplate": [
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.0323,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:dodge_chance",
+      "value": 0.0179,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "linggango_tweaks:roll_count",
+      "value": 0.215,
+      "operation": "ADDITION"
+    }
+  ],
+  "mythsandlegends:ironshade_helmet": [
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.0323,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:dodge_chance",
+      "value": 0.0179,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "linggango_tweaks:roll_count",
+      "value": 0.215,
+      "operation": "ADDITION"
+    }
+  ],
+  "mythsandlegends:ironshade_leggings": [
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.0323,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:dodge_chance",
+      "value": 0.0179,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "linggango_tweaks:roll_count",
+      "value": 0.215,
+      "operation": "ADDITION"
+    }
+  ],
+  "naturesaura:infused_iron_helmet": [
+    {
+      "attribute": "irons_spellbooks:nature_spell_power",
+      "value": 0.0367,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:cooldown_reduction",
+      "value": 0.0111,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:casting_movespeed",
+      "value": 0.0133,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:max_mana",
+      "value": 26.7,
+      "operation": "ADDITION"
+    }
+  ],
+  "naturesaura:infused_iron_chest": [
+    {
+      "attribute": "irons_spellbooks:nature_spell_power",
+      "value": 0.0367,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:cooldown_reduction",
+      "value": 0.0111,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:casting_movespeed",
+      "value": 0.0133,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:max_mana",
+      "value": 26.7,
+      "operation": "ADDITION"
+    }
+  ],
+  "naturesaura:infused_iron_pants": [
+    {
+      "attribute": "irons_spellbooks:nature_spell_power",
+      "value": 0.0367,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:cooldown_reduction",
+      "value": 0.0111,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:casting_movespeed",
+      "value": 0.0133,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:max_mana",
+      "value": 26.7,
+      "operation": "ADDITION"
+    }
+  ],
+  "terramity:topaz_armor_leggings": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.015,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:critical_strike_chance",
+      "value": 0.0083,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.01,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "terramity:topaz_armor_boots": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.015,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:critical_strike_chance",
+      "value": 0.0083,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.01,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "terramity:topaz_armor_helmet": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.015,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:critical_strike_chance",
+      "value": 0.0083,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.01,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "terramity:topaz_armor_chestplate": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.015,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:critical_strike_chance",
+      "value": 0.0083,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.01,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "undergarden:froststeel_leggings": [
+    {
+      "attribute": "irons_spellbooks:ice_spell_power",
+      "value": 0.055,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:cooldown_reduction",
+      "value": 0.0167,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:casting_movespeed",
+      "value": 0.02,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:max_mana",
+      "value": 20.0,
+      "operation": "ADDITION"
+    }
+  ],
+  "undergarden:froststeel_chestplate": [
+    {
+      "attribute": "irons_spellbooks:ice_spell_power",
+      "value": 0.055,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:cooldown_reduction",
+      "value": 0.0167,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:casting_movespeed",
+      "value": 0.02,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:max_mana",
+      "value": 20.0,
+      "operation": "ADDITION"
+    }
+  ],
+  "undergarden:froststeel_helmet": [
+    {
+      "attribute": "irons_spellbooks:ice_spell_power",
+      "value": 0.055,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:cooldown_reduction",
+      "value": 0.0167,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:casting_movespeed",
+      "value": 0.02,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:max_mana",
+      "value": 20.0,
+      "operation": "ADDITION"
+    }
+  ],
+  "undergarden:froststeel_boots": [
+    {
+      "attribute": "irons_spellbooks:ice_spell_power",
+      "value": 0.055,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:cooldown_reduction",
+      "value": 0.0167,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:casting_movespeed",
+      "value": 0.02,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:max_mana",
+      "value": 20.0,
+      "operation": "ADDITION"
+    }
+  ],
+  "undergarden:utherium_leggings": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 1.2,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.0175,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.0125,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "undergarden:utherium_boots": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 1.2,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.0175,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.0125,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "undergarden:utherium_helmet": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 1.2,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.0175,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.0125,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "undergarden:utherium_chestplate": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 1.2,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.0175,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.0125,
+      "operation": "MULTIPLY_BASE"
+    }
+  ]
+}

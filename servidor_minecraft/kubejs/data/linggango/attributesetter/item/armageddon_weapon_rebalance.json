@@ -1,0 +1,1264 @@
+{
+  "armageddon_mod:bloody_axe": [
+    {
+      "attribute": "attributeslib:life_steal",
+      "value": 0.05,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "irons_spellbooks:blood_magic_resist",
+      "value": 0.15,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:blood_spell_power",
+      "value": 0.15,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "animus:bonus_sacrifice",
+      "value": 0.1,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:experience_gained",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:crit_damage",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:bloody_hoe": [
+    {
+      "attribute": "attributeslib:life_steal",
+      "value": 0.05,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "irons_spellbooks:blood_magic_resist",
+      "value": 0.15,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:blood_spell_power",
+      "value": 0.15,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "animus:bonus_sacrifice",
+      "value": 0.1,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:experience_gained",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:crit_damage",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:bloody_paxel": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 5,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:life_steal",
+      "value": 0.05,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "irons_spellbooks:blood_magic_resist",
+      "value": 0.15,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:blood_spell_power",
+      "value": 0.15,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "animus:bonus_sacrifice",
+      "value": 0.1,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:experience_gained",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:crit_damage",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:bloody_pickaxe": [
+    {
+      "attribute": "attributeslib:life_steal",
+      "value": 0.05,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "irons_spellbooks:blood_magic_resist",
+      "value": 0.15,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:blood_spell_power",
+      "value": 0.15,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "animus:bonus_sacrifice",
+      "value": 0.1,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:experience_gained",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:crit_damage",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:bloody_scythe": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 6,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:life_steal",
+      "value": 0.05,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "irons_spellbooks:blood_magic_resist",
+      "value": 0.15,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:blood_spell_power",
+      "value": 0.15,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "animus:bonus_sacrifice",
+      "value": 0.1,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:experience_gained",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:crit_damage",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:bloody_shovel": [
+    {
+      "attribute": "attributeslib:life_steal",
+      "value": 0.05,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "irons_spellbooks:blood_magic_resist",
+      "value": 0.15,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:blood_spell_power",
+      "value": 0.15,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "animus:bonus_sacrifice",
+      "value": 0.1,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:experience_gained",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:crit_damage",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:bloody_sword": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 5,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:life_steal",
+      "value": 0.05,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "irons_spellbooks:blood_magic_resist",
+      "value": 0.15,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:blood_spell_power",
+      "value": 0.15,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "animus:bonus_sacrifice",
+      "value": 0.1,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:experience_gained",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:crit_damage",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:cleaver_of_the_starved": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 5,
+      "operation": "ADDITION"
+    }
+  ],
+  "armageddon_mod:dragons_fang": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 4.5,
+      "operation": "ADDITION"
+    }
+  ],
+  "armageddon_mod:eclipsium_edge": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 5,
+      "operation": "ADDITION"
+    }
+  ],
+  "armageddon_mod:eclipsium_reaper": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 5,
+      "operation": "ADDITION"
+    }
+  ],
+  "armageddon_mod:elvenite_axe": [
+    {
+      "attribute": "attributeslib:armor_shred",
+      "value": 0.1,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:crit_chance",
+      "value": 0.03,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:crit_damage",
+      "value": 0.03,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:elvenite_hoe": [
+    {
+      "attribute": "attributeslib:armor_shred",
+      "value": 0.1,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:crit_chance",
+      "value": 0.03,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:crit_damage",
+      "value": 0.03,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:elvenite_paxel": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 3,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:armor_shred",
+      "value": 0.1,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:crit_chance",
+      "value": 0.03,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:crit_damage",
+      "value": 0.03,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:elvenite_pickaxe": [
+    {
+      "attribute": "attributeslib:armor_shred",
+      "value": 0.1,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:crit_chance",
+      "value": 0.03,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:crit_damage",
+      "value": 0.03,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:elvenite_scythe": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 5,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:armor_shred",
+      "value": 0.1,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:crit_chance",
+      "value": 0.03,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:crit_damage",
+      "value": 0.03,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:elvenite_shovel": [
+    {
+      "attribute": "attributeslib:armor_shred",
+      "value": 0.1,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:crit_chance",
+      "value": 0.03,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:crit_damage",
+      "value": 0.03,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:elvenite_sword": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 5,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:armor_shred",
+      "value": 0.1,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:crit_chance",
+      "value": 0.03,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:crit_damage",
+      "value": 0.03,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:gilded_paxel": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 2,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:experience_gained",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:gilded_sword": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 6,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:experience_gained",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:gilded_pickaxe": [
+    {
+      "attribute": "attributeslib:experience_gained",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:gilded_shovel": [
+    {
+      "attribute": "attributeslib:experience_gained",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:gilded_hoe": [
+    {
+      "attribute": "attributeslib:experience_gained",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:gilded_axe": [
+    {
+      "attribute": "attributeslib:experience_gained",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:helionite_paxel": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 5,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "irons_spellbooks:holy_magic_resist",
+      "value": 0.4,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:holy_spell_power",
+      "value": 0.4,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:mining_speed",
+      "value": 0.5,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:crit_chance",
+      "value": 0.25,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:crit_damage",
+      "value": 0.35,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.15,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:true_helionite_sword": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 10,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "irons_spellbooks:holy_magic_resist",
+      "value": 0.4,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:holy_spell_power",
+      "value": 0.4,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:mining_speed",
+      "value": 0.5,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:crit_chance",
+      "value": 0.25,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:crit_damage",
+      "value": 0.35,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.15,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:helionite_scythe": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 9,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "irons_spellbooks:holy_magic_resist",
+      "value": 0.4,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:holy_spell_power",
+      "value": 0.4,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:crit_chance",
+      "value": 0.25,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:crit_damage",
+      "value": 0.35,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.15,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:helionite_sword": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 6,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "irons_spellbooks:holy_magic_resist",
+      "value": 0.4,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:holy_spell_power",
+      "value": 0.4,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:crit_chance",
+      "value": 0.25,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:crit_damage",
+      "value": 0.35,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.15,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:helionite_pickaxe": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 6,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "irons_spellbooks:holy_magic_resist",
+      "value": 0.4,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:holy_spell_power",
+      "value": 0.4,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:mining_speed",
+      "value": 0.5,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:crit_chance",
+      "value": 0.25,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:crit_damage",
+      "value": 0.35,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.15,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:helionite_axe": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 6,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "irons_spellbooks:holy_magic_resist",
+      "value": 0.4,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:holy_spell_power",
+      "value": 0.4,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:mining_speed",
+      "value": 0.5,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:crit_chance",
+      "value": 0.25,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:crit_damage",
+      "value": 0.35,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.15,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:helionite_shovel": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 6,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "irons_spellbooks:holy_magic_resist",
+      "value": 0.4,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:holy_spell_power",
+      "value": 0.4,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:mining_speed",
+      "value": 0.5,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:crit_chance",
+      "value": 0.25,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:crit_damage",
+      "value": 0.35,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.15,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:indomita_furia": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 8,
+      "operation": "ADDITION"
+    }
+  ],
+  "armageddon_mod:iron_colossus_arm": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 5,
+      "operation": "ADDITION"
+    }
+  ],
+  "armageddon_mod:lance_of_the_veil": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 10,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "irons_spellbooks:spell_resist",
+      "value": 0.4,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:spell_power",
+      "value": 0.4,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:mining_speed",
+      "value": 0.5,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:crit_chance",
+      "value": 0.25,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:crit_damage",
+      "value": 0.35,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.35,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:overheal",
+      "value": 0.15,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:armor_shred",
+      "value": 0.2,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:dodge_chance",
+      "value": 0.05,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:prot_shred",
+      "value": 0.15,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:lifesteal",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.attack_knockback",
+      "value": 0.25,
+      "operation": "ADDITION"
+    }
+  ],
+  "armageddon_mod:the_duskfire_blade": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 17,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "irons_spellbooks:spell_resist",
+      "value": 0.4,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:spell_power",
+      "value": 0.4,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:mining_speed",
+      "value": 0.5,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:crit_chance",
+      "value": 0.25,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:crit_damage",
+      "value": 0.35,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.25,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:overheal",
+      "value": 0.15,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:armor_shred",
+      "value": 0.2,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:dodge_chance",
+      "value": 0.05,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:prot_shred",
+      "value": 0.15,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:lifesteal",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.attack_knockback",
+      "value": 0.25,
+      "operation": "ADDITION"
+    }
+  ],
+  "armageddon_mod:scalding_silence": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 5,
+      "operation": "ADDITION"
+    }
+  ],
+  "armageddon_mod:scytheofthe_withered_shadow": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 7,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:armor_shred",
+      "value": 0.03,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:crit_chance",
+      "value": 0.1,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:crit_damage",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:spear_of_longinus": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 3.5,
+      "operation": "ADDITION"
+    }
+  ],
+  "armageddon_mod:thalassar": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 3,
+      "operation": "ADDITION"
+    }
+  ],
+  "armageddon_mod:the_annihilation": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 7,
+      "operation": "ADDITION"
+    }
+  ],
+  "armageddon_mod:the_chaosphere_blade": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 2,
+      "operation": "ADDITION"
+    }
+  ],
+  "armageddon_mod:the_emerald_wrath": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 6,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:damage_taken",
+      "value": -0.1,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:overheal",
+      "value": 0.02,
+      "operation": "ADDITION"
+    }
+  ],
+  "armageddon_mod:the_eye_of_the_sun": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 9,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "irons_spellbooks:holy_magic_resist",
+      "value": 0.5,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:holy_spell_power",
+      "value": 0.5,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:crit_chance",
+      "value": 0.25,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:crit_damage",
+      "value": 0.45,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.35,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:the_lost_voidblade": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 8,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:prot_shred",
+      "value": 0.1,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:crit_chance",
+      "value": 0.03,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:crit_damage",
+      "value": 0.03,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:the_oathbreaker_of_chaos": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 7,
+      "operation": "ADDITION"
+    }
+  ],
+  "armageddon_mod:the_sword_of_the_starved": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 3,
+      "operation": "ADDITION"
+    }
+  ],
+  "armageddon_mod:the_titans_oath": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 9,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "forge:entity_gravity",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:armor_shred",
+      "value": 0.1,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:fire_damage",
+      "value": 6.0,
+      "operation": "ADDITION"
+    }
+  ],
+  "armageddon_mod:the_world_breaker_axe": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 5,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:armor_shred",
+      "value": 0.03,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:crit_chance",
+      "value": 0.11,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:crit_damage",
+      "value": 0.8,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:the_world_flare_axe": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 13,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "irons_spellbooks:holy_magic_resist",
+      "value": 0.4,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:holy_spell_power",
+      "value": 0.4,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:crit_chance",
+      "value": 0.25,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:crit_damage",
+      "value": 0.35,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.35,
+      "operation": "MULTIPLY_BASE"
+    },
+    
+    {
+      "attribute": "brutality:damage_taken",
+      "value": -0.15,
+      "operation": "ADDITION"
+    }
+  ],
+  "armageddon_mod:the_worldshaper_axe": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 6,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:armor_shred",
+      "value": 0.07,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:mining_speed",
+      "value": 0.35,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.attack_knockback",
+      "value": 0.75,
+      "operation": "ADDITION"
+    }
+  ],
+  "armageddon_mod:voiderite_axe": [
+    {
+      "attribute": "forge:entity_gravity",
+      "value": -0.02,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:prot_shred",
+      "value": 0.1,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:crit_chance",
+      "value": 0.03,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:crit_damage",
+      "value": 0.03,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:voiderite_hoe": [
+    {
+      "attribute": "forge:entity_gravity",
+      "value": -0.02,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:prot_shred",
+      "value": 0.1,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:crit_chance",
+      "value": 0.03,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:crit_damage",
+      "value": 0.03,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:voiderite_paxel": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 5,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "forge:entity_gravity",
+      "value": -0.02,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:prot_shred",
+      "value": 0.1,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:crit_chance",
+      "value": 0.03,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:crit_damage",
+      "value": 0.03,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:voiderite_pickaxe": [
+    {
+      "attribute": "forge:entity_gravity",
+      "value": -0.02,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:prot_shred",
+      "value": 0.1,
+      "operation": "ADDITION"
+    }
+  ],
+  "armageddon_mod:voiderite_scythe": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 5,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "forge:entity_gravity",
+      "value": -0.02,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:prot_shred",
+      "value": 0.1,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:crit_chance",
+      "value": 0.03,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:crit_damage",
+      "value": 0.03,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:voiderite_shovel": [
+    {
+      "attribute": "forge:entity_gravity",
+      "value": -0.02,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:prot_shred",
+      "value": 0.1,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:crit_chance",
+      "value": 0.03,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:crit_damage",
+      "value": 0.03,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:voiderite_sword": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 5,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "forge:entity_gravity",
+      "value": -0.02,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:prot_shred",
+      "value": 0.1,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:crit_chance",
+      "value": 0.05,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:crit_damage",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:yugure": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 4.5,
+      "operation": "ADDITION"
+    }
+  ]
+}

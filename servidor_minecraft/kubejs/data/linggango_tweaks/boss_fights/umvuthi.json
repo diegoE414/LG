@@ -1,0 +1,10 @@
+{
+  "entities": [
+    "mowziesmobs:umvuthi"
+  ],
+  "strike": {
+    "interval": 300,
+    "damage": 1.0,
+    "sure_share": 0.5
+  }
+}

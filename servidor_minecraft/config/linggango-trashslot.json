@@ -1,0 +1,68 @@
+{
+  "io.redspace.ironsspellbooks.gui.inscription_table.InscriptionTableScreen": {
+    "x": 230,
+    "y": 166,
+    "hidden": false,
+    "locked": false
+  },
+  "net.minecraft.client.gui.screens.inventory.CraftingScreen": {
+    "x": 150,
+    "y": 166,
+    "hidden": false,
+    "locked": false
+  },
+  "de.maxhenkel.corpse.gui.CorpseAdditionalScreen": {
+    "x": 150,
+    "y": 248,
+    "hidden": false,
+    "locked": false
+  },
+  "net.minecraft.client.gui.screens.inventory.ContainerScreen": {
+    "x": 149,
+    "y": 168,
+    "hidden": false,
+    "locked": false
+  },
+  "com.simibubi.create.content.equipment.toolbox.ToolboxScreen": {
+    "x": 192,
+    "y": 255,
+    "hidden": false,
+    "locked": false
+  },
+  "net.p3pp3rf1y.sophisticatedstorage.client.gui.StorageScreen": {
+    "x": 150,
+    "y": 222,
+    "hidden": false,
+    "locked": false
+  },
+  "net.mehvahdjukaar.supplementaries.client.screens.VariableSizeContainerScreen": {
+    "x": 150,
+    "y": 166,
+    "hidden": false,
+    "locked": false
+  },
+  "net.minecraft.client.gui.screens.inventory.BlastFurnaceScreen": {
+    "x": 150,
+    "y": 166,
+    "hidden": false,
+    "locked": false
+  },
+  "top.theillusivec4.curios.client.gui.CuriosScreenV2": {
+    "x": 150,
+    "y": 166,
+    "hidden": false,
+    "locked": false
+  },
+  "net.minecraft.client.gui.screens.inventory.InventoryScreen": {
+    "x": 149,
+    "y": 166,
+    "hidden": false,
+    "locked": false
+  },
+  "de.maxhenkel.corpse.gui.CorpseInventoryScreen": {
+    "x": 150,
+    "y": 245,
+    "hidden": false,
+    "locked": false
+  }
+}

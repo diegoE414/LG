@@ -1,0 +1,13 @@
+{
+  "id": "source_crucible_energy",
+  "name": "Source Crucible Energy Port",
+  "controllerIds": [
+    "linggango_tweaks:source_crucible"
+  ],
+  "type": "linggango_tweaks:energy",
+  "config": {
+    "capacity": 200000,
+    "maxReceive": 5000,
+    "maxExtract": 5000
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "tier": "netherite",
+  "color": "7FD6C2",
+  "soul": "bosses_of_mass_destruction:lich",
+  "entities": {
+    "bosses_of_mass_destruction:lich": {
+      "health": 1300,
+      "armor": 28,
+      "damage": 1.143,
+      "drops": true
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "verdant_font_item",
+  "name": "Verdant Font Item Port",
+  "controllerIds": [
+    "linggango_tweaks:verdant_font"
+  ],
+  "type": "linggango_tweaks:item",
+  "config": {
+    "rows": 2,
+    "columns": 3
+  }
+}

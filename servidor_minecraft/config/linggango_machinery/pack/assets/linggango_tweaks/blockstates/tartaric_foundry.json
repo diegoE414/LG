@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "linggango_tweaks:block/tartaric_foundry",
+      "y": 270
+    },
+    "facing=north": {
+      "model": "linggango_tweaks:block/tartaric_foundry",
+      "y": 180
+    },
+    "facing=south": {
+      "model": "linggango_tweaks:block/tartaric_foundry"
+    },
+    "facing=west": {
+      "model": "linggango_tweaks:block/tartaric_foundry",
+      "y": 90
+    }
+  }
+}

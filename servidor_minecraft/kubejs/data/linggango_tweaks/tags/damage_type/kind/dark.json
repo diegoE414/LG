@@ -1,0 +1,193 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "alexscaves:dark_arrow",
+      "required": false
+    },
+    {
+      "id": "alexscaves:desolate_dagger",
+      "required": false
+    },
+    {
+      "id": "alexscaves:forsaken_sonic_boom",
+      "required": false
+    },
+    {
+      "id": "alexscaves:spirit_dinosaur",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:amaterasu_damage_type",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:punishment",
+      "required": false
+    },
+    {
+      "id": "cataclysm:abyssal_burn",
+      "required": false
+    },
+    {
+      "id": "cataclysm:maledictio",
+      "required": false
+    },
+    {
+      "id": "cataclysm:maledictio_anima",
+      "required": false
+    },
+    {
+      "id": "cataclysm:maledictio_magicae",
+      "required": false
+    },
+    {
+      "id": "cataclysm:maledictio_sagitta",
+      "required": false
+    },
+    {
+      "id": "celestial_core:abyssal_magic",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:ring",
+      "required": false
+    },
+    {
+      "id": "dungeonsdelight:skull_heart_blast",
+      "required": false
+    },
+    {
+      "id": "eeeabsmobs:immortal_magic",
+      "required": false
+    },
+    {
+      "id": "enigmaticaddons:abyss",
+      "required": false
+    },
+    {
+      "id": "enigmaticaddons:evil_curse",
+      "required": false
+    },
+    {
+      "id": "enigmaticlegacy:darkness",
+      "required": false
+    },
+    {
+      "id": "enigmaticlegacy:nemesis_curse",
+      "required": false
+    },
+    {
+      "id": "fdbosses:malkuth_cowardice",
+      "required": false
+    },
+    {
+      "id": "fromtheshadows:shadow",
+      "required": false
+    },
+    {
+      "id": "goety:choke",
+      "required": false
+    },
+    {
+      "id": "goety:death",
+      "required": false
+    },
+    {
+      "id": "goety:doom",
+      "required": false
+    },
+    {
+      "id": "goety:phobia",
+      "required": false
+    },
+    {
+      "id": "goety:soul_leech",
+      "required": false
+    },
+    {
+      "id": "goety:voided",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:eldritch_magic",
+      "required": false
+    },
+    {
+      "id": "l2complements:void_eye",
+      "required": false
+    },
+    {
+      "id": "l2hostility:killer_aura",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:ghost",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:void",
+      "required": false
+    },
+    {
+      "id": "legendary_spellbooks:annihilation_magic",
+      "required": false
+    },
+    {
+      "id": "minecraft:sonic_boom",
+      "required": false
+    },
+    {
+      "id": "minecraft:wither",
+      "required": false
+    },
+    {
+      "id": "minecraft:wither_skull",
+      "required": false
+    },
+    {
+      "id": "netherexp:grave_cloud_suffocation",
+      "required": false
+    },
+    {
+      "id": "revelationfix:doom_arrow",
+      "required": false
+    },
+    {
+      "id": "revelationfix:quietus",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:obliterated",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:oblivion",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:shadow_orb",
+      "required": false
+    },
+    {
+      "id": "terramity:black_hole_damage",
+      "required": false
+    },
+    {
+      "id": "terramity:shadowflame_damage",
+      "required": false
+    },
+    {
+      "id": "traveloptics:blackout",
+      "required": false
+    },
+    {
+      "id": "traveloptics:void_uppercut",
+      "required": false
+    },
+    {
+      "id": "traveloptics:voidstrike_reaper_bonus_damage",
+      "required": false
+    }
+  ]
+}

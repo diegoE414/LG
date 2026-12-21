@@ -1,0 +1,42 @@
+{
+  "id": "linggango_integration:tartaric_foundry",
+  "name": "Tartaric Foundry",
+  "controllerIds": [
+    "linggango_tweaks:tartaric_foundry"
+  ],
+  "layout": [
+    [
+      "BXB",
+      "BSB",
+      "BBB"
+    ],
+    [
+      "BIB",
+      "EBO",
+      "BCB"
+    ]
+  ],
+  "key": {
+    "B": {
+      "block": "bloodmagic:largebloodstonebrick"
+    },
+    "X": {
+      "block": "bloodmagic:demoncrystallizer"
+    },
+    "S": {
+      "block": "bloodmagic:soulforge"
+    },
+    "I": {
+      "port": "linggango_tweaks:tartaric_foundry_item",
+      "input": true
+    },
+    "O": {
+      "port": "linggango_tweaks:tartaric_foundry_item",
+      "input": false
+    },
+    "E": {
+      "port": "linggango_tweaks:tartaric_foundry_energy",
+      "input": true
+    }
+  }
+}

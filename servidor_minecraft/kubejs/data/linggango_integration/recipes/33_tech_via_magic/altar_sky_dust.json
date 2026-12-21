@@ -1,0 +1,14 @@
+{
+  "type": "naturesaura:altar",
+  "input": {
+    "item": "ae2:sky_stone_block"
+  },
+  "output": {
+    "item": "ae2:sky_dust"
+  },
+  "catalyst": {
+    "item": "naturesaura:crushing_catalyst"
+  },
+  "aura": 3000,
+  "time": 40
+}

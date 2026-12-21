@@ -1,0 +1,45 @@
+{
+  "id": "linggango_integration:source_crucible",
+  "name": "Source Crucible",
+  "controllerIds": [
+    "linggango_tweaks:source_crucible"
+  ],
+  "layout": [
+    [
+      "JPJ",
+      "PMP",
+      "JPJ"
+    ],
+    [
+      "SIS",
+      "ESO",
+      "SCS"
+    ]
+  ],
+  "key": {
+    "J": {
+      "block": "ars_nouveau:source_jar"
+    },
+    "P": {
+      "block": "ars_nouveau:arcane_pedestal"
+    },
+    "M": {
+      "block": "ars_nouveau:imbuement_chamber"
+    },
+    "S": {
+      "block": "ars_nouveau:sourcestone"
+    },
+    "I": {
+      "port": "linggango_tweaks:source_crucible_item",
+      "input": true
+    },
+    "O": {
+      "port": "linggango_tweaks:source_crucible_item",
+      "input": false
+    },
+    "E": {
+      "port": "linggango_tweaks:source_crucible_energy",
+      "input": true
+    }
+  }
+}

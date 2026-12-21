@@ -1,0 +1,19 @@
+{
+  "tier": "diamond",
+  "color": "7A8FA6",
+  "soul": "soulsweapons:draugr_boss",
+  "entities": {
+    "soulsweapons:draugr_boss": {
+      "health": 600,
+      "armor": 22,
+      "damage": 2.0,
+      "drops": false
+    },
+    "soulsweapons:night_shade": {
+      "health": 400,
+      "armor": 22,
+      "damage": 2.0,
+      "drops": true
+    }
+  }
+}

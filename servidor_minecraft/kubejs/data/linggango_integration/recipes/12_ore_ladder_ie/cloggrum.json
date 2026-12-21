@@ -1,0 +1,30 @@
+{
+  "type": "immersiveengineering:crusher",
+  "conditions": [
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "forge:ores/cloggrum"
+      }
+    },
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "forge:raw_materials/cloggrum"
+      }
+    }
+  ],
+  "energy": 6000,
+  "input": {
+    "tag": "forge:ores/cloggrum"
+  },
+  "result": {
+    "base_ingredient": {
+      "tag": "forge:raw_materials/cloggrum"
+    },
+    "count": 2
+  },
+  "secondaries": []
+}

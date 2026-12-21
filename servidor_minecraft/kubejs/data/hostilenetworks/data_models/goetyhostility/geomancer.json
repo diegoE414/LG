@@ -1,0 +1,21 @@
+{
+  "entity": "goetyhostility:geomancer",
+  "name": "entity.goetyhostility.geomancer",
+  "gui_scale": 1.0,
+  "gui_x_offset": 0.0,
+  "gui_y_offset": 0.0,
+  "gui_z_offset": 0.0,
+  "sim_cost": 256,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "item": "hostilenetworks:overworld_prediction"
+  },
+  "fabricator_drops": [
+    {
+      "item": "minecraft:amethyst_shard",
+      "count": 16
+    }
+  ]
+}

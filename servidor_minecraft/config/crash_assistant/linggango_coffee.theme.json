@@ -1,0 +1,164 @@
+{
+  "name": "Linggango Coffee",
+  "dark": true,
+  "author": "Linggango",
+  "colors": {
+    "base": "#2E1018",
+    "panel": "#4C2125",
+    "well": "#250510",
+    "wellEdge": "#1A030D",
+    "lip": "#45202A",
+    "text": "#F2E6D2",
+    "dim": "#B39482",
+    "faint": "#6E5548",
+    "amber": "#F1BA75",
+    "copper": "#C9973F",
+    "rim": "#B18469",
+    "frameLight": "#7A3E38",
+    "frameDark": "#2A0C12",
+    "hover": "#3C1620",
+    "select": "#4F2A22",
+    "button": "#4A1E22",
+    "buttonHot": "#6E2D2C",
+    "buttonDead": "#24090F",
+    "primary": "#6A3822",
+    "primaryHot": "#8E522C",
+    "bad": "#E0736A"
+  },
+  "ui": {
+    "*": {
+      "background": "base",
+      "foreground": "text",
+      "disabledForeground": "faint",
+      "inactiveForeground": "dim",
+      "infoForeground": "dim",
+      "selectionBackground": "select",
+      "selectionForeground": "text",
+      "selectionInactiveBackground": "hover",
+      "selectionInactiveForeground": "text",
+      "borderColor": "frameLight",
+      "disabledBorderColor": "frameDark",
+      "focusColor": "amber",
+      "focusedBorderColor": "amber",
+      "separatorColor": "lip",
+      "caretForeground": "amber",
+      "acceleratorForeground": "dim",
+      "acceleratorSelectionForeground": "text"
+    },
+    "Panel.background": "base",
+    "RootPane.background": "base",
+    "OptionPane.background": "base",
+    "TitlePane": {
+      "background": "frameDark",
+      "inactiveBackground": "frameDark",
+      "foreground": "text",
+      "inactiveForeground": "dim"
+    },
+    "Label": {
+      "foreground": "text",
+      "disabledForeground": "faint"
+    },
+    "Button": {
+      "background": "button",
+      "foreground": "text",
+      "borderColor": "frameLight",
+      "hoverBorderColor": "rim",
+      "focusedBorderColor": "amber",
+      "hoverBackground": "buttonHot",
+      "pressedBackground": "buttonDead",
+      "disabledBackground": "buttonDead",
+      "disabledText": "faint",
+      "arc": 4,
+      "default.background": "primary",
+      "default.foreground": "text",
+      "default.borderColor": "copper",
+      "default.hoverBackground": "primaryHot",
+      "default.pressedBackground": "buttonDead",
+      "default.focusedBorderColor": "amber"
+    },
+    "ToggleButton": {
+      "background": "button",
+      "selectedBackground": "primary",
+      "selectedForeground": "text"
+    },
+    "TextArea.background": "well",
+    "TextPane.background": "well",
+    "EditorPane.background": "well",
+    "TextField": {
+      "background": "well",
+      "foreground": "text",
+      "placeholderForeground": "faint"
+    },
+    "FormattedTextField.background": "well",
+    "PasswordField.background": "well",
+    "List": {
+      "background": "well",
+      "selectionBackground": "select",
+      "selectionInactiveBackground": "hover"
+    },
+    "Table": {
+      "background": "well",
+      "gridColor": "lip",
+      "selectionBackground": "select"
+    },
+    "TableHeader": {
+      "background": "panel",
+      "foreground": "text",
+      "separatorColor": "frameLight",
+      "bottomSeparatorColor": "frameLight"
+    },
+    "Tree.background": "well",
+    "ScrollPane.background": "well",
+    "Viewport.background": "well",
+    "ScrollBar": {
+      "track": "well",
+      "thumb": "faint",
+      "hoverThumbColor": "rim",
+      "pressedThumbColor": "copper",
+      "width": 10,
+      "thumbArc": 4
+    },
+    "Component": {
+      "borderColor": "frameLight",
+      "disabledBorderColor": "frameDark",
+      "focusColor": "amber",
+      "focusedBorderColor": "amber",
+      "arc": 4,
+      "error.borderColor": "bad",
+      "error.focusedBorderColor": "bad"
+    },
+    "ComboBox": {
+      "background": "well",
+      "buttonBackground": "button",
+      "buttonArrowColor": "dim",
+      "selectionBackground": "select"
+    },
+    "CheckBox.icon.checkmarkColor": "amber",
+    "CheckBox.icon.selectedBackground": "primary",
+    "CheckBox.icon.selectedBorderColor": "copper",
+    "PopupMenu.background": "panel",
+    "MenuItem.background": "panel",
+    "Menu.background": "panel",
+    "MenuItem.selectionBackground": "select",
+    "Separator.foreground": "lip",
+    "ToolTip": {
+      "background": "panel",
+      "foreground": "text"
+    },
+    "TabbedPane": {
+      "background": "base",
+      "underlineColor": "amber",
+      "hoverColor": "hover",
+      "focusColor": "select",
+      "selectedBackground": "panel"
+    },
+    "ProgressBar": {
+      "background": "well",
+      "foreground": "copper",
+      "selectionForeground": "text",
+      "selectionBackground": "text"
+    },
+    "Hyperlink.linkColor": "amber",
+    "Component.linkColor": "amber"
+  }
+}

@@ -1,0 +1,23 @@
+
+#Pickup feed: what you just picked up, with a running count.
+[pickups]
+	enabled = true
+	#Show picked up items.
+	items = true
+	#Show collected experience points.
+	experience = true
+	#Show arrows and tridents picked back up.
+	arrows = true
+	#How long a row stays, in ticks (20 = one second). Picking up more of the same item restarts it.
+	#Range: 20 ~ 1200
+	display_ticks = 80
+	#Which screen corner the feed sits in. At the top it grows downward, at the bottom it grows upward.
+	#Allowed Values: TOP_RIGHT, BOTTOM_RIGHT
+	corner = "TOP_RIGHT"
+	#Distance from the right edge of the screen, in GUI pixels.
+	#Range: 0 ~ 1000
+	offset_x = 8
+	#Distance from the top or bottom edge of the screen, in GUI pixels. 67 clears two rows of effect icons.
+	#Range: 0 ~ 1000
+	offset_y = 67
+

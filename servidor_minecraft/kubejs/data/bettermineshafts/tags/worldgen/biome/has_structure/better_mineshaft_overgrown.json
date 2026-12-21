@@ -1,0 +1,38 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "lithoform:alder_mire",
+      "required": false
+    },
+    {
+      "id": "lithoform:crimson_bayou",
+      "required": false
+    },
+    {
+      "id": "lithoform:elder_grove",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:bayou",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:cypress_swamplands",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:cypress_wetlands",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:white_mangrove_marshes",
+      "required": false
+    },
+    {
+      "id": "hexerei:willow_swamp",
+      "required": false
+    },
+    "minecraft:mangrove_swamp"
+  ]
+}

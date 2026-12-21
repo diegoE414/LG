@@ -1,0 +1,52 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:forest",
+    "minecraft:windswept_forest",
+    "minecraft:flower_forest",
+    {
+      "id": "lithoform:hornbeam_wood",
+      "required": false
+    },
+    {
+      "id": "lithoform:old_growth_hornbeam",
+      "required": false
+    },
+    {
+      "id": "lithoform:outcrop_woods",
+      "required": false
+    },
+    {
+      "id": "lithoform:beech_hanger",
+      "required": false
+    },
+    {
+      "id": "lithoform:old_growth_beech_hanger",
+      "required": false
+    },
+    {
+      "id": "lithoform:old_growth_forest",
+      "required": false
+    },
+    {
+      "id": "lithoform:red_maple_wood",
+      "required": false
+    },
+    {
+      "id": "lithoform:amber_wood",
+      "required": false
+    },
+    {
+      "id": "lithoform:laurel_hollow",
+      "required": false
+    },
+    {
+      "id": "lithoform:cascade_lakes",
+      "required": false
+    },
+    {
+      "id": "lithoform:granite_domes",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "replace": false,
+  "entries": [
+    "linggango_integration:dungeon_smithing_stones",
+    "linggango_integration:dungeon_somber_stones",
+    "linggango_integration:stronghold_terracurio_corridor",
+    "linggango_integration:stronghold_terracurio_crossing",
+    "linggango_integration:stronghold_terracurio_library",
+    "linggango_integration:stronghold_artifacts_corridor",
+    "linggango_integration:stronghold_irons_library",
+    "linggango_integration:stronghold_accessory_box_corridor",
+    "linggango_integration:stronghold_accessory_box_crossing",
+    "linggango_integration:stronghold_soul_gem_corridor",
+    "linggango_integration:stronghold_soul_gem_crossing",
+    "linggango_integration:dungeon_more_artifacts",
+    "linggango_integration:dungeon_terracurio",
+    "linggango_integration:mineshaft_putrid_scent",
+    "linggango_integration:dungeon_saints_dragon_eggs",
+    "linggango_integration:curio_dedupe",
+    "linggango_integration:loot_arrow_swap",
+    "linggango_integration:trim_raw",
+    "linggango_integration:cursed_drop_curse_scroll"
+  ]
+}

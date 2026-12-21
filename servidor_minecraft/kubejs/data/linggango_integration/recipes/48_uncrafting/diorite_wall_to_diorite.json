@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:diorite_wall"
+    },
+    {
+      "item": "minecraft:diorite_wall"
+    }
+  ],
+  "result": {
+    "item": "minecraft:diorite",
+    "count": 2
+  }
+}

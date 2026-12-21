@@ -1,0 +1,9 @@
+#Opened in the browser when the card or button is clicked
+link = "https://www.kinetichosting.com/modpacks/lingango/order"
+#Card title, & color codes or a lang key
+title = "&lKinetic Hosting"
+#Second card line, rotates through these
+taglines = ["Your own Linggango server", "Linggango comes ready to play", "Bring your friends along"]
+showCard = true
+showButton = true
+

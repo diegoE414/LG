@@ -1,0 +1,33 @@
+{
+  "entity": "born_in_chaos_v1:fallen_chaos_knight",
+  "name": "entity.born_in_chaos_v1.fallen_chaos_knight",
+  "gui_scale": 0.85,
+  "gui_x_offset": 0.0,
+  "gui_y_offset": 0.0,
+  "gui_z_offset": 0.0,
+  "sim_cost": 1024,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "item": "hostilenetworks:overworld_prediction"
+  },
+  "fabricator_drops": [
+    {
+      "item": "born_in_chaos_v1:pieceofdarkmetal",
+      "count": 16
+    },
+    {
+      "item": "born_in_chaos_v1:pileof_dark_metal",
+      "count": 16
+    },
+    {
+      "item": "born_in_chaos_v1:seedof_chaos",
+      "count": 16
+    },
+    {
+      "item": "born_in_chaos_v1:dark_upgrade",
+      "count": 16
+    }
+  ]
+}

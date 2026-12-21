@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:cherry_trapdoor"
+    }
+  ],
+  "result": {
+    "item": "minecraft:cherry_planks",
+    "count": 3
+  }
+}

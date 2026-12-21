@@ -1,0 +1,90 @@
+{
+  "unlock": "minecraft:end/kill_dragon",
+  "night": true,
+  "points": 120,
+  "max_alive": 22,
+  "color": "blue",
+  "waves": [
+    {
+      "at": 0.0,
+      "mobs": [
+        {
+          "id": "born_in_chaos_v1:krampus_henchman",
+          "weight": 10,
+          "points": 1
+        },
+        {
+          "id": "minecraft:stray",
+          "weight": 6,
+          "points": 1
+        },
+        {
+          "id": "goetyhostility:frozen_zombie",
+          "weight": 8,
+          "points": 1
+        },
+        {
+          "id": "goetyhostility:iceologer",
+          "weight": 3,
+          "points": 3
+        }
+      ]
+    },
+    {
+      "at": 0.35,
+      "mobs": [
+        {
+          "id": "mythsandlegends:amarok",
+          "weight": 3,
+          "points": 4
+        },
+        {
+          "id": "soulsweapons:rime_spectre",
+          "weight": 3,
+          "points": 4
+        },
+        {
+          "id": "soulsweapons:frost_giant",
+          "weight": 2,
+          "points": 6
+        }
+      ]
+    },
+    {
+      "at": 0.7,
+      "mobs": [
+        {
+          "id": "mutantmonsters:mutant_zombie",
+          "weight": 2,
+          "points": 8
+        },
+        {
+          "id": "mutantmonsters:mutant_skeleton",
+          "weight": 2,
+          "points": 8
+        },
+        {
+          "id": "mutantmonsters:mutant_creeper",
+          "weight": 1,
+          "points": 8
+        },
+        {
+          "id": "cataclysm:aptrgangr",
+          "weight": 2,
+          "points": 10,
+          "tier": "veteran"
+        },
+        {
+          "id": "legendary_monsters:frostbitten_golem",
+          "weight": 2,
+          "points": 12,
+          "tier": "chaos"
+        }
+      ]
+    }
+  ],
+  "finale": {
+    "id": "born_in_chaos_v1:krampus",
+    "health": 3.0
+  }
+}

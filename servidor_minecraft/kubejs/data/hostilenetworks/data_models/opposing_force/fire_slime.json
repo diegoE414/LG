@@ -1,0 +1,21 @@
+{
+  "entity": "opposing_force:fire_slime",
+  "name": "entity.opposing_force.fire_slime",
+  "gui_scale": 1.0,
+  "gui_x_offset": 0.0,
+  "gui_y_offset": 0.0,
+  "gui_z_offset": 0.0,
+  "sim_cost": 128,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "item": "hostilenetworks:overworld_prediction"
+  },
+  "fabricator_drops": [
+    {
+      "item": "opposing_force:fire_gel",
+      "count": 16
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "type": "mysticalagriculture:infusion",
+  "input": {
+    "item": "armageddon_mod:calamitous_core"
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:egg"
+    },
+    {
+      "item": "minecraft:nether_wart"
+    },
+    {
+      "item": "mysticalagriculture:awakened_supremium_ingot"
+    }
+  ],
+  "result": {
+    "item": "armageddon_mod:cocoon_of_blood"
+  },
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mysticalagriculture"
+    }
+  ]
+}

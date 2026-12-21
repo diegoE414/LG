@@ -1,0 +1,43 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "minecraft:blue_ice"
+    }
+  ],
+  "results": [
+    {
+      "item": "minecraft:cod",
+      "chance": 0.25
+    },
+    {
+      "item": "minecraft:salmon",
+      "chance": 0.2
+    },
+    {
+      "item": "minecraft:tropical_fish",
+      "chance": 0.15
+    },
+    {
+      "item": "minecraft:pufferfish",
+      "chance": 0.1
+    },
+    {
+      "item": "minecraft:ink_sac",
+      "chance": 0.3
+    },
+    {
+      "item": "minecraft:kelp",
+      "chance": 0.25
+    },
+    {
+      "item": "minecraft:prismarine_crystals",
+      "chance": 0.1
+    },
+    {
+      "item": "minecraft:nautilus_shell",
+      "chance": 0.02
+    }
+  ],
+  "processingTime": 250
+}

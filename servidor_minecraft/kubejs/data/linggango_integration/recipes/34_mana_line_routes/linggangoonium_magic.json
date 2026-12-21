@@ -1,0 +1,27 @@
+{
+  "type": "ars_nouveau:enchanting_apparatus",
+  "keepNbtOfReagent": false,
+  "output": {
+    "item": "linggango_tweaks:linggangoonium_ingot"
+  },
+  "pedestalItems": [
+    {
+      "item": "linggango_tweaks:fartinium_ingot"
+    },
+    {
+      "item": "mahoutsukai:morgan"
+    },
+    {
+      "item": "adamsarsplus:true_elemental_soul"
+    },
+    {
+      "item": "enigmaticlegacy:the_infinitum"
+    }
+  ],
+  "reagent": [
+    {
+      "item": "linggango_tweaks:purified_shard_of_compressed_mana"
+    }
+  ],
+  "sourceCost": 10000
+}

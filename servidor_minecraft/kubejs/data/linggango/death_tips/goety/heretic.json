@@ -1,0 +1,33 @@
+{
+  "entity": "goety:heretic",
+  "name": "Heretic",
+  "tier": 2,
+  "boss": false,
+  "aliases": [
+    "goety:hellhound"
+  ],
+  "phases": [
+    {
+      "name": "Weak spots",
+      "tips": [
+        "Weak to Holy, resists Dark.",
+        "Hellhound: weak to Frost, resists Fire.",
+        "A weakness takes 25 percent more, a resistance 25 percent less. The right weather or place makes it 50."
+      ]
+    },
+    {
+      "name": "How it fights",
+      "tips": [
+        "It chants at you from range and keeps its distance. Close in fast.",
+        "It summons zombified piglins, hellhounds, magma cubes or blazes. Kill the Heretic and they lose their master."
+      ]
+    },
+    {
+      "name": "Parry and dodge",
+      "tips": [
+        "Parry (F) cancels a hit and everything it would put on you, but a boss never staggers from it. Parry to survive, not to punish.",
+        "A red ring is a heavy hit: it cannot be parried, dash or roll (R) through it. A blue ring is the opposite: rolling fails, parry it."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "entity": "goety:maverick",
+  "name": "entity.goety.maverick",
+  "gui_scale": 1.0,
+  "gui_x_offset": 0.0,
+  "gui_y_offset": 0.0,
+  "gui_z_offset": 0.0,
+  "sim_cost": 256,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "item": "hostilenetworks:nether_prediction"
+  },
+  "fabricator_drops": [
+    {
+      "item": "minecraft:glowstone_dust",
+      "count": 16
+    },
+    {
+      "item": "minecraft:sugar",
+      "count": 16
+    },
+    {
+      "item": "minecraft:redstone",
+      "count": 16
+    },
+    {
+      "item": "minecraft:spider_eye",
+      "count": 16
+    },
+    {
+      "item": "minecraft:glass_bottle",
+      "count": 16
+    },
+    {
+      "item": "minecraft:gunpowder",
+      "count": 16
+    },
+    {
+      "item": "minecraft:pufferfish",
+      "count": 16
+    },
+    {
+      "item": "minecraft:golden_carrot",
+      "count": 16
+    },
+    {
+      "item": "minecraft:magma_cream",
+      "count": 16
+    },
+    {
+      "item": "minecraft:glistering_melon_slice",
+      "count": 16
+    },
+    {
+      "item": "minecraft:rabbit_foot",
+      "count": 16
+    }
+  ]
+}

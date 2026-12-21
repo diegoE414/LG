@@ -1,0 +1,36 @@
+{
+  "display": {
+    "icon": {
+      "item": "terramity:prismatic_jewel"
+    },
+    "title": {
+      "translate": "advancements.prismatic_jewel_advancement.title"
+    },
+    "description": {
+      "translate": "advancements.prismatic_jewel_advancement.descr"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "prismatic_jewel_advancement_0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "terramity:prismatic_jewel"
+            ],
+            "count": {
+              "min": 1,
+              "max": 1
+            }
+          }
+        ]
+      }
+    }
+  },
+  "parent": "terramity:terramity_parent_advancement"
+}

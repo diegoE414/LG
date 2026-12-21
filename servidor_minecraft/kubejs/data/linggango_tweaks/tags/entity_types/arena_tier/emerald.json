@@ -1,0 +1,41 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "terramity:megabite",
+      "required": false
+    },
+    {
+      "id": "terramity:echo_bug",
+      "required": false
+    },
+    {
+      "id": "terramity:elite_skeleton",
+      "required": false
+    },
+    {
+      "id": "terramity:gatmancer",
+      "required": false
+    },
+    {
+      "id": "terramity:duskrok",
+      "required": false
+    },
+    {
+      "id": "terramity:uvogre",
+      "required": false
+    },
+    {
+      "id": "terramity:hellrok",
+      "required": false
+    },
+    {
+      "id": "terramity:conjurling",
+      "required": false
+    },
+    {
+      "id": "terramity:thunker",
+      "required": false
+    }
+  ]
+}

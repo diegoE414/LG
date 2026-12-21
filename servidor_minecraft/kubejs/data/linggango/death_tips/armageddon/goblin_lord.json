@@ -1,0 +1,50 @@
+{
+  "entity": "armageddon_mod:the_gobelin_lord",
+  "name": "The Goblin Lord",
+  "tier": 2,
+  "aliases": [
+    "armageddon_mod:little_mage_goblin",
+    "armageddon_mod:little_sword_goblin"
+  ],
+  "phases": [
+    {
+      "name": "Weak spots",
+      "tips": [
+        "Weak to Slash and Fire, resists Nature.",
+        "Little Mage Goblin: weak to Pierce and Fire, resists Arcane.",
+        "A weakness takes 25 percent more, a resistance 25 percent less. The right weather or place makes it 50."
+      ]
+    },
+    {
+      "name": "How it fights",
+      "tips": [
+        "It freezes before every attack. A still goblin is about to swing, a walking goblin is safe to hit.",
+        "The big stomp reaches 6 blocks and slows you badly. Dash out before it lands, you cannot outrun it after.",
+        "It calls two mage goblins and two sword goblins. Kill the little mages first, they shoot from range and keep you slowed. The swordsmen are slow and can be walked away from.",
+        "One attack shoves you back three times in a row. Keep your back away from walls and drops."
+      ]
+    },
+    {
+      "name": "Parry and dodge",
+      "tips": [
+        "Parry (F) cancels a hit and everything it would put on you, but a boss never staggers from it. Parry to survive, not to punish.",
+        "A red ring is a heavy hit: it cannot be parried, dash or roll (R) through it. A blue ring is the opposite: rolling fails, parry it.",
+        "Nothing it does directly takes more than half your health in one hit. That first hit is your warning to get out."
+      ]
+    },
+    {
+      "name": "Hostility traits",
+      "tips": [
+        "Hostility level 70: +14% health and +35% damage over its base. Once your own level passes 35 it climbs with you, and every death drops your level by a third.",
+        "Poisonous II: every hit poisons you for 20 seconds, slows you and gives nausea. Keep milk or a poison cure on the hotbar and parry what you can.",
+        "The little goblins carry the same poison. The mages blind you as well, one more reason they die first."
+      ]
+    },
+    {
+      "name": "Not recommended",
+      "tips": [
+        "Poison is cleansed instantly. Explosions, lightning, anvils and fall damage do nothing."
+      ]
+    }
+  ]
+}

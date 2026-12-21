@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "thermal"
+    }
+  ],
+  "cookingtime": 200,
+  "experience": 0.5,
+  "ingredient": {
+    "item": "thermal:deepslate_cinnabar_ore"
+  },
+  "result": "thermal:cinnabar"
+}

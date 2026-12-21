@@ -1,0 +1,39 @@
+{
+  "type": "create:crushing",
+  "conditions": [
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "forge:ores/fluorite"
+      }
+    },
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "forge:gems/fluorite"
+      }
+    }
+  ],
+  "ingredients": [
+    {
+      "tag": "forge:ores/fluorite"
+    }
+  ],
+  "processingTime": 350,
+  "results": [
+    {
+      "count": 5,
+      "item": "mekanism:fluorite_gem"
+    },
+    {
+      "chance": 0.25,
+      "item": "mekanism:fluorite_gem"
+    },
+    {
+      "chance": 0.75,
+      "item": "create:experience_nugget"
+    }
+  ]
+}

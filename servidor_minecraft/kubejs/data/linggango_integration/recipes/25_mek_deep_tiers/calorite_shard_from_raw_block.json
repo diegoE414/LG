@@ -1,0 +1,25 @@
+{
+  "type": "mekanism:injecting",
+  "conditions": [
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "forge:storage_blocks/raw_calorite"
+      }
+    }
+  ],
+  "chemicalInput": {
+    "amount": 2,
+    "gas": "mekanism:hydrogen_chloride"
+  },
+  "itemInput": {
+    "ingredient": {
+      "tag": "forge:storage_blocks/raw_calorite"
+    }
+  },
+  "output": {
+    "count": 24,
+    "item": "linggango_tweaks:shard_calorite"
+  }
+}

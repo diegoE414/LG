@@ -1,0 +1,20 @@
+{
+  "type": "bloodmagic:alchemytable",
+  "input": [
+    {
+      "tag": "mekanism:alloys/infused"
+    },
+    {
+      "tag": "forge:dusts/diamond"
+    },
+    {
+      "tag": "forge:dusts/diamond"
+    }
+  ],
+  "output": {
+    "item": "mekanism:alloy_reinforced"
+  },
+  "syphon": 2500,
+  "ticks": 200,
+  "upgradeLevel": 1
+}

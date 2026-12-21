@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "block_factorys_bosses:yeti"
+  ],
+  "busy": [
+    "DATA_spawn_animtime",
+    "DATA_attack_animtime",
+    "DATA_die_animtime",
+    "DATA_throw_animtime",
+    "DATA_leap_animtime",
+    "DATA_groundsmash_animtime",
+    "DATA_stuck_animtime"
+  ],
+  "strike": {
+    "interval": 160,
+    "damage": 1.0,
+    "sure_share": 0.4
+  },
+  "pull": {
+    "after": 100,
+    "strength": 1.3
+  },
+  "phases": [
+    {
+      "below": 0.4,
+      "enrage": 0.2
+    }
+  ]
+}

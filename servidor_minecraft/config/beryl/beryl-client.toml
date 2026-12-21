@@ -1,0 +1,85 @@
+
+#When the overlay is allowed to appear and what it is allowed to look at.
+[general]
+	#Log provider errors and theme parsing failures. Slower.
+	debug = false
+	#Which fluids count as a target.
+	#NONE: never. ANY: any fluid. SOURCE_ONLY: source blocks only.
+	#FALLBACK: only when there is no block behind the fluid.
+	fluidMode = "ANY"
+	#Show the overlay for entities that have a boss bar.
+	displayBosses = true
+	#Hide the overlay while the F3 debug screen is open.
+	hideFromDebug = true
+	#Hide the overlay while the player list is open.
+	hideFromTabList = true
+	#TOGGLE: a key turns narration on and off. PRESS: a key reads it once.
+	ttsMode = "PRESS"
+	#What to do when a boss bar is in the way.
+	#NO_OPERATION: draw over it. HIDE_BOSS_BAR: hide the bar.
+	#HIDE_TOOLTIP: hide the overlay. PUSH_DOWN: move the overlay below the bar.
+	bossBarOverlapMode = "PUSH_DOWN"
+	#HOLD_KEY: only while the show-overlay key is held.
+	#TOGGLE: the show-overlay key turns it on and off.
+	#LITE: always on, and the key is ignored.
+	displayMode = "TOGGLE"
+	#Draw a live preview of the overlay inside the settings screen.
+	previewOverlay = true
+	#Let disguise rules hide what a trap block really is, so the overlay does not
+	#spoil mimics and infected ores. Creative mode always sees the truth.
+	builtinCamouflage = true
+	#Show the overlay when looking at an entity.
+	displayEntities = true
+	#Read the overlay out loud. Only used when ttsMode is TOGGLE.
+	enableTextToSpeech = false
+	#Add the mod name to item tooltips outside the overlay.
+	itemModNameTooltip = true
+	#Master switch. False hides the overlay entirely.
+	displayTooltip = true
+	#Show the overlay when looking at a block.
+	displayBlocks = true
+	#Show a chat hint the first time the narrator is toggled.
+	hintNarratorToggle = true
+	#How far the overlay looks, in blocks. 0 uses the player's own reach. Max 20.
+	reachDistance = 2.5
+	#Show a chat hint the first time the overlay is toggled off.
+	hintOverlayToggle = true
+
+#Where the overlay sits, how big it is, and how it is drawn.
+[overlay]
+	#Overlay size multiplier, 0.2 to 2.0.
+	overlayScale = 1.0
+	#Shrink the overlay once it is wider than this fraction of the screen. 0 disables it.
+	autoScaleThreshold = 0.4
+	#Vertical position on screen. 0 is the top edge, 1 the bottom.
+	overlayPosY = 0.87
+	#Horizontal position on screen. 0 is the left edge, 1 the right.
+	overlayPosX = 0.0
+	#Master switch for movement and fading. See the animation section.
+	animation = true
+	#Which point of the overlay sits at overlayPosX. 0.5 centres it.
+	overlayAnchorX = 0.0
+	#Ticks to keep the overlay on screen after looking away. 0 hides it at once.
+	disappearingDelay = 0.0
+	#Mirror the horizontal position when the main hand is set to left.
+	flipMainHand = false
+	#Theme id. Beryl's own presets are beryl:<name>; Jade's are jade:<name>,
+	#and any jade_themes JSON from a mod or resource pack works too.
+	activeTheme = "beryl:dark_coffee"
+	#Background opacity, 0 to 1. Border and text keep their own alpha.
+	alpha = 0.84
+	#Which point of the overlay sits at overlayPosY. 0 is its top edge.
+	overlayAnchorY = 0.0
+	#Square off the corners instead of notching them.
+	overlaySquare = true
+	#Written by the game to notice when installed themes change. Do not edit.
+	themesHash = 1878919574
+	#Where the target's icon goes. TOP, CENTERED, or HIDE for none.
+	iconMode = "TOP"
+
+#Text formatting for parts the overlay writes itself.
+[formatting]
+	#Format string for the mod name line. %s is the mod name.
+	#The section sign starts a vanilla colour code, so \u00a79\u00a7o%s is blue italic.
+	modName = "§9§o%s"
+

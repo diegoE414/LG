@@ -1,0 +1,50 @@
+{
+  "entity": "armageddon_mod:eldoraththe_ancient_builder",
+  "name": "Eldorath the Ancient Builder",
+  "tier": 4,
+  "aliases": [
+    "armageddon_mod:ancient_allay"
+  ],
+  "phases": [
+    {
+      "name": "Weak spots",
+      "tips": [
+        "Weak to Nature and Blunt, resists Arcane.",
+        "Ancient Allay: weak to Pierce, resists Arcane.",
+        "A weakness takes 25 percent more, a resistance 25 percent less. The right weather or place makes it 50."
+      ]
+    },
+    {
+      "name": "How it fights",
+      "tips": [
+        "It freezes before every attack. Dash out of its reach, about 5 blocks, when it stops.",
+        "The uppercut launches you into the air. Do not fight it near a drop.",
+        "The flurry hits four times in a second inside 4 blocks. Parry the first hit or dash out, never trade with it.",
+        "It summons five Ancient Allays and starts regenerating and hitting harder for ten seconds. Kill the Allays fast, they fly, chase you and hit hard for their size."
+      ]
+    },
+    {
+      "name": "Parry and dodge",
+      "tips": [
+        "Parry (F) cancels a hit and everything it would put on you, but a boss never staggers from it. Parry to survive, not to punish.",
+        "A red ring is a heavy hit: it cannot be parried, dash or roll (R) through it. A blue ring is the opposite: rolling fails, parry it.",
+        "Nothing it does directly takes more than half your health in one hit. That first hit is your warning to get out."
+      ]
+    },
+    {
+      "name": "Hostility traits",
+      "tips": [
+        "Hostility level 120: +54% health and +60% damage over its base. Once your own level passes 60 it climbs with you, and every death drops your level by a third.",
+        "Levitater: a landed hit floats you for 5 seconds, right where the uppercut and the Allays want you. Parry the first hit.",
+        "Grenade and Shulker: it keeps one exploding bullet and one levitation bullet in the air at a time, and they home in. Hit them out of the air or parry them.",
+        "The Allays carry the same bullets and slow you on hit. Five of them means ten bullets, another reason to kill them first."
+      ]
+    },
+    {
+      "name": "Not recommended",
+      "tips": [
+        "Weakness is cleansed. Fire, cactus, explosions and anvils do nothing."
+      ]
+    }
+  ]
+}

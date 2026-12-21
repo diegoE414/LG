@@ -1,0 +1,35 @@
+{
+  "type": "bloodmagic:alchemytable",
+  "input": [
+    {
+      "item": "armageddon_mod:ancient_blueprint"
+    },
+    {
+      "item": "armageddon_mod:khyros_tear"
+    },
+    {
+      "item": "armageddon_mod:khyros_tear"
+    },
+    {
+      "item": "armageddon_mod:khyros_tear"
+    },
+    {
+      "item": "armageddon_mod:khyros_tear"
+    },
+    {
+      "item": "armageddon_mod:gilded_plate"
+    }
+  ],
+  "syphon": 20000,
+  "ticks": 300,
+  "upgradeLevel": 2,
+  "output": {
+    "item": "armageddon_mod:titan_insigna"
+  },
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "bloodmagic"
+    }
+  ]
+}

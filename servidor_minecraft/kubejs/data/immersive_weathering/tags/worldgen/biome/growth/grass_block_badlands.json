@@ -1,0 +1,24 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:badlands",
+    "minecraft:eroded_badlands",
+    "minecraft:desert",
+    {
+      "id": "lithoform:painted_hills",
+      "required": false
+    },
+    {
+      "id": "lithoform:butte_valley",
+      "required": false
+    },
+    {
+      "id": "lithoform:daisy_desert",
+      "required": false
+    },
+    {
+      "id": "lithoform:palm_oasis",
+      "required": false
+    }
+  ]
+}

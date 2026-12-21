@@ -1,0 +1,21 @@
+{
+  "entity": "goety_cataclysm:netherite_monstrosity",
+  "name": "entity.goety_cataclysm.netherite_monstrosity",
+  "gui_scale": 0.5,
+  "gui_x_offset": 0.0,
+  "gui_y_offset": 0.0,
+  "gui_z_offset": 0.0,
+  "sim_cost": 2560,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "item": "hostilenetworks:nether_prediction"
+  },
+  "fabricator_drops": [
+    {
+      "item": "cataclysm:lava_power_cell",
+      "count": 16
+    }
+  ]
+}

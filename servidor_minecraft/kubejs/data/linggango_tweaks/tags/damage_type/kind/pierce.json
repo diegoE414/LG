@@ -1,0 +1,181 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "ae2:matter_cannon",
+      "required": false
+    },
+    {
+      "id": "bloodmagic:spike",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:piercing",
+      "required": false
+    },
+    {
+      "id": "bosses_of_mass_destruction:shield_piercing",
+      "required": false
+    },
+    {
+      "id": "brutality:throwing_pierce",
+      "required": false
+    },
+    {
+      "id": "cataclysm:penetrate",
+      "required": false
+    },
+    {
+      "id": "create:mechanical_drill",
+      "required": false
+    },
+    {
+      "id": "createaddition:barbed_wire",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:bite",
+      "required": false
+    },
+    {
+      "id": "dungeonnowloading:spike",
+      "required": false
+    },
+    {
+      "id": "fdbosses:malkuth_impaling_doom",
+      "required": false
+    },
+    {
+      "id": "goety:spike",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:razor_wire",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:revolver_armorpiercing",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:revolver_armorpiercing_turret",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:revolver_buckshot",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:revolver_buckshot_turret",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:revolver_casull",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:revolver_casull_turret",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:revolver_homing",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:revolver_homing_turret",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:revolver_potion",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:revolver_potion_turret",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:revolver_silver",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:revolver_silver_turret",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:revolver_wolfpack",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:revolver_wolfpack_turret",
+      "required": false
+    },
+    {
+      "id": "l2archery:arrow-bypass_armor",
+      "required": false
+    },
+    {
+      "id": "l2archery:arrow-bypass_invul",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:impale",
+      "required": false
+    },
+    {
+      "id": "minecraft:arrow",
+      "required": false
+    },
+    {
+      "id": "minecraft:falling_stalactite",
+      "required": false
+    },
+    {
+      "id": "minecraft:mob_projectile",
+      "required": false
+    },
+    {
+      "id": "minecraft:stalagmite",
+      "required": false
+    },
+    {
+      "id": "minecraft:thorns",
+      "required": false
+    },
+    {
+      "id": "minecraft:trident",
+      "required": false
+    },
+    {
+      "id": "mob_grinding_utils:spikes",
+      "required": false
+    },
+    {
+      "id": "mutantmonsters:mutant_arrow",
+      "required": false
+    },
+    {
+      "id": "netherexp:shotgun_pellet",
+      "required": false
+    },
+    {
+      "id": "quark:pickarang",
+      "required": false
+    },
+    {
+      "id": "runiclib:retaliation",
+      "required": false
+    },
+    {
+      "id": "species:cranktrap",
+      "required": false
+    },
+    {
+      "id": "supplementaries:bamboo_spikes",
+      "required": false
+    },
+    {
+      "id": "opposing_force:umber_dagger",
+      "required": false
+    }
+  ]
+}

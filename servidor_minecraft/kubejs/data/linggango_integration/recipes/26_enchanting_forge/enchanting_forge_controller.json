@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SSS",
+    "SCS",
+    "SSS"
+  ],
+  "key": {
+    "S": {
+      "item": "ars_nouveau:sourcestone"
+    },
+    "C": {
+      "item": "ars_nouveau:arcane_core"
+    }
+  },
+  "result": {
+    "item": "linggango_tweaks:enchanting_forge",
+    "count": 1
+  }
+}

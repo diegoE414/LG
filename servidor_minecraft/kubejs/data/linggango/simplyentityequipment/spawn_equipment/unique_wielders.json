@@ -1,0 +1,572 @@
+[
+  {
+    "entity_tag": "linggango_tweaks:unique_wielding/bosses",
+    "chance": 0.5,
+    "weapon": {
+      "id": [
+        "simplymore:black_pearl",
+        "simplymore:great_slither",
+        "simplymore:matterbane",
+        "simplymore:myrmedge",
+        "simplymore:timekeeper",
+        "simplymore:vipers_call",
+        "simplyswords:bramblethorn",
+        "simplyswords:chompolotl",
+        "simplyswords:emberblade",
+        "simplyswords:toxic_longsword",
+        "simplyswords:watching_warglaive"
+      ]
+    },
+    "item_drop": "null",
+    "conditions": [
+      {
+        "type": "linggango_tweaks:keeper",
+        "has": "armageddon_mod:the_diamond_keeper",
+        "lacks": "armageddon_mod:the_netherite_keeper"
+      }
+    ]
+  },
+  {
+    "entity_tag": "linggango_tweaks:unique_wielding/humanoids",
+    "chance": 0.25,
+    "weapon": {
+      "id": [
+        "simplymore:black_pearl",
+        "simplymore:great_slither",
+        "simplymore:matterbane",
+        "simplymore:myrmedge",
+        "simplymore:timekeeper",
+        "simplymore:vipers_call",
+        "simplyswords:bramblethorn",
+        "simplyswords:chompolotl",
+        "simplyswords:emberblade",
+        "simplyswords:toxic_longsword",
+        "simplyswords:watching_warglaive"
+      ]
+    },
+    "item_drop": "null",
+    "conditions": [
+      {
+        "type": "linggango_tweaks:keeper",
+        "has": "armageddon_mod:the_diamond_keeper",
+        "lacks": "armageddon_mod:the_netherite_keeper"
+      },
+      {
+        "type": "linggango_tweaks:traits",
+        "min": 3
+      }
+    ]
+  },
+  {
+    "entity_tag": "linggango_tweaks:unique_wielding/humanoids",
+    "chance": 0.01,
+    "weapon": {
+      "id": [
+        "simplymore:black_pearl",
+        "simplymore:great_slither",
+        "simplymore:matterbane",
+        "simplymore:myrmedge",
+        "simplymore:timekeeper",
+        "simplymore:vipers_call",
+        "simplyswords:bramblethorn",
+        "simplyswords:chompolotl",
+        "simplyswords:emberblade",
+        "simplyswords:toxic_longsword",
+        "simplyswords:watching_warglaive"
+      ]
+    },
+    "item_drop": "null",
+    "conditions": [
+      {
+        "type": "linggango_tweaks:keeper",
+        "has": "armageddon_mod:the_diamond_keeper",
+        "lacks": "armageddon_mod:the_netherite_keeper"
+      },
+      {
+        "type": "linggango_tweaks:traits",
+        "max": 2
+      }
+    ]
+  },
+  {
+    "entity_tag": "linggango_tweaks:unique_wielding/bosses",
+    "chance": 0.5,
+    "weapon": {
+      "id": [
+        "simplymore:boas_fang",
+        "simplymore:brassturn",
+        "simplymore:cindergorge",
+        "simplymore:lustrous_moxie",
+        "simplymore:serpentine_valour",
+        "simplymore:smouldering_ruin",
+        "simplymore:stasis",
+        "simplymore:the_blood_harvester",
+        "simplymore:the_vessel_breach",
+        "simplymore:tidebreaker",
+        "simplyswords:emberlash",
+        "simplyswords:flamewind",
+        "simplyswords:harbinger",
+        "simplyswords:hiveheart",
+        "simplyswords:magiblade",
+        "simplyswords:magiscythe",
+        "simplyswords:magispear",
+        "simplyswords:shadowsting",
+        "simplyswords:soulstealer",
+        "simplyswords:stormbringer",
+        "simplyswords:sunfire",
+        "simplyswords:twisted_blade"
+      ]
+    },
+    "item_drop": "null",
+    "conditions": [
+      {
+        "type": "linggango_tweaks:keeper",
+        "has": "armageddon_mod:the_netherite_keeper",
+        "lacks": "armageddon_mod:the_elvenite_keeper"
+      }
+    ]
+  },
+  {
+    "entity_tag": "linggango_tweaks:unique_wielding/humanoids",
+    "chance": 0.25,
+    "weapon": {
+      "id": [
+        "simplymore:boas_fang",
+        "simplymore:brassturn",
+        "simplymore:cindergorge",
+        "simplymore:lustrous_moxie",
+        "simplymore:serpentine_valour",
+        "simplymore:smouldering_ruin",
+        "simplymore:stasis",
+        "simplymore:the_blood_harvester",
+        "simplymore:the_vessel_breach",
+        "simplymore:tidebreaker",
+        "simplyswords:emberlash",
+        "simplyswords:flamewind",
+        "simplyswords:harbinger",
+        "simplyswords:hiveheart",
+        "simplyswords:magiblade",
+        "simplyswords:magiscythe",
+        "simplyswords:magispear",
+        "simplyswords:shadowsting",
+        "simplyswords:soulstealer",
+        "simplyswords:stormbringer",
+        "simplyswords:sunfire",
+        "simplyswords:twisted_blade"
+      ]
+    },
+    "item_drop": "null",
+    "conditions": [
+      {
+        "type": "linggango_tweaks:keeper",
+        "has": "armageddon_mod:the_netherite_keeper",
+        "lacks": "armageddon_mod:the_elvenite_keeper"
+      },
+      {
+        "type": "linggango_tweaks:traits",
+        "min": 3
+      }
+    ]
+  },
+  {
+    "entity_tag": "linggango_tweaks:unique_wielding/humanoids",
+    "chance": 0.01,
+    "weapon": {
+      "id": [
+        "simplymore:boas_fang",
+        "simplymore:brassturn",
+        "simplymore:cindergorge",
+        "simplymore:lustrous_moxie",
+        "simplymore:serpentine_valour",
+        "simplymore:smouldering_ruin",
+        "simplymore:stasis",
+        "simplymore:the_blood_harvester",
+        "simplymore:the_vessel_breach",
+        "simplymore:tidebreaker",
+        "simplyswords:emberlash",
+        "simplyswords:flamewind",
+        "simplyswords:harbinger",
+        "simplyswords:hiveheart",
+        "simplyswords:magiblade",
+        "simplyswords:magiscythe",
+        "simplyswords:magispear",
+        "simplyswords:shadowsting",
+        "simplyswords:soulstealer",
+        "simplyswords:stormbringer",
+        "simplyswords:sunfire",
+        "simplyswords:twisted_blade"
+      ]
+    },
+    "item_drop": "null",
+    "conditions": [
+      {
+        "type": "linggango_tweaks:keeper",
+        "has": "armageddon_mod:the_netherite_keeper",
+        "lacks": "armageddon_mod:the_elvenite_keeper"
+      },
+      {
+        "type": "linggango_tweaks:traits",
+        "max": 2
+      }
+    ]
+  },
+  {
+    "entity_tag": "linggango_tweaks:unique_wielding/bosses",
+    "chance": 0.5,
+    "weapon": {
+      "id": [
+        "simplymore:culterex",
+        "simplymore:darksent",
+        "simplymore:deaths_eyrie",
+        "simplymore:earthshatter",
+        "simplymore:exedrill",
+        "simplymore:glimmerstep",
+        "simplymore:grandfrost",
+        "simplymore:holylight",
+        "simplymore:molten_flare",
+        "simplymore:perforiscus",
+        "simplymore:revvengine",
+        "simplymore:soul_foreseer",
+        "simplyswords:frostfall",
+        "simplyswords:molten_edge",
+        "simplyswords:ribboncleaver",
+        "simplyswords:stars_edge",
+        "simplyswords:storms_edge",
+        "simplyswords:tempest",
+        "simplyswords:whisperwind",
+        "simplyswords:wraithfang"
+      ]
+    },
+    "item_drop": "null",
+    "conditions": [
+      {
+        "type": "linggango_tweaks:keeper",
+        "has": "armageddon_mod:the_elvenite_keeper",
+        "lacks": "armageddon_mod:the_voiderite_keeper"
+      }
+    ]
+  },
+  {
+    "entity_tag": "linggango_tweaks:unique_wielding/humanoids",
+    "chance": 0.25,
+    "weapon": {
+      "id": [
+        "simplymore:culterex",
+        "simplymore:darksent",
+        "simplymore:deaths_eyrie",
+        "simplymore:earthshatter",
+        "simplymore:exedrill",
+        "simplymore:glimmerstep",
+        "simplymore:grandfrost",
+        "simplymore:holylight",
+        "simplymore:molten_flare",
+        "simplymore:perforiscus",
+        "simplymore:revvengine",
+        "simplymore:soul_foreseer",
+        "simplyswords:frostfall",
+        "simplyswords:molten_edge",
+        "simplyswords:ribboncleaver",
+        "simplyswords:stars_edge",
+        "simplyswords:storms_edge",
+        "simplyswords:tempest",
+        "simplyswords:whisperwind",
+        "simplyswords:wraithfang"
+      ]
+    },
+    "item_drop": "null",
+    "conditions": [
+      {
+        "type": "linggango_tweaks:keeper",
+        "has": "armageddon_mod:the_elvenite_keeper",
+        "lacks": "armageddon_mod:the_voiderite_keeper"
+      },
+      {
+        "type": "linggango_tweaks:traits",
+        "min": 3
+      }
+    ]
+  },
+  {
+    "entity_tag": "linggango_tweaks:unique_wielding/humanoids",
+    "chance": 0.01,
+    "weapon": {
+      "id": [
+        "simplymore:culterex",
+        "simplymore:darksent",
+        "simplymore:deaths_eyrie",
+        "simplymore:earthshatter",
+        "simplymore:exedrill",
+        "simplymore:glimmerstep",
+        "simplymore:grandfrost",
+        "simplymore:holylight",
+        "simplymore:molten_flare",
+        "simplymore:perforiscus",
+        "simplymore:revvengine",
+        "simplymore:soul_foreseer",
+        "simplyswords:frostfall",
+        "simplyswords:molten_edge",
+        "simplyswords:ribboncleaver",
+        "simplyswords:stars_edge",
+        "simplyswords:storms_edge",
+        "simplyswords:tempest",
+        "simplyswords:whisperwind",
+        "simplyswords:wraithfang"
+      ]
+    },
+    "item_drop": "null",
+    "conditions": [
+      {
+        "type": "linggango_tweaks:keeper",
+        "has": "armageddon_mod:the_elvenite_keeper",
+        "lacks": "armageddon_mod:the_voiderite_keeper"
+      },
+      {
+        "type": "linggango_tweaks:traits",
+        "max": 2
+      }
+    ]
+  },
+  {
+    "entity_tag": "linggango_tweaks:unique_wielding/bosses",
+    "chance": 0.5,
+    "weapon": {
+      "id": [
+        "simplymore:blade_of_the_grotesque",
+        "simplymore:ruyi_jingu_bang",
+        "simplyswords:arcanethyst",
+        "simplyswords:bloodwake",
+        "simplyswords:enigma",
+        "simplyswords:icewhisper",
+        "simplyswords:livyatan",
+        "simplyswords:soulpyre",
+        "simplyswords:thunderbrand",
+        "simplyswords:watcher_claymore",
+        "simplyswords:wraithmaw"
+      ]
+    },
+    "item_drop": "null",
+    "conditions": [
+      {
+        "type": "linggango_tweaks:keeper",
+        "has": "armageddon_mod:the_voiderite_keeper",
+        "lacks": "armageddon_mod:the_blood_keeper"
+      }
+    ]
+  },
+  {
+    "entity_tag": "linggango_tweaks:unique_wielding/humanoids",
+    "chance": 0.25,
+    "weapon": {
+      "id": [
+        "simplymore:blade_of_the_grotesque",
+        "simplymore:ruyi_jingu_bang",
+        "simplyswords:arcanethyst",
+        "simplyswords:bloodwake",
+        "simplyswords:enigma",
+        "simplyswords:icewhisper",
+        "simplyswords:livyatan",
+        "simplyswords:soulpyre",
+        "simplyswords:thunderbrand",
+        "simplyswords:watcher_claymore",
+        "simplyswords:wraithmaw"
+      ]
+    },
+    "item_drop": "null",
+    "conditions": [
+      {
+        "type": "linggango_tweaks:keeper",
+        "has": "armageddon_mod:the_voiderite_keeper",
+        "lacks": "armageddon_mod:the_blood_keeper"
+      },
+      {
+        "type": "linggango_tweaks:traits",
+        "min": 3
+      }
+    ]
+  },
+  {
+    "entity_tag": "linggango_tweaks:unique_wielding/humanoids",
+    "chance": 0.01,
+    "weapon": {
+      "id": [
+        "simplymore:blade_of_the_grotesque",
+        "simplymore:ruyi_jingu_bang",
+        "simplyswords:arcanethyst",
+        "simplyswords:bloodwake",
+        "simplyswords:enigma",
+        "simplyswords:icewhisper",
+        "simplyswords:livyatan",
+        "simplyswords:soulpyre",
+        "simplyswords:thunderbrand",
+        "simplyswords:watcher_claymore",
+        "simplyswords:wraithmaw"
+      ]
+    },
+    "item_drop": "null",
+    "conditions": [
+      {
+        "type": "linggango_tweaks:keeper",
+        "has": "armageddon_mod:the_voiderite_keeper",
+        "lacks": "armageddon_mod:the_blood_keeper"
+      },
+      {
+        "type": "linggango_tweaks:traits",
+        "max": 2
+      }
+    ]
+  },
+  {
+    "entity_tag": "linggango_tweaks:unique_wielding/bosses",
+    "chance": 0.5,
+    "weapon": {
+      "id": [
+        "simplyswords:brimstone_claymore",
+        "simplyswords:dawnquiver",
+        "simplyswords:gloampiercer",
+        "simplyswords:hearthflame",
+        "simplyswords:mjolnir",
+        "simplyswords:riftmane",
+        "simplyswords:soulkeeper",
+        "simplyswords:soulrender",
+        "simplyswords:soulstalker",
+        "simplyswords:stormscale"
+      ]
+    },
+    "item_drop": "null",
+    "conditions": [
+      {
+        "type": "linggango_tweaks:keeper",
+        "has": "armageddon_mod:the_blood_keeper",
+        "lacks": "armageddon_mod:the_sun_keeper"
+      }
+    ]
+  },
+  {
+    "entity_tag": "linggango_tweaks:unique_wielding/humanoids",
+    "chance": 0.25,
+    "weapon": {
+      "id": [
+        "simplyswords:brimstone_claymore",
+        "simplyswords:dawnquiver",
+        "simplyswords:gloampiercer",
+        "simplyswords:hearthflame",
+        "simplyswords:mjolnir",
+        "simplyswords:riftmane",
+        "simplyswords:soulkeeper",
+        "simplyswords:soulrender",
+        "simplyswords:soulstalker",
+        "simplyswords:stormscale"
+      ]
+    },
+    "item_drop": "null",
+    "conditions": [
+      {
+        "type": "linggango_tweaks:keeper",
+        "has": "armageddon_mod:the_blood_keeper",
+        "lacks": "armageddon_mod:the_sun_keeper"
+      },
+      {
+        "type": "linggango_tweaks:traits",
+        "min": 3
+      }
+    ]
+  },
+  {
+    "entity_tag": "linggango_tweaks:unique_wielding/humanoids",
+    "chance": 0.01,
+    "weapon": {
+      "id": [
+        "simplyswords:brimstone_claymore",
+        "simplyswords:dawnquiver",
+        "simplyswords:gloampiercer",
+        "simplyswords:hearthflame",
+        "simplyswords:mjolnir",
+        "simplyswords:riftmane",
+        "simplyswords:soulkeeper",
+        "simplyswords:soulrender",
+        "simplyswords:soulstalker",
+        "simplyswords:stormscale"
+      ]
+    },
+    "item_drop": "null",
+    "conditions": [
+      {
+        "type": "linggango_tweaks:keeper",
+        "has": "armageddon_mod:the_blood_keeper",
+        "lacks": "armageddon_mod:the_sun_keeper"
+      },
+      {
+        "type": "linggango_tweaks:traits",
+        "max": 2
+      }
+    ]
+  },
+  {
+    "entity_tag": "linggango_tweaks:unique_wielding/bosses",
+    "chance": 0.5,
+    "weapon": {
+      "id": [
+        "simplyswords:awakened_lichblade",
+        "simplyswords:caelestis",
+        "simplyswords:dreadwhisper",
+        "simplyswords:ionbound_stormscale",
+        "simplyswords:the_devourer"
+      ]
+    },
+    "item_drop": "null",
+    "conditions": [
+      {
+        "type": "linggango_tweaks:keeper",
+        "has": "armageddon_mod:the_sun_keeper"
+      }
+    ]
+  },
+  {
+    "entity_tag": "linggango_tweaks:unique_wielding/humanoids",
+    "chance": 0.25,
+    "weapon": {
+      "id": [
+        "simplyswords:awakened_lichblade",
+        "simplyswords:caelestis",
+        "simplyswords:dreadwhisper",
+        "simplyswords:ionbound_stormscale",
+        "simplyswords:the_devourer"
+      ]
+    },
+    "item_drop": "null",
+    "conditions": [
+      {
+        "type": "linggango_tweaks:keeper",
+        "has": "armageddon_mod:the_sun_keeper"
+      },
+      {
+        "type": "linggango_tweaks:traits",
+        "min": 3
+      }
+    ]
+  },
+  {
+    "entity_tag": "linggango_tweaks:unique_wielding/humanoids",
+    "chance": 0.01,
+    "weapon": {
+      "id": [
+        "simplyswords:awakened_lichblade",
+        "simplyswords:caelestis",
+        "simplyswords:dreadwhisper",
+        "simplyswords:ionbound_stormscale",
+        "simplyswords:the_devourer"
+      ]
+    },
+    "item_drop": "null",
+    "conditions": [
+      {
+        "type": "linggango_tweaks:keeper",
+        "has": "armageddon_mod:the_sun_keeper"
+      },
+      {
+        "type": "linggango_tweaks:traits",
+        "max": 2
+      }
+    ]
+  }
+]

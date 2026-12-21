@@ -1,0 +1,34 @@
+{
+  "type": "thermal:crystallizer",
+  "conditions": [
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "forge:dusts/sapphire"
+      }
+    },
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "forge:gems/sapphire"
+      }
+    }
+  ],
+  "ingredients": [
+    {
+      "fluid": "minecraft:water",
+      "amount": 500
+    },
+    {
+      "tag": "forge:dusts/sapphire"
+    }
+  ],
+  "result": [
+    {
+      "item": "thermal:sapphire"
+    }
+  ],
+  "energy": 5000
+}

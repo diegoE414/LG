@@ -1,0 +1,34 @@
+{
+  "type": "goety:ritual",
+  "ritual_type": "goety:summon_tamed",
+  "activation_item": {
+    "item": "eeeabsmobs:immortal_debris"
+  },
+  "craftType": "necroturgy",
+  "entity_to_summon": "eeeabsmobs:immortal_knight",
+  "soulCost": 45,
+  "duration": 22,
+  "ingredients": [
+    {
+      "item": "goety:shadow_essence"
+    },
+    {
+      "item": "eeeabsmobs:immortal_bone"
+    },
+    {
+      "item": "goety:ectoplasm"
+    },
+    {
+      "item": "minecraft:shield"
+    },
+    {
+      "item": "goety:ectoplasm"
+    },
+    {
+      "item": "eeeabsmobs:immortal_bone"
+    }
+  ],
+  "result": {
+    "item": "goety:jei_dummy/none"
+  }
+}

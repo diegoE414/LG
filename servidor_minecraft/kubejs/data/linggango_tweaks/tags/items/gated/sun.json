@@ -1,0 +1,373 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "appmek:creative_chemical_cell",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:creative_source_jar",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:creative_spell_book",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:creative_alloying_factory",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:creative_combining_factory",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:creative_compressing_factory",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:creative_crushing_factory",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:creative_enriching_factory",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:creative_induction_cell",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:creative_induction_provider",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:creative_infusing_factory",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:creative_injecting_factory",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:creative_logistical_transporter",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:creative_mechanical_pipe",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:creative_personal_barrel",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:creative_personal_chest",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:creative_pressurized_tube",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:creative_purifying_factory",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:creative_sawing_factory",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:creative_smelting_factory",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:creative_solar_generator",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:creative_thermodynamic_conductor",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:creative_tier_installer",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:creative_universal_cable",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:max_tier_installer",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:module_air_affinity_unit",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:module_aqua_affinity_unit",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:module_capturing_unit",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:module_luck_unit",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:multiversal_alloying_factory",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:multiversal_bin",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:multiversal_chemical_tank",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:multiversal_combining_factory",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:multiversal_compressing_factory",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:multiversal_crushing_factory",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:multiversal_energy_cube",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:multiversal_enriching_factory",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:multiversal_fluid_tank",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:multiversal_induction_cell",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:multiversal_induction_provider",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:multiversal_infusing_factory",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:multiversal_injecting_factory",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:multiversal_logistical_transporter",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:multiversal_mechanical_pipe",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:multiversal_personal_barrel",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:multiversal_personal_chest",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:multiversal_pressurized_tube",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:multiversal_purifying_factory",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:multiversal_sawing_factory",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:multiversal_smelting_factory",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:multiversal_solar_generator",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:multiversal_thermodynamic_conductor",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:multiversal_tier_installer",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:multiversal_universal_cable",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:qio_drive_black_hole",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:qio_drive_creative",
+      "required": false
+    },
+    {
+      "id": "fallen_traits:wrath_of_fenrir",
+      "required": false
+    },
+    {
+      "id": "mekanism:creative_bin",
+      "required": false
+    },
+    {
+      "id": "mekanism:creative_chemical_tank",
+      "required": false
+    },
+    {
+      "id": "mekanism:creative_energy_cube",
+      "required": false
+    },
+    {
+      "id": "mekanism:creative_fluid_tank",
+      "required": false
+    },
+    {
+      "id": "mekanism:module_blasting_unit",
+      "required": false
+    },
+    {
+      "id": "mekanism:module_charge_distribution_unit",
+      "required": false
+    },
+    {
+      "id": "mekanism:module_color_modulation_unit",
+      "required": false
+    },
+    {
+      "id": "mekanism:module_dosimeter_unit",
+      "required": false
+    },
+    {
+      "id": "mekanism:module_electrolytic_breathing_unit",
+      "required": false
+    },
+    {
+      "id": "mekanism:module_elytra_unit",
+      "required": false
+    },
+    {
+      "id": "mekanism:module_excavation_escalation_unit",
+      "required": false
+    },
+    {
+      "id": "mekanism:module_farming_unit",
+      "required": false
+    },
+    {
+      "id": "mekanism:module_fortune_unit",
+      "required": false
+    },
+    {
+      "id": "mekanism:module_frost_walker_unit",
+      "required": false
+    },
+    {
+      "id": "mekanism:module_geiger_unit",
+      "required": false
+    },
+    {
+      "id": "mekanism:module_gravitational_modulating_unit",
+      "required": false
+    },
+    {
+      "id": "mekanism:module_gyroscopic_stabilization_unit",
+      "required": false
+    },
+    {
+      "id": "mekanism:module_hydraulic_propulsion_unit",
+      "required": false
+    },
+    {
+      "id": "mekanism:module_hydrostatic_repulsor_unit",
+      "required": false
+    },
+    {
+      "id": "mekanism:module_inhalation_purification_unit",
+      "required": false
+    },
+    {
+      "id": "mekanism:module_jetpack_unit",
+      "required": false
+    },
+    {
+      "id": "mekanism:module_laser_dissipation_unit",
+      "required": false
+    },
+    {
+      "id": "mekanism:module_locomotive_boosting_unit",
+      "required": false
+    },
+    {
+      "id": "mekanism:module_magnetic_attraction_unit",
+      "required": false
+    },
+    {
+      "id": "mekanism:module_motorized_servo_unit",
+      "required": false
+    },
+    {
+      "id": "mekanism:module_nutritional_injection_unit",
+      "required": false
+    },
+    {
+      "id": "mekanism:module_radiation_shielding_unit",
+      "required": false
+    },
+    {
+      "id": "mekanism:module_shearing_unit",
+      "required": false
+    },
+    {
+      "id": "mekanism:module_silk_touch_unit",
+      "required": false
+    },
+    {
+      "id": "mekanism:module_teleportation_unit",
+      "required": false
+    },
+    {
+      "id": "mekanism:module_vein_mining_unit",
+      "required": false
+    },
+    {
+      "id": "mekanism:module_vision_enhancement_unit",
+      "required": false
+    },
+    {
+      "id": "mekanismgenerators:module_geothermal_generator_unit",
+      "required": false
+    },
+    {
+      "id": "mekanismgenerators:module_solar_recharging_unit",
+      "required": false
+    },
+    {
+      "id": "roacw:auric_codex",
+      "required": false
+    }
+  ]
+}

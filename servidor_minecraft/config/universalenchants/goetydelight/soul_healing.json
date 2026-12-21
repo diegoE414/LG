@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 2,
+  "items": [
+    "$minecraft:chestplate"
+  ],
+  "incompatible": [
+    "minecraft:mending"
+  ]
+}

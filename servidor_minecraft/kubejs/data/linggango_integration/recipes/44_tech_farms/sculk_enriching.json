@@ -1,0 +1,13 @@
+{
+  "type": "mekanism:enriching",
+  "input": {
+    "amount": 1,
+    "ingredient": {
+      "item": "minecraft:sculk"
+    }
+  },
+  "output": {
+    "item": "create:experience_nugget",
+    "count": 4
+  }
+}

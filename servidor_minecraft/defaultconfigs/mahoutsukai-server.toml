@@ -1,0 +1,92 @@
+[boundary]
+
+	[boundary."drain life"]
+		DRAIN_LIFE_AFFECTED_LIMIT = 12
+
+[projection]
+
+	[projection."power consolidation"]
+		POWER_CONSOLIDATION_ATTACK_CAP = 48
+		POWER_CONSOLIDATION_TIERS = [18.0, 24.0, 30.0, 36.0, 42.0, 48.0]
+		POWER_CONSOLIDATION_SWEEP_RADIUS = 4
+		CALIBURN_FUN_REQUIRED = true
+
+	[projection.clarent]
+		CLARENT_ATTACK_CAP = 250
+
+	[projection.replica]
+		REPLICA_MAX_DAMAGE = 40.0
+
+	[projection.projection]
+		PROJECTION_ANVIL_CANCEL = true
+		PROJECTION_ENCHANTMENT_BLACKLIST = ["minecraft:mending"]
+
+	[projection.treasury]
+		TREASURY_PROJECTION_GAUNTLET_MANA_COST = 300
+		TREASURY_PROJECTION_CHAINS_MANA_COST = 350
+		TREASURY_PROJECTION_CHAINS_COUNT = 10
+		TREASURY_PROJECTION_AOE_MANA_COST = 350
+		TREASURY_PROJECTION_AOE_MAX_SPAWNS = 2.0
+		TREASURY_PROJECTION_AOE_SWORDS_PER_SPAWN = 3.0
+
+[mystic]
+
+	[mystic."big explosion"]
+		MYSTIC_STAFF_BIG_SIZE = 14
+
+	[mystic."aoe explosion"]
+		MYSTIC_STAFF_AOE_FACTOR = 0.00025
+
+	[mystic.beam]
+		MYSTIC_STAFF_BEAM_DAMAGE_FACTOR = 0.00015
+		MYSTIC_STAFF_BEAM_DAMAGE_ACCELERATION = 1.1
+		MYSTIC_STAFF_BEAM_MAX_BLOCK_BREAK_PER_TICK = 12
+
+[secret]
+
+	[secret."fallen down"]
+		FALLEN_DOWN_BLOCK_BREAK_PER_TICK = 96
+		FALLEN_DOWN_RADIUS = 12
+
+	[secret.geas]
+		GEAS_MAX_MANA_REGEN = 60.0
+
+	[secret.retribution]
+		RETRIBUTION_MANA_PER_DIFFERENCE = 120
+		RETRIBUTION_BLACKLIST = [
+			"minecraft:warden",
+			"armageddon_mod:iron_colossus",
+			"armageddon_mod:the_gobelin_lord",
+			"armageddon_mod:arion_tyrant_of_the_emerald_wrath_soldat",
+			"armageddon_mod:arion_tyrantofthe_emerald_wrath_ravager",
+			"armageddon_mod:eldoraththe_ancient_builder",
+			"armageddon_mod:zoranththe_forgotten_one",
+			"armageddon_mod:the_elvenite_paladin",
+			"armageddon_mod:vaedricthe_fallen_wanderer",
+			"armageddon_mod:zoranth_newborn_of_the_zenith",
+			"armageddon_mod:sanghor_lord_of_blood",
+			"armageddon_mod:sanghor_lord_of_bloodp_2",
+			"armageddon_mod:nyxaris_the_veil_of_oblivion",
+			"armageddon_mod:bringer_of_doom",
+			"armageddon_mod:bringer_of_doom_p_2",
+			"armageddon_mod:the_famine",
+			"armageddon_mod:the_chaos",
+			"armageddon_mod:the_discord",
+			"born_in_chaos_v1:lord_pumpkinhead",
+			"goety:obsidian_monolith",
+			"terramity:gundalf",
+			"terramity:sorceress_circe",
+			"terramity:trial_guardian",
+			"bosses_of_mass_destruction:lich",
+			"bosses_of_mass_destruction:gauntlet",
+			"bosses_of_mass_destruction:obsidilith",
+			"bosses_of_mass_destruction:void_blossom",
+			"fdbosses:chesed",
+			"fdbosses:geburah",
+			"fdbosses:malkuth",
+			"alexscaves:forsaken"
+		]
+
+[other]
+	ACTIVE_MAGIC_CIRCLE_NAMES = ["mahoutsukai:mahoujin_drain_life_barrier"]
+	ACTIVE_MAGIC_CIRCLE_LIMITS = [4]

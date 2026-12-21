@@ -1,0 +1,27 @@
+{
+  "type": "immersiveengineering:crusher",
+  "energy": 3200,
+  "input": {
+    "item": "minecraft:sculk"
+  },
+  "result": {
+    "item": "create:experience_nugget",
+    "count": 2
+  },
+  "secondaries": [
+    {
+      "chance": 0.4,
+      "output": {
+        "item": "create:experience_nugget",
+        "count": 3
+      }
+    },
+    {
+      "chance": 0.1,
+      "output": {
+        "item": "create:experience_nugget",
+        "count": 5
+      }
+    }
+  ]
+}

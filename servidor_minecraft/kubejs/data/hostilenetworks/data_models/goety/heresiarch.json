@@ -1,0 +1,53 @@
+{
+  "entity": "goety:heresiarch",
+  "name": "entity.goety.heresiarch",
+  "gui_scale": 0.85,
+  "gui_x_offset": 0.0,
+  "gui_y_offset": 0.0,
+  "gui_z_offset": 0.0,
+  "sim_cost": 1024,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "item": "hostilenetworks:overworld_prediction"
+  },
+  "fabricator_drops": [
+    {
+      "item": "minecraft:glowstone_dust",
+      "count": 16
+    },
+    {
+      "item": "minecraft:golden_carrot",
+      "count": 16
+    },
+    {
+      "item": "minecraft:redstone",
+      "count": 16
+    },
+    {
+      "item": "minecraft:magma_cream",
+      "count": 16
+    },
+    {
+      "item": "minecraft:gold_ingot",
+      "count": 16
+    },
+    {
+      "item": "minecraft:gunpowder",
+      "count": 16
+    }
+  ],
+  "data_per_kill": [
+    64,
+    128,
+    256,
+    512
+  ],
+  "tier_data": [
+    128,
+    512,
+    2048,
+    8192
+  ]
+}

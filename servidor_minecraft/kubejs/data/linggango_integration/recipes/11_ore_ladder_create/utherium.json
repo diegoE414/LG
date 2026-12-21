@@ -1,0 +1,38 @@
+{
+  "type": "create:crushing",
+  "conditions": [
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "forge:ores/utherium"
+      }
+    },
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "forge:ingots/utherium"
+      }
+    }
+  ],
+  "ingredients": [
+    {
+      "tag": "forge:ores/utherium"
+    }
+  ],
+  "processingTime": 350,
+  "results": [
+    {
+      "item": "undergarden:utherium_crystal"
+    },
+    {
+      "chance": 0.75,
+      "item": "undergarden:utherium_crystal"
+    },
+    {
+      "chance": 0.75,
+      "item": "create:experience_nugget"
+    }
+  ]
+}

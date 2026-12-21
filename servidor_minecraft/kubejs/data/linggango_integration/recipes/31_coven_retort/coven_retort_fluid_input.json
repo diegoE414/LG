@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SSS",
+    "SCS",
+    "SSS"
+  ],
+  "key": {
+    "S": {
+      "item": "hexerei:selenite_block"
+    },
+    "C": {
+      "item": "hexerei:blood_bottle"
+    }
+  },
+  "result": {
+    "item": "linggango_tweaks:coven_retort_fluid_input",
+    "count": 2
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Civilian",
+  "description": "You are nobody.",
+  "color": "#B39482",
+  "order": 0,
+  "stats": [
+    "&7No stat changes"
+  ],
+  "attributes": [],
+  "main_hand": "minecraft:bread=5",
+  "commands": [
+    "scale set pehkui:height 1.0 %player%",
+    "scale set pehkui:width 1.0 %player%",
+    "scale persist set true %player%"
+  ]
+}

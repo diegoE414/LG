@@ -1,0 +1,13 @@
+{
+  "id": "coven_retort_fluid",
+  "name": "Coven Retort Brew Port",
+  "controllerIds": [
+    "linggango_tweaks:coven_retort"
+  ],
+  "type": "linggango_tweaks:fluid",
+  "config": {
+    "rows": 1,
+    "columns": 2,
+    "slotCapacity": 10000
+  }
+}

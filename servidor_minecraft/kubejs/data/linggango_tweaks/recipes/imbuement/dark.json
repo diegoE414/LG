@@ -1,0 +1,40 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:glass_bottle"
+    },
+    [
+      {
+        "item": "minecraft:ink_sac"
+      },
+      {
+        "item": "goety:shadow_essence"
+      },
+      {
+        "item": "armageddon_mod:shadow_fragment"
+      },
+      {
+        "item": "alexscaves:shadow_silk"
+      }
+    ],
+    [
+      {
+        "item": "minecraft:ink_sac"
+      },
+      {
+        "item": "goety:shadow_essence"
+      },
+      {
+        "item": "armageddon_mod:shadow_fragment"
+      },
+      {
+        "item": "alexscaves:shadow_silk"
+      }
+    ]
+  ],
+  "result": {
+    "item": "linggango_tweaks:dark_imbuement",
+    "count": 2
+  }
+}

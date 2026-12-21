@@ -1,0 +1,184 @@
+{
+  "goety:black_iron_chestplate": [
+    {
+      "attribute": "goety_revelation:spell_power",
+      "value": 0.4,
+      "operation": "ADDITION"
+    }
+  ],
+  "goety:black_iron_helmet": [
+    {
+      "attribute": "goety_revelation:spell_power",
+      "value": 0.4,
+      "operation": "ADDITION"
+    }
+  ],
+  "goety:cursed_paladin_chestplate": [
+    {
+      "attribute": "goety_revelation:spell_power",
+      "value": 0.4,
+      "operation": "ADDITION"
+    }
+  ],
+  "goety:cursed_paladin_helmet": [
+    {
+      "attribute": "goety_revelation:spell_power",
+      "value": 0.6,
+      "operation": "ADDITION"
+    }
+  ],
+  "goety:cursed_paladin_leggings": [
+    {
+      "attribute": "goety_revelation:spell_power",
+      "value": 0.6,
+      "operation": "ADDITION"
+    }
+  ],
+  "goety:dark_boots": [
+    {
+      "attribute": "goety_revelation:spell_power",
+      "value": 1.0,
+      "operation": "ADDITION"
+    }
+  ],
+  "goety:dark_chestplate": [
+    {
+      "attribute": "goety_revelation:spell_power",
+      "value": 1.0,
+      "operation": "ADDITION"
+    }
+  ],
+  "goety:dark_helmet": [
+    {
+      "attribute": "goety_revelation:spell_power",
+      "value": 0.8,
+      "operation": "ADDITION"
+    }
+  ],
+  "goety:dark_leggings": [
+    {
+      "attribute": "goety_revelation:spell_power",
+      "value": 1.0,
+      "operation": "ADDITION"
+    }
+  ],
+  "goety:malefic_helm": [
+    {
+      "attribute": "goety_revelation:spell_power",
+      "value": 1.0,
+      "operation": "ADDITION"
+    }
+  ],
+  "goety_revelation:apocalyptium_boots": [
+    {
+      "attribute": "goety_revelation:spell_power",
+      "value": 1.7,
+      "operation": "ADDITION"
+    }
+  ],
+  "goety_revelation:apocalyptium_chestplate": [
+    {
+      "attribute": "goety_revelation:spell_power",
+      "value": 1.7,
+      "operation": "ADDITION"
+    }
+  ],
+  "goety_revelation:apocalyptium_helmet": [
+    {
+      "attribute": "goety_revelation:spell_power",
+      "value": 1.7,
+      "operation": "ADDITION"
+    }
+  ],
+  "goety_revelation:apocalyptium_leggings": [
+    {
+      "attribute": "goety_revelation:spell_power",
+      "value": 1.7,
+      "operation": "ADDITION"
+    }
+  ],
+  "goety_revelation:spectre_boots": [
+    {
+      "attribute": "goety_revelation:spell_power",
+      "value": 2.75,
+      "operation": "ADDITION"
+    }
+  ],
+  "goety_revelation:spectre_chestplate": [
+    {
+      "attribute": "goety_revelation:spell_power",
+      "value": 2.75,
+      "operation": "ADDITION"
+    }
+  ],
+  "goety_revelation:spectre_darkmage_boots": [
+    {
+      "attribute": "goety_revelation:spell_power",
+      "value": 3.0,
+      "operation": "ADDITION"
+    }
+  ],
+  "goety_revelation:spectre_darkmage_chestplate": [
+    {
+      "attribute": "goety_revelation:spell_power",
+      "value": 3.0,
+      "operation": "ADDITION"
+    }
+  ],
+  "goety_revelation:spectre_darkmage_helmet": [
+    {
+      "attribute": "goety_revelation:spell_power",
+      "value": 3.0,
+      "operation": "ADDITION"
+    }
+  ],
+  "goety_revelation:spectre_darkmage_leggings": [
+    {
+      "attribute": "goety_revelation:spell_power",
+      "value": 3.0,
+      "operation": "ADDITION"
+    }
+  ],
+  "goety_revelation:spectre_helmet": [
+    {
+      "attribute": "goety_revelation:spell_power",
+      "value": 2.75,
+      "operation": "ADDITION"
+    }
+  ],
+  "goety_revelation:spectre_leggings": [
+    {
+      "attribute": "goety_revelation:spell_power",
+      "value": 2.75,
+      "operation": "ADDITION"
+    }
+  ],
+  "goety_revelation:spider_darkmage_boots": [
+    {
+      "attribute": "goety_revelation:spell_power",
+      "value": 1.25,
+      "operation": "ADDITION"
+    }
+  ],
+  "goety_revelation:spider_darkmage_chestplate": [
+    {
+      "attribute": "goety_revelation:spell_power",
+      "value": 1.25,
+      "operation": "ADDITION"
+    }
+  ],
+  "goety_revelation:spider_darkmage_helmet": [
+    {
+      "attribute": "goety_revelation:spell_power",
+      "value": 1.25,
+      "operation": "ADDITION"
+    }
+  ],
+  "goety_revelation:spider_darkmage_leggings": [
+    {
+      "attribute": "goety_revelation:spell_power",
+      "value": 1.25,
+      "operation": "ADDITION"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+
+#Replaces the vanilla rain and snow curtain with individual drops and flakes.
+[general]
+	#Hide the vanilla weather curtain and spawn the particles below instead.
+	enabled = false
+	#Scale on the vanilla rain sound. 1.0 is vanilla, 0.0 mutes it.
+	#Range: 0.0 ~ 1.0
+	vanillaRainVolume = 1.0
+	#Horizontal distance from the player, in blocks, that particles spawn in.
+	#Range: 4 ~ 64
+	range = 32
+	#Ticks between spawn rounds. 1 spawns every tick.
+	#Range: 1 ~ 20
+	spawnInterval = 2
+
+#Rain drops. Heights are relative to the player.
+[rain]
+	#Drops per spawn round at full rain strength.
+	#Range: 0 ~ 128
+	count = 21
+	#Range: -64 ~ 128
+	minHeight = 6
+	#Range: 1 ~ 256
+	maxHeight = 64
+	#Lifetime in ticks.
+	#Range: 1 ~ 400
+	minLifetime = 40
+	#Range: 1 ~ 400
+	maxLifetime = 80
+	#Fall speed.
+	#Range: 0.0 ~ 5.0
+	gravity = 2.0
+	#Quad size in blocks.
+	#Range: 0.01 ~ 2.0
+	minSize = 0.2
+	#Range: 0.01 ~ 2.0
+	maxSize = 0.3
+	#Opacity. 1.0 is fully opaque.
+	#Range: 0.0 ~ 1.0
+	alpha = 0.7
+
+#Snowflakes. Heights are relative to the player.
+[snow]
+	#Flakes per spawn round at full snow strength.
+	#Range: 0 ~ 128
+	count = 32
+	#Range: -64 ~ 128
+	minHeight = -10
+	#Range: 1 ~ 256
+	maxHeight = 16
+	#Lifetime in ticks.
+	#Range: 1 ~ 400
+	minLifetime = 60
+	#Range: 1 ~ 400
+	maxLifetime = 90
+	#Fall speed.
+	#Range: 0.0 ~ 5.0
+	gravity = 0.04
+	#Sideways wander per tick.
+	#Range: 0.0 ~ 0.1
+	drift = 0.005
+	#Quad size in blocks.
+	#Range: 0.01 ~ 2.0
+	minSize = 0.08
+	#Range: 0.01 ~ 2.0
+	maxSize = 0.12
+	#Opacity. 1.0 is fully opaque.
+	#Range: 0.0 ~ 1.0
+	alpha = 0.8
+	#Snowy treetops now and then drop a flake below the canopy, within 16 blocks. Off with Fast graphics or a shader pack.
+	leafFlakes = true
+

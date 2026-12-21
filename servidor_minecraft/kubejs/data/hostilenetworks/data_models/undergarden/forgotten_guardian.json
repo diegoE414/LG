@@ -1,0 +1,21 @@
+{
+  "entity": "undergarden:forgotten_guardian",
+  "name": "entity.undergarden.forgotten_guardian",
+  "gui_scale": 0.85,
+  "gui_x_offset": 0.0,
+  "gui_y_offset": 0.0,
+  "gui_z_offset": 0.0,
+  "sim_cost": 1024,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "item": "hostilenetworks:overworld_prediction"
+  },
+  "fabricator_drops": [
+    {
+      "item": "undergarden:forgotten_nugget",
+      "count": 16
+    }
+  ]
+}

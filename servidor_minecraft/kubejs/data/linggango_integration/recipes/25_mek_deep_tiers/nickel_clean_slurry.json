@@ -1,0 +1,15 @@
+{
+  "type": "mekanism:washing",
+  "fluidInput": {
+    "amount": 5,
+    "tag": "minecraft:water"
+  },
+  "slurryInput": {
+    "amount": 1,
+    "slurry": "linggango_tweaks:dirty_nickel"
+  },
+  "output": {
+    "amount": 1,
+    "slurry": "linggango_tweaks:clean_nickel"
+  }
+}

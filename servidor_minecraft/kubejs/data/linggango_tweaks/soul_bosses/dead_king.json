@@ -1,0 +1,13 @@
+{
+  "tier": "diamond",
+  "color": "5B3A7A",
+  "soul": "irons_spellbooks:dead_king",
+  "entities": {
+    "irons_spellbooks:dead_king": {
+      "health": 1000,
+      "armor": 22,
+      "damage": 1.0,
+      "drops": true
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 2,
+  "items": [
+    "$minecraft:breakable",
+    "industrialforegoing:infinity_drill",
+    "industrialforegoing:infinity_saw",
+    "industrialforegoing:infinity_hammer",
+    "industrialforegoing:infinity_trident",
+    "enigmaticlegacy:the_infinitum",
+    "enigmaticaddons:the_bless"
+  ],
+  "incompatible": [
+    "netherexp:phantasm_hull",
+    "naturesaura:aura_mending",
+    "alexscaves:taxing_bellow",
+    "goetydelight:soul_healing",
+    "dungeonnowloading:break_protection"
+  ]
+}

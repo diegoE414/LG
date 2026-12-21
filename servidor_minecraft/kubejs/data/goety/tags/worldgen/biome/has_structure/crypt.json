@@ -1,0 +1,97 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "lithoform:amber_wood",
+      "required": false
+    },
+    {
+      "id": "lithoform:aspen_grove",
+      "required": false
+    },
+    {
+      "id": "lithoform:beech_hanger",
+      "required": false
+    },
+    {
+      "id": "lithoform:birch_carr",
+      "required": false
+    },
+    {
+      "id": "lithoform:bluebell_wood",
+      "required": false
+    },
+    {
+      "id": "lithoform:elder_grove",
+      "required": false
+    },
+    {
+      "id": "lithoform:hornbeam_wood",
+      "required": false
+    },
+    {
+      "id": "lithoform:laurel_hollow",
+      "required": false
+    },
+    {
+      "id": "lithoform:outcrop_woods",
+      "required": false
+    },
+    {
+      "id": "lithoform:red_maple_wood",
+      "required": false
+    },
+    {
+      "id": "lithoform:wisteria_vale",
+      "required": false
+    },
+    {
+      "id": "lithoform:fir_colonnade",
+      "required": false
+    },
+    {
+      "id": "lithoform:ghost_pines",
+      "required": false
+    },
+    {
+      "id": "lithoform:ochre_pines",
+      "required": false
+    },
+    {
+      "id": "lithoform:redwood_coast",
+      "required": false
+    },
+    {
+      "id": "lithoform:granite_domes",
+      "required": false
+    },
+    {
+      "id": "lithoform:bloom_flats",
+      "required": false
+    },
+    {
+      "id": "lithoform:bluebonnet_creek",
+      "required": false
+    },
+    {
+      "id": "lithoform:lupine_fields",
+      "required": false
+    },
+    {
+      "id": "lithoform:tulip_steppe",
+      "required": false
+    },
+    {
+      "id": "lithoform:paradise_meadow",
+      "required": false
+    },
+    {
+      "id": "lithoform:patterned_tundra",
+      "required": false
+    },
+    {
+      "id": "lithoform:rime_barrens",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "type": "ars_nouveau:imbuement",
+  "count": 1,
+  "input": {
+    "tag": "forge:silicon"
+  },
+  "output": "ae2:printed_silicon",
+  "pedestalItems": [],
+  "source": 100
+}

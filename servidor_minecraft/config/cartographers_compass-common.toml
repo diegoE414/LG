@@ -1,0 +1,14 @@
+
+[search]
+	#How far the compass looks for a structure, in blocks.
+	#Range: 256 ~ 1000000
+	structure_radius = 1000000
+	#How far the compass looks for a biome, in blocks. Biome searches check every 32 blocks, so they cost more per block than structures.
+	#Range: 256 ~ 100000
+	biome_radius = 100000
+	#Players in creative mode or with operator rights get a Teleport button for the found place.
+	allow_teleport = true
+	#Structures, structure groups and biomes the compass does not list and cannot search for. * matches anything.
+	#Example: ["minecraft:stronghold", "minecraft:*village*", "alexscaves:*"]
+	hidden = []
+

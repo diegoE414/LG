@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "terramity:sapphire_ore",
+      "required": false
+    },
+    {
+      "id": "terramity:deepslate_sapphire_ore",
+      "required": false
+    }
+  ]
+}

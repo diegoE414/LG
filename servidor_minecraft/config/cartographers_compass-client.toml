@@ -1,0 +1,16 @@
+
+[display]
+	#Show a marker on screen at the found place, with its distance, while the compass is in your hotbar or offhand.
+	show_marker = true
+	#Play a short sound when you reach the found place.
+	arrival_sound = true
+
+[screen]
+	#Look of the compass screen. VANILLA follows resource packs; DARK and COFFEE are the mod's own themes.
+	#Allowed Values: VANILLA, DARK, COFFEE
+	theme = "DARK"
+	#Only list structures and biomes that generate in the dimension you are in. The screen's checkbox changes this.
+	this_dimension_only = false
+	#Starred entries, pinned at the top of the list. The star in the screen changes this.
+	favorites = []
+

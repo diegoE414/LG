@@ -1,0 +1,62 @@
+{
+  "name": "Gunner",
+  "description": "A sharpshooter who relies on gunpowder rather than bows.",
+  "icon": "terramity:flintlock_pistol",
+  "color": "#FFCC33",
+  "order": 180,
+  "growth": 0.06,
+  "stats": [
+    "&6+5% Width",
+    "&a+50% Gun Damage",
+    "&a+10% Ranged Resistance",
+    "&c-25% Melee Damage",
+    "&c-1 Heart"
+  ],
+  "attributes": [
+    "linggango_tweaks:gun_damage=5.0:addition",
+    "puffish_attributes:ranged_resistance=0.1:multiply_base",
+    "puffish_attributes:melee_damage=-0.25:multiply_base",
+    "minecraft:generic.max_health=-2.0:addition"
+  ],
+  "main_hand": "terramity:flintlock_pistol=1",
+  "armor": [
+    "minecraft:leather_chestplate=1"
+  ],
+  "items": [
+    "minecraft:iron_nugget=32"
+  ],
+  "commands": [
+    "scale set pehkui:height 1.0 %player%",
+    "scale set pehkui:width 1.05 %player%",
+    "scale persist set true %player%"
+  ],
+  "skill": {
+    "id": "linggango_tweaks:high_noon",
+    "name": "High Noon",
+    "icon": "minecraft:clock",
+    "cooldown": "45s",
+    "description": "For 5s your crit chance triples, and always counts as at least 30%. You move 60% slower. Rolling ends it early."
+  },
+  "passives": [
+    {
+      "id": "linggango_tweaks:attunement",
+      "name": "Attuned: Fire",
+      "description": "Your hits also count as Fire at half strength: +12% against mobs weak to Fire, +25% when boosted, never resisted. Scorch builds 50% faster for you.",
+      "params": {
+        "kind": "fire",
+        "strength": 0.5,
+        "buildup": 1.5
+      }
+    },
+    {
+      "id": "linggango_tweaks:arsonist",
+      "name": "Arsonist",
+      "description": "Gun crits set the target on fire and splash 20% of the hit around it, at most twice a second."
+    },
+    {
+      "id": "linggango_tweaks:hawkeye",
+      "name": "Hawkeye",
+      "description": "Guns hit true at 10 blocks. Closer costs 10% per 5 blocks, down to -20%. Further pays 5% per 5 blocks, up to +30%."
+    }
+  ]
+}

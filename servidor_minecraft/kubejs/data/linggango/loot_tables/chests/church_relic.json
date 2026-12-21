@@ -1,0 +1,334 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "goety:ring_of_force",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:ring_of_the_dragon",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:ring_of_the_forge",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:ring_of_thirst",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:ring_of_want",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:star_amulet",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:sea_amulet",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:feline_amulet",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:pendant_of_hunger",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:spiteful_belt",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:wayfarers_belt",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:grave_glove",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:thrash_glove",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:alarming_charm",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:ominous_charm",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:targeting_monocle",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 2,
+        "max": 3
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "goety:ectoplasm",
+          "weight": 20,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 2,
+                "max": 5
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:grave_dust",
+          "weight": 20,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 3,
+                "max": 8
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:bone_shard",
+          "weight": 15,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 4,
+                "max": 10
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:cursed_ingot",
+          "weight": 15,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 3
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:jade",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 2,
+                "max": 6
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:dark_fabric",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 3
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:snap_fungus",
+          "weight": 8,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 3
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:berserk_fungus",
+          "weight": 8,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 3
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:blast_fungus",
+          "weight": 8,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 3
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:shadow_essence",
+          "weight": 8,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 2
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:howling_soul",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:empty_soul_jar",
+          "weight": 5
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:soul_emerald",
+          "weight": 5
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:ominous_shard",
+          "weight": 5,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 2
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:dark_ingot",
+          "weight": 5,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 2
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:spirit_fabric",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 2
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:unholy_blood",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:soul_ruby",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "linggango_tweaks:somber_stone",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 3
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

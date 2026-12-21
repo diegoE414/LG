@@ -1,0 +1,30 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "lithoform:crag_peaks",
+      "required": false
+    },
+    {
+      "id": "lithoform:fir_colonnade",
+      "required": false
+    },
+    {
+      "id": "lithoform:frost_blossom",
+      "required": false
+    },
+    {
+      "id": "lithoform:ghost_pines",
+      "required": false
+    },
+    {
+      "id": "lithoform:rime_barrens",
+      "required": false
+    },
+    {
+      "id": "lithoform:patterned_tundra",
+      "required": false
+    },
+    "minecraft:stony_peaks"
+  ]
+}

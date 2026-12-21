@@ -1,0 +1,38 @@
+{
+  "type": "create:crushing",
+  "conditions": [
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "forge:ores/mithril"
+      }
+    },
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "forge:raw_materials/mithril"
+      }
+    }
+  ],
+  "ingredients": [
+    {
+      "tag": "forge:ores/mithril"
+    }
+  ],
+  "processingTime": 350,
+  "results": [
+    {
+      "item": "irons_spellbooks:raw_mithril"
+    },
+    {
+      "chance": 0.75,
+      "item": "irons_spellbooks:raw_mithril"
+    },
+    {
+      "chance": 0.75,
+      "item": "create:experience_nugget"
+    }
+  ]
+}

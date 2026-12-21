@@ -1,0 +1,39 @@
+{
+  "type": "ars_nouveau:enchanting_apparatus",
+  "keepNbtOfReagent": false,
+  "reagent": [
+    {
+      "item": "minecraft:sunflower"
+    }
+  ],
+  "pedestalItems": [
+    {
+      "item": "armageddon_mod:bloody_ingot"
+    },
+    {
+      "item": "armageddon_mod:bloody_ingot"
+    },
+    {
+      "item": "armageddon_mod:bloody_ingot"
+    },
+    {
+      "item": "armageddon_mod:bloody_ingot"
+    },
+    {
+      "item": "ars_nouveau:source_gem_block"
+    },
+    {
+      "item": "ars_nouveau:source_gem_block"
+    }
+  ],
+  "sourceCost": 15000,
+  "output": {
+    "item": "armageddon_mod:the_sun_emblem"
+  },
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "ars_nouveau"
+    }
+  ]
+}

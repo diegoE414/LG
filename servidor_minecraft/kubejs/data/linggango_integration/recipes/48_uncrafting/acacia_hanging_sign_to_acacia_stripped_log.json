@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:acacia_hanging_sign"
+    }
+  ],
+  "result": {
+    "item": "minecraft:stripped_acacia_log"
+  }
+}

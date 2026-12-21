@@ -1,0 +1,11 @@
+{
+  "type": "mekanism:crushing",
+  "input": {
+    "ingredient": {
+      "tag": "mekanism:clumps/desh"
+    }
+  },
+  "output": {
+    "item": "linggango_tweaks:dirty_dust_desh"
+  }
+}

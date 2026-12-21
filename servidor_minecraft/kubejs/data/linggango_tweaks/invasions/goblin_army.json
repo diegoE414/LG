@@ -1,0 +1,66 @@
+{
+  "unlock": "armageddon_mod:the_gold_keeper",
+  "night": false,
+  "points": 50,
+  "max_alive": 24,
+  "color": "green",
+  "waves": [
+    {
+      "at": 0.0,
+      "mobs": [
+        {
+          "id": "primitive_mobs:goblin",
+          "weight": 10,
+          "points": 1
+        },
+        {
+          "id": "armageddon_mod:little_sword_goblin",
+          "weight": 8,
+          "points": 1
+        },
+        {
+          "id": "armageddon_mod:little_mage_goblin",
+          "weight": 5,
+          "points": 2
+        }
+      ]
+    },
+    {
+      "at": 0.4,
+      "mobs": [
+        {
+          "id": "primitive_mobs:trollager",
+          "weight": 2,
+          "points": 4
+        }
+      ]
+    },
+    {
+      "at": 0.7,
+      "mobs": [
+        {
+          "id": "primitive_mobs:trollager",
+          "weight": 3,
+          "points": 4
+        },
+        {
+          "id": "cataclysm:kobolediator",
+          "weight": 3,
+          "points": 8,
+          "tier": "veteran"
+        },
+        {
+          "id": "cataclysm:the_prowler",
+          "weight": 2,
+          "points": 10,
+          "tier": "chaos"
+        }
+      ]
+    }
+  ],
+  "finale": {
+    "id": "primitive_mobs:trollager",
+    "health": 4.0,
+    "name": "linggango_tweaks.invasion.goblin_army.boss"
+  }
+}

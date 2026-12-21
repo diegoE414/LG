@@ -1,0 +1,11 @@
+{
+  "type": "mekanism:enriching",
+  "input": {
+    "ingredient": {
+      "tag": "mekanism:dirty_dusts/mithril"
+    }
+  },
+  "output": {
+    "item": "linggango_tweaks:mithril_dust"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "type": "create:mechanical_crafting",
+  "acceptMirrored": false,
+  "pattern": [
+    "AEBE",
+    "HVFH",
+    "JDG ",
+    "CI A"
+  ],
+  "key": {
+    "V": {
+      "item": "linggango_tweaks:magic_vessel"
+    },
+    "F": {
+      "item": "linggango_tweaks:fartinium_ingot"
+    },
+    "D": {
+      "item": "linggango_tweaks:fading_shard_of_compressed_mana"
+    },
+    "A": {
+      "item": "evolvedmekanism:dense_control_circuit"
+    },
+    "B": {
+      "item": "industrialforegoing:machine_frame_supreme"
+    },
+    "C": {
+      "item": "justdirethings:eclipsealloy_block"
+    },
+    "E": {
+      "item": "evolvedmekanism:alloy_subatomic"
+    },
+    "G": {
+      "item": "mekanism:qio_drive_supermassive"
+    },
+    "H": {
+      "item": "ae2:cell_component_256k"
+    },
+    "I": {
+      "item": "evolvedmekanism:quantum_energy_cube"
+    },
+    "J": {
+      "item": "create_new_age:overcharged_diamond"
+    }
+  },
+  "result": {
+    "count": 1,
+    "item": "linggango_tweaks:purified_shard_of_compressed_mana"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:old_growth_spruce_taiga",
+    "minecraft:old_growth_pine_taiga",
+    {
+      "id": "lithoform:redwood_coast",
+      "required": false
+    },
+    {
+      "id": "lithoform:old_growth_redwood_coast",
+      "required": false
+    },
+    {
+      "id": "lithoform:ochre_pines",
+      "required": false
+    }
+  ]
+}

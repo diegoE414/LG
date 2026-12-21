@@ -1,0 +1,893 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "ad_astra:pygro_brute",
+      "required": false
+    },
+    {
+      "id": "ad_astra:star_crawler",
+      "required": false
+    },
+    {
+      "id": "adamsarsplus:nick",
+      "required": false
+    },
+    {
+      "id": "alexscaves:boundroid",
+      "required": false
+    },
+    {
+      "id": "alexscaves:deep_one_knight",
+      "required": false
+    },
+    {
+      "id": "alexscaves:gammaroach",
+      "required": false
+    },
+    {
+      "id": "alexscaves:gossamer_worm",
+      "required": false
+    },
+    {
+      "id": "alexscaves:gum_worm",
+      "required": false
+    },
+    {
+      "id": "alexscaves:mine_guardian",
+      "required": false
+    },
+    {
+      "id": "alexscaves:trilocaris",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:bone_serpent",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:centipede_head",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:cockroach",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:crimson_mosquito",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:enderiophage",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:fly",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:leafcutter_ant",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:mantis_shrimp",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:skelewag",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:void_worm",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:warped_mosco",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:eldoraththe_ancient_builder",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:the_discord",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:the_discord_illusion",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:the_elvenite_paladin",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:the_iron_colossus",
+      "required": false
+    },
+    {
+      "id": "block_factorys_bosses:dragon_guard_sword",
+      "required": false
+    },
+    {
+      "id": "block_factorys_bosses:flaming_skeleton_guard_fireball",
+      "required": false
+    },
+    {
+      "id": "block_factorys_bosses:flaming_skeleton_guard_sword",
+      "required": false
+    },
+    {
+      "id": "block_factorys_bosses:pile_of_bones",
+      "required": false
+    },
+    {
+      "id": "block_factorys_bosses:soul_knight_wither_skeleton",
+      "required": false
+    },
+    {
+      "id": "block_factorys_bosses:soul_skeleton",
+      "required": false
+    },
+    {
+      "id": "block_factorys_bosses:underworld_knight",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:baby_skeleton",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:baby_skeleton_minion",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:baby_spider",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:baby_spider_controlled",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:bone_imp",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:bone_imp_minion",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:bonescaller",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:bonescaller_not_despawn",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:controlled_baby_skeleton",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:controlled_spiritual_assistant",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:decrepit_skeleton",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:door_knight",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:door_knight_not_despawn",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:fallen_chaos_knight",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:mother_spider",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:siamese_skeletons",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:siamese_skeletonsleft",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:siamese_skeletonsright",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:skeleton_demoman",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:skeleton_thrasher",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:skeleton_thrasher_not_despawn",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:supreme_bonescaller",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:supreme_bonescaller_not_despawn",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:supreme_bonescaller_stage_2",
+      "required": false
+    },
+    {
+      "id": "bosses_of_mass_destruction:gauntlet",
+      "required": false
+    },
+    {
+      "id": "bosses_of_mass_destruction:lich",
+      "required": false
+    },
+    {
+      "id": "bosses_of_mass_destruction:obsidilith",
+      "required": false
+    },
+    {
+      "id": "cataclysm:amethyst_crab",
+      "required": false
+    },
+    {
+      "id": "cataclysm:aptrgangr",
+      "required": false
+    },
+    {
+      "id": "cataclysm:coral_golem",
+      "required": false
+    },
+    {
+      "id": "cataclysm:deepling_brute",
+      "required": false
+    },
+    {
+      "id": "cataclysm:ender_golem",
+      "required": false
+    },
+    {
+      "id": "cataclysm:ender_guardian",
+      "required": false
+    },
+    {
+      "id": "cataclysm:kobolediator",
+      "required": false
+    },
+    {
+      "id": "cataclysm:koboleton",
+      "required": false
+    },
+    {
+      "id": "cataclysm:modern_remnant",
+      "required": false
+    },
+    {
+      "id": "cataclysm:the_harbinger",
+      "required": false
+    },
+    {
+      "id": "cataclysm:the_prowler",
+      "required": false
+    },
+    {
+      "id": "cataclysm:urchinkin",
+      "required": false
+    },
+    {
+      "id": "crittersandcompanions:jumping_spider",
+      "required": false
+    },
+    {
+      "id": "crittersandcompanions:stag_beetle",
+      "required": false
+    },
+    {
+      "id": "crittersandcompanions:stick_bug",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:sculk_centipede",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:sculk_leech",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:shriek_worm",
+      "required": false
+    },
+    {
+      "id": "dungeonnowloading:ballista_golem",
+      "required": false
+    },
+    {
+      "id": "dungeonnowloading:chaos_spawner",
+      "required": false
+    },
+    {
+      "id": "dungeonnowloading:scuttle",
+      "required": false
+    },
+    {
+      "id": "eeeabsmobs:immortal",
+      "required": false
+    },
+    {
+      "id": "eeeabsmobs:immortal_archer",
+      "required": false
+    },
+    {
+      "id": "eeeabsmobs:immortal_executioner",
+      "required": false
+    },
+    {
+      "id": "eeeabsmobs:immortal_golem",
+      "required": false
+    },
+    {
+      "id": "eeeabsmobs:immortal_knight",
+      "required": false
+    },
+    {
+      "id": "eeeabsmobs:immortal_mage",
+      "required": false
+    },
+    {
+      "id": "eeeabsmobs:immortal_skeleton",
+      "required": false
+    },
+    {
+      "id": "eeeabsmobs:immortal_warrior",
+      "required": false
+    },
+    {
+      "id": "eeeabsmobs:realm_warden",
+      "required": false
+    },
+    {
+      "id": "eeeabsmobs:relic_annihilator",
+      "required": false
+    },
+    {
+      "id": "eeeabsmobs:relic_earthshaker",
+      "required": false
+    },
+    {
+      "id": "eeeabsmobs:relic_observer",
+      "required": false
+    },
+    {
+      "id": "eeeabsmobs:relic_ripper",
+      "required": false
+    },
+    {
+      "id": "fdbosses:fire_malkuth_warrior",
+      "required": false
+    },
+    {
+      "id": "fdbosses:ice_malkuth_warrior",
+      "required": false
+    },
+    {
+      "id": "goety:bone_spider",
+      "required": false
+    },
+    {
+      "id": "goety:bone_spider_servant",
+      "required": false
+    },
+    {
+      "id": "goety:brood_mother",
+      "required": false
+    },
+    {
+      "id": "goety:brood_mother_servant",
+      "required": false
+    },
+    {
+      "id": "goety:carrion_fly",
+      "required": false
+    },
+    {
+      "id": "goety:carrion_maggot",
+      "required": false
+    },
+    {
+      "id": "goety:cave_spider_servant",
+      "required": false
+    },
+    {
+      "id": "goety:haunted_skull",
+      "required": false
+    },
+    {
+      "id": "goety:hostile_redstone_golem",
+      "required": false
+    },
+    {
+      "id": "goety:hostile_skeleton_pillager",
+      "required": false
+    },
+    {
+      "id": "goety:ice_golem",
+      "required": false
+    },
+    {
+      "id": "goety:icy_spider",
+      "required": false
+    },
+    {
+      "id": "goety:icy_spider_servant",
+      "required": false
+    },
+    {
+      "id": "goety:mossy_skeleton_servant",
+      "required": false
+    },
+    {
+      "id": "goety:obsidian_monolith",
+      "required": false
+    },
+    {
+      "id": "goety:redstone_golem",
+      "required": false
+    },
+    {
+      "id": "goety:skeleton_pillager",
+      "required": false
+    },
+    {
+      "id": "goety:skeleton_servant",
+      "required": false
+    },
+    {
+      "id": "goety:skeleton_wolf",
+      "required": false
+    },
+    {
+      "id": "goety:skull_lord",
+      "required": false
+    },
+    {
+      "id": "goety:spider_servant",
+      "required": false
+    },
+    {
+      "id": "goety:squall_golem",
+      "required": false
+    },
+    {
+      "id": "goety:stone_ministrosity",
+      "required": false
+    },
+    {
+      "id": "goety:sunken_skeleton_servant",
+      "required": false
+    },
+    {
+      "id": "goety:vanguard_servant",
+      "required": false
+    },
+    {
+      "id": "goety:web_spider",
+      "required": false
+    },
+    {
+      "id": "goety:web_spider_servant",
+      "required": false
+    },
+    {
+      "id": "goety:wither_skeleton_servant",
+      "required": false
+    },
+    {
+      "id": "goety_cataclysm:ancient_remnant",
+      "required": false
+    },
+    {
+      "id": "goety_cataclysm:coral_golem",
+      "required": false
+    },
+    {
+      "id": "goety_cataclysm:deepling_brute_servant",
+      "required": false
+    },
+    {
+      "id": "goety_cataclysm:ender_golem",
+      "required": false
+    },
+    {
+      "id": "goety_cataclysm:kobolediator",
+      "required": false
+    },
+    {
+      "id": "goety_cataclysm:netherite_monstrosity",
+      "required": false
+    },
+    {
+      "id": "goetyhostility:hostile_squall_golem",
+      "required": false
+    },
+    {
+      "id": "goetyhostility:mossy_skeleton",
+      "required": false
+    },
+    {
+      "id": "goetyhostility:sunken_skeleton",
+      "required": false
+    },
+    {
+      "id": "goetyhostility:vanguard",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:bulwark",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:citadel_keeper",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:dead_king",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:dead_king_corpse",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:ice_spider",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:ancient_guardian",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:beheaded_knight",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:chorusling",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:dune_sentinel",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:flameborn_guard",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:flameborn_warrior",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:frostbitten_golem",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:posessed_paladin",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:resurrected_knight",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:shulker_mimic",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:skeletosaurus",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:spiky_bug",
+      "required": false
+    },
+    {
+      "id": "macabre:cave_maggot",
+      "required": false
+    },
+    {
+      "id": "macabre:crawler",
+      "required": false
+    },
+    {
+      "id": "macabre:desert_worm",
+      "required": false
+    },
+    {
+      "id": "macabre:fly",
+      "required": false
+    },
+    {
+      "id": "macabre:human_construct",
+      "required": false
+    },
+    {
+      "id": "macabre:maggot",
+      "required": false
+    },
+    {
+      "id": "macabre:marrow",
+      "required": false
+    },
+    {
+      "id": "macabre:worm",
+      "required": false
+    },
+    {
+      "id": "meetyourfight:bellringer",
+      "required": false
+    },
+    {
+      "id": "minecraft:bee",
+      "required": false
+    },
+    {
+      "id": "minecraft:cave_spider",
+      "required": false
+    },
+    {
+      "id": "minecraft:endermite",
+      "required": false
+    },
+    {
+      "id": "minecraft:iron_golem",
+      "required": false
+    },
+    {
+      "id": "minecraft:piglin_brute",
+      "required": false
+    },
+    {
+      "id": "minecraft:ravager",
+      "required": false
+    },
+    {
+      "id": "minecraft:silverfish",
+      "required": false
+    },
+    {
+      "id": "minecraft:skeleton",
+      "required": false
+    },
+    {
+      "id": "minecraft:skeleton_horse",
+      "required": false
+    },
+    {
+      "id": "minecraft:snow_golem",
+      "required": false
+    },
+    {
+      "id": "minecraft:spider",
+      "required": false
+    },
+    {
+      "id": "minecraft:stray",
+      "required": false
+    },
+    {
+      "id": "minecraft:wither",
+      "required": false
+    },
+    {
+      "id": "minecraft:wither_skeleton",
+      "required": false
+    },
+    {
+      "id": "mowziesmobs:ferrous_wroughtnaut",
+      "required": false
+    },
+    {
+      "id": "mowziesmobs:grottol",
+      "required": false
+    },
+    {
+      "id": "mowziesmobs:sculptor",
+      "required": false
+    },
+    {
+      "id": "mutantmonsters:mutant_enderman",
+      "required": false
+    },
+    {
+      "id": "mutantmonsters:mutant_skeleton",
+      "required": false
+    },
+    {
+      "id": "mutantmonsters:mutant_snow_golem",
+      "required": false
+    },
+    {
+      "id": "mutantmonsters:spider_pig",
+      "required": false
+    },
+    {
+      "id": "mythsandlegends:gargoyle",
+      "required": false
+    },
+    {
+      "id": "mythsandlegends:possessed_armor",
+      "required": false
+    },
+    {
+      "id": "mythsandlegends:possessed_armor_archer",
+      "required": false
+    },
+    {
+      "id": "mythsandlegends:possessed_armor_inquisitor",
+      "required": false
+    },
+    {
+      "id": "mythsandlegends:scorched_sentinel",
+      "required": false
+    },
+    {
+      "id": "mythsandlegends:warborn_aegis",
+      "required": false
+    },
+    {
+      "id": "netherexp:vessel",
+      "required": false
+    },
+    {
+      "id": "primitive_mobs:baby_spider",
+      "required": false
+    },
+    {
+      "id": "primitive_mobs:blazing_juggernaut",
+      "required": false
+    },
+    {
+      "id": "primitive_mobs:mother_spider",
+      "required": false
+    },
+    {
+      "id": "primitive_mobs:skeleton_warrior",
+      "required": false
+    },
+    {
+      "id": "quark:forgotten",
+      "required": false
+    },
+    {
+      "id": "quark:stoneling",
+      "required": false
+    },
+    {
+      "id": "quark:toretoise",
+      "required": false
+    },
+    {
+      "id": "revelationfix:ice_hermit",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:draugr_boss",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:frost_giant",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:moonknight",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:returning_knight",
+      "required": false
+    },
+    {
+      "id": "species:trooper",
+      "required": false
+    },
+    {
+      "id": "species:wicked",
+      "required": false
+    },
+    {
+      "id": "terramity:dungeon_effigy",
+      "required": false
+    },
+    {
+      "id": "terramity:dungeon_sentry",
+      "required": false
+    },
+    {
+      "id": "terramity:echo_bug",
+      "required": false
+    },
+    {
+      "id": "terramity:elite_skeleton",
+      "required": false
+    },
+    {
+      "id": "terramity:simple_turret",
+      "required": false
+    },
+    {
+      "id": "terramity:trial_guardian",
+      "required": false
+    },
+    {
+      "id": "traveloptics:enraged_dead_king",
+      "required": false
+    },
+    {
+      "id": "traveloptics:voidshelf_golem",
+      "required": false
+    },
+    {
+      "id": "undergarden:brute",
+      "required": false
+    },
+    {
+      "id": "undergarden:forgotten",
+      "required": false
+    },
+    {
+      "id": "undergarden:forgotten_guardian",
+      "required": false
+    },
+    {
+      "id": "undergarden:nargoyle",
+      "required": false
+    },
+    {
+      "id": "undergarden:stoneborn",
+      "required": false
+    },
+    {
+      "id": "opposing_force:dicer",
+      "required": false
+    },
+    {
+      "id": "opposing_force:emeraldfish",
+      "required": false
+    },
+    {
+      "id": "opposing_force:ladybug",
+      "required": false
+    },
+    {
+      "id": "opposing_force:rambler",
+      "required": false
+    },
+    {
+      "id": "opposing_force:umber_spider",
+      "required": false
+    },
+    {
+      "id": "roacw:plague_charger",
+      "required": false
+    },
+    {
+      "id": "roacw:earthen_paladin_knight",
+      "required": false
+    }
+  ]
+}

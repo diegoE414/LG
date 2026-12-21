@@ -1,0 +1,121 @@
+{
+  "unlock": "armageddon_mod:the_blood_keeper",
+  "night": true,
+  "points": 140,
+  "max_alive": 24,
+  "color": "red",
+  "waves": [
+    {
+      "at": 0.0,
+      "mobs": [
+        {
+          "id": "macabre:gorebat_night",
+          "weight": 8,
+          "points": 1
+        },
+        {
+          "id": "macabre:maggot_night",
+          "weight": 6,
+          "points": 1
+        },
+        {
+          "id": "macabre:crawler_night",
+          "weight": 8,
+          "points": 1
+        },
+        {
+          "id": "macabre:gorehound_night",
+          "weight": 8,
+          "points": 1
+        },
+        {
+          "id": "macabre:fly_night",
+          "weight": 6,
+          "points": 1
+        },
+        {
+          "id": "macabre:spitter_night",
+          "weight": 5,
+          "points": 2
+        },
+        {
+          "id": "macabre:worm_night",
+          "weight": 4,
+          "points": 1
+        }
+      ]
+    },
+    {
+      "at": 0.35,
+      "mobs": [
+        {
+          "id": "macabre:limbsplitter_night",
+          "weight": 5,
+          "points": 3
+        },
+        {
+          "id": "macabre:skinmaw_night",
+          "weight": 5,
+          "points": 3
+        },
+        {
+          "id": "macabre:scalper_night",
+          "weight": 4,
+          "points": 3
+        },
+        {
+          "id": "macabre:marauder_night",
+          "weight": 4,
+          "points": 3
+        },
+        {
+          "id": "macabre:smirk_night",
+          "weight": 4,
+          "points": 3
+        }
+      ]
+    },
+    {
+      "at": 0.7,
+      "mobs": [
+        {
+          "id": "macabre:marrow_night",
+          "weight": 3,
+          "points": 5
+        },
+        {
+          "id": "macabre:fatty_night",
+          "weight": 2,
+          "points": 5
+        },
+        {
+          "id": "macabre:brainhemoth_night",
+          "weight": 2,
+          "points": 6
+        },
+        {
+          "id": "macabre:giant_night",
+          "weight": 2,
+          "points": 6
+        },
+        {
+          "id": "born_in_chaos_v1:lifestealer",
+          "weight": 2,
+          "points": 10,
+          "tier": "veteran"
+        },
+        {
+          "id": "eeeabsmobs:corpse_warlock",
+          "weight": 2,
+          "points": 12,
+          "tier": "chaos"
+        }
+      ]
+    }
+  ],
+  "finale": {
+    "id": "macabre:giant_night",
+    "health": 5.0,
+    "name": "linggango_tweaks.invasion.blood_moon.boss"
+  }
+}

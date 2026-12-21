@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "terramity:bedrock_black_matter_ore",
+      "required": false
+    },
+    {
+      "id": "terramity:decayed_black_matter_ore",
+      "required": false
+    }
+  ]
+}

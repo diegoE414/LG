@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "#linggango_tweaks:nightmare_bosses",
+    {
+      "id": "#forge:bosses",
+      "required": false
+    },
+    "minecraft:ender_dragon"
+  ]
+}

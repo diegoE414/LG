@@ -1,0 +1,13 @@
+{
+  "tier": "blood",
+  "color": "3AD6B0",
+  "soul": "cataclysm:maledictus",
+  "entities": {
+    "cataclysm:maledictus": {
+      "health": 3200,
+      "armor": 45,
+      "damage": 1.154,
+      "drops": true
+    }
+  }
+}

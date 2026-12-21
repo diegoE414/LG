@@ -1,0 +1,95 @@
+{
+  "composite_material:allay_steel_sword_reinforced": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.15,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "composite_material:obsidian_sword_reinforced": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.15,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "composite_material:primitive_sword_reinforced": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.24,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.16,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "composite_material:vanitatium_sword": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.24,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.16,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "composite_material:vanitatium_sword_reinforced": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.24,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.16,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "composite_material:vanitatium_axe": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.22,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.18,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "composite_material:vanitatium_pickaxe": [
+    {
+      "attribute": "attributeslib:mining_speed",
+      "value": 0.8,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "composite_material:vanitatium_shovel": [
+    {
+      "attribute": "attributeslib:mining_speed",
+      "value": 0.8,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "composite_material:vanitatium_hoe": [
+    {
+      "attribute": "attributeslib:mining_speed",
+      "value": 0.8,
+      "operation": "MULTIPLY_BASE"
+    }
+  ]
+}

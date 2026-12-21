@@ -1,0 +1,46 @@
+{
+  "type": "create:mechanical_crafting",
+  "acceptMirrored": false,
+  "pattern": [
+    "ABCA",
+    "DPFD",
+    "EGHB",
+    " I C"
+  ],
+  "key": {
+    "P": {
+      "item": "linggango_tweaks:purified_shard_of_compressed_mana"
+    },
+    "F": {
+      "item": "linggango_tweaks:fartinium_ingot"
+    },
+    "A": {
+      "item": "evolvedmekanism:multiversal_control_circuit"
+    },
+    "B": {
+      "item": "evolvedmekanism:alloy_exoversal"
+    },
+    "C": {
+      "item": "mysticalagriculture:awakened_supremium_ingot"
+    },
+    "D": {
+      "item": "mekanism:pellet_antimatter"
+    },
+    "E": {
+      "item": "ae2:singularity"
+    },
+    "G": {
+      "item": "compactmachines:machine_maximum"
+    },
+    "H": {
+      "item": "justdirethings:time_crystal"
+    },
+    "I": {
+      "item": "ad_astra:calorite_engine"
+    }
+  },
+  "result": {
+    "count": 1,
+    "item": "linggango_tweaks:linggangoonium_ingot"
+  }
+}

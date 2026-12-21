@@ -1,0 +1,27 @@
+{
+  "type": "immersiveengineering:crusher",
+  "conditions": [
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "forge:dusts/osmium"
+      }
+    }
+  ],
+  "energy": 2400,
+  "input": {
+    "item": "create:crushed_raw_osmium"
+  },
+  "result": {
+    "tag": "forge:dusts/osmium"
+  },
+  "secondaries": [
+    {
+      "chance": 0.125,
+      "output": {
+        "tag": "forge:dusts/osmium"
+      }
+    }
+  ]
+}

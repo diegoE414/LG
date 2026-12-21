@@ -1,0 +1,9 @@
+
+[armor_sets]
+	#Late game armour sets (bloody and helionite) get their own full set effect.
+	#An elytra in the chest slot still counts as the chestplate.
+	set_bonuses = true
+	#A full armour set where all four pieces are Perfect on the same reforge gives extra
+	#curio slots: Legendary gives +1 charm, Mythic gives +1 charm and +1 ring.
+	perfect_slots = true
+

@@ -1,0 +1,19 @@
+
+["Visual Settings"]
+	#Set to true to hide the Auric Tesla cape on your client screen.
+	removeCape = false
+
+["Flight Wings HUD"]
+	#When to show the wing flight meter. NEVER hides it. ALWAYS shows it whenever flight wings are worn. CONTEXTUAL shows it only while the meter is not full or you are in the air.
+	#Allowed Values: NEVER, ALWAYS, CONTEXTUAL
+	wingMeterDisplay = "CONTEXTUAL"
+	#Which part of the screen the wing flight meter is positioned from.
+	#Allowed Values: HOTBAR_LEFT, HOTBAR_RIGHT, CENTER, TOP_LEFT, TOP_RIGHT, BOTTOM_LEFT, BOTTOM_RIGHT
+	wingMeterAnchor = "HOTBAR_LEFT"
+	#Horizontal offset of the wing flight meter. Positive moves it right, negative moves it left.
+	#Range: -4000 ~ 4000
+	wingMeterOffsetX = 0
+	#Vertical offset of the wing flight meter. Positive moves it down, negative moves it up.
+	#Range: -4000 ~ 4000
+	wingMeterOffsetY = 0
+

@@ -1,0 +1,42 @@
+{
+  "id": "linggango_integration:sabbath_engine",
+  "name": "Sabbath Engine",
+  "controllerIds": [
+    "linggango_tweaks:sabbath_engine"
+  ],
+  "layout": [
+    [
+      "PPP",
+      "PAP",
+      "PPP"
+    ],
+    [
+      "BIB",
+      "EBO",
+      "BCB"
+    ]
+  ],
+  "key": {
+    "B": {
+      "block": "goety:crypt_bricks"
+    },
+    "P": {
+      "block": "goety:pedestal"
+    },
+    "A": {
+      "block": "goety:dark_altar"
+    },
+    "I": {
+      "port": "linggango_tweaks:sabbath_engine_item",
+      "input": true
+    },
+    "O": {
+      "port": "linggango_tweaks:sabbath_engine_item",
+      "input": false
+    },
+    "E": {
+      "port": "linggango_tweaks:sabbath_engine_energy",
+      "input": true
+    }
+  }
+}

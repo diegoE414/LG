@@ -1,0 +1,41 @@
+{
+  "entity": "irons_spellbooks:fire_boss",
+  "name": "entity.irons_spellbooks.fire_boss",
+  "gui_scale": 0.5,
+  "gui_x_offset": 0.0,
+  "gui_y_offset": 0.0,
+  "gui_z_offset": 0.0,
+  "sim_cost": 4096,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "item": "hostilenetworks:nether_prediction"
+  },
+  "fabricator_drops": [
+    {
+      "item": "irons_spellbooks:arcane_essence",
+      "count": 32
+    },
+    {
+      "item": "irons_spellbooks:cinder_essence",
+      "count": 16
+    },
+    {
+      "item": "irons_spellbooks:divine_soulshard",
+      "count": 2
+    }
+  ],
+  "data_per_kill": [
+    128,
+    512,
+    1024,
+    2048
+  ],
+  "tier_data": [
+    128,
+    1024,
+    4096,
+    16384
+  ]
+}

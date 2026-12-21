@@ -1,0 +1,25 @@
+{
+	misc: {
+		trashcan: {
+			enabled: false
+		}
+	}
+	teleportation: {
+		blacklists: {
+			# Dimensions players aren't permitted to run teleport commands in.
+			from: [ ]
+			
+			# Dimensions players aren't permitted to teleport into.
+			to: [ ]
+		}
+		rtp: {
+			# Blacklisted dimension ID's for /rtp (player must not be in any of these dimensions)
+			dimension_blacklist: [
+				"ae2:spatial_storage"
+				"irons_spellbooks:pocket_dimension"
+				"compactmachines:compact_world"
+				"bloodmagic:dungeon"
+			]
+		}
+	}
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "alexscaves:darkened_apple"
+    },
+    {
+      "item": "terramity:black_matter"
+    },
+    {
+      "item": "terramity:black_matter"
+    },
+    {
+      "item": "armageddon_mod:shadow_fragment"
+    },
+    {
+      "item": "armageddon_mod:shadow_fragment"
+    }
+  ],
+  "result": {
+    "item": "enigmaticlegacy:forbidden_fruit",
+    "count": 2
+  }
+}

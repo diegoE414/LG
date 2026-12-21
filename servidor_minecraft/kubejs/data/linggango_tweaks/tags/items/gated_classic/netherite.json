@@ -1,0 +1,397 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "ae2:64k_crafting_storage",
+      "required": false
+    },
+    {
+      "id": "ae2:cell_component_64k",
+      "required": false
+    },
+    {
+      "id": "ae2:condenser",
+      "required": false
+    },
+    {
+      "id": "ae2:fluid_storage_cell_64k",
+      "required": false
+    },
+    {
+      "id": "ae2:item_storage_cell_64k",
+      "required": false
+    },
+    {
+      "id": "ae2:portable_fluid_cell_64k",
+      "required": false
+    },
+    {
+      "id": "ae2:portable_item_cell_64k",
+      "required": false
+    },
+    {
+      "id": "ae2:quantum_link",
+      "required": false
+    },
+    {
+      "id": "ae2:quantum_ring",
+      "required": false
+    },
+    {
+      "id": "ae2:spatial_anchor",
+      "required": false
+    },
+    {
+      "id": "ae2:spatial_io_port",
+      "required": false
+    },
+    {
+      "id": "ae2:spatial_pylon",
+      "required": false
+    },
+    {
+      "id": "ae2insertexportcard:export_card",
+      "required": false
+    },
+    {
+      "id": "ae2insertexportcard:insert_card",
+      "required": false
+    },
+    {
+      "id": "ae2things:disk_drive_16k",
+      "required": false
+    },
+    {
+      "id": "ae2things:disk_drive_1k",
+      "required": false
+    },
+    {
+      "id": "ae2things:disk_drive_4k",
+      "required": false
+    },
+    {
+      "id": "ae2things:disk_drive_64k",
+      "required": false
+    },
+    {
+      "id": "ae2things:disk_housing",
+      "required": false
+    },
+    {
+      "id": "ae2wtlib:quantum_bridge_card",
+      "required": false
+    },
+    {
+      "id": "appflux:core_16k",
+      "required": false
+    },
+    {
+      "id": "appflux:core_16m",
+      "required": false
+    },
+    {
+      "id": "appflux:core_1k",
+      "required": false
+    },
+    {
+      "id": "appflux:core_1m",
+      "required": false
+    },
+    {
+      "id": "appflux:core_256k",
+      "required": false
+    },
+    {
+      "id": "appflux:core_256m",
+      "required": false
+    },
+    {
+      "id": "appflux:core_4k",
+      "required": false
+    },
+    {
+      "id": "appflux:core_4m",
+      "required": false
+    },
+    {
+      "id": "appflux:core_64k",
+      "required": false
+    },
+    {
+      "id": "appflux:core_64m",
+      "required": false
+    },
+    {
+      "id": "appflux:fe_16k_cell",
+      "required": false
+    },
+    {
+      "id": "appflux:fe_16k_portable_cell",
+      "required": false
+    },
+    {
+      "id": "appflux:fe_16m_cell",
+      "required": false
+    },
+    {
+      "id": "appflux:fe_16m_portable_cell",
+      "required": false
+    },
+    {
+      "id": "appflux:fe_1k_cell",
+      "required": false
+    },
+    {
+      "id": "appflux:fe_1k_portable_cell",
+      "required": false
+    },
+    {
+      "id": "appflux:fe_1m_cell",
+      "required": false
+    },
+    {
+      "id": "appflux:fe_1m_portable_cell",
+      "required": false
+    },
+    {
+      "id": "appflux:fe_256k_cell",
+      "required": false
+    },
+    {
+      "id": "appflux:fe_256k_portable_cell",
+      "required": false
+    },
+    {
+      "id": "appflux:fe_256m_cell",
+      "required": false
+    },
+    {
+      "id": "appflux:fe_256m_portable_cell",
+      "required": false
+    },
+    {
+      "id": "appflux:fe_4k_cell",
+      "required": false
+    },
+    {
+      "id": "appflux:fe_4k_portable_cell",
+      "required": false
+    },
+    {
+      "id": "appflux:fe_4m_cell",
+      "required": false
+    },
+    {
+      "id": "appflux:fe_4m_portable_cell",
+      "required": false
+    },
+    {
+      "id": "appflux:fe_64k_cell",
+      "required": false
+    },
+    {
+      "id": "appflux:fe_64k_portable_cell",
+      "required": false
+    },
+    {
+      "id": "appflux:fe_64m_cell",
+      "required": false
+    },
+    {
+      "id": "appflux:fe_64m_portable_cell",
+      "required": false
+    },
+    {
+      "id": "appflux:flux_accessor",
+      "required": false
+    },
+    {
+      "id": "appflux:induction_card",
+      "required": false
+    },
+    {
+      "id": "appflux:part_flux_accessor",
+      "required": false
+    },
+    {
+      "id": "appmek:chemical_storage_cell_64k",
+      "required": false
+    },
+    {
+      "id": "appmek:portable_chemical_storage_cell_64k",
+      "required": false
+    },
+    {
+      "id": "arseng:cable_source_acceptor",
+      "required": false
+    },
+    {
+      "id": "arseng:me_source_jar",
+      "required": false
+    },
+    {
+      "id": "arseng:portable_source_cell_16k",
+      "required": false
+    },
+    {
+      "id": "arseng:portable_source_cell_1k",
+      "required": false
+    },
+    {
+      "id": "arseng:portable_source_cell_4k",
+      "required": false
+    },
+    {
+      "id": "arseng:portable_source_cell_64k",
+      "required": false
+    },
+    {
+      "id": "arseng:source_acceptor",
+      "required": false
+    },
+    {
+      "id": "arseng:source_storage_cell_16k",
+      "required": false
+    },
+    {
+      "id": "arseng:source_storage_cell_1k",
+      "required": false
+    },
+    {
+      "id": "arseng:source_storage_cell_4k",
+      "required": false
+    },
+    {
+      "id": "arseng:source_storage_cell_64k",
+      "required": false
+    },
+    {
+      "id": "expatternprovider:active_formation_plane",
+      "required": false
+    },
+    {
+      "id": "expatternprovider:caner",
+      "required": false
+    },
+    {
+      "id": "expatternprovider:crystal_fixer",
+      "required": false
+    },
+    {
+      "id": "expatternprovider:drive_upgrade",
+      "required": false
+    },
+    {
+      "id": "expatternprovider:ex_crafting_terminal",
+      "required": false
+    },
+    {
+      "id": "expatternprovider:ex_drive",
+      "required": false
+    },
+    {
+      "id": "expatternprovider:ex_export_bus_part",
+      "required": false
+    },
+    {
+      "id": "expatternprovider:ex_import_bus_part",
+      "required": false
+    },
+    {
+      "id": "expatternprovider:ex_interface",
+      "required": false
+    },
+    {
+      "id": "expatternprovider:ex_interface_part",
+      "required": false
+    },
+    {
+      "id": "expatternprovider:ex_io_port",
+      "required": false
+    },
+    {
+      "id": "expatternprovider:ex_pattern_access_part",
+      "required": false
+    },
+    {
+      "id": "expatternprovider:ex_pattern_provider",
+      "required": false
+    },
+    {
+      "id": "expatternprovider:ex_pattern_provider_part",
+      "required": false
+    },
+    {
+      "id": "expatternprovider:infinity_cell",
+      "required": false
+    },
+    {
+      "id": "expatternprovider:ingredient_buffer",
+      "required": false
+    },
+    {
+      "id": "expatternprovider:interface_upgrade",
+      "required": false
+    },
+    {
+      "id": "expatternprovider:io_bus_upgrade",
+      "required": false
+    },
+    {
+      "id": "expatternprovider:me_packing_tape",
+      "required": false
+    },
+    {
+      "id": "expatternprovider:mod_export_bus",
+      "required": false
+    },
+    {
+      "id": "expatternprovider:mod_storage_bus",
+      "required": false
+    },
+    {
+      "id": "expatternprovider:pattern_modifier",
+      "required": false
+    },
+    {
+      "id": "expatternprovider:pattern_provider_upgrade",
+      "required": false
+    },
+    {
+      "id": "expatternprovider:pattern_terminal_upgrade",
+      "required": false
+    },
+    {
+      "id": "expatternprovider:precise_export_bus",
+      "required": false
+    },
+    {
+      "id": "expatternprovider:precise_storage_bus",
+      "required": false
+    },
+    {
+      "id": "expatternprovider:tag_export_bus",
+      "required": false
+    },
+    {
+      "id": "expatternprovider:tag_storage_bus",
+      "required": false
+    },
+    {
+      "id": "expatternprovider:threshold_export_bus",
+      "required": false
+    },
+    {
+      "id": "expatternprovider:threshold_level_emitter",
+      "required": false
+    },
+    {
+      "id": "expatternprovider:wireless_connect",
+      "required": false
+    },
+    {
+      "id": "expatternprovider:wireless_tool",
+      "required": false
+    }
+  ]
+}

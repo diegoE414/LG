@@ -1,0 +1,108 @@
+{
+  "replace": true,
+  "values": [
+    {
+      "id": "iceandfire:ice_dragon",
+      "required": false
+    },
+    {
+      "id": "iceandfire:fire_dragon",
+      "required": false
+    },
+    {
+      "id": "iceandfire:lightning_dragon",
+      "required": false
+    },
+    {
+      "id": "iceandfire:deathworm",
+      "required": false
+    },
+    {
+      "id": "iceandfire:sea_serpent",
+      "required": false
+    },
+    {
+      "id": "alexscaves:hullbreaker",
+      "required": false
+    },
+    {
+      "id": "alexscaves:vallumraptor",
+      "required": false
+    },
+    {
+      "id": "alexscaves:grottoceratops",
+      "required": false
+    },
+    {
+      "id": "alexscaves:relicheirus",
+      "required": false
+    },
+    {
+      "id": "alexscaves:subterranodon",
+      "required": false
+    },
+    {
+      "id": "alexscaves:tremorsaurus",
+      "required": false
+    },
+    {
+      "id": "bosses_of_mass_destruction:lich",
+      "required": false
+    },
+    {
+      "id": "bosses_of_mass_destruction:gauntlet",
+      "required": false
+    },
+    {
+      "id": "bosses_of_mass_destruction:obsidilith",
+      "required": false
+    },
+    {
+      "id": "bosses_of_mass_destruction:void_blossom",
+      "required": false
+    },
+    {
+      "id": "mutantmonsters:spider_pig",
+      "required": false
+    },
+    {
+      "id": "terramity:royal_gnome",
+      "required": false
+    },
+    {
+      "id": "saintsdragons:atroxiia",
+      "required": false
+    },
+    {
+      "id": "saintsdragons:cindervane",
+      "required": false
+    },
+    {
+      "id": "saintsdragons:ignivorus",
+      "required": false
+    },
+    {
+      "id": "saintsdragons:nulljaw",
+      "required": false
+    },
+    {
+      "id": "saintsdragons:raevyx",
+      "required": false
+    },
+    {
+      "id": "saintsdragons:stegonaut",
+      "required": false
+    },
+    {
+      "id": "saintsdragons:varasuchus",
+      "required": false
+    },
+    {
+      "id": "saintsdragons:volitans",
+      "required": false
+    }
+  ],
+  "remove": [
+    "dummmmmmy:target_dummy"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "RRR",
+    "RRR",
+    "RRR"
+  ],
+  "key": {
+    "R": {
+      "item": "linggango_tweaks:hostile_remnant"
+    }
+  },
+  "result": {
+    "item": "linggango_tweaks:hostile_core"
+  }
+}

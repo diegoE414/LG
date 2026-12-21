@@ -1,0 +1,35 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "linggango_integration:coal_blocks"
+    },
+    {
+      "tag": "linggango_integration:coal_blocks"
+    },
+    {
+      "tag": "linggango_integration:coal_blocks"
+    },
+    {
+      "tag": "linggango_integration:coal_blocks"
+    },
+    {
+      "tag": "linggango_integration:coal_blocks"
+    },
+    {
+      "tag": "linggango_integration:coal_blocks"
+    },
+    {
+      "tag": "linggango_integration:coal_blocks"
+    },
+    {
+      "tag": "linggango_integration:coal_blocks"
+    }
+  ],
+  "results": [
+    {
+      "item": "minecraft:diamond"
+    }
+  ],
+  "heatRequirement": "heated"
+}

@@ -1,0 +1,48 @@
+{
+  "name": "Gambler",
+  "description": "Will fortune favor you?",
+  "icon": "minecraft:gold_nugget",
+  "color": "#FFAA22",
+  "order": 170,
+  "growth": 0.06,
+  "stats": [
+    "&a+3 Luck",
+    "&a10% chance to deal 2.5x damage, +1% per Luck up to 25%",
+    "&a5% chance on hit to Poison, Wither, Weaken, Slow or Blind for 5s",
+    "&c5% chance to take 2x damage, -0.5% per Luck down to 1%"
+  ],
+  "attributes": [
+    "minecraft:generic.luck=3.0:addition"
+  ],
+  "main_hand": "enigmaticdice:enigmatic_die=5",
+  "commands": [
+    "scale set pehkui:height 1.0 %player%",
+    "scale set pehkui:width 1.0 %player%",
+    "scale persist set true %player%"
+  ],
+  "skill": {
+    "id": "linggango_tweaks:roll_the_dice",
+    "name": "Roll the Dice",
+    "icon": "minecraft:gold_nugget",
+    "cooldown": "3m",
+    "description": "Rolls one of six: repair 25% of your gear, +25% damage with Strength II for 30s, Resistance II, Invisibility, Speed III with Jump Boost II, or heal 25% of your max health with Regeneration III. 1 in 10 rolls is a jackpot and gives all six, +2% per Luck up to 40%."
+  },
+  "passives": [
+    {
+      "id": "linggango_tweaks:loaded_dice",
+      "name": "Loaded Dice",
+      "icon": "minecraft:rabbit_foot",
+      "description": "Harmful effects have a 25% chance to miss you. Every second there is a 5% chance one of your beneficial effects goes up a level, up to V."
+    },
+    {
+      "id": "linggango_tweaks:attunement",
+      "name": "Attuned: Wild",
+      "icon": "minecraft:amethyst_shard",
+      "description": "Each hit also counts as a random element at half strength: +12% against mobs weak to it, +25% when boosted, never resisted.",
+      "params": {
+        "kind": "random",
+        "strength": 0.5
+      }
+    }
+  ]
+}

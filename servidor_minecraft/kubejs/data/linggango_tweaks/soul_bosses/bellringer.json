@@ -1,0 +1,13 @@
+{
+  "tier": "gold",
+  "color": "9FE6E0",
+  "soul": "meetyourfight:bellringer",
+  "entities": {
+    "meetyourfight:bellringer": {
+      "health": 550,
+      "armor": 15,
+      "damage": 1.071,
+      "drops": true
+    }
+  }
+}

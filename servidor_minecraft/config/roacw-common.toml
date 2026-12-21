@@ -1,0 +1,26 @@
+
+["Auric Tesla Armor Abilities"]
+	#Enables/disables Dimensional Drive Dash.
+	enableAuricTeslaDash = true
+	#Enables/disables Auric Tesla Revive.
+	enableAuricRevive = true
+
+["Mars Armor Abilities"]
+	#Enables/disables Mars Creative Flight.
+	enableMarsFlight = true
+	#Enables/disables Mars Arsenal.
+	enableMarsCannons = true
+
+["Earthen Paladin Armor Abilities"]
+	#Enables/disables Earthen Paladin Armor Pulse.
+	enableEarthenPaladinPulse = true
+
+["Plaguebringer Armor Abilities"]
+	#Enables/disables Plaguebringer Jet Boost.
+	enablePlaguebringerJetBoost = true
+
+["Flight Wings"]
+	#What flight wings do once wing time runs out. GLIDE glides like an elytra. SLOW_FALL slows your fall while you hold jump. NONE does nothing.
+	#Allowed Values: GLIDE, SLOW_FALL, NONE
+	wingsFallMode = "GLIDE"
+

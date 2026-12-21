@@ -1,0 +1,13 @@
+{
+  "tier": "elvenite",
+  "color": "9FB8FF",
+  "soul": "soulsweapons:moonknight",
+  "entities": {
+    "soulsweapons:moonknight": {
+      "health": 1700,
+      "armor": 34,
+      "damage": 2.0,
+      "drops": true
+    }
+  }
+}

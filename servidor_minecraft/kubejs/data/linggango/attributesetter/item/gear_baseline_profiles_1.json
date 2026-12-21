@@ -1,0 +1,1130 @@
+{
+  "armageddon_mod:bloody_armor_boots": [
+    {
+      "attribute": "brutality:lifesteal",
+      "value": 0.0308,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:healing_received",
+      "value": 0.066,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 4.62,
+      "operation": "ADDITION"
+    }
+  ],
+  "armageddon_mod:bloody_armor_leggings": [
+    {
+      "attribute": "brutality:lifesteal",
+      "value": 0.0308,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:healing_received",
+      "value": 0.066,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 4.62,
+      "operation": "ADDITION"
+    }
+  ],
+  "armageddon_mod:bloody_armor_helmet": [
+    {
+      "attribute": "brutality:lifesteal",
+      "value": 0.0308,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:healing_received",
+      "value": 0.066,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 4.62,
+      "operation": "ADDITION"
+    }
+  ],
+  "armageddon_mod:bloody_armor_chestplate": [
+    {
+      "attribute": "brutality:lifesteal",
+      "value": 0.0308,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:healing_received",
+      "value": 0.066,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 4.62,
+      "operation": "ADDITION"
+    }
+  ],
+  "armageddon_mod:elvenite_armor_chestplate": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 5.4,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.0788,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.0563,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:elvenite_armor_helmet": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 5.4,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.0788,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.0563,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:elvenite_armor_boots": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 5.4,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.0788,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.0563,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:elvenite_armor_leggings": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 5.4,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.0788,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.0563,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:gilded_armor_leggings": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.0173,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:critical_strike_chance",
+      "value": 0.0096,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.0115,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:gilded_armor_helmet": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.0173,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:critical_strike_chance",
+      "value": 0.0096,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.0115,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:gilded_armor_boots": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.0173,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:critical_strike_chance",
+      "value": 0.0096,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.0115,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:gilded_armor_chestplate": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.0173,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:critical_strike_chance",
+      "value": 0.0096,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.0115,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:helionite_armor_boots": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 1.2,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.0175,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.0125,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:helionite_armor_chestplate": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 1.2,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.0175,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.0125,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:helionite_armor_leggings": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 1.2,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.0175,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.0125,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:helionite_armor_helmet": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 1.2,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.0175,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.0125,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:voiderite_armor_chestplate": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.0938,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 3.375,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:lifesteal",
+      "value": 0.015,
+      "operation": "ADDITION"
+    }
+  ],
+  "armageddon_mod:voiderite_armor_helmet": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.0938,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 3.375,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:lifesteal",
+      "value": 0.015,
+      "operation": "ADDITION"
+    }
+  ],
+  "armageddon_mod:voiderite_armor_leggings": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.0938,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 3.375,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:lifesteal",
+      "value": 0.015,
+      "operation": "ADDITION"
+    }
+  ],
+  "armageddon_mod:voiderite_armor_boots": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.0938,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 3.375,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:lifesteal",
+      "value": 0.015,
+      "operation": "ADDITION"
+    }
+  ],
+  "block_factorys_bosses:dragon_bones_chestplate": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 5.6,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.0817,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.0583,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "block_factorys_bosses:dragon_bones_boots": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 5.6,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.0817,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.0583,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "block_factorys_bosses:dragon_bones_leggings": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 5.6,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.0817,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.0583,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "celestial_core:sakura_leggings": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.0158,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:critical_strike_chance",
+      "value": 0.0087,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.0105,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "celestial_core:sakura_chestplate": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.0158,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:critical_strike_chance",
+      "value": 0.0087,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.0105,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "celestial_core:sakura_helmet": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.0158,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:critical_strike_chance",
+      "value": 0.0087,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.0105,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "celestial_core:sakura_boots": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.0158,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:critical_strike_chance",
+      "value": 0.0087,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.0105,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "composite_material:amethyst_chestplate": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.0135,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:critical_strike_chance",
+      "value": 0.0075,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.009,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "composite_material:amethyst_leggings": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.0135,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:critical_strike_chance",
+      "value": 0.0075,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.009,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "composite_material:amethyst_helmet": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.0135,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:critical_strike_chance",
+      "value": 0.0075,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.009,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "composite_material:amethyst_boots": [
+    {
+      "attribute": "brutality:critical_strike_damage",
+      "value": 0.0135,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:critical_strike_chance",
+      "value": 0.0075,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.009,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "deeperdarker:warden_helmet": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 1.78,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.026,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.0185,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "deeperdarker:warden_boots": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 1.78,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.026,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.0185,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "deeperdarker:warden_leggings": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 1.78,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.026,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.0185,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "deeperdarker:warden_chestplate": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 1.78,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.026,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.0185,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "enigmaticlegacy:etherium_leggings": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 1.96,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.0286,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.0204,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "enigmaticlegacy:etherium_chestplate": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 1.96,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.0286,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.0204,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "enigmaticlegacy:etherium_boots": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 1.96,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.0286,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.0204,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "enigmaticlegacy:etherium_helmet": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 1.96,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.0286,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.0204,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "goety:cursed_paladin_leggings": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 1.07,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.0156,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.0111,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "goety:cursed_paladin_chestplate": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 1.07,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.0156,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.0111,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "goety:cursed_paladin_boots": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 1.07,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.0156,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.0111,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "goety:cursed_paladin_helmet": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 1.07,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.0156,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.0111,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "goety_revelation:apocalyptium_helmet": [
+    {
+      "attribute": "irons_spellbooks:spell_power",
+      "value": 0.0185,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:cooldown_reduction",
+      "value": 0.0056,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:casting_movespeed",
+      "value": 0.0067,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:max_mana",
+      "value": 80.0,
+      "operation": "ADDITION"
+    }
+  ],
+  "goety_revelation:apocalyptium_leggings": [
+    {
+      "attribute": "irons_spellbooks:spell_power",
+      "value": 0.0185,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:cooldown_reduction",
+      "value": 0.0056,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:casting_movespeed",
+      "value": 0.0067,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:max_mana",
+      "value": 80.0,
+      "operation": "ADDITION"
+    }
+  ],
+  "goety_revelation:apocalyptium_boots": [
+    {
+      "attribute": "irons_spellbooks:spell_power",
+      "value": 0.0185,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:cooldown_reduction",
+      "value": 0.0056,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:casting_movespeed",
+      "value": 0.0067,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:max_mana",
+      "value": 80.0,
+      "operation": "ADDITION"
+    }
+  ],
+  "goety_revelation:apocalyptium_chestplate": [
+    {
+      "attribute": "irons_spellbooks:spell_power",
+      "value": 0.0185,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:cooldown_reduction",
+      "value": 0.0056,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:casting_movespeed",
+      "value": 0.0067,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:max_mana",
+      "value": 80.0,
+      "operation": "ADDITION"
+    }
+  ],
+  "goety_revelation:spectre_chestplate": [
+    {
+      "attribute": "irons_spellbooks:eldritch_spell_power",
+      "value": 0.1375,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:cooldown_reduction",
+      "value": 0.0417,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:casting_movespeed",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:max_mana",
+      "value": 50.0,
+      "operation": "ADDITION"
+    }
+  ],
+  "goety_revelation:spectre_boots": [
+    {
+      "attribute": "irons_spellbooks:eldritch_spell_power",
+      "value": 0.1375,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:cooldown_reduction",
+      "value": 0.0417,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:casting_movespeed",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:max_mana",
+      "value": 50.0,
+      "operation": "ADDITION"
+    }
+  ],
+  "goety_revelation:spectre_leggings": [
+    {
+      "attribute": "irons_spellbooks:eldritch_spell_power",
+      "value": 0.1375,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:cooldown_reduction",
+      "value": 0.0417,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:casting_movespeed",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:max_mana",
+      "value": 50.0,
+      "operation": "ADDITION"
+    }
+  ],
+  "goety_revelation:spectre_helmet": [
+    {
+      "attribute": "irons_spellbooks:eldritch_spell_power",
+      "value": 0.1375,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:cooldown_reduction",
+      "value": 0.0417,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:casting_movespeed",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:max_mana",
+      "value": 50.0,
+      "operation": "ADDITION"
+    }
+  ],
+  "goety_revelation:spider_leggings": [
+    {
+      "attribute": "brutality:lifesteal",
+      "value": 0.035,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:healing_received",
+      "value": 0.075,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 5.25,
+      "operation": "ADDITION"
+    }
+  ],
+  "goety_revelation:spider_helmet": [
+    {
+      "attribute": "brutality:lifesteal",
+      "value": 0.035,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:healing_received",
+      "value": 0.075,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 5.25,
+      "operation": "ADDITION"
+    }
+  ],
+  "goety_revelation:spider_boots": [
+    {
+      "attribute": "brutality:lifesteal",
+      "value": 0.035,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:healing_received",
+      "value": 0.075,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 5.25,
+      "operation": "ADDITION"
+    }
+  ],
+  "goety_revelation:spider_chestplate": [
+    {
+      "attribute": "brutality:lifesteal",
+      "value": 0.035,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:healing_received",
+      "value": 0.075,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 5.25,
+      "operation": "ADDITION"
+    }
+  ],
+  "immersive_armors:heavy_boots": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 1.2,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.0175,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.0125,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "immersive_armors:heavy_helmet": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 1.2,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.0175,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.0125,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "immersive_armors:heavy_leggings": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 1.2,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.0175,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.0125,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "immersive_armors:heavy_chestplate": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 1.2,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.0175,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.0125,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "immersive_armors:steampunk_chestplate": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.0262,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.0225,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.0262,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "immersive_armors:steampunk_helmet": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.0262,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.0225,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.0262,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "immersive_armors:steampunk_boots": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.0262,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.0225,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.0262,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "immersive_armors:steampunk_leggings": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.0262,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.0225,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.0262,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "immersive_armors:warrior_helmet": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 1.2,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.0175,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.0125,
+      "operation": "MULTIPLY_BASE"
+    }
+  ]
+}

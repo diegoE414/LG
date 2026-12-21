@@ -1,0 +1,66 @@
+{
+  "entity": "armageddon_mod:sanghor_lord_of_blood",
+  "name": "Sanghor, Lord of Blood",
+  "tier": 8,
+  "aliases": [
+    "armageddon_mod:sanghor_lord_of_bloodp_2",
+    "armageddon_mod:blood_orb",
+    "armageddon_mod:bloody_slash_entity"
+  ],
+  "final": "armageddon_mod:sanghor_lord_of_bloodp_2",
+  "phases": [
+    {
+      "name": "Weak spots",
+      "tips": [
+        "Weak to Holy and Fire, resists Blood and Nature.",
+        "Blood Orb: weak to Holy, resists Blood.",
+        "A weakness takes 25 percent more, a resistance 25 percent less. The right weather or place makes it 50."
+      ]
+    },
+    {
+      "name": "First phase",
+      "tips": [
+        "Blood Orbs float around it and root anyone who touches them. Never walk through an orb, it hits you while you stand there.",
+        "Its swings reach 6 to 9 blocks, far more than they look, and many of them stun. Fight at 10 blocks and step in right after a swing.",
+        "It blinds and slows you before a two-hit combo. When your screen goes dark, walk backwards and hold the parry.",
+        "The three-hit spin grows each hit, out to 8 blocks. Run on the first."
+      ]
+    },
+    {
+      "name": "Second phase",
+      "tips": [
+        "It dies and stands back up, hits harder, and every hit now adds Hemorrhage: it bleeds you, strips absorption and regeneration, and turns resistance into weakness. Use instant healing, not regeneration.",
+        "It throws Bloody Slashes that fly straight. Dash sideways or parry them.",
+        "The long charge: it stands still for six seconds, then slams everything within 13 blocks with a stun. When it goes still for that long, get 15 blocks away.",
+        "More Blood Orbs. Same rule, never touch one."
+      ]
+    },
+    {
+      "name": "Parry and dodge",
+      "tips": [
+        "Parry (F) cancels a hit and everything it would put on you, but a boss never staggers from it. Parry to survive, not to punish.",
+        "A red ring is a heavy hit: it cannot be parried, dash or roll (R) through it. A blue ring is the opposite: rolling fails, parry it.",
+        "Nothing it does directly takes more than half your health in one hit. That first hit is your warning to get out.",
+        "The aura is magic through armour: only a Severance-rank parry catches it, but a roll's invulnerable ticks skip a pulse."
+      ]
+    },
+    {
+      "name": "Hostility traits",
+      "tips": [
+        "Hostility level 300: +150% health and +180% damage over its base. Once your own level passes 150 it climbs with you, and every death drops your level by a third.",
+        "Killer Aura: about 40 magic damage through armour to anyone within 7 blocks, every 4 seconds, and each pulse applies its on-hit traits. Do not stand and trade at close range.",
+        "The Blood Orbs regenerate, reflect a tenth of what you hit them with and drain a buff on touch. Do not fight the orbs, walk around them.",
+        "Drain: each hit strips one of your buffs, stretches your debuffs, and hits 8% harder for every debuff on you. Cleanse before you re-engage.",
+        "Regenerating III: 3% of its health back every second. A Cursed Blade or an Arrow of Cursed stops it. Reflect III: 15% of your melee damage comes back at you.",
+        "Second phase adds Dispell: spells are squashed to a fraction, and its hits ignore Protection and Resistance and switch off an enchantment on one piece for 7 seconds.",
+        "Reprint: it copies your enchantments and hits harder for every enchantment level you wear."
+      ]
+    },
+    {
+      "name": "Not recommended",
+      "tips": [
+        "Poison, wither, weakness, bleeding, Hemorrhage and thrown potions do nothing. Neither do fire, lightning, explosions or anvils."
+      ]
+    }
+  ]
+}

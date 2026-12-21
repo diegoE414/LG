@@ -1,0 +1,26 @@
+{
+  "type": "industrialforegoing:dissolution_chamber",
+  "input": [
+    {
+      "tag": "forge:gunpowder"
+    },
+    {
+      "tag": "forge:gems/amethyst"
+    },
+    {
+      "tag": "forge:ender_pearls"
+    },
+    {
+      "tag": "forge:dusts/redstone"
+    },
+    {
+      "tag": "forge:dusts/glowstone"
+    }
+  ],
+  "inputFluid": "{Amount:250,FluidName:\"industrialforegoing:latex\"}",
+  "output": {
+    "count": 2,
+    "item": "goety:mystic_core"
+  },
+  "processingTime": 200
+}

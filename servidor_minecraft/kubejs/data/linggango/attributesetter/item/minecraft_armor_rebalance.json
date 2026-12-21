@@ -1,0 +1,385 @@
+{
+  "minecraft:chainmail_helmet": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 1.0,
+      "operation": "ADDITION"
+    }
+  ],
+  "minecraft:chainmail_chestplate": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 1.0,
+      "operation": "ADDITION"
+    }
+  ],
+  "minecraft:chainmail_leggings": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 1.0,
+      "operation": "ADDITION"
+    }
+  ],
+  "minecraft:chainmail_boots": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 1.0,
+      "operation": "ADDITION"
+    }
+  ],
+  "minecraft:leather_helmet": [
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.01,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:arrow_damage",
+      "value": 0.01,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:dodge_chance",
+      "value": 0.01,
+      "operation": "ADDITION"
+    }
+  ],
+  "minecraft:leather_chestplate": [
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.03,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:arrow_damage",
+      "value": 0.03,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "minecraft:leather_leggings": [
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.03,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:arrow_damage",
+      "value": 0.03,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "minecraft:leather_boots": [
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.01,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:arrow_damage",
+      "value": 0.01,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:dodge_chance",
+      "value": 0.02,
+      "operation": "ADDITION"
+    }
+  ],
+  "minecraft:iron_helmet": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 2.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.armor",
+      "value": 1.0,
+      "operation": "ADDITION"
+    }
+  ],
+  "minecraft:iron_chestplate": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 2.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:damage_taken",
+      "value": -0.02,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "minecraft:iron_leggings": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 2.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:damage_taken",
+      "value": -0.02,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "minecraft:iron_boots": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 2.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.armor",
+      "value": 1.0,
+      "operation": "ADDITION"
+    }
+  ],
+  "minecraft:golden_helmet": [
+    {
+      "attribute": "minecraft:generic.luck",
+      "value": 2.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 2.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:crit_chance",
+      "value": 0.02,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:mining_speed",
+      "value": 0.02,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "minecraft:golden_chestplate": [
+    {
+      "attribute": "minecraft:generic.luck",
+      "value": 2.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 2.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:crit_chance",
+      "value": 0.02,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:mining_speed",
+      "value": 0.02,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "minecraft:golden_leggings": [
+    {
+      "attribute": "minecraft:generic.luck",
+      "value": 2.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 2.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:crit_chance",
+      "value": 0.02,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:mining_speed",
+      "value": 0.02,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "minecraft:golden_boots": [
+    {
+      "attribute": "minecraft:generic.luck",
+      "value": 2.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 2.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:crit_chance",
+      "value": 0.02,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:mining_speed",
+      "value": 0.02,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "notenoughemeralds:emerald_helmet": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 2.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.01,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "notenoughemeralds:emerald_chestplate": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 4.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.02,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "notenoughemeralds:emerald_leggings": [
+    {
+      "attribute": "brutality:damage_taken",
+      "value": -0.03,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:dodge_chance",
+      "value": 0.05,
+      "operation": "ADDITION"
+    }
+  ],
+  "notenoughemeralds:emerald_boots": [
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:crit_damage",
+      "value": 0.03,
+      "operation": "ADDITION"
+    }
+  ],
+  "minecraft:diamond_helmet": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 4.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:damage_taken",
+      "value": -0.02,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 2.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.03,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "minecraft:diamond_chestplate": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 2.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:damage_taken",
+      "value": -0.03,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "linggango_tweaks:roll_count",
+      "value": 1.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "irons_spellbooks:spell_power",
+      "value": 0.03,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:cast_time_reduction",
+      "value": 0.03,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:mana_regen",
+      "value": 0.03,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "minecraft:diamond_leggings": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 4.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:arrow_damage",
+      "value": 0.05,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "too_many_bows:bow_draw_speed",
+      "value": 0.03,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "minecraft:diamond_boots": [
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:dodge_chance",
+      "value": 0.05,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:crit_damage",
+      "value": 0.05,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:crit_chance",
+      "value": 0.05,
+      "operation": "ADDITION"
+    }
+  ]
+}

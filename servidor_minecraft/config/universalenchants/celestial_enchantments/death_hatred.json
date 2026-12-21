@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 2,
+  "items": [
+    "$minecraft:armor_chest"
+  ],
+  "incompatible": [
+    "celestial_enchantments:parting_wish",
+    "celestial_enchantments:death_pact"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "sabbath_engine_energy",
+  "name": "Sabbath Engine Energy Port",
+  "controllerIds": [
+    "linggango_tweaks:sabbath_engine"
+  ],
+  "type": "linggango_tweaks:energy",
+  "config": {
+    "capacity": 200000,
+    "maxReceive": 5000,
+    "maxExtract": 5000
+  }
+}

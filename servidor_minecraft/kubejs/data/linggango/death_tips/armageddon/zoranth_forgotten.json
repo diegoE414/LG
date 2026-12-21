@@ -1,0 +1,48 @@
+{
+  "entity": "armageddon_mod:zoranththe_forgotten_one",
+  "name": "Zoranth, the Forgotten One",
+  "tier": 5,
+  "phases": [
+    {
+      "name": "Weak spots",
+      "tips": [
+        "Weak to Frost and Holy, resists Fire and Dark.",
+        "A weakness takes 25 percent more, a resistance 25 percent less. The right weather or place makes it 50."
+      ]
+    },
+    {
+      "name": "How it fights",
+      "tips": [
+        "Most hits wither you for five seconds on top of the damage. Carry milk or honey and use it the moment you are withered.",
+        "It freezes before each attack. Two of them launch you and set you on fire for ten seconds, so fire resistance changes this fight.",
+        "It lays a ring of fire around itself and a shockwave that grows from 5 to 7 blocks. When it kneels, dash outward, not sideways.",
+        "It calls two wither skeletons and two blazes. Blazes first, the skeletons can be walked away from.",
+        "It goes invisible for a few seconds now and then. Keep walking backwards, it comes to you."
+      ]
+    },
+    {
+      "name": "Parry and dodge",
+      "tips": [
+        "Parry (F) cancels a hit and everything it would put on you, but a boss never staggers from it. Parry to survive, not to punish.",
+        "A red ring is a heavy hit: it cannot be parried, dash or roll (R) through it. A blue ring is the opposite: rolling fails, parry it.",
+        "Nothing it does directly takes more than half your health in one hit. That first hit is your warning to get out."
+      ]
+    },
+    {
+      "name": "Hostility traits",
+      "tips": [
+        "Hostility level 150: +37% health and +75% damage over its base. Once your own level passes 75 it climbs with you, and every death drops your level by a third.",
+        "Withering II, Blinder and Soul Burning on every hit, and Soul Burning ignores fire resistance. One landed hit is a full debuff bar, so parry rather than tank.",
+        "Cursed: for 6 seconds after a hit you cannot heal at all. Heal before you step back in, never while it is on you.",
+        "Fiery: any hit you land on it sets you on fire for 5 seconds. Fire resistance covers that part.",
+        "Regenerating: it heals 1% of its health every second. Do not leave it alone to reset. A Cursed Blade or an Arrow of Cursed stops the healing."
+      ]
+    },
+    {
+      "name": "Not recommended",
+      "tips": [
+        "Wither and weakness are cleansed. Fire, explosions and wither skulls do nothing."
+      ]
+    }
+  ]
+}

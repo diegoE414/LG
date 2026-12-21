@@ -1,0 +1,345 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "ars_nouveau:shapers_focus",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:thread_shaper_focus",
+      "required": false
+    },
+    {
+      "id": "bloodmagic:reinforcedteleposerfocus",
+      "required": false
+    },
+    {
+      "id": "enigmaticlegacy:golem_heart",
+      "required": false
+    },
+    {
+      "id": "enigmaticlegacy:magnet_ring",
+      "required": false
+    },
+    {
+      "id": "goety:alarming_charm",
+      "required": false
+    },
+    {
+      "id": "goety:arrow_rain_focus",
+      "required": false
+    },
+    {
+      "id": "goety:banish_focus",
+      "required": false
+    },
+    {
+      "id": "goety:barricade_focus",
+      "required": false
+    },
+    {
+      "id": "goety:blackguard_focus",
+      "required": false
+    },
+    {
+      "id": "goety:blazing_focus",
+      "required": false
+    },
+    {
+      "id": "goety:blizzard_focus",
+      "required": false
+    },
+    {
+      "id": "goety:blossoming_focus",
+      "required": false
+    },
+    {
+      "id": "goety:bouncy_bubble_focus",
+      "required": false
+    },
+    {
+      "id": "goety:bulwark_focus",
+      "required": false
+    },
+    {
+      "id": "goety:carrion_focus",
+      "required": false
+    },
+    {
+      "id": "goety:corruption_focus",
+      "required": false
+    },
+    {
+      "id": "goety:cursed_cage",
+      "required": false
+    },
+    {
+      "id": "goety:dark_altar",
+      "required": false
+    },
+    {
+      "id": "goety:discharge_focus",
+      "required": false
+    },
+    {
+      "id": "goety:eerie_pickaxe",
+      "required": false
+    },
+    {
+      "id": "goety:end_walk_focus",
+      "required": false
+    },
+    {
+      "id": "goety:entangling_focus",
+      "required": false
+    },
+    {
+      "id": "goety:eruption_focus",
+      "required": false
+    },
+    {
+      "id": "goety:feast_focus",
+      "required": false
+    },
+    {
+      "id": "goety:feline_amulet",
+      "required": false
+    },
+    {
+      "id": "goety:fire_blast_focus",
+      "required": false
+    },
+    {
+      "id": "goety:flame_strike_focus",
+      "required": false
+    },
+    {
+      "id": "goety:frost_nova_focus",
+      "required": false
+    },
+    {
+      "id": "goety:frostborn_focus",
+      "required": false
+    },
+    {
+      "id": "goety:ghost_fire_focus",
+      "required": false
+    },
+    {
+      "id": "goety:grave_glove",
+      "required": false
+    },
+    {
+      "id": "goety:graverobber_shovel",
+      "required": false
+    },
+    {
+      "id": "goety:hail_focus",
+      "required": false
+    },
+    {
+      "id": "goety:haunted_broom",
+      "required": false
+    },
+    {
+      "id": "goety:haunted_jug",
+      "required": false
+    },
+    {
+      "id": "goety:haunted_mirror",
+      "required": false
+    },
+    {
+      "id": "goety:ice_storm_focus",
+      "required": false
+    },
+    {
+      "id": "goety:iceology_focus",
+      "required": false
+    },
+    {
+      "id": "goety:killing_focus",
+      "required": false
+    },
+    {
+      "id": "goety:lavaball_focus",
+      "required": false
+    },
+    {
+      "id": "goety:leeching_focus",
+      "required": false
+    },
+    {
+      "id": "goety:lightning_focus",
+      "required": false
+    },
+    {
+      "id": "goety:magic_bolt_focus",
+      "required": false
+    },
+    {
+      "id": "goety:necro_crown",
+      "required": false
+    },
+    {
+      "id": "goety:ominous_charm",
+      "required": false
+    },
+    {
+      "id": "goety:osseous_focus",
+      "required": false
+    },
+    {
+      "id": "goety:overgrowth_focus",
+      "required": false
+    },
+    {
+      "id": "goety:pedestal",
+      "required": false
+    },
+    {
+      "id": "goety:pendant_of_hunger",
+      "required": false
+    },
+    {
+      "id": "goety:phantasm_focus",
+      "required": false
+    },
+    {
+      "id": "goety:reaping_focus",
+      "required": false
+    },
+    {
+      "id": "goety:ring_of_force",
+      "required": false
+    },
+    {
+      "id": "goety:ring_of_the_dragon",
+      "required": false
+    },
+    {
+      "id": "goety:ring_of_the_forge",
+      "required": false
+    },
+    {
+      "id": "goety:ring_of_thirst",
+      "required": false
+    },
+    {
+      "id": "goety:ring_of_want",
+      "required": false
+    },
+    {
+      "id": "goety:ring_of_wrecking",
+      "required": false
+    },
+    {
+      "id": "goety:rotting_focus",
+      "required": false
+    },
+    {
+      "id": "goety:rupture_focus",
+      "required": false
+    },
+    {
+      "id": "goety:shockwave_focus",
+      "required": false
+    },
+    {
+      "id": "goety:shriek_obelisk",
+      "required": false
+    },
+    {
+      "id": "goety:skull_focus",
+      "required": false
+    },
+    {
+      "id": "goety:slimy_focus",
+      "required": false
+    },
+    {
+      "id": "goety:sonic_boom_focus",
+      "required": false
+    },
+    {
+      "id": "goety:soul_heal_focus",
+      "required": false
+    },
+    {
+      "id": "goety:spiteful_belt",
+      "required": false
+    },
+    {
+      "id": "goety:spooky_focus",
+      "required": false
+    },
+    {
+      "id": "goety:star_amulet",
+      "required": false
+    },
+    {
+      "id": "goety:stellar_focus",
+      "required": false
+    },
+    {
+      "id": "goety:sword_focus",
+      "required": false
+    },
+    {
+      "id": "goety:targeting_monocle",
+      "required": false
+    },
+    {
+      "id": "goety:temblor_clap_focus",
+      "required": false
+    },
+    {
+      "id": "goety:terminus_scroll",
+      "required": false
+    },
+    {
+      "id": "goety:thrash_glove",
+      "required": false
+    },
+    {
+      "id": "goety:totem_of_souls",
+      "required": false
+    },
+    {
+      "id": "goety:vanguard_focus",
+      "required": false
+    },
+    {
+      "id": "goety:vexing_focus",
+      "required": false
+    },
+    {
+      "id": "goety:weakening_focus",
+      "required": false
+    },
+    {
+      "id": "goety:whispering_focus",
+      "required": false
+    },
+    {
+      "id": "goety_cataclysm:cursed_cairn_focus",
+      "required": false
+    },
+    {
+      "id": "goety_cataclysm:cursed_grave_focus",
+      "required": false
+    },
+    {
+      "id": "goety_cataclysm:cursed_tomb_focus",
+      "required": false
+    },
+    {
+      "id": "goety_cataclysm:water_spear_focus",
+      "required": false
+    },
+    {
+      "id": "goety_revelation:ice_focus",
+      "required": false
+    }
+  ]
+}

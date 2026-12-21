@@ -1,0 +1,28 @@
+{
+  "type": "mekanism:reaction",
+  "duration": 200,
+  "energyRequired": 2000,
+  "itemInput": {
+    "amount": 3,
+    "ingredient": {
+      "item": "undergarden:utherium_crystal"
+    }
+  },
+  "fluidInput": {
+    "amount": 1000,
+    "tag": "minecraft:lava"
+  },
+  "gasInput": {
+    "amount": 100,
+    "gas": "mekanism:sulfuric_acid"
+  },
+  "itemOutput": {
+    "item": "armageddon_mod:fiery_wither_skull"
+  },
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mekanism"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "linggango_integration:sanguine_alembic",
+  "name": "Sanguine Alembic",
+  "controllerIds": [
+    "linggango_tweaks:sanguine_alembic"
+  ],
+  "layout": [
+    [
+      "RRR",
+      "RTR",
+      "R R",
+      "RRR"
+    ],
+    [
+      "BIB",
+      "EBF",
+      "BBO",
+      "BCB"
+    ]
+  ],
+  "key": {
+    "R": {
+      "block": "bloodmagic:blankrune"
+    },
+    "T": {
+      "block": "bloodmagic:alchemytable",
+      "renderProperties": [
+        {
+          "property": "invisible",
+          "value": "false"
+        },
+        {
+          "property": "direction",
+          "value": "south"
+        }
+      ]
+    },
+    "B": {
+      "block": "bloodmagic:largebloodstonebrick"
+    },
+    "I": {
+      "port": "linggango_tweaks:sanguine_alembic_item",
+      "input": true
+    },
+    "O": {
+      "port": "linggango_tweaks:sanguine_alembic_item",
+      "input": false
+    },
+    "E": {
+      "port": "linggango_tweaks:sanguine_alembic_energy",
+      "input": true
+    },
+    "F": {
+      "port": "linggango_tweaks:sanguine_alembic_fluid",
+      "input": true
+    }
+  }
+}

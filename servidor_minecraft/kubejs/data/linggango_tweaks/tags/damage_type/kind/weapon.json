@@ -1,0 +1,213 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "attributeslib:current_hp_damage",
+      "required": false
+    },
+    {
+      "id": "celestisynth:basic_player_attack",
+      "required": false
+    },
+    {
+      "id": "celestisynth:basic_player_attack_nokb",
+      "required": false
+    },
+    {
+      "id": "celestisynth:rapid_player_attack",
+      "required": false
+    },
+    {
+      "id": "celestisynth:rapid_player_attack_nokb",
+      "required": false
+    },
+    {
+      "id": "dummmmmmy:critical",
+      "required": false
+    },
+    {
+      "id": "dummmmmmy:true",
+      "required": false
+    },
+    {
+      "id": "eeeabsmobs:bypass_armor",
+      "required": false
+    },
+    {
+      "id": "eeeabsmobs:bypass_iframe",
+      "required": false
+    },
+    {
+      "id": "eeeabsmobs:bypass_shield",
+      "required": false
+    },
+    {
+      "id": "l2archery:arrow-bypass_armor",
+      "required": false
+    },
+    {
+      "id": "l2archery:arrow-bypass_armor-bypass_magic",
+      "required": false
+    },
+    {
+      "id": "l2archery:arrow-bypass_invul",
+      "required": false
+    },
+    {
+      "id": "l2archery:arrow-bypass_magic",
+      "required": false
+    },
+    {
+      "id": "l2damagetracker:mob_attack-bypass_armor",
+      "required": false
+    },
+    {
+      "id": "l2damagetracker:mob_attack-bypass_armor-bypass_magic",
+      "required": false
+    },
+    {
+      "id": "l2damagetracker:mob_attack-bypass_magic",
+      "required": false
+    },
+    {
+      "id": "l2damagetracker:player_attack-bypass_armor",
+      "required": false
+    },
+    {
+      "id": "l2damagetracker:player_attack-bypass_armor-bypass_magic",
+      "required": false
+    },
+    {
+      "id": "l2damagetracker:player_attack-bypass_magic",
+      "required": false
+    },
+    {
+      "id": "l2hostility:mob_attack-bypass_armor-bypass_cooldown",
+      "required": false
+    },
+    {
+      "id": "l2hostility:mob_attack-bypass_armor-bypass_cooldown-bypass_magic",
+      "required": false
+    },
+    {
+      "id": "l2hostility:mob_attack-bypass_armor-bypass_cooldown-bypass_magic-no_anger",
+      "required": false
+    },
+    {
+      "id": "l2hostility:mob_attack-bypass_armor-bypass_cooldown-no_anger",
+      "required": false
+    },
+    {
+      "id": "l2hostility:mob_attack-bypass_cooldown",
+      "required": false
+    },
+    {
+      "id": "l2hostility:mob_attack-bypass_cooldown-bypass_magic",
+      "required": false
+    },
+    {
+      "id": "l2hostility:mob_attack-bypass_cooldown-bypass_magic-no_anger",
+      "required": false
+    },
+    {
+      "id": "l2hostility:mob_attack-bypass_cooldown-no_anger",
+      "required": false
+    },
+    {
+      "id": "l2hostility:player_attack-bypass_armor-bypass_cooldown",
+      "required": false
+    },
+    {
+      "id": "l2hostility:player_attack-bypass_armor-bypass_cooldown-bypass_magic",
+      "required": false
+    },
+    {
+      "id": "l2hostility:player_attack-bypass_armor-bypass_cooldown-bypass_magic-no_anger",
+      "required": false
+    },
+    {
+      "id": "l2hostility:player_attack-bypass_armor-bypass_cooldown-no_anger",
+      "required": false
+    },
+    {
+      "id": "l2hostility:player_attack-bypass_cooldown",
+      "required": false
+    },
+    {
+      "id": "l2hostility:player_attack-bypass_cooldown-bypass_magic",
+      "required": false
+    },
+    {
+      "id": "l2hostility:player_attack-bypass_cooldown-bypass_magic-no_anger",
+      "required": false
+    },
+    {
+      "id": "l2hostility:player_attack-bypass_cooldown-no_anger",
+      "required": false
+    },
+    {
+      "id": "minecraft:arrow",
+      "required": false
+    },
+    {
+      "id": "minecraft:generic",
+      "required": false
+    },
+    {
+      "id": "minecraft:indirect_magic",
+      "required": false
+    },
+    {
+      "id": "minecraft:magic",
+      "required": false
+    },
+    {
+      "id": "minecraft:mob_attack",
+      "required": false
+    },
+    {
+      "id": "minecraft:mob_attack_no_aggro",
+      "required": false
+    },
+    {
+      "id": "minecraft:mob_projectile",
+      "required": false
+    },
+    {
+      "id": "minecraft:player_attack",
+      "required": false
+    },
+    {
+      "id": "minecraft:thrown",
+      "required": false
+    },
+    {
+      "id": "minecraft:trident",
+      "required": false
+    },
+    {
+      "id": "mutantmonsters:armor_bypassing_mob_attack",
+      "required": false
+    },
+    {
+      "id": "mutantmonsters:effects_bypassing_mob_attack",
+      "required": false
+    },
+    {
+      "id": "mutantmonsters:piercing_mob_attack",
+      "required": false
+    },
+    {
+      "id": "summonity:minion_attack",
+      "required": false
+    },
+    {
+      "id": "weapon:pursuit",
+      "required": false
+    },
+    {
+      "id": "weapon:slashdamage",
+      "required": false
+    }
+  ]
+}

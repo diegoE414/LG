@@ -1,0 +1,89 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "adamsarsplus:cam",
+      "required": false
+    },
+    {
+      "id": "alexscaves:boundroid",
+      "required": false
+    },
+    {
+      "id": "alexscaves:ferrouslime",
+      "required": false
+    },
+    {
+      "id": "alexscaves:magnetron",
+      "required": false
+    },
+    {
+      "id": "alexscaves:notor",
+      "required": false
+    },
+    {
+      "id": "alexscaves:teletor",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:zoranth_newborn_of_the_zenith",
+      "required": false
+    },
+    {
+      "id": "cataclysm:scylla",
+      "required": false
+    },
+    {
+      "id": "fdbosses:chesed",
+      "required": false
+    },
+    {
+      "id": "goety:bound_storm_caster",
+      "required": false
+    },
+    {
+      "id": "goety:bound_wind_caller",
+      "required": false
+    },
+    {
+      "id": "goety:storm_caster",
+      "required": false
+    },
+    {
+      "id": "goety:storm_caster_servant",
+      "required": false
+    },
+    {
+      "id": "goety:wind_caller_servant",
+      "required": false
+    },
+    {
+      "id": "goetyhostility:wind_caller",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:cloud_golem",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:dark_cloud_golem",
+      "required": false
+    },
+    {
+      "id": "primitive_mobs:harpy",
+      "required": false
+    },
+    {
+      "id": "somakespells:lightning_ghost",
+      "required": false
+    },
+    {
+      "id": "terramity:trial_guardian",
+      "required": false
+    },
+    {
+      "id": "opposing_force:volt",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:lingering_potion"
+    }
+  ],
+  "result": {
+    "item": "minecraft:glass_bottle"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:jungle",
+    {
+      "id": "lithoform:cenote_forest",
+      "required": false
+    },
+    {
+      "id": "lithoform:moss_rainforest",
+      "required": false
+    },
+    {
+      "id": "lithoform:old_growth_moss_rainforest",
+      "required": false
+    }
+  ]
+}

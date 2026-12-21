@@ -1,0 +1,12 @@
+{
+  "id": "tartaric_foundry_item",
+  "name": "Tartaric Foundry Item Port",
+  "controllerIds": [
+    "linggango_tweaks:tartaric_foundry"
+  ],
+  "type": "linggango_tweaks:item",
+  "config": {
+    "rows": 2,
+    "columns": 3
+  }
+}

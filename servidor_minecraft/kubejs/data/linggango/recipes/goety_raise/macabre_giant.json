@@ -1,0 +1,37 @@
+{
+  "type": "goety:ritual",
+  "ritual_type": "goety:summon_tamed",
+  "activation_item": {
+    "item": "macabre:compressed_flesh"
+  },
+  "craftType": "necroturgy",
+  "entity_to_summon": "macabre:giant",
+  "soulCost": 100,
+  "duration": 50,
+  "ingredients": [
+    {
+      "item": "goety:shadow_essence"
+    },
+    {
+      "item": "macabre:fat_block"
+    },
+    {
+      "item": "goety:ectoplasm"
+    },
+    {
+      "item": "macabre:bone"
+    },
+    {
+      "item": "goety:ectoplasm"
+    },
+    {
+      "item": "macabre:fat_block"
+    },
+    {
+      "item": "goety:shadow_essence"
+    }
+  ],
+  "result": {
+    "item": "goety:jei_dummy/none"
+  }
+}

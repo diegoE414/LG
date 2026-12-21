@@ -1,0 +1,48 @@
+{
+  "entity": "goety:hostile_redstone_monstrosity",
+  "name": "The Redstone Monstrosity",
+  "tier": 5,
+  "aliases": [
+    "goety:scatter_bomb",
+    "goety:redstone_cube"
+  ],
+  "phases": [
+    {
+      "name": "Weak spots",
+      "tips": [
+        "Weak to Frost and Lightning, resists Fire and Slash.",
+        "A weakness takes 25 percent more, a resistance 25 percent less. The right weather or place makes it 50."
+      ]
+    },
+    {
+      "name": "How it fights",
+      "tips": [
+        "It cannot be hurt from more than 20 blocks away. Fight it up close or at medium range.",
+        "Every hit it lands adds 8 percent of your maximum health on top.",
+        "From up to 13 blocks it belches scatter bombs. Keep moving whenever you are at that range.",
+        "It summons Redstone Cubes. Kill them before they swarm you."
+      ]
+    },
+    {
+      "name": "Parry and dodge",
+      "tips": [
+        "Parry (F) cancels a hit and everything it would put on you, but a boss never staggers from it. Parry to survive, not to punish.",
+        "A red ring is a heavy hit: it cannot be parried, dash or roll (R) through it. A blue ring is the opposite: rolling fails, parry it."
+      ]
+    },
+    {
+      "name": "Hostility traits",
+      "tips": [
+        "Hostility level 100: +50% health and +80% damage over its base. Once your own level passes 50 it climbs with you, and every death drops your level by a third.",
+        "Every hit on it is capped at 25 damage and it shrugs off hits for three quarters of a second after each one. A steady stream of decent hits beats one huge hit.",
+        "Reflect sends part of your direct hits back as magic damage. Cursed stops you from healing for a while after its hits."
+      ]
+    },
+    {
+      "name": "Not recommended",
+      "tips": [
+        "It resists fire and slashing damage. Frost and lightning work best."
+      ]
+    }
+  ]
+}

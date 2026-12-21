@@ -1,0 +1,23 @@
+{
+  "type": "immersiveengineering:cloche",
+  "input": {
+    "item": "minecraft:mangrove_propagule"
+  },
+  "soil": {
+    "item": "minecraft:dirt"
+  },
+  "results": [
+    {
+      "item": "minecraft:mangrove_log",
+      "count": 3
+    },
+    {
+      "item": "minecraft:stick"
+    }
+  ],
+  "time": 1600,
+  "render": {
+    "type": "generic",
+    "block": "minecraft:mangrove_propagule"
+  }
+}

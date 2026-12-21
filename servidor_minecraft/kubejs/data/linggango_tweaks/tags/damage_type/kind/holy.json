@@ -1,0 +1,53 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "armageddon_mod:holy_damage_type",
+      "required": false
+    },
+    {
+      "id": "confluence:star_cloak",
+      "required": false
+    },
+    {
+      "id": "enigmaticaddons:false_justice",
+      "required": false
+    },
+    {
+      "id": "fdbosses:geburah_judgement_ball",
+      "required": false
+    },
+    {
+      "id": "fdbosses:geburah_justice_hammer",
+      "required": false
+    },
+    {
+      "id": "fdbosses:geburah_laser_strike",
+      "required": false
+    },
+    {
+      "id": "fdbosses:geburah_ray_strike",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:holy_magic",
+      "required": false
+    },
+    {
+      "id": "morerelics:judgement_burn",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:beam",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:freyr_sword",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:silver_bullet_bypass_cooldown",
+      "required": false
+    }
+  ]
+}

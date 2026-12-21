@@ -1,0 +1,186 @@
+{
+  "undergarden:cloggrum_helmet": [
+    {
+      "attribute": "minecraft:generic.armor",
+      "value": 1.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.knockback_resistance",
+      "value": 0.10,
+      "operation": "ADDITION"
+    }
+  ],
+
+  "undergarden:cloggrum_chestplate": [
+    {
+      "attribute": "minecraft:generic.armor",
+      "value": 1.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 6.0,
+      "operation": "ADDITION"
+    }
+  ],
+
+  "undergarden:cloggrum_leggings": [
+    {
+      "attribute": "minecraft:generic.armor",
+      "value": 1.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:dodge_chance",
+      "value": 0.05,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:mining_speed",
+      "value": 0.02,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+
+  "undergarden:cloggrum_boots": [
+    {
+      "attribute": "minecraft:generic.armor",
+      "value": 1.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.02,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+
+  "undergarden:froststeel_helmet": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.02,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+
+  "undergarden:froststeel_chestplate": [
+    {
+      "attribute": "attributeslib:cold_damage",
+      "value": 2.0,
+      "operation": "ADDITION"
+    }
+  ],
+
+  "undergarden:froststeel_leggings": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 6.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:crit_chance",
+      "value": 0.05,
+      "operation": "ADDITION"
+    }
+  ],
+
+  "undergarden:froststeel_boots": [
+    {
+      "attribute": "attributeslib:crit_damage",
+      "value": 0.02,
+      "operation": "ADDITION"
+    }
+  ],
+  "undergarden:utherium_helmet": [
+    {
+      "attribute": "attributeslib:arrow_damage",
+      "value": 0.03,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "too_many_bows:bow_draw_speed",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 4.0,
+      "operation": "ADDITION"
+    }
+  ],
+
+  "undergarden:utherium_chestplate": [
+    {
+      "attribute": "attributeslib:arrow_damage",
+      "value": 0.06,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "too_many_bows:bow_crit_chance",
+      "value": 0.1,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "too_many_bows:bow_draw_speed",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "brutality:lifesteal",
+      "value": 0.02,
+      "operation": "ADDITION"
+    }
+  ],
+
+  "undergarden:utherium_leggings": [
+    {
+      "attribute": "attributeslib:arrow_damage",
+      "value": 0.06,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "too_many_bows:bow_crit_chance",
+      "value": 0.15,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:arrow_velocity",
+      "value": 0.02,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 5.0,
+      "operation": "ADDITION"
+    }
+  ],
+
+  "undergarden:utherium_boots": [
+    {
+      "attribute": "attributeslib:arrow_damage",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "too_many_bows:bow_crit_chance",
+      "value": 0.05,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "too_many_bows:bow_draw_speed",
+      "value": 0.03,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.10,
+      "operation": "MULTIPLY_BASE"
+    }
+  ]
+}

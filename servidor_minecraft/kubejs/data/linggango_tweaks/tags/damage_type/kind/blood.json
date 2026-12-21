@@ -1,0 +1,77 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "attributeslib:bleeding",
+      "required": false
+    },
+    {
+      "id": "bloodmagic:sacrifice",
+      "required": false
+    },
+    {
+      "id": "domesticationinnovation:siphon",
+      "required": false
+    },
+    {
+      "id": "dungeonsdelight:bloody_mary",
+      "required": false
+    },
+    {
+      "id": "dungeonsdelight:serrated",
+      "required": false
+    },
+    {
+      "id": "fromtheshadows:bleeding",
+      "required": false
+    },
+    {
+      "id": "goety:life_leech",
+      "required": false
+    },
+    {
+      "id": "goety:rage",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:blood_cauldron",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:blood_magic",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:heartstop",
+      "required": false
+    },
+    {
+      "id": "l2complements:bleed",
+      "required": false
+    },
+    {
+      "id": "l2complements:life_sync",
+      "required": false
+    },
+    {
+      "id": "macabre:bleeding",
+      "required": false
+    },
+    {
+      "id": "morerelics:crimson_execution",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:bleed",
+      "required": false
+    },
+    {
+      "id": "species:torn",
+      "required": false
+    },
+    {
+      "id": "terramity:blood_boiling",
+      "required": false
+    }
+  ]
+}

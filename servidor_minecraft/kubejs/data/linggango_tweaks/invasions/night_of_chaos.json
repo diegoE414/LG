@@ -1,0 +1,167 @@
+{
+  "unlock": "minecraft:end/kill_dragon",
+  "night": true,
+  "points": 100,
+  "max_alive": 20,
+  "color": "purple",
+  "waves": [
+    {
+      "at": 0.0,
+      "mobs": [
+        {
+          "id": "born_in_chaos_v1:decaying_zombie",
+          "weight": 10,
+          "points": 1
+        },
+        {
+          "id": "born_in_chaos_v1:zombie_clown",
+          "weight": 6,
+          "points": 1
+        },
+        {
+          "id": "born_in_chaos_v1:barrel_zombie",
+          "weight": 6,
+          "points": 1
+        },
+        {
+          "id": "born_in_chaos_v1:baby_skeleton",
+          "weight": 6,
+          "points": 1
+        },
+        {
+          "id": "born_in_chaos_v1:bone_imp",
+          "weight": 5,
+          "points": 1
+        },
+        {
+          "id": "born_in_chaos_v1:pumpkin_dunce",
+          "weight": 6,
+          "points": 1
+        },
+        {
+          "id": "born_in_chaos_v1:mr_pumpkin",
+          "weight": 4,
+          "points": 1
+        },
+        {
+          "id": "born_in_chaos_v1:mrs_pumpkin",
+          "weight": 4,
+          "points": 1
+        }
+      ]
+    },
+    {
+      "at": 0.35,
+      "mobs": [
+        {
+          "id": "born_in_chaos_v1:zombie_bruiser",
+          "weight": 5,
+          "points": 3
+        },
+        {
+          "id": "born_in_chaos_v1:skeleton_thrasher",
+          "weight": 5,
+          "points": 3
+        },
+        {
+          "id": "born_in_chaos_v1:pumpkin_bruiser",
+          "weight": 5,
+          "points": 3
+        },
+        {
+          "id": "born_in_chaos_v1:senor_pumpkin",
+          "weight": 4,
+          "points": 2
+        },
+        {
+          "id": "born_in_chaos_v1:bonescaller",
+          "weight": 3,
+          "points": 3
+        },
+        {
+          "id": "born_in_chaos_v1:restless_spirit",
+          "weight": 4,
+          "points": 2
+        },
+        {
+          "id": "born_in_chaos_v1:phantom_creeper",
+          "weight": 3,
+          "points": 2
+        },
+        {
+          "id": "fromtheshadows:cleric",
+          "weight": 3,
+          "points": 3
+        }
+      ]
+    },
+    {
+      "at": 0.7,
+      "mobs": [
+        {
+          "id": "born_in_chaos_v1:fallen_chaos_knight",
+          "weight": 3,
+          "points": 5
+        },
+        {
+          "id": "born_in_chaos_v1:door_knight",
+          "weight": 3,
+          "points": 4
+        },
+        {
+          "id": "born_in_chaos_v1:sir_pumpkinhead",
+          "weight": 2,
+          "points": 5
+        },
+        {
+          "id": "born_in_chaos_v1:dread_hound",
+          "weight": 4,
+          "points": 3
+        },
+        {
+          "id": "born_in_chaos_v1:dire_hound_leader",
+          "weight": 1,
+          "points": 5
+        },
+        {
+          "id": "born_in_chaos_v1:skeleton_demoman",
+          "weight": 3,
+          "points": 4
+        },
+        {
+          "id": "born_in_chaos_v1:spiritof_chaos",
+          "weight": 2,
+          "points": 5
+        },
+        {
+          "id": "fromtheshadows:nehemoth",
+          "weight": 3,
+          "points": 5
+        },
+        {
+          "id": "born_in_chaos_v1:supreme_bonescaller",
+          "weight": 2,
+          "points": 8,
+          "tier": "veteran"
+        },
+        {
+          "id": "born_in_chaos_v1:spirit_guide",
+          "weight": 2,
+          "points": 8,
+          "tier": "veteran"
+        },
+        {
+          "id": "born_in_chaos_v1:nightmare_stalker",
+          "weight": 2,
+          "points": 10,
+          "tier": "chaos"
+        }
+      ]
+    }
+  ],
+  "finale": {
+    "id": "born_in_chaos_v1:lord_pumpkinhead",
+    "health": 0.12,
+    "damage": 0.25
+  }
+}

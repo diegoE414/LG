@@ -1,0 +1,29 @@
+{
+  "type": "thermal:pulverizer",
+  "conditions": [
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "forge:ores/cloggrum"
+      }
+    },
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "forge:raw_materials/cloggrum"
+      }
+    }
+  ],
+  "ingredient": {
+    "tag": "forge:ores/cloggrum"
+  },
+  "result": [
+    {
+      "item": "undergarden:raw_cloggrum",
+      "chance": 2.0
+    }
+  ],
+  "experience": 0.2
+}

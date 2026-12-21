@@ -1,0 +1,21 @@
+{
+  "type": "immersiveengineering:crusher",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "fluxnetworks"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "immersiveengineering"
+    }
+  ],
+  "energy": 1600,
+  "input": {
+    "item": "minecraft:redstone"
+  },
+  "result": {
+    "item": "fluxnetworks:flux_dust"
+  },
+  "secondaries": []
+}

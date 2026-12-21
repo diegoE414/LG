@@ -1,0 +1,24 @@
+{
+  "type": "thermal:pulverizer",
+  "ingredient": {
+    "item": "minecraft:blue_ice"
+  },
+  "result": [
+    {
+      "item": "minecraft:cod",
+      "chance": 0.25
+    },
+    {
+      "item": "minecraft:salmon",
+      "chance": 0.2
+    },
+    {
+      "item": "minecraft:ink_sac",
+      "chance": 0.3
+    },
+    {
+      "item": "minecraft:kelp",
+      "chance": 0.25
+    }
+  ]
+}

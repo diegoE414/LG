@@ -1,0 +1,26 @@
+{
+  "type": "bloodmagic:soulforge",
+  "minimumDrain": 2000,
+  "drain": 500,
+  "input0": {
+    "item": "minecraft:sunflower"
+  },
+  "input1": {
+    "item": "armageddon_mod:bloody_ingot"
+  },
+  "input2": {
+    "item": "armageddon_mod:bloody_ingot"
+  },
+  "input3": {
+    "item": "animus:crystallized_demon_will_block"
+  },
+  "output": {
+    "item": "armageddon_mod:the_sun_emblem"
+  },
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "bloodmagic"
+    }
+  ]
+}

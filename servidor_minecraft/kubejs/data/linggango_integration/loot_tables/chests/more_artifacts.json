@@ -1,0 +1,71 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.08
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "moreartifacts:shadow_dust",
+          "weight": 30,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 3
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "moreartifacts:artifact_upgrade_smithing_template",
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "moreartifacts:recall_potion",
+          "weight": 12
+        },
+        {
+          "type": "minecraft:item",
+          "name": "moreartifacts:ice_crystal",
+          "weight": 8
+        },
+        {
+          "type": "minecraft:item",
+          "name": "moreartifacts:dune_treads",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:item",
+          "name": "moreartifacts:sculk_lens",
+          "weight": 5
+        },
+        {
+          "type": "minecraft:item",
+          "name": "moreartifacts:ruby_ring",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "moreartifacts:melody_plushie",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "moreartifacts:vanir_mask",
+          "weight": 2
+        }
+      ]
+    }
+  ]
+}

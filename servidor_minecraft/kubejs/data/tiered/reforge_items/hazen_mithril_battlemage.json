@@ -1,0 +1,11 @@
+{
+  "items": [
+    "hazennstuff:mithril_battlemage_helmet",
+    "hazennstuff:mithril_battlemage_chestplate",
+    "hazennstuff:mithril_battlemage_leggings",
+    "hazennstuff:mithril_battlemage_boots"
+  ],
+  "base": [
+    "irons_spellbooks:mithril_ingot"
+  ]
+}

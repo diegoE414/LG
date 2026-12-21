@@ -1,0 +1,25 @@
+{
+  "entities": [
+    "soulsweapons:accursed_lord_boss"
+  ],
+  "strike": {
+    "interval": 240,
+    "damage": 1.0,
+    "sure_share": 0.5
+  },
+  "pull": {
+    "after": 140,
+    "strength": 1.2
+  },
+  "phases": [
+    {
+      "below": 0.5,
+      "adds": [
+        {
+          "entity": "soulsweapons:withered_demon",
+          "count": 2
+        }
+      ]
+    }
+  ]
+}

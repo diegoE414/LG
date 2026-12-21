@@ -1,0 +1,23 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:bone",
+    "minecraft:bone_meal",
+    "minecraft:string",
+    "minecraft:gunpowder",
+    "minecraft:rotten_flesh",
+    "minecraft:spider_eye",
+    "minecraft:ender_pearl",
+    "minecraft:blaze_rod",
+    "minecraft:blaze_powder",
+    "minecraft:slime_ball",
+    "minecraft:leather",
+    "minecraft:feather",
+    "minecraft:ink_sac",
+    "minecraft:glow_ink_sac",
+    "minecraft:phantom_membrane",
+    "minecraft:ghast_tear",
+    "minecraft:magma_cream",
+    "minecraft:rabbit_hide"
+  ]
+}

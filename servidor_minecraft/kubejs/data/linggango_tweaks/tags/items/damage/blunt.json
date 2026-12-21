@@ -1,0 +1,2129 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "ad_astra:iron_rod",
+      "required": false
+    },
+    {
+      "id": "ad_astra:steel_rod",
+      "required": false
+    },
+    {
+      "id": "ad_astra:wrench",
+      "required": false
+    },
+    {
+      "id": "ae2:certus_quartz_wrench",
+      "required": false
+    },
+    {
+      "id": "ae2:charged_staff",
+      "required": false
+    },
+    {
+      "id": "ae2:matter_cannon",
+      "required": false
+    },
+    {
+      "id": "ae2:nether_quartz_wrench",
+      "required": false
+    },
+    {
+      "id": "alexscaves:galena_gauntlet",
+      "required": false
+    },
+    {
+      "id": "alexscaves:primitive_club",
+      "required": false
+    },
+    {
+      "id": "alexscaves:primitive_club_inventory",
+      "required": false
+    },
+    {
+      "id": "alexscaves:resistor_shield",
+      "required": false
+    },
+    {
+      "id": "alexscaves:sea_staff",
+      "required": false
+    },
+    {
+      "id": "alexscaves:sea_staff_inventory",
+      "required": false
+    },
+    {
+      "id": "alexscaves:sharpened_candy_cane",
+      "required": false
+    },
+    {
+      "id": "alexscaves:sugar_staff",
+      "required": false
+    },
+    {
+      "id": "alexscaves:sugar_staff_inventory",
+      "required": false
+    },
+    {
+      "id": "alexscaves:totem_of_possession",
+      "required": false
+    },
+    {
+      "id": "alexscaves:uranium_rod",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:anathema_gauntlet",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:bloody_paxel",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:bloody_shovel",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:elvenite_paxel",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:elvenite_shovel",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:gilded_goblins_mace",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:gilded_paxel",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:gilded_shovel",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:helionite_paxel",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:helionite_shovel",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:hollow_shovel",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:iron_colossus_arm",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:marrow_club",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:prismatic_shovel",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:rift_anchor",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:scalding_silence",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:scorching_staff",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:staff_of_the_abyss",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:staff_of_the_cosmos",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:thalassar",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:the_exsanguination",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:the_stick",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:the_warden_slayer",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:true_aqua_tide",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:unstable_shovel",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:voiderite_paxel",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:voiderite_shovel",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:wooden_boomerang",
+      "required": false
+    },
+    {
+      "id": "ars_additions:advanced_dominion_wand",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:apprentice_spell_book",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:archmage_spell_book",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:creative_spell_book",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:dominion_wand",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:enchanters_shield",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:lingering_flask_cannon",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:novice_spell_book",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:splash_flask_cannon",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:wand",
+      "required": false
+    },
+    {
+      "id": "artifacts:fire_gauntlet",
+      "required": false
+    },
+    {
+      "id": "bbb:hammer",
+      "required": false
+    },
+    {
+      "id": "block_factorys_bosses:dragon_guard_shield",
+      "required": false
+    },
+    {
+      "id": "block_factorys_bosses:dragon_skull",
+      "required": false
+    },
+    {
+      "id": "block_factorys_bosses:enhanced_shield",
+      "required": false
+    },
+    {
+      "id": "block_factorys_bosses:frozen_fist",
+      "required": false
+    },
+    {
+      "id": "bloodmagic:soulshovel",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:bonescaller_staff",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:dark_rod",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:fel_lamp",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:lord_pumpkinheads_lamp",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:nut_hammer",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:shell_mace",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:skullbreaker_hammer",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:staff_of_magic_arrows",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:stop_hammer",
+      "required": false
+    },
+    {
+      "id": "bosses_of_mass_destruction:gauntlet_blackstone",
+      "required": false
+    },
+    {
+      "id": "brutality:absolute_zero",
+      "required": false
+    },
+    {
+      "id": "brutality:atomic_judgement",
+      "required": false
+    },
+    {
+      "id": "brutality:bamboo_staff",
+      "required": false
+    },
+    {
+      "id": "brutality:beach_ball",
+      "required": false
+    },
+    {
+      "id": "brutality:biomech_reactor",
+      "required": false
+    },
+    {
+      "id": "brutality:blast_barrel",
+      "required": false
+    },
+    {
+      "id": "brutality:blood_pulse_gauntlets",
+      "required": false
+    },
+    {
+      "id": "brutality:bouncy_dynamite",
+      "required": false
+    },
+    {
+      "id": "brutality:butter_gauntlets",
+      "required": false
+    },
+    {
+      "id": "brutality:cannonball_cabbage",
+      "required": false
+    },
+    {
+      "id": "brutality:cavendish",
+      "required": false
+    },
+    {
+      "id": "brutality:cinder_block",
+      "required": false
+    },
+    {
+      "id": "brutality:crimson_delight",
+      "required": false
+    },
+    {
+      "id": "brutality:deck_of_fate",
+      "required": false
+    },
+    {
+      "id": "brutality:dynamite",
+      "required": false
+    },
+    {
+      "id": "brutality:frying_pan",
+      "required": false
+    },
+    {
+      "id": "brutality:golden_phoenix",
+      "required": false
+    },
+    {
+      "id": "brutality:holy_hand_grenade",
+      "required": false
+    },
+    {
+      "id": "brutality:ice_cube",
+      "required": false
+    },
+    {
+      "id": "brutality:knuckle_wraps",
+      "required": false
+    },
+    {
+      "id": "brutality:metal_ruler",
+      "required": false
+    },
+    {
+      "id": "brutality:miniature_anchor",
+      "required": false
+    },
+    {
+      "id": "brutality:mug",
+      "required": false
+    },
+    {
+      "id": "brutality:old_gpu",
+      "required": false
+    },
+    {
+      "id": "brutality:overclocked_toaster",
+      "required": false
+    },
+    {
+      "id": "brutality:perfume_bottle",
+      "required": false
+    },
+    {
+      "id": "brutality:permafrost_cube",
+      "required": false
+    },
+    {
+      "id": "brutality:photon",
+      "required": false
+    },
+    {
+      "id": "brutality:potato_masher",
+      "required": false
+    },
+    {
+      "id": "brutality:pouch_o_photons",
+      "required": false
+    },
+    {
+      "id": "brutality:sculk_grenade",
+      "required": false
+    },
+    {
+      "id": "brutality:spatula",
+      "required": false
+    },
+    {
+      "id": "brutality:stick_of_butter",
+      "required": false
+    },
+    {
+      "id": "brutality:sticky_bomb",
+      "required": false
+    },
+    {
+      "id": "brutality:sticky_dynamite",
+      "required": false
+    },
+    {
+      "id": "brutality:styrofoam_cup",
+      "required": false
+    },
+    {
+      "id": "brutality:the_golden_spatula",
+      "required": false
+    },
+    {
+      "id": "brutality:vampire_knives",
+      "required": false
+    },
+    {
+      "id": "brutality:whisk",
+      "required": false
+    },
+    {
+      "id": "brutality:winter_melon",
+      "required": false
+    },
+    {
+      "id": "brutality:wooden_ruler",
+      "required": false
+    },
+    {
+      "id": "cable_facades:facade_wrench",
+      "required": false
+    },
+    {
+      "id": "cataclysm:azure_sea_shield",
+      "required": false
+    },
+    {
+      "id": "cataclysm:black_steel_shovel",
+      "required": false
+    },
+    {
+      "id": "cataclysm:black_steel_targe",
+      "required": false
+    },
+    {
+      "id": "cataclysm:bulwark_of_the_flame",
+      "required": false
+    },
+    {
+      "id": "cataclysm:ceraunus",
+      "required": false
+    },
+    {
+      "id": "cataclysm:gauntlet_of_bulwark",
+      "required": false
+    },
+    {
+      "id": "cataclysm:gauntlet_of_guard",
+      "required": false
+    },
+    {
+      "id": "cataclysm:gauntlet_of_maelstrom",
+      "required": false
+    },
+    {
+      "id": "celestial_core:guardian_ocean_shovel",
+      "required": false
+    },
+    {
+      "id": "celestial_core:sakura_shovel",
+      "required": false
+    },
+    {
+      "id": "celestial_core:virtual_gold_shovel",
+      "required": false
+    },
+    {
+      "id": "celestisynth:poltergeist",
+      "required": false
+    },
+    {
+      "id": "composite_material:allay_steel_shovel",
+      "required": false
+    },
+    {
+      "id": "composite_material:allay_wand",
+      "required": false
+    },
+    {
+      "id": "composite_material:amethyst_shovel",
+      "required": false
+    },
+    {
+      "id": "composite_material:amethyst_wand",
+      "required": false
+    },
+    {
+      "id": "composite_material:copper_shovel",
+      "required": false
+    },
+    {
+      "id": "composite_material:disc_mace",
+      "required": false
+    },
+    {
+      "id": "composite_material:dungeon_hammer",
+      "required": false
+    },
+    {
+      "id": "composite_material:echoium_shovel",
+      "required": false
+    },
+    {
+      "id": "composite_material:etherite_shield",
+      "required": false
+    },
+    {
+      "id": "composite_material:etherite_shovel",
+      "required": false
+    },
+    {
+      "id": "composite_material:etherite_wand",
+      "required": false
+    },
+    {
+      "id": "composite_material:flint_shovel",
+      "required": false
+    },
+    {
+      "id": "composite_material:obsidian_shovel",
+      "required": false
+    },
+    {
+      "id": "composite_material:obsidian_wand",
+      "required": false
+    },
+    {
+      "id": "composite_material:primitive_shovel",
+      "required": false
+    },
+    {
+      "id": "composite_material:reinforced_book",
+      "required": false
+    },
+    {
+      "id": "composite_material:rusted_copper_shovel",
+      "required": false
+    },
+    {
+      "id": "composite_material:sonic_boom_wand",
+      "required": false
+    },
+    {
+      "id": "composite_material:summon_wand",
+      "required": false
+    },
+    {
+      "id": "composite_material:vanitatium_shovel",
+      "required": false
+    },
+    {
+      "id": "confluence:fire_gauntlet",
+      "required": false
+    },
+    {
+      "id": "confluence:flesh_knuckles",
+      "required": false
+    },
+    {
+      "id": "create:potato_cannon",
+      "required": false
+    },
+    {
+      "id": "create:wrench",
+      "required": false
+    },
+    {
+      "id": "createaddition:brass_rod",
+      "required": false
+    },
+    {
+      "id": "createaddition:copper_rod",
+      "required": false
+    },
+    {
+      "id": "createaddition:electrum_rod",
+      "required": false
+    },
+    {
+      "id": "createaddition:gold_rod",
+      "required": false
+    },
+    {
+      "id": "createaddition:iron_rod",
+      "required": false
+    },
+    {
+      "id": "darkermagic:whisper_staff",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:resonarium_shovel",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:sonorous_staff",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:warden_shovel",
+      "required": false
+    },
+    {
+      "id": "dungeonnowloading:scepter_of_sealed_chaos",
+      "required": false
+    },
+    {
+      "id": "dungeonnowloading:zone_wand",
+      "required": false
+    },
+    {
+      "id": "eeeabsmobs:buster_gauntlet",
+      "required": false
+    },
+    {
+      "id": "eeeabsmobs:immortal_staff",
+      "required": false
+    },
+    {
+      "id": "eeeabsmobs:skyfall_hammer",
+      "required": false
+    },
+    {
+      "id": "enigmaticaddons:extradimensional_scepter",
+      "required": false
+    },
+    {
+      "id": "enigmaticaddons:quartz_scepter",
+      "required": false
+    },
+    {
+      "id": "enigmaticlegacy:eldritch_pan",
+      "required": false
+    },
+    {
+      "id": "enigmaticlegacy:end_anchor",
+      "required": false
+    },
+    {
+      "id": "enigmaticlegacy:ender_rod",
+      "required": false
+    },
+    {
+      "id": "enigmaticlegacy:etherium_shovel",
+      "required": false
+    },
+    {
+      "id": "enigmaticlegacy:the_acknowledgment",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:better_gold_paxel",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:better_gold_shield",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:better_gold_shovel",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:plaslitherite_paxel",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:plaslitherite_shield",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:plaslitherite_shovel",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:refined_redstone_paxel",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:refined_redstone_shield",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:refined_redstone_shovel",
+      "required": false
+    },
+    {
+      "id": "experienceobelisk:attunement_staff",
+      "required": false
+    },
+    {
+      "id": "experienceobelisk:cognitive_rod",
+      "required": false
+    },
+    {
+      "id": "experienceobelisk:cognitive_shovel",
+      "required": false
+    },
+    {
+      "id": "experienceobelisk:flint_and_cognitive_alloy",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:skillet",
+      "required": false
+    },
+    {
+      "id": "fdbosses:malkuth_fist",
+      "required": false
+    },
+    {
+      "id": "goety:abyss_staff",
+      "required": false
+    },
+    {
+      "id": "goety:bonehead_hammer",
+      "required": false
+    },
+    {
+      "id": "goety:dark_shovel",
+      "required": false
+    },
+    {
+      "id": "goety:dark_wand",
+      "required": false
+    },
+    {
+      "id": "goety:frost_staff",
+      "required": false
+    },
+    {
+      "id": "goety:geo_staff",
+      "required": false
+    },
+    {
+      "id": "goety:graverobber_shovel",
+      "required": false
+    },
+    {
+      "id": "goety:great_hammer",
+      "required": false
+    },
+    {
+      "id": "goety:nameless_staff",
+      "required": false
+    },
+    {
+      "id": "goety:necro_staff",
+      "required": false
+    },
+    {
+      "id": "goety:nether_staff",
+      "required": false
+    },
+    {
+      "id": "goety:ominous_staff",
+      "required": false
+    },
+    {
+      "id": "goety:philosophers_mace",
+      "required": false
+    },
+    {
+      "id": "goety:storm_staff",
+      "required": false
+    },
+    {
+      "id": "goety:stormlander",
+      "required": false
+    },
+    {
+      "id": "goety:void_staff",
+      "required": false
+    },
+    {
+      "id": "goety:wild_staff",
+      "required": false
+    },
+    {
+      "id": "goety:wind_staff",
+      "required": false
+    },
+    {
+      "id": "goety_revelation:frostbloom_staff",
+      "required": false
+    },
+    {
+      "id": "goetydelight:sugar_scepter",
+      "required": false
+    },
+    {
+      "id": "gtbcs_spell_lib:gsl_example_crit_staff",
+      "required": false
+    },
+    {
+      "id": "hazennstuff:blossom_of_the_enchantress",
+      "required": false
+    },
+    {
+      "id": "hazennstuff:divine_scepter",
+      "required": false
+    },
+    {
+      "id": "hazennstuff:enderconic_scepter",
+      "required": false
+    },
+    {
+      "id": "hazennstuff:grimoire_staff",
+      "required": false
+    },
+    {
+      "id": "hazennstuff:insania_aeternus",
+      "required": false
+    },
+    {
+      "id": "hexerei:warhammer",
+      "required": false
+    },
+    {
+      "id": "immersive_aircraft:rotary_cannon",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:chemthrower",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:hammer",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:screwdriver",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:shield",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:shovel_steel",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:wirecutter",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:artificer_cane",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:blood_staff",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:graybeard_staff",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:hither_thither_wand",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:ice_staff",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:pyrium_staff",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:staff_of_the_nines",
+      "required": false
+    },
+    {
+      "id": "justdirethings:blazegold_shovel",
+      "required": false
+    },
+    {
+      "id": "justdirethings:blazejet_wand",
+      "required": false
+    },
+    {
+      "id": "justdirethings:celestigem_paxel",
+      "required": false
+    },
+    {
+      "id": "justdirethings:celestigem_shovel",
+      "required": false
+    },
+    {
+      "id": "justdirethings:eclipsealloy_paxel",
+      "required": false
+    },
+    {
+      "id": "justdirethings:eclipsealloy_shovel",
+      "required": false
+    },
+    {
+      "id": "justdirethings:eclipsegate_wand",
+      "required": false
+    },
+    {
+      "id": "justdirethings:ferricore_shovel",
+      "required": false
+    },
+    {
+      "id": "justdirethings:ferricore_wrench",
+      "required": false
+    },
+    {
+      "id": "justdirethings:polymorphic_wand",
+      "required": false
+    },
+    {
+      "id": "justdirethings:polymorphic_wand_v2",
+      "required": false
+    },
+    {
+      "id": "justdirethings:time_wand",
+      "required": false
+    },
+    {
+      "id": "justdirethings:upgrade_hammer",
+      "required": false
+    },
+    {
+      "id": "justdirethings:voidshift_wand",
+      "required": false
+    },
+    {
+      "id": "l2complements:diffusion_wand",
+      "required": false
+    },
+    {
+      "id": "l2complements:eternium_shovel",
+      "required": false
+    },
+    {
+      "id": "l2complements:hellfire_wand",
+      "required": false
+    },
+    {
+      "id": "l2complements:poseidite_shovel",
+      "required": false
+    },
+    {
+      "id": "l2complements:scepter_of_boreas",
+      "required": false
+    },
+    {
+      "id": "l2complements:scepter_of_helios",
+      "required": false
+    },
+    {
+      "id": "l2complements:sculkium_shovel",
+      "required": false
+    },
+    {
+      "id": "l2complements:shulkerate_shovel",
+      "required": false
+    },
+    {
+      "id": "l2complements:totemic_gold_shovel",
+      "required": false
+    },
+    {
+      "id": "l2complements:winterstorm_wand",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:anchor_handle",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:chorus_cannon",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:cloud_rod",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:dinosaur_bone_club",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:ender_anchor",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:enderitium_shovel",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:fiery_jaw",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:monstrous_anchor",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:mossy_hammer",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:sand_cannon",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:wand_of_clouds",
+      "required": false
+    },
+    {
+      "id": "lethality:grievance",
+      "required": false
+    },
+    {
+      "id": "lethality:horseless_headless_horsemanns_headtaker",
+      "required": false
+    },
+    {
+      "id": "lethality:nightfall",
+      "required": false
+    },
+    {
+      "id": "lethality:pickle_paddle",
+      "required": false
+    },
+    {
+      "id": "lethality:stop_sign",
+      "required": false
+    },
+    {
+      "id": "linggango_tweaks:emerald_shovel",
+      "required": false
+    },
+    {
+      "id": "macabre:abhorrent_mace",
+      "required": false
+    },
+    {
+      "id": "macabre:abhorrent_shovel",
+      "required": false
+    },
+    {
+      "id": "macabre:blood_clot_mace",
+      "required": false
+    },
+    {
+      "id": "macabre:blood_clot_shovel",
+      "required": false
+    },
+    {
+      "id": "macabre:bonecrusher",
+      "required": false
+    },
+    {
+      "id": "macabre:brittle_shovel",
+      "required": false
+    },
+    {
+      "id": "macabre:dired_shovel",
+      "required": false
+    },
+    {
+      "id": "macabre:drenched_shovel",
+      "required": false
+    },
+    {
+      "id": "macabre:ferrum_mace",
+      "required": false
+    },
+    {
+      "id": "macabre:ferrum_shovel",
+      "required": false
+    },
+    {
+      "id": "macabre:plasma_mace",
+      "required": false
+    },
+    {
+      "id": "macabre:plasma_shovel",
+      "required": false
+    },
+    {
+      "id": "macabre:soaked_shovel",
+      "required": false
+    },
+    {
+      "id": "macabre:teething_shovel",
+      "required": false
+    },
+    {
+      "id": "macabre:the_cleave",
+      "required": false
+    },
+    {
+      "id": "macabre:toothmace",
+      "required": false
+    },
+    {
+      "id": "macabre:wasted_shovel",
+      "required": false
+    },
+    {
+      "id": "mahoutsukai:hammer",
+      "required": false
+    },
+    {
+      "id": "mahoutsukai:mystic_staff",
+      "required": false
+    },
+    {
+      "id": "mahoutsukai:scroll_mystic_staff",
+      "required": false
+    },
+    {
+      "id": "mahoutsukai:spatial_disorientation_staff",
+      "required": false
+    },
+    {
+      "id": "mahoutsukai:staff_emrys",
+      "required": false
+    },
+    {
+      "id": "mahoutsukai:treasury_projection_gauntlet",
+      "required": false
+    },
+    {
+      "id": "mekanismtools:bronze_paxel",
+      "required": false
+    },
+    {
+      "id": "mekanismtools:bronze_shield",
+      "required": false
+    },
+    {
+      "id": "mekanismtools:bronze_shovel",
+      "required": false
+    },
+    {
+      "id": "mekanismtools:diamond_paxel",
+      "required": false
+    },
+    {
+      "id": "mekanismtools:gold_paxel",
+      "required": false
+    },
+    {
+      "id": "mekanismtools:iron_paxel",
+      "required": false
+    },
+    {
+      "id": "mekanismtools:lapis_lazuli_paxel",
+      "required": false
+    },
+    {
+      "id": "mekanismtools:lapis_lazuli_shield",
+      "required": false
+    },
+    {
+      "id": "mekanismtools:lapis_lazuli_shovel",
+      "required": false
+    },
+    {
+      "id": "mekanismtools:netherite_paxel",
+      "required": false
+    },
+    {
+      "id": "mekanismtools:osmium_paxel",
+      "required": false
+    },
+    {
+      "id": "mekanismtools:osmium_shield",
+      "required": false
+    },
+    {
+      "id": "mekanismtools:osmium_shovel",
+      "required": false
+    },
+    {
+      "id": "mekanismtools:refined_glowstone_paxel",
+      "required": false
+    },
+    {
+      "id": "mekanismtools:refined_glowstone_shield",
+      "required": false
+    },
+    {
+      "id": "mekanismtools:refined_glowstone_shovel",
+      "required": false
+    },
+    {
+      "id": "mekanismtools:refined_obsidian_paxel",
+      "required": false
+    },
+    {
+      "id": "mekanismtools:refined_obsidian_shield",
+      "required": false
+    },
+    {
+      "id": "mekanismtools:refined_obsidian_shovel",
+      "required": false
+    },
+    {
+      "id": "mekanismtools:steel_paxel",
+      "required": false
+    },
+    {
+      "id": "mekanismtools:steel_shield",
+      "required": false
+    },
+    {
+      "id": "mekanismtools:steel_shovel",
+      "required": false
+    },
+    {
+      "id": "mekanismtools:stone_paxel",
+      "required": false
+    },
+    {
+      "id": "mekanismtools:wood_paxel",
+      "required": false
+    },
+    {
+      "id": "minecraft:diamond_shovel",
+      "required": false
+    },
+    {
+      "id": "minecraft:flint_and_steel",
+      "required": false
+    },
+    {
+      "id": "minecraft:golden_shovel",
+      "required": false
+    },
+    {
+      "id": "minecraft:iron_shovel",
+      "required": false
+    },
+    {
+      "id": "minecraft:netherite_ingot",
+      "required": false
+    },
+    {
+      "id": "minecraft:netherite_shovel",
+      "required": false
+    },
+    {
+      "id": "minecraft:shears",
+      "required": false
+    },
+    {
+      "id": "minecraft:stone_shovel",
+      "required": false
+    },
+    {
+      "id": "minecraft:wooden_shovel",
+      "required": false
+    },
+    {
+      "id": "morerelics:mass_gauntlet",
+      "required": false
+    },
+    {
+      "id": "mowziesmobs:bluff_rod",
+      "required": false
+    },
+    {
+      "id": "mowziesmobs:earthrend_gauntlet",
+      "required": false
+    },
+    {
+      "id": "mowziesmobs:sculptor_staff",
+      "required": false
+    },
+    {
+      "id": "mutantmonsters:hulk_hammer",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:awakened_supremium_shovel",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:awakened_supremium_staff",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:imperium_shovel",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:imperium_staff",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:inferium_shovel",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:inferium_staff",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:prudentium_shovel",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:prudentium_staff",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:supremium_shovel",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:supremium_staff",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:tertium_shovel",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:tertium_staff",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:wand",
+      "required": false
+    },
+    {
+      "id": "mythsandlegends:maledictum_shield",
+      "required": false
+    },
+    {
+      "id": "mythsandlegends:molten_fist",
+      "required": false
+    },
+    {
+      "id": "mythsandlegends:stony_shield",
+      "required": false
+    },
+    {
+      "id": "naturesaura:depth_shovel",
+      "required": false
+    },
+    {
+      "id": "naturesaura:infused_iron_shovel",
+      "required": false
+    },
+    {
+      "id": "naturesaura:light_staff",
+      "required": false
+    },
+    {
+      "id": "naturesaura:sky_shovel",
+      "required": false
+    },
+    {
+      "id": "netherexp:banshee_rod",
+      "required": false
+    },
+    {
+      "id": "netherexp:bone_rod",
+      "required": false
+    },
+    {
+      "id": "netherexp:jackhammer_fist",
+      "required": false
+    },
+    {
+      "id": "oddaccessories:discipline_rod",
+      "required": false
+    },
+    {
+      "id": "opposing_force:bone_axe",
+      "required": false
+    },
+    {
+      "id": "opposing_force:bone_sword",
+      "required": false
+    },
+    {
+      "id": "opposing_force:inferno_staff",
+      "required": false
+    },
+    {
+      "id": "opposing_force:tesla_cannon",
+      "required": false
+    },
+    {
+      "id": "opposing_force:vile_staff",
+      "required": false
+    },
+    {
+      "id": "plushie_buddies:plushie_bat",
+      "required": false
+    },
+    {
+      "id": "primitive_mobs:goblin_mace",
+      "required": false
+    },
+    {
+      "id": "quark:black_stool",
+      "required": false
+    },
+    {
+      "id": "quark:blue_stool",
+      "required": false
+    },
+    {
+      "id": "quark:brown_stool",
+      "required": false
+    },
+    {
+      "id": "quark:cyan_stool",
+      "required": false
+    },
+    {
+      "id": "quark:flamerang",
+      "required": false
+    },
+    {
+      "id": "quark:gray_stool",
+      "required": false
+    },
+    {
+      "id": "quark:green_stool",
+      "required": false
+    },
+    {
+      "id": "quark:gunpowder_sack",
+      "required": false
+    },
+    {
+      "id": "quark:hammer",
+      "required": false
+    },
+    {
+      "id": "quark:iron_rod",
+      "required": false
+    },
+    {
+      "id": "quark:light_blue_stool",
+      "required": false
+    },
+    {
+      "id": "quark:light_gray_stool",
+      "required": false
+    },
+    {
+      "id": "quark:lime_stool",
+      "required": false
+    },
+    {
+      "id": "quark:magenta_stool",
+      "required": false
+    },
+    {
+      "id": "quark:orange_stool",
+      "required": false
+    },
+    {
+      "id": "quark:pink_stool",
+      "required": false
+    },
+    {
+      "id": "quark:purple_stool",
+      "required": false
+    },
+    {
+      "id": "quark:red_stool",
+      "required": false
+    },
+    {
+      "id": "quark:white_stool",
+      "required": false
+    },
+    {
+      "id": "quark:yellow_stool",
+      "required": false
+    },
+    {
+      "id": "simplymore:ascended_idol",
+      "required": false
+    },
+    {
+      "id": "simplymore:cindergorge",
+      "required": false
+    },
+    {
+      "id": "simplymore:darksent",
+      "required": false
+    },
+    {
+      "id": "simplymore:diamond_pernach",
+      "required": false
+    },
+    {
+      "id": "simplymore:diamond_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "simplymore:gold_pernach",
+      "required": false
+    },
+    {
+      "id": "simplymore:gold_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "simplymore:holylight",
+      "required": false
+    },
+    {
+      "id": "simplymore:iron_pernach",
+      "required": false
+    },
+    {
+      "id": "simplymore:iron_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "simplymore:mimicry_greathammer",
+      "required": false
+    },
+    {
+      "id": "simplymore:mimicry_pernach",
+      "required": false
+    },
+    {
+      "id": "simplymore:mimicry_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "simplymore:netherite_pernach",
+      "required": false
+    },
+    {
+      "id": "simplymore:netherite_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "simplymore:runic_pernach",
+      "required": false
+    },
+    {
+      "id": "simplymore:runic_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "simplymore:ruptured_idol",
+      "required": false
+    },
+    {
+      "id": "simplymore:ruyi_jingu_bang",
+      "required": false
+    },
+    {
+      "id": "simplymore:stasis",
+      "required": false
+    },
+    {
+      "id": "simplymore:tarnished_idol",
+      "required": false
+    },
+    {
+      "id": "simplymore:the_pan",
+      "required": false
+    },
+    {
+      "id": "simplyswords:diamond_greathammer",
+      "required": false
+    },
+    {
+      "id": "simplyswords:dreadtide",
+      "required": false
+    },
+    {
+      "id": "simplyswords:gold_greathammer",
+      "required": false
+    },
+    {
+      "id": "simplyswords:hearthflame",
+      "required": false
+    },
+    {
+      "id": "simplyswords:hiveheart",
+      "required": false
+    },
+    {
+      "id": "simplyswords:iron_greathammer",
+      "required": false
+    },
+    {
+      "id": "simplyswords:mjolnir",
+      "required": false
+    },
+    {
+      "id": "simplyswords:netherite_greathammer",
+      "required": false
+    },
+    {
+      "id": "simplyswords:runic_greathammer",
+      "required": false
+    },
+    {
+      "id": "simplyswords:soulkeeper",
+      "required": false
+    },
+    {
+      "id": "simplyswords:sword_on_a_stick",
+      "required": false
+    },
+    {
+      "id": "somakespells:aquamancer_staff",
+      "required": false
+    },
+    {
+      "id": "somakespells:forbidden_hammer",
+      "required": false
+    },
+    {
+      "id": "somakespells:totem_dagger",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:chungus_staff",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:dragon_staff",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:hunter_cannon",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:kirkhammer",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:mjolnir",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:moonstone_shovel",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:withered_wabbajack",
+      "required": false
+    },
+    {
+      "id": "summonity:cherry_blossom_staff",
+      "required": false
+    },
+    {
+      "id": "summonity:conductive_staff",
+      "required": false
+    },
+    {
+      "id": "summonity:copper_controller",
+      "required": false
+    },
+    {
+      "id": "summonity:crystal_scepter",
+      "required": false
+    },
+    {
+      "id": "summonity:fairy_staff",
+      "required": false
+    },
+    {
+      "id": "summonity:gnome_staff",
+      "required": false
+    },
+    {
+      "id": "summonity:imp_staff",
+      "required": false
+    },
+    {
+      "id": "summonity:magic_mirror",
+      "required": false
+    },
+    {
+      "id": "summonity:miniature_sun",
+      "required": false
+    },
+    {
+      "id": "summonity:parrot_staff",
+      "required": false
+    },
+    {
+      "id": "summonity:prismatic_lantern",
+      "required": false
+    },
+    {
+      "id": "summonity:sanguine_staff",
+      "required": false
+    },
+    {
+      "id": "summonity:sculk_mite_staff",
+      "required": false
+    },
+    {
+      "id": "summonity:shulkling_staff",
+      "required": false
+    },
+    {
+      "id": "summonity:slime_staff",
+      "required": false
+    },
+    {
+      "id": "summonity:spider_staff",
+      "required": false
+    },
+    {
+      "id": "summonity:stardust_dragon_staff",
+      "required": false
+    },
+    {
+      "id": "summonity:tarot_deck",
+      "required": false
+    },
+    {
+      "id": "summonity:turret_remote",
+      "required": false
+    },
+    {
+      "id": "summonity:warriors_arsenal",
+      "required": false
+    },
+    {
+      "id": "terramity:conductite_shovel",
+      "required": false
+    },
+    {
+      "id": "terramity:cosmilite_shovel",
+      "required": false
+    },
+    {
+      "id": "terramity:diamond_gauntlet",
+      "required": false
+    },
+    {
+      "id": "terramity:dimlite_shovel",
+      "required": false
+    },
+    {
+      "id": "terramity:divergency_gauntlet",
+      "required": false
+    },
+    {
+      "id": "terramity:enderswap_sceptre",
+      "required": false
+    },
+    {
+      "id": "terramity:exodium_shovel",
+      "required": false
+    },
+    {
+      "id": "terramity:experience_sapping_gauntlet",
+      "required": false
+    },
+    {
+      "id": "terramity:famine_gauntlet",
+      "required": false
+    },
+    {
+      "id": "terramity:fireball_sceptre",
+      "required": false
+    },
+    {
+      "id": "terramity:gauntlet_of_decay",
+      "required": false
+    },
+    {
+      "id": "terramity:gravity_gauntlet",
+      "required": false
+    },
+    {
+      "id": "terramity:hamstick_cudgel",
+      "required": false
+    },
+    {
+      "id": "terramity:hellrok_gauntlet",
+      "required": false
+    },
+    {
+      "id": "terramity:hellrok_gigaton_hammer",
+      "required": false
+    },
+    {
+      "id": "terramity:hellspec_shovel",
+      "required": false
+    },
+    {
+      "id": "terramity:iridium_shovel",
+      "required": false
+    },
+    {
+      "id": "terramity:lava_gauntlet",
+      "required": false
+    },
+    {
+      "id": "terramity:lightning_sceptre",
+      "required": false
+    },
+    {
+      "id": "terramity:lightning_staff",
+      "required": false
+    },
+    {
+      "id": "terramity:meteor_cannon",
+      "required": false
+    },
+    {
+      "id": "terramity:moondrill_cannon",
+      "required": false
+    },
+    {
+      "id": "terramity:nyxium_shovel",
+      "required": false
+    },
+    {
+      "id": "terramity:onyx_shovel",
+      "required": false
+    },
+    {
+      "id": "terramity:perish_staff",
+      "required": false
+    },
+    {
+      "id": "terramity:prismatic_gauntlet",
+      "required": false
+    },
+    {
+      "id": "terramity:reverium_shovel",
+      "required": false
+    },
+    {
+      "id": "terramity:ruby_shovel",
+      "required": false
+    },
+    {
+      "id": "terramity:sapphire_shovel",
+      "required": false
+    },
+    {
+      "id": "terramity:throwing_bomb",
+      "required": false
+    },
+    {
+      "id": "terramity:topaz_shovel",
+      "required": false
+    },
+    {
+      "id": "terramity:virentium_shovel",
+      "required": false
+    },
+    {
+      "id": "terramity:void_shovel",
+      "required": false
+    },
+    {
+      "id": "thermal:wrench",
+      "required": false
+    },
+    {
+      "id": "tomeofblood:apprentice_tome_of_blood",
+      "required": false
+    },
+    {
+      "id": "tomeofblood:archmage_tome_of_blood",
+      "required": false
+    },
+    {
+      "id": "tomeofblood:novice_tome_of_blood",
+      "required": false
+    },
+    {
+      "id": "traveloptics:abyssal_tidecaller",
+      "required": false
+    },
+    {
+      "id": "traveloptics:abyssal_tidecaller_level_one",
+      "required": false
+    },
+    {
+      "id": "traveloptics:abyssal_tidecaller_level_three",
+      "required": false
+    },
+    {
+      "id": "traveloptics:abyssal_tidecaller_level_two",
+      "required": false
+    },
+    {
+      "id": "traveloptics:flames_of_eldritch",
+      "required": false
+    },
+    {
+      "id": "traveloptics:flames_of_eldritch_level_one",
+      "required": false
+    },
+    {
+      "id": "traveloptics:flames_of_eldritch_level_three",
+      "required": false
+    },
+    {
+      "id": "traveloptics:flames_of_eldritch_level_two",
+      "required": false
+    },
+    {
+      "id": "traveloptics:galenic_polarizer",
+      "required": false
+    },
+    {
+      "id": "traveloptics:galenic_polarizer_level_one",
+      "required": false
+    },
+    {
+      "id": "traveloptics:galenic_polarizer_level_three",
+      "required": false
+    },
+    {
+      "id": "traveloptics:galenic_polarizer_level_two",
+      "required": false
+    },
+    {
+      "id": "traveloptics:gauntlet_of_extinction",
+      "required": false
+    },
+    {
+      "id": "traveloptics:gauntlet_of_extinction_level_one",
+      "required": false
+    },
+    {
+      "id": "traveloptics:gauntlet_of_extinction_level_three",
+      "required": false
+    },
+    {
+      "id": "traveloptics:gauntlet_of_extinction_level_two",
+      "required": false
+    },
+    {
+      "id": "traveloptics:infernal_devastator",
+      "required": false
+    },
+    {
+      "id": "traveloptics:infernal_devastator_level_one",
+      "required": false
+    },
+    {
+      "id": "traveloptics:infernal_devastator_level_three",
+      "required": false
+    },
+    {
+      "id": "traveloptics:infernal_devastator_level_two",
+      "required": false
+    },
+    {
+      "id": "traveloptics:scourge_of_the_sands",
+      "required": false
+    },
+    {
+      "id": "traveloptics:scourge_of_the_sands_level_one",
+      "required": false
+    },
+    {
+      "id": "traveloptics:scourge_of_the_sands_level_three",
+      "required": false
+    },
+    {
+      "id": "traveloptics:scourge_of_the_sands_level_two",
+      "required": false
+    },
+    {
+      "id": "traveloptics:staff_of_the_storm_empress",
+      "required": false
+    },
+    {
+      "id": "traveloptics:stellothorn",
+      "required": false
+    },
+    {
+      "id": "traveloptics:stellothorn_level_one",
+      "required": false
+    },
+    {
+      "id": "traveloptics:stellothorn_level_three",
+      "required": false
+    },
+    {
+      "id": "traveloptics:stellothorn_level_two",
+      "required": false
+    },
+    {
+      "id": "traveloptics:the_obliterator",
+      "required": false
+    },
+    {
+      "id": "traveloptics:the_obliterator_level_one",
+      "required": false
+    },
+    {
+      "id": "traveloptics:the_obliterator_level_three",
+      "required": false
+    },
+    {
+      "id": "traveloptics:the_obliterator_level_two",
+      "required": false
+    },
+    {
+      "id": "traveloptics:thorns_of_oblivion",
+      "required": false
+    },
+    {
+      "id": "traveloptics:thorns_of_oblivion_level_one",
+      "required": false
+    },
+    {
+      "id": "traveloptics:thorns_of_oblivion_level_three",
+      "required": false
+    },
+    {
+      "id": "traveloptics:thorns_of_oblivion_level_two",
+      "required": false
+    },
+    {
+      "id": "traveloptics:titanlord_scepter",
+      "required": false
+    },
+    {
+      "id": "traveloptics:titanlord_scepter_retro",
+      "required": false
+    },
+    {
+      "id": "traveloptics:titanlord_scepter_tectonic",
+      "required": false
+    },
+    {
+      "id": "traveloptics:wand_of_final_light",
+      "required": false
+    },
+    {
+      "id": "undergarden:cloggrum_shield",
+      "required": false
+    },
+    {
+      "id": "undergarden:cloggrum_shovel",
+      "required": false
+    },
+    {
+      "id": "undergarden:forgotten_shovel",
+      "required": false
+    },
+    {
+      "id": "undergarden:froststeel_shovel",
+      "required": false
+    },
+    {
+      "id": "undergarden:utherium_shovel",
+      "required": false
+    },
+    {
+      "id": "uniqueaccessories:large_paddle",
+      "required": false
+    },
+    {
+      "id": "weapon:fightersfist",
+      "required": false
+    },
+    {
+      "id": "weapon:swordcaneb",
+      "required": false
+    },
+    {
+      "id": "cataclysm:brontes",
+      "required": false
+    }
+  ]
+}

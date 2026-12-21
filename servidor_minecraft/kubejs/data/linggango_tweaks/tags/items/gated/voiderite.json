@@ -1,0 +1,525 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "adamsarsplus:auto_turret_block",
+      "required": false
+    },
+    {
+      "id": "adamsarsplus:enchanters_stopwatch",
+      "required": false
+    },
+    {
+      "id": "compactmachines:machine_maximum",
+      "required": false
+    },
+    {
+      "id": "covenant_of_the_seven:aqua_blasphemy",
+      "required": false
+    },
+    {
+      "id": "covenant_of_the_seven:aqua_sacrament",
+      "required": false
+    },
+    {
+      "id": "covenant_of_the_seven:blood_blasphemy",
+      "required": false
+    },
+    {
+      "id": "covenant_of_the_seven:blood_sacrament",
+      "required": false
+    },
+    {
+      "id": "covenant_of_the_seven:eldritch_blasphemy",
+      "required": false
+    },
+    {
+      "id": "covenant_of_the_seven:eldritch_sacrament",
+      "required": false
+    },
+    {
+      "id": "covenant_of_the_seven:ender_blasphemy",
+      "required": false
+    },
+    {
+      "id": "covenant_of_the_seven:ender_sacrament",
+      "required": false
+    },
+    {
+      "id": "covenant_of_the_seven:evocation_blasphemy",
+      "required": false
+    },
+    {
+      "id": "covenant_of_the_seven:evocation_sacrament",
+      "required": false
+    },
+    {
+      "id": "covenant_of_the_seven:fire_blasphemy",
+      "required": false
+    },
+    {
+      "id": "covenant_of_the_seven:fire_sacrament",
+      "required": false
+    },
+    {
+      "id": "covenant_of_the_seven:geo_blasphemy",
+      "required": false
+    },
+    {
+      "id": "covenant_of_the_seven:geo_sacrament",
+      "required": false
+    },
+    {
+      "id": "covenant_of_the_seven:holy_blasphemy",
+      "required": false
+    },
+    {
+      "id": "covenant_of_the_seven:holy_sacrament",
+      "required": false
+    },
+    {
+      "id": "covenant_of_the_seven:ice_blasphemy",
+      "required": false
+    },
+    {
+      "id": "covenant_of_the_seven:ice_sacrament",
+      "required": false
+    },
+    {
+      "id": "covenant_of_the_seven:lightning_blasphemy",
+      "required": false
+    },
+    {
+      "id": "covenant_of_the_seven:lightning_sacrament",
+      "required": false
+    },
+    {
+      "id": "covenant_of_the_seven:nature_blasphemy",
+      "required": false
+    },
+    {
+      "id": "covenant_of_the_seven:nature_sacrament",
+      "required": false
+    },
+    {
+      "id": "covenant_of_the_seven:rebirth_egg",
+      "required": false
+    },
+    {
+      "id": "covenant_of_the_seven:wind_blasphemy",
+      "required": false
+    },
+    {
+      "id": "covenant_of_the_seven:wind_sacrament",
+      "required": false
+    },
+    {
+      "id": "enigmaticaddons:earth_promise",
+      "required": false
+    },
+    {
+      "id": "enigmaticaddons:etherium_core",
+      "required": false
+    },
+    {
+      "id": "enigmaticaddons:violence_scroll",
+      "required": false
+    },
+    {
+      "id": "enigmaticlegacy:desolation_ring",
+      "required": false
+    },
+    {
+      "id": "enigmaticlegacy:enigmatic_elytra",
+      "required": false
+    },
+    {
+      "id": "enigmaticlegacy:fabulous_scroll",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:alloyer",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:overclocked_alloying_factory",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:overclocked_bin",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:overclocked_chemical_tank",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:overclocked_combining_factory",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:overclocked_compressing_factory",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:overclocked_crushing_factory",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:overclocked_energy_cube",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:overclocked_enriching_factory",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:overclocked_fluid_tank",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:overclocked_induction_cell",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:overclocked_induction_provider",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:overclocked_infusing_factory",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:overclocked_injecting_factory",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:overclocked_logistical_transporter",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:overclocked_mechanical_pipe",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:overclocked_personal_barrel",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:overclocked_personal_chest",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:overclocked_pressurized_tube",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:overclocked_purifying_factory",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:overclocked_sawing_factory",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:overclocked_smelting_factory",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:overclocked_solar_generator",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:overclocked_thermodynamic_conductor",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:overclocked_tier_installer",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:overclocked_universal_cable",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:solidification_chamber",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:thermalizer",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:upgrade_solar",
+      "required": false
+    },
+    {
+      "id": "extrahnn:simulator_modeling",
+      "required": false
+    },
+    {
+      "id": "extrahnn:ultimate_loot_fabricator_v3",
+      "required": false
+    },
+    {
+      "id": "extrahnn:ultimate_sim_chamber_v3",
+      "required": false
+    },
+    {
+      "id": "goety:philosophers_mace",
+      "required": false
+    },
+    {
+      "id": "industrialforegoing:mycelial_reactor",
+      "required": false
+    },
+    {
+      "id": "justdirethings:blockswappert2",
+      "required": false
+    },
+    {
+      "id": "justdirethings:eclipsegate_wand",
+      "required": false
+    },
+    {
+      "id": "justdirethings:time_wand",
+      "required": false
+    },
+    {
+      "id": "mahoutsukai:replica",
+      "required": false
+    },
+    {
+      "id": "mahoutsukai:scroll_butterfly_effect",
+      "required": false
+    },
+    {
+      "id": "mahoutsukai:scroll_familiars_garden",
+      "required": false
+    },
+    {
+      "id": "mahoutsukai:scroll_possess_entity",
+      "required": false
+    },
+    {
+      "id": "mahoutsukai:scroll_recall_familiar",
+      "required": false
+    },
+    {
+      "id": "mahoutsukai:scroll_summon_familiar",
+      "required": false
+    },
+    {
+      "id": "mahoutsukai:scroll_swap_familiar",
+      "required": false
+    },
+    {
+      "id": "mekanism:advanced_alloying_factory",
+      "required": false
+    },
+    {
+      "id": "mekanism:antiprotonic_nucleosynthesizer",
+      "required": false
+    },
+    {
+      "id": "mekanism:basic_alloying_factory",
+      "required": false
+    },
+    {
+      "id": "mekanism:elite_alloying_factory",
+      "required": false
+    },
+    {
+      "id": "mekanism:qio_dashboard",
+      "required": false
+    },
+    {
+      "id": "mekanism:qio_drive_array",
+      "required": false
+    },
+    {
+      "id": "mekanism:qio_drive_base",
+      "required": false
+    },
+    {
+      "id": "mekanism:qio_drive_hyper_dense",
+      "required": false
+    },
+    {
+      "id": "mekanism:qio_exporter",
+      "required": false
+    },
+    {
+      "id": "mekanism:qio_importer",
+      "required": false
+    },
+    {
+      "id": "mekanism:qio_redstone_adapter",
+      "required": false
+    },
+    {
+      "id": "mekanism:sps_casing",
+      "required": false
+    },
+    {
+      "id": "mekanism:sps_port",
+      "required": false
+    },
+    {
+      "id": "mekanism:supercharged_coil",
+      "required": false
+    },
+    {
+      "id": "mekanism:ultimate_alloying_factory",
+      "required": false
+    },
+    {
+      "id": "mekanism:ultimate_induction_cell",
+      "required": false
+    },
+    {
+      "id": "mekanism:ultimate_induction_provider",
+      "required": false
+    },
+    {
+      "id": "mekanismgenerators:fusion_reactor_controller",
+      "required": false
+    },
+    {
+      "id": "mekanismgenerators:fusion_reactor_frame",
+      "required": false
+    },
+    {
+      "id": "mekanismgenerators:fusion_reactor_logic_adapter",
+      "required": false
+    },
+    {
+      "id": "mekanismgenerators:fusion_reactor_port",
+      "required": false
+    },
+    {
+      "id": "mekanismgenerators:laser_focus_matrix",
+      "required": false
+    },
+    {
+      "id": "mekaweapons:module_gravitydampener_unit",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:air_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:air_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:awakened_supremium_axe",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:awakened_supremium_boots",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:awakened_supremium_bow",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:awakened_supremium_chestplate",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:awakened_supremium_crossbow",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:awakened_supremium_fishing_rod",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:awakened_supremium_furnace",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:awakened_supremium_helmet",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:awakened_supremium_hoe",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:awakened_supremium_leggings",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:awakened_supremium_pickaxe",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:awakened_supremium_scythe",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:awakened_supremium_shears",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:awakened_supremium_shovel",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:awakened_supremium_sickle",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:awakened_supremium_sword",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:awakened_supremium_upgrade",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:awakened_supremium_watering_can",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:awakening_altar",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:awakening_pedestal",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:earth_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:earth_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:essence_vessel",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:fire_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:fire_seeds",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:water_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:water_seeds",
+      "required": false
+    }
+  ]
+}

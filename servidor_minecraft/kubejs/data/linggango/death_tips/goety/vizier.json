@@ -1,0 +1,55 @@
+{
+  "entity": "goety:vizier",
+  "name": "The Vizier",
+  "tier": 3,
+  "aliases": [
+    "goety:irk",
+    "goety:vizier_clone",
+    "goety:spike"
+  ],
+  "phases": [
+    {
+      "name": "Weak spots",
+      "tips": [
+        "Weak to Pierce and Dark, resists Arcane.",
+        "A weakness takes 25 percent more, a resistance 25 percent less. The right weather or place makes it 50."
+      ]
+    },
+    {
+      "name": "How it fights",
+      "tips": [
+        "It flies, so bring a bow, a crossbow or a spell. It dives at you now and then, that is your melee window.",
+        "Every time you hit it there is a coin flip, guaranteed below half health, that an Irk spawns. Up to sixteen can be out.",
+        "Once two or more Irks are around it eats them to heal for their health. Kill Irks as they appear and it has nothing to heal with.",
+        "It casts fangs under your feet and walls of royal spikes along the ground. Keep moving sideways.",
+        "Stay airborne for more than two seconds and it stops casting fangs and throws swords instead, twice as often. Flying does not dodge it."
+      ]
+    },
+    {
+      "name": "Below half health",
+      "tips": [
+        "It summons two Visages, one on each side. They cannot be hurt, ignore them and keep on the Vizier, they vanish with it.",
+        "It takes half damage while it is casting. Hit it between spells."
+      ]
+    },
+    {
+      "name": "After the kill",
+      "tips": [
+        "Killing it gives you Bad Omen V, or five levels on an Ominous Charm if you wear one. Only go home when you are ready for the raid."
+      ]
+    },
+    {
+      "name": "Parry and dodge",
+      "tips": [
+        "Parry (F) cancels a hit and everything it would put on you, but a boss never staggers from it. Parry to survive, not to punish.",
+        "A red ring is a heavy hit: it cannot be parried, dash or roll (R) through it. A blue ring is the opposite: rolling fails, parry it."
+      ]
+    },
+    {
+      "name": "Hostility traits",
+      "tips": [
+        "Every hit on it is capped at 20 damage and it shrugs off hits for three quarters of a second after each one. A steady stream of decent hits beats one huge hit."
+      ]
+    }
+  ]
+}

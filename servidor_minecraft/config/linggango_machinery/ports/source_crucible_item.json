@@ -1,0 +1,12 @@
+{
+  "id": "source_crucible_item",
+  "name": "Source Crucible Item Port",
+  "controllerIds": [
+    "linggango_tweaks:source_crucible"
+  ],
+  "type": "linggango_tweaks:item",
+  "config": {
+    "rows": 3,
+    "columns": 4
+  }
+}

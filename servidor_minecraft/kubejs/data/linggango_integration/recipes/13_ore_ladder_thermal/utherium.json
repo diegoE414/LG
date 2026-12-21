@@ -1,0 +1,29 @@
+{
+  "type": "thermal:pulverizer",
+  "conditions": [
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "forge:ores/utherium"
+      }
+    },
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "forge:ingots/utherium"
+      }
+    }
+  ],
+  "ingredient": {
+    "tag": "forge:ores/utherium"
+  },
+  "result": [
+    {
+      "item": "undergarden:utherium_crystal",
+      "chance": 2.0
+    }
+  ],
+  "experience": 0.2
+}

@@ -1,0 +1,31 @@
+
+#Food values on item tooltips.
+[tooltip]
+	#Show the hunger and saturation a food restores in its tooltip while holding SHIFT.
+	showFoodValuesInTooltip = true
+	#Show those values without needing to hold SHIFT.
+	showFoodValuesInTooltipAlways = true
+
+#Overlays drawn on the hunger and health bars.
+[hud]
+	#Draw your current saturation over the hunger bar.
+	showSaturationHudOverlay = true
+	#Draw the hunger, and the saturation if it is on, that the food in your hand would restore.
+	showFoodValuesHudOverlay = true
+	#Also look at the food in your off-hand when your main hand holds nothing edible.
+	showFoodValuesHudOverlayWhenOffhand = true
+	#Draw your exhaustion as a progress bar behind the hunger bar.
+	showFoodExhaustionHudUnderlay = true
+	#Draw the health the food in your hand would heal on the health bar.
+	showFoodHealthHudOverlay = true
+	#Shake the overlays together with the vanilla icons when you are starving or on low health.
+	showVanillaAnimationsOverlay = true
+	#Opacity of the pulsing icons at their brightest. 1.0 is fully opaque, 0.0 is invisible.
+	#Range: 0.0 ~ 1.0
+	maxHudOverlayFlashAlpha = 0.65
+
+#Debug screen.
+[debug]
+	#Add a line with your hunger, saturation and exhaustion to the F3 screen.
+	showFoodStatsInDebugOverlay = true
+

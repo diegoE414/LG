@@ -1,0 +1,38 @@
+{
+  "entity": "goety:brood_mother",
+  "name": "The Brood Mother",
+  "tier": 3,
+  "aliases": [
+    "goety:spider_egg"
+  ],
+  "phases": [
+    {
+      "name": "Weak spots",
+      "tips": [
+        "Weak to Fire and Blunt, resists Nature.",
+        "A weakness takes 25 percent more, a resistance 25 percent less. The right weather or place makes it 50."
+      ]
+    },
+    {
+      "name": "How it fights",
+      "tips": [
+        "It spits webs to pin you, then charges. Keep a sword or shears to cut out.",
+        "It lays eggs that hatch spiders. Break eggs before they hatch.",
+        "It backs off before lunging. When it steps back, step sideways."
+      ]
+    },
+    {
+      "name": "Parry and dodge",
+      "tips": [
+        "Parry (F) cancels a hit and everything it would put on you, but a boss never staggers from it. Parry to survive, not to punish.",
+        "A red ring is a heavy hit: it cannot be parried, dash or roll (R) through it. A blue ring is the opposite: rolling fails, parry it."
+      ]
+    },
+    {
+      "name": "Not recommended",
+      "tips": [
+        "It resists nature damage."
+      ]
+    }
+  ]
+}

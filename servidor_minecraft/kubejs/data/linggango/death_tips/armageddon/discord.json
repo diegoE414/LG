@@ -1,0 +1,59 @@
+{
+  "entity": "armageddon_mod:the_discord",
+  "name": "The Discord, Fourth Calamity",
+  "tier": 7,
+  "aliases": [
+    "armageddon_mod:the_discord_illusion",
+    "armageddon_mod:harmful_schulk_projectile"
+  ],
+  "phases": [
+    {
+      "name": "Weak spots",
+      "tips": [
+        "Weak to Arcane and Blunt, resists Dark.",
+        "A weakness takes 25 percent more, a resistance 25 percent less. The right weather or place makes it 50."
+      ]
+    },
+    {
+      "name": "The three calamities",
+      "tips": [
+        "You fight all three at once. Kill the Chaos first, it has the least armour and does the most from range. Then the Famine. The Discord last."
+      ]
+    },
+    {
+      "name": "How it fights",
+      "tips": [
+        "It spawns two or three Illusions of itself. The copies have a fraction of its health but hit as hard as it does. Kill the copies first, the real one is the one that does not die in a few hits.",
+        "Every attack gives Nausea and slows you, so your camera swims. Stop, parry and wait it out instead of walking into it.",
+        "The three-ring slam grows from 4 to 7 blocks. Run outward.",
+        "It throws shulker bolts that fly straight and hit very hard. Strafe or parry.",
+        "Halfway through it buffs itself with speed and strength for fifty seconds. Play safe while it glows."
+      ]
+    },
+    {
+      "name": "Parry and dodge",
+      "tips": [
+        "Parry (F) cancels a hit and everything it would put on you, but a boss never staggers from it. Parry to survive, not to punish.",
+        "A red ring is a heavy hit: it cannot be parried, dash or roll (R) through it. A blue ring is the opposite: rolling fails, parry it.",
+        "Nothing it does directly takes more than half your health in one hit. That first hit is your warning to get out.",
+        "Its hits go through armour, so a parry only catches them once you have Severance, the second rank of Unbinding."
+      ]
+    },
+    {
+      "name": "Hostility traits",
+      "tips": [
+        "Hostility level 260: +5% health and +21% damage over its base. Once your own level passes 130 it climbs with you, and every death drops your level by a third.",
+        "Its Illusions have Split: each one that dies becomes two half-level copies at full health, and those split once more. Kill Illusions fast before they pile up.",
+        "Dementor: your physical damage is squashed hard (16 becomes 4, 1000 becomes 10), so spells and magic weapons are the way in. Its own hits ignore armour. Tanky II: +40% health and +30 armour.",
+        "Reflect IV: a fifth of your melee damage comes back at you as magic. Big swings hurt you too, keep your own health up.",
+        "The Illusions are Speedy II and carry Dispell, so spells barely scratch them. Reprint on all of them: they copy your enchantments and hit harder for every level you wear."
+      ]
+    },
+    {
+      "name": "Not recommended",
+      "tips": [
+        "Poison, wither, weakness, Chaos State and Void Flame are cleansed. Fire, cactus, explosions, tridents, anvils and wither do nothing."
+      ]
+    }
+  ]
+}

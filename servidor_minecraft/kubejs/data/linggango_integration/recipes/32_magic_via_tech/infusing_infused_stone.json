@@ -1,0 +1,15 @@
+{
+  "type": "mekanism:metallurgic_infusing",
+  "chemicalInput": {
+    "amount": 10,
+    "tag": "mekanism:fungi"
+  },
+  "itemInput": {
+    "ingredient": {
+      "tag": "forge:stone"
+    }
+  },
+  "output": {
+    "item": "naturesaura:infused_stone"
+  }
+}

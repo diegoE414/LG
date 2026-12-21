@@ -1,0 +1,15 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "minecraft:purpur_block"
+    }
+  ],
+  "results": [
+    {
+      "item": "minecraft:shulker_shell",
+      "chance": 0.08
+    }
+  ],
+  "processingTime": 250
+}

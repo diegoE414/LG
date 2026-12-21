@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "KAK"
+  ],
+  "key": {
+    "K": {
+      "item": "minecraft:bone_block"
+    },
+    "A": {
+      "item": "alexscaves:amber"
+    }
+  },
+  "result": {
+    "item": "alexscaves:heavy_bone"
+  }
+}

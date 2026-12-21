@@ -1,0 +1,12 @@
+{
+  "type": "thermal:pulverizer",
+  "ingredient": {
+    "item": "minecraft:sculk"
+  },
+  "result": [
+    {
+      "item": "create:experience_nugget",
+      "chance": 3.7
+    }
+  ]
+}

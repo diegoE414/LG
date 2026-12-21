@@ -1,0 +1,245 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "alexsmobs:soul_vulture",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:spectre",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:the_discord",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:the_discord_illusion",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:dark_vortex",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:infernal_spirit",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:phantom_creeper",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:phantom_creeper_copy",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:pumpkin_spirit",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:restless_spirit",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:seared_spirit",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:seared_spirit_not_despawn",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:spirit_guide",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:spirit_guide_assistant",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:spiritof_chaos",
+      "required": false
+    },
+    {
+      "id": "dungeonnowloading:whimper",
+      "required": false
+    },
+    {
+      "id": "eeeabsmobs:nameless_guardian",
+      "required": false
+    },
+    {
+      "id": "goety:border_wraith",
+      "required": false
+    },
+    {
+      "id": "goety:border_wraith_servant",
+      "required": false
+    },
+    {
+      "id": "goety:haunt",
+      "required": false
+    },
+    {
+      "id": "goety:haunted_armor",
+      "required": false
+    },
+    {
+      "id": "goety:muck_wraith",
+      "required": false
+    },
+    {
+      "id": "goety:muck_wraith_servant",
+      "required": false
+    },
+    {
+      "id": "goety:phantom_servant",
+      "required": false
+    },
+    {
+      "id": "goety:vex_servant",
+      "required": false
+    },
+    {
+      "id": "goety:wraith",
+      "required": false
+    },
+    {
+      "id": "goety:wraith_servant",
+      "required": false
+    },
+    {
+      "id": "goetydelight:ghost_farmer",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:haunted_guard",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:haunted_knight",
+      "required": false
+    },
+    {
+      "id": "macabre:morphegor",
+      "required": false
+    },
+    {
+      "id": "macabre:morphegor_split",
+      "required": false
+    },
+    {
+      "id": "macabre:the_hollow_man",
+      "required": false
+    },
+    {
+      "id": "minecraft:phantom",
+      "required": false
+    },
+    {
+      "id": "minecraft:vex",
+      "required": false
+    },
+    {
+      "id": "mythsandlegends:alp",
+      "required": false
+    },
+    {
+      "id": "mythsandlegends:condemned",
+      "required": false
+    },
+    {
+      "id": "netherexp:apparition",
+      "required": false
+    },
+    {
+      "id": "netherexp:banshee",
+      "required": false
+    },
+    {
+      "id": "netherexp:wisp",
+      "required": false
+    },
+    {
+      "id": "primitive_mobs:haunted_tool",
+      "required": false
+    },
+    {
+      "id": "quark:wraith",
+      "required": false
+    },
+    {
+      "id": "somakespells:aqua_ghost",
+      "required": false
+    },
+    {
+      "id": "somakespells:blood_ghost",
+      "required": false
+    },
+    {
+      "id": "somakespells:eldritch_ghost",
+      "required": false
+    },
+    {
+      "id": "somakespells:ender_ghost",
+      "required": false
+    },
+    {
+      "id": "somakespells:evocation_ghost",
+      "required": false
+    },
+    {
+      "id": "somakespells:fire_ghost",
+      "required": false
+    },
+    {
+      "id": "somakespells:geo_ghost",
+      "required": false
+    },
+    {
+      "id": "somakespells:holy_ghost",
+      "required": false
+    },
+    {
+      "id": "somakespells:ice_ghost",
+      "required": false
+    },
+    {
+      "id": "somakespells:lightning_ghost",
+      "required": false
+    },
+    {
+      "id": "somakespells:nature_ghost",
+      "required": false
+    },
+    {
+      "id": "somakespells:sound_ghost",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:night_shade",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:remnant",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:rime_spectre",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:soul_reaper_ghost",
+      "required": false
+    },
+    {
+      "id": "species:spectre",
+      "required": false
+    },
+    {
+      "id": "terramity:trial_guardian",
+      "required": false
+    }
+  ]
+}

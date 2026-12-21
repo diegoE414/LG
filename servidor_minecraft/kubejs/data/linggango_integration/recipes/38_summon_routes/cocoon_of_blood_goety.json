@@ -1,0 +1,30 @@
+{
+  "type": "goety:ritual",
+  "ritual_type": "goety:craft",
+  "activation_item": {
+    "item": "armageddon_mod:calamitous_core"
+  },
+  "craftType": "expert_nether",
+  "soulCost": 40,
+  "duration": 30,
+  "ingredients": [
+    {
+      "item": "minecraft:egg"
+    },
+    {
+      "item": "minecraft:nether_wart"
+    },
+    {
+      "item": "goety_revelation:broken_halo"
+    }
+  ],
+  "result": {
+    "item": "armageddon_mod:cocoon_of_blood"
+  },
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "goety"
+    }
+  ]
+}

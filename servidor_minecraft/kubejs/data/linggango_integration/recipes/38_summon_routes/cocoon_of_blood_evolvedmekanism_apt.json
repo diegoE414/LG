@@ -1,0 +1,21 @@
+{
+  "type": "evolvedmekanism:apt",
+  "itemInput": {
+    "ingredient": {
+      "item": "armageddon_mod:calamitous_core"
+    }
+  },
+  "chemicalInput": {
+    "amount": 900,
+    "gas": "mekanism:spent_nuclear_waste"
+  },
+  "output": {
+    "item": "armageddon_mod:cocoon_of_blood"
+  },
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "evolvedmekanism"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "type": "justdirethings:goospread",
+  "craftingDuration": 1200,
+  "id": "linggango_integration:44_tech_farms/goo_ice",
+  "input": {
+    "Name": "minecraft:ice"
+  },
+  "output": {
+    "Name": "minecraft:packed_ice"
+  },
+  "tierRequirement": 1
+}

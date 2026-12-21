@@ -1,0 +1,40 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:glass_bottle"
+    },
+    [
+      {
+        "item": "alexsmobs:blood_sac"
+      },
+      {
+        "item": "goety:unholy_blood"
+      },
+      {
+        "item": "bloodmagic:weakbloodshard"
+      },
+      {
+        "item": "armageddon_mod:blood_flask"
+      }
+    ],
+    [
+      {
+        "item": "alexsmobs:blood_sac"
+      },
+      {
+        "item": "goety:unholy_blood"
+      },
+      {
+        "item": "bloodmagic:weakbloodshard"
+      },
+      {
+        "item": "armageddon_mod:blood_flask"
+      }
+    ]
+  ],
+  "result": {
+    "item": "linggango_tweaks:blood_imbuement",
+    "count": 2
+  }
+}

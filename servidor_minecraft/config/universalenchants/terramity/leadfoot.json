@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 2,
+  "items": [
+    "$minecraft:terramity_leadfoot"
+  ],
+  "incompatible": [
+    "terramity:curse_of_misfiring"
+  ]
+}

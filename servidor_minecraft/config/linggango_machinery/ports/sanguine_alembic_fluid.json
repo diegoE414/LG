@@ -1,0 +1,13 @@
+{
+  "id": "sanguine_alembic_fluid",
+  "name": "Sanguine Alembic Essence Port",
+  "controllerIds": [
+    "linggango_tweaks:sanguine_alembic"
+  ],
+  "type": "linggango_tweaks:fluid",
+  "config": {
+    "rows": 1,
+    "columns": 1,
+    "slotCapacity": 10000
+  }
+}

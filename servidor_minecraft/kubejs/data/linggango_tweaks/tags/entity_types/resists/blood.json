@@ -1,0 +1,81 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "alexsmobs:crimson_mosquito",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:blood_orb",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:sanghor_lord_of_blood",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:sanghor_lord_of_bloodp_2",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:bloody_gadfly",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:lifestealer",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:lifestealer_true_form",
+      "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:scarlet_persecutor",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:sculk_leech",
+      "required": false
+    },
+    {
+      "id": "macabre:baal",
+      "required": false
+    },
+    {
+      "id": "macabre:blood_breather",
+      "required": false
+    },
+    {
+      "id": "macabre:flesh_mount",
+      "required": false
+    },
+    {
+      "id": "macabre:gargamaw",
+      "required": false
+    },
+    {
+      "id": "macabre:gomoria",
+      "required": false
+    },
+    {
+      "id": "macabre:morphegor",
+      "required": false
+    },
+    {
+      "id": "macabre:morphegor_split",
+      "required": false
+    },
+    {
+      "id": "macabre:valamon",
+      "required": false
+    },
+    {
+      "id": "somakespells:blood_ghost",
+      "required": false
+    },
+    {
+      "id": "species:bewereager",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "type": "thermal:pulverizer",
+  "conditions": [
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "forge:gems/ruby"
+      }
+    },
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "forge:dusts/ruby"
+      }
+    }
+  ],
+  "ingredient": {
+    "tag": "forge:gems/ruby"
+  },
+  "result": [
+    {
+      "item": "thermal:ruby_dust",
+      "count": 1
+    }
+  ]
+}

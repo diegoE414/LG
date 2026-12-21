@@ -1,0 +1,45 @@
+{
+  "type": "ars_nouveau:enchanting_apparatus",
+  "keepNbtOfReagent": false,
+  "output": {
+    "item": "ars_nouveau:creative_spell_book"
+  },
+  "pedestalItems": [
+    {
+      "item": "ars_nouveau:archmage_spell_book"
+    },
+    {
+      "item": "ars_nouveau:archmage_spell_book"
+    },
+    {
+      "item": "ars_nouveau:archmage_spell_book"
+    },
+    {
+      "item": "ars_nouveau:archmage_spell_book"
+    },
+    {
+      "item": "ars_nouveau:archmage_spell_book"
+    },
+    {
+      "item": "ars_nouveau:archmage_spell_book"
+    },
+    {
+      "item": "ars_nouveau:archmage_spell_book"
+    },
+    {
+      "item": "ars_nouveau:archmage_spell_book"
+    },
+    {
+      "item": "ars_nouveau:archmage_spell_book"
+    },
+    {
+      "item": "ars_nouveau:archmage_spell_book"
+    }
+  ],
+  "reagent": [
+    {
+      "item": "linggango_tweaks:linggangoonium_ingot"
+    }
+  ],
+  "sourceCost": 100000
+}

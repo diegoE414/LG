@@ -1,0 +1,20 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "tag": "minecraft:flowers"
+    },
+    {
+      "fluid": "minecraft:water",
+      "amount": 10,
+      "nbt": {}
+    }
+  ],
+  "results": [
+    {
+      "fluid": "create:honey",
+      "amount": 25
+    }
+  ],
+  "heatRequirement": "heated"
+}

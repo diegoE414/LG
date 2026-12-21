@@ -1,0 +1,26 @@
+{
+  "type": "industrialforegoing:dissolution_chamber",
+  "input": [
+    {
+      "tag": "forge:feathers"
+    },
+    {
+      "tag": "forge:dusts/glowstone"
+    },
+    {
+      "item": "minecraft:note_block"
+    },
+    {
+      "item": "minecraft:sugar_cane"
+    },
+    {
+      "item": "minecraft:grass"
+    }
+  ],
+  "inputFluid": "{Amount:250,FluidName:\"industrialforegoing:latex\"}",
+  "output": {
+    "count": 2,
+    "item": "goety:wind_core"
+  },
+  "processingTime": 200
+}

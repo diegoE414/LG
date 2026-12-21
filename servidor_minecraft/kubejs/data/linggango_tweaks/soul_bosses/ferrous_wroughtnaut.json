@@ -1,0 +1,13 @@
+{
+  "tier": "iron",
+  "color": "B0704A",
+  "soul": "mowziesmobs:ferrous_wroughtnaut",
+  "entities": {
+    "mowziesmobs:ferrous_wroughtnaut": {
+      "health": 302,
+      "armor": 12,
+      "damage": 0.222,
+      "drops": true
+    }
+  }
+}

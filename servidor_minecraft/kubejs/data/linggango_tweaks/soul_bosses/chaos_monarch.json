@@ -1,0 +1,13 @@
+{
+  "tier": "cataclysm",
+  "color": "C03AD0",
+  "soul": "soulsweapons:chaos_monarch",
+  "entities": {
+    "soulsweapons:chaos_monarch": {
+      "health": 2400,
+      "armor": 40,
+      "damage": 2.0,
+      "drops": true
+    }
+  }
+}

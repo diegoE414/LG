@@ -1,0 +1,13 @@
+{
+  "id": "enchanting_forge_energy",
+  "name": "Enchanting Forge Energy Port",
+  "controllerIds": [
+    "linggango_tweaks:enchanting_forge"
+  ],
+  "type": "linggango_tweaks:energy",
+  "config": {
+    "capacity": 200000,
+    "maxReceive": 5000,
+    "maxExtract": 5000
+  }
+}

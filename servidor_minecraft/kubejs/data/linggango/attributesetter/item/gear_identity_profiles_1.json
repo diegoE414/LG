@@ -1,0 +1,246 @@
+{
+  "lethality:hf_battle_maid_helmet": [
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.1125,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:healing_received",
+      "value": 0.075,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.075,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.0375,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "lethality:hf_battle_maid_chestplate": [
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.1125,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:healing_received",
+      "value": 0.075,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.075,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.0375,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "lethality:hf_battle_maid_leggings": [
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.1125,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:healing_received",
+      "value": 0.075,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.075,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.0375,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "lethality:hf_battle_maid_boots": [
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.1125,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:healing_received",
+      "value": 0.075,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.075,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.0375,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "goety_revelation:spectre_darkmage_helmet": [
+    {
+      "attribute": "irons_spellbooks:ender_spell_power",
+      "value": 0.15,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:cast_time_reduction",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:summon_damage",
+      "value": 0.025,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:max_mana",
+      "value": 100.0,
+      "operation": "ADDITION"
+    }
+  ],
+  "goety_revelation:spectre_darkmage_chestplate": [
+    {
+      "attribute": "irons_spellbooks:ender_spell_power",
+      "value": 0.15,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:cast_time_reduction",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:summon_damage",
+      "value": 0.025,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:max_mana",
+      "value": 100.0,
+      "operation": "ADDITION"
+    }
+  ],
+  "goety_revelation:spectre_darkmage_leggings": [
+    {
+      "attribute": "irons_spellbooks:ender_spell_power",
+      "value": 0.15,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:cast_time_reduction",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:summon_damage",
+      "value": 0.025,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:max_mana",
+      "value": 100.0,
+      "operation": "ADDITION"
+    }
+  ],
+  "goety_revelation:spectre_darkmage_boots": [
+    {
+      "attribute": "irons_spellbooks:ender_spell_power",
+      "value": 0.15,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:cast_time_reduction",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:summon_damage",
+      "value": 0.025,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:max_mana",
+      "value": 100.0,
+      "operation": "ADDITION"
+    }
+  ],
+  "goety_revelation:spider_darkmage_helmet": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.1125,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "brutality:lifesteal",
+      "value": 0.03,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "irons_spellbooks:blood_spell_power",
+      "value": 0.0625,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "goety_revelation:spider_darkmage_chestplate": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.1125,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "brutality:lifesteal",
+      "value": 0.03,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "irons_spellbooks:blood_spell_power",
+      "value": 0.0625,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "goety_revelation:spider_darkmage_leggings": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.1125,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "brutality:lifesteal",
+      "value": 0.03,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "irons_spellbooks:blood_spell_power",
+      "value": 0.0625,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "goety_revelation:spider_darkmage_boots": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.1125,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "brutality:lifesteal",
+      "value": 0.03,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "irons_spellbooks:blood_spell_power",
+      "value": 0.0625,
+      "operation": "MULTIPLY_BASE"
+    }
+  ]
+}

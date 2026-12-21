@@ -1,0 +1,10 @@
+{
+  "type": "linggango_tweaks:trim_raw",
+  "conditions": [],
+  "minerals": 0.7,
+  "mob_drops": 0.75,
+  "food": 0.75,
+  "namespaces": {
+    "ad_astra_more_structures": 0.65
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:mangrove_swamp",
+    {
+      "id": "lithoform:alder_mire",
+      "required": false
+    },
+    {
+      "id": "lithoform:crimson_bayou",
+      "required": false
+    },
+    {
+      "id": "lithoform:elder_grove",
+      "required": false
+    }
+  ]
+}

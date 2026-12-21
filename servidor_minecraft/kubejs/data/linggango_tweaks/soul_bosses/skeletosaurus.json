@@ -1,0 +1,13 @@
+{
+  "tier": "iron",
+  "color": "E8DFC4",
+  "soul": "legendary_monsters:skeletosaurus",
+  "entities": {
+    "legendary_monsters:skeletosaurus": {
+      "health": 450,
+      "armor": 12,
+      "damage": 0.769,
+      "drops": true
+    }
+  }
+}

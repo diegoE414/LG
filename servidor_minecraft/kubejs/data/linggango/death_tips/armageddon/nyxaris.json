@@ -1,0 +1,53 @@
+{
+  "entity": "armageddon_mod:nyxaris_the_veil_of_oblivion",
+  "name": "Nyxaris, the Veil of Oblivion",
+  "tier": 10,
+  "aliases": [
+    "armageddon_mod:shadowed_spear"
+  ],
+  "phases": [
+    {
+      "name": "Weak spots",
+      "tips": [
+        "Weak to Holy and Lightning, resists Dark and Fire.",
+        "A weakness takes 25 percent more, a resistance 25 percent less. The right weather or place makes it 50."
+      ]
+    },
+    {
+      "name": "How it fights",
+      "tips": [
+        "Its attacks put Amaterasu on you: black flames that never expire and hurt every moment. Milk cures it, so does an Absorption Stone. Carry several buckets.",
+        "Every attack is a chain of three or four hits on whoever it is looking at, a second apart. Parry the first and keep the parry up.",
+        "Several attacks spread Darkness 8 blocks around it. When your screen fades, you are inside its blast. Dash off.",
+        "Five Shadowed Spears drop around you and give Amaterasu on touch. Walk around them, not through.",
+        "It calls lightning onto itself and its explosion blows the ground open within 8 blocks."
+      ]
+    },
+    {
+      "name": "Parry and dodge",
+      "tips": [
+        "Parry (F) cancels a hit and everything it would put on you, but a boss never staggers from it. Parry to survive, not to punish.",
+        "A red ring is a heavy hit: it cannot be parried, dash or roll (R) through it. A blue ring is the opposite: rolling fails, parry it.",
+        "Nothing it does directly takes more than half your health in one hit. That first hit is your warning to get out.",
+        "Its hits go through armour, so a parry only catches them once you have Severance, the second rank of Unbinding.",
+        "The aura is magic through armour: only a Severance-rank parry catches it, but a roll's invulnerable ticks skip a pulse."
+      ]
+    },
+    {
+      "name": "Hostility traits",
+      "tips": [
+        "Hostility level 400: +240% health and +200% damage over its base. Once your own level passes 200 it climbs with you, and every death drops your level by a third.",
+        "Killer Aura II: about 80 magic damage through armour to anyone within 7 blocks, every 2 seconds, capped at half your health. Close range is a timer.",
+        "Dementor and Dispell III: your physical damage is squashed hard (16 becomes 4, 1000 becomes 10) and magic almost as hard (100 becomes 21). Nothing lands big, bring stamina not burst. Its own hits ignore armour, Protection and Resistance, and switch off enchantments on three pieces for 22 seconds.",
+        "Ragnarok III: each hit seals three random pieces of your gear for a few seconds, curios included.",
+        "Reprint: it copies your enchantments and hits harder for every enchantment level you wear. Against it, fewer and lower enchantments can be safer than more."
+      ]
+    },
+    {
+      "name": "Not recommended",
+      "tips": [
+        "Nothing you bring for status sticks: poison, wither, weakness, darkness, bleeding, Sunburn, Void Flame, Chaos State and Amaterasu are all cleansed. Fire, explosions, lightning, wither skulls and thrown potions do nothing. Hit it with a weapon."
+      ]
+    }
+  ]
+}

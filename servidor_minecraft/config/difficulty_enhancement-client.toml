@@ -1,0 +1,20 @@
+
+#Red pulse drawn while crippled.
+[cripple_overlay]
+	enabled = true
+	#Range: 0.0 ~ 0.3
+	strength = 0.05
+	#Range: 5.0E-4 ~ 0.01
+	pulseSpeed = 0.002
+
+[screen]
+	#Stops the skull animation and meter easing.
+	reduceMotion = false
+	#Volume of the screen sounds.
+	#Range: 0.0 ~ 2.0
+	soundVolume = 1.0
+	#Set once the difficulty screen has been opened. While false, creating a world opens it first.
+	seenSetup = true
+	#Whether the medal card on the title screen is opened out. Clicking your head or its arrow flips this.
+	profileCardExpanded = false
+

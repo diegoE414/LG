@@ -1,0 +1,13 @@
+{
+  "tier": "netherite",
+  "color": "FF7A30",
+  "soul": "irons_spellbooks:fire_boss",
+  "entities": {
+    "irons_spellbooks:fire_boss": {
+      "health": 1300,
+      "armor": 28,
+      "damage": 1.0,
+      "drops": true
+    }
+  }
+}

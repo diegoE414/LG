@@ -1,0 +1,18 @@
+{
+  "type": "thermal:insolator",
+  "ingredient": {
+    "item": "ars_nouveau:magebloom_crop"
+  },
+  "result": [
+    {
+      "item": "ars_nouveau:magebloom",
+      "chance": 2.0
+    },
+    {
+      "item": "ars_nouveau:magebloom_crop",
+      "chance": 1.0
+    }
+  ],
+  "energy_mod": 2.0,
+  "water_mod": 2.0
+}

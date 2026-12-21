@@ -1,0 +1,44 @@
+{
+  "entity": "goety:hostile_redstone_golem",
+  "name": "The Redstone Golem",
+  "tier": 3,
+  "aliases": [
+    "goety:scatter_mine"
+  ],
+  "phases": [
+    {
+      "name": "Weak spots",
+      "tips": [
+        "Weak to Blunt and Frost, resists Fire and Slash.",
+        "A weakness takes 25 percent more, a resistance 25 percent less. The right weather or place makes it 50."
+      ]
+    },
+    {
+      "name": "How it fights",
+      "tips": [
+        "It slams the ground in front of it. When it raises its arms, step back out of reach.",
+        "It scatters redstone mines around you when you keep your distance. Walk around them, never through."
+      ]
+    },
+    {
+      "name": "Parry and dodge",
+      "tips": [
+        "Parry (F) cancels a hit and everything it would put on you, but a boss never staggers from it. Parry to survive, not to punish.",
+        "A red ring is a heavy hit: it cannot be parried, dash or roll (R) through it. A blue ring is the opposite: rolling fails, parry it."
+      ]
+    },
+    {
+      "name": "Hostility traits",
+      "tips": [
+        "Hostility level 80: +16% health and +64% damage over its base. Once your own level passes 40 it climbs with you, and every death drops your level by a third.",
+        "Tanky and Protected: more health and armour than it looks. Speedy: it closes distance fast."
+      ]
+    },
+    {
+      "name": "Not recommended",
+      "tips": [
+        "It resists fire and slashing damage. Blunt weapons and frost work best."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+
+#Client-side stylised outlines and atmosphere. Ported from LumaLight by fdderng (MIT).
+[lumalight]
+
+	[lumalight.atmosphere]
+		enabled = true
+		automaticBiomeProfiles = true
+		#Range: 0.05 ~ 10.0
+		transitionSpeed = 1.8
+		#Range: 0 ~ 96
+		biomeBlendRadius = 24
+		fogEnabled = true
+		#Range: 0.0 ~ 1.0
+		fogColorStrength = 0.95
+		#Range: 0.25 ~ 3.0
+		fogDensity = 1.08
+		skyEnabled = true
+		#Range: 0.0 ~ 1.0
+		skyColorStrength = 0.96
+		twilightEnabled = true
+		#Range: 0.0 ~ 1.5
+		twilightStrength = 0.72
+		cloudsEnabled = true
+		#Range: 0.0 ~ 1.0
+		cloudTintStrength = 0.58
+		#Range: 0.0 ~ 0.9
+		cloudNightDarkening = 0.24
+		celestialLightingEnabled = true
+		#Range: 0.0 ~ 1.0
+		sunStrength = 0.55
+		#Range: 0.0 ~ 1.0
+		sunRed = 1.0
+		#Range: 0.0 ~ 1.0
+		sunGreen = 0.78
+		#Range: 0.0 ~ 1.0
+		sunBlue = 0.52
+		#Range: 0.0 ~ 1.0
+		moonStrength = 0.45
+		#Range: 0.0 ~ 1.0
+		moonRed = 0.52
+		#Range: 0.0 ~ 1.0
+		moonGreen = 0.7
+		#Range: 0.0 ~ 1.0
+		moonBlue = 1.0
+
+	#Outlines along terrain and mob silhouettes, and along the item held in first person.
+	[lumalight.rim_light]
+		enabled = true
+		#Range: 1.0 ~ 12.0
+		thickness = 3.0
+		#Range: 0.0 ~ 5.0
+		strength = 0.65
+		#Range: 0.01 ~ 2.0
+		depthThreshold = 0.1
+		#Range: 1.0 ~ 1024.0
+		maxDistance = 96.0
+		#Range: 0.0 ~ 2.0
+		colorRed = 0.65
+		#Range: 0.0 ~ 2.0
+		colorGreen = 0.76
+		#Range: 0.0 ~ 2.0
+		colorBlue = 1.0
+		#Range: 0.0 ~ 1.0
+		sceneColorInfluence = 0.35
+		#Outlines fade out on surfaces darker than this and are gone below it.
+		#Full strength at three times this brightness. 0 keeps outlines in the dark.
+		#Range: 0.0 ~ 0.3
+		darknessCutoff = 0.04
+
+	#Screen-space edges and colour grading. Every option here rides on one pass,
+	#so turning individual ones off costs nothing extra unless all of them are off.
+	[lumalight.cartoon]
+		enabled = true
+		posterization = true
+		#Range: 3 ~ 24
+		posterizationLevels = 8
+		#Range: 0.0 ~ 1.0
+		posterizationStrength = 0.18
+		contactShadows = true
+		skyCloudSunOutlines = true
+		waterShoreRims = true
+		sunlitLeafRims = true
+		glassPrismarineChromaticEdges = true
+		nightEmissiveHighlights = true
+		weatherPalette = true
+

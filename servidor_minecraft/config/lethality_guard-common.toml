@@ -1,0 +1,6 @@
+
+[damage]
+	#Bonus damage per excess lethality point. 0.10 = 10%
+	#Range: 0.0 ~ 10.0
+	bonusPerExcessLethalityPoint = 0.1
+

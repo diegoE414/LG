@@ -1,0 +1,31 @@
+{
+  "type": "goety:ritual",
+  "ritual_type": "goety:summon_tamed",
+  "activation_item": {
+    "item": "macabre:everlurking_eye"
+  },
+  "craftType": "necroturgy",
+  "entity_to_summon": "macabre:the_hollow_man",
+  "soulCost": 100,
+  "duration": 50,
+  "ingredients": [
+    {
+      "item": "goety:shadow_essence"
+    },
+    {
+      "item": "macabre:damaged_skin"
+    },
+    {
+      "item": "goety:ectoplasm"
+    },
+    {
+      "item": "macabre:damaged_skin"
+    },
+    {
+      "item": "goety:ectoplasm"
+    }
+  ],
+  "result": {
+    "item": "goety:jei_dummy/none"
+  }
+}

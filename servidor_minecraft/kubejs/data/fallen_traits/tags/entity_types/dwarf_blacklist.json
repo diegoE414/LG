@@ -1,0 +1,23 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:silverfish",
+    "minecraft:endermite",
+    "minecraft:vex",
+    "minecraft:bee",
+    "minecraft:bat",
+    "minecraft:cave_spider",
+    {
+      "id": "#forge:bosses",
+      "required": false
+    },
+    {
+      "id": "#c:bosses",
+      "required": false
+    },
+    {
+      "id": "#armageddon_mod:bosses",
+      "required": false
+    }
+  ]
+}

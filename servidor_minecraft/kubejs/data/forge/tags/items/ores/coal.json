@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "ad_astra:venus_coal_ore",
+      "required": false
+    },
+    {
+      "id": "ad_astra:glacio_coal_ore",
+      "required": false
+    }
+  ]
+}

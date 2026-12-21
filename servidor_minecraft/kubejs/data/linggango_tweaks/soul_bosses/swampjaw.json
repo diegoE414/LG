@@ -1,0 +1,13 @@
+{
+  "tier": "iron",
+  "color": "5FA86A",
+  "soul": "meetyourfight:swampjaw",
+  "entities": {
+    "meetyourfight:swampjaw": {
+      "health": 450,
+      "armor": 12,
+      "damage": 0.278,
+      "drops": true
+    }
+  }
+}

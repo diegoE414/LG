@@ -1,0 +1,61 @@
+{
+  "list": [
+    {
+      "attackScale": 0.15,
+      "blacklist": [],
+      "difficulty": {
+        "apply_chance": 1.0,
+        "base": 333,
+        "min": 666,
+        "scale": 0.0,
+        "suppression": 0.0,
+        "trait_chance": 1.0,
+        "variation": 0.0
+      },
+      "entities": [
+        "goety:obsidian_monolith"
+      ],
+      "healthScale": 0,
+      "items": [
+        {
+          "chance": 1.0,
+          "entries": [
+            {
+              "stack": {
+                "item": "terramity:stygian_safety_talisman",
+                "nbt": "{Enchantments:[{id:\"minecraft:vanishing_curse\",lvl:1s},{id:\"l2hostility:vanish\",lvl:1s}]}"
+              },
+              "weight": 100
+            }
+          ],
+          "level": 25,
+          "slot": "curios/charm/2"
+        }
+      ],
+      "maxLevel": 666,
+      "maxTraitCount": -1,
+      "minSpawnLevel": 666,
+      "presetTraitsOnly": true,
+      "traits": [
+        {
+          "cap": false,
+          "free": 0,
+          "min": 2,
+          "trait": "l2hostility:killer_aura"
+        },
+        {
+          "cap": false,
+          "free": 0,
+          "min": 1,
+          "trait": "l2hostility:dispell"
+        },
+        {
+          "cap": false,
+          "free": 0,
+          "min": 1,
+          "trait": "l2hostility:ragnarok"
+        }
+      ]
+    }
+  ]
+}

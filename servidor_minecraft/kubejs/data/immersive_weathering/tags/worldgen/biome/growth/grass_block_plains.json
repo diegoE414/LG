@@ -1,0 +1,30 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:plains",
+    {
+      "id": "lithoform:bloom_flats",
+      "required": false
+    },
+    {
+      "id": "lithoform:lupine_fields",
+      "required": false
+    },
+    {
+      "id": "lithoform:bluebonnet_creek",
+      "required": false
+    },
+    {
+      "id": "lithoform:tulip_steppe",
+      "required": false
+    },
+    {
+      "id": "lithoform:chocolate_hills",
+      "required": false
+    },
+    {
+      "id": "lithoform:cypress_hills",
+      "required": false
+    }
+  ]
+}

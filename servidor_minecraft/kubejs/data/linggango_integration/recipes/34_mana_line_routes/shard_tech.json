@@ -1,0 +1,46 @@
+{
+  "type": "create:mechanical_crafting",
+  "acceptMirrored": false,
+  "pattern": [
+    "ABCA",
+    "DSM ",
+    " EFD",
+    "AGHA"
+  ],
+  "key": {
+    "S": {
+      "item": "linggango_tweaks:fading_shard_of_compressed_mana"
+    },
+    "M": {
+      "item": "linggango_tweaks:mana_crystal"
+    },
+    "A": {
+      "item": "mekanism:ultimate_control_circuit"
+    },
+    "B": {
+      "item": "create_new_age:reinforced_motor"
+    },
+    "C": {
+      "item": "evolvedmekanism:alloy_singular"
+    },
+    "D": {
+      "item": "immersiveengineering:component_electronic_adv"
+    },
+    "E": {
+      "item": "ae2:cell_component_64k"
+    },
+    "F": {
+      "item": "createaddition:tesla_coil"
+    },
+    "G": {
+      "item": "justdirethings:celestigem"
+    },
+    "H": {
+      "item": "ad_astra:ostrum_ingot"
+    }
+  },
+  "result": {
+    "count": 1,
+    "item": "linggango_tweaks:shard_of_compressed_mana"
+  }
+}

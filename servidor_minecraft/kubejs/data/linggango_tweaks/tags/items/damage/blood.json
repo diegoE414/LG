@@ -1,0 +1,265 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "armageddon_mod:bloody_axe",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:bloody_hoe",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:bloody_paxel",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:bloody_pickaxe",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:bloody_scythe",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:bloody_shovel",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:bloody_sword",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:bloody_throwing_dagger",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:sanguir",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:the_exsanguination",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:the_scarlet_guillotine",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:the_vampiric_blade",
+      "required": false
+    },
+    {
+      "id": "bloodmagic:throwing_dagger",
+      "required": false
+    },
+    {
+      "id": "bloodmagic:throwing_dagger_syringe",
+      "required": false
+    },
+    {
+      "id": "brutality:blade_of_the_ruined_king",
+      "required": false
+    },
+    {
+      "id": "brutality:blood_pulse_gauntlets",
+      "required": false
+    },
+    {
+      "id": "brutality:crimson_delight",
+      "required": false
+    },
+    {
+      "id": "brutality:crimson_scissor_blade",
+      "required": false
+    },
+    {
+      "id": "brutality:vampire_knives",
+      "required": false
+    },
+    {
+      "id": "cataclysm:meat_shredder",
+      "required": false
+    },
+    {
+      "id": "celestisynth:keres",
+      "required": false
+    },
+    {
+      "id": "composite_material:lacerator",
+      "required": false
+    },
+    {
+      "id": "confluence:flesh_knuckles",
+      "required": false
+    },
+    {
+      "id": "dungeonnowloading:life_stealer",
+      "required": false
+    },
+    {
+      "id": "enigmaticaddons:ichor_spear",
+      "required": false
+    },
+    {
+      "id": "fromtheshadows:thirst_for_blood",
+      "required": false
+    },
+    {
+      "id": "goety:hungry_dagger",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:blood_staff",
+      "required": false
+    },
+    {
+      "id": "lethality:gamblers_blade",
+      "required": false
+    },
+    {
+      "id": "lethality:grievance",
+      "required": false
+    },
+    {
+      "id": "macabre:blood_clot_axe",
+      "required": false
+    },
+    {
+      "id": "macabre:blood_clot_hoe",
+      "required": false
+    },
+    {
+      "id": "macabre:blood_clot_mace",
+      "required": false
+    },
+    {
+      "id": "macabre:blood_clot_pickaxe",
+      "required": false
+    },
+    {
+      "id": "macabre:blood_clot_shovel",
+      "required": false
+    },
+    {
+      "id": "macabre:blood_clot_spear",
+      "required": false
+    },
+    {
+      "id": "macabre:blood_clot_sword",
+      "required": false
+    },
+    {
+      "id": "macabre:blood_cloth_dagger",
+      "required": false
+    },
+    {
+      "id": "macabre:gorescythe",
+      "required": false
+    },
+    {
+      "id": "macabre:hemorrhage_sword",
+      "required": false
+    },
+    {
+      "id": "macabre:moistdrinker",
+      "required": false
+    },
+    {
+      "id": "macabre:rageblade",
+      "required": false
+    },
+    {
+      "id": "macabre:sacrificial_dirk",
+      "required": false
+    },
+    {
+      "id": "macabre:true_gorescythe",
+      "required": false
+    },
+    {
+      "id": "moreartifacts:mechanical_claw",
+      "required": false
+    },
+    {
+      "id": "simplymore:the_blood_harvester",
+      "required": false
+    },
+    {
+      "id": "simplymore:the_vessel_breach",
+      "required": false
+    },
+    {
+      "id": "simplyswords:bloodwake",
+      "required": false
+    },
+    {
+      "id": "simplyswords:ribboncleaver",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:bloodlust",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:bloodthirster",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:rageblade",
+      "required": false
+    },
+    {
+      "id": "summonity:hemorrhage",
+      "required": false
+    },
+    {
+      "id": "summonity:sanguine_staff",
+      "required": false
+    },
+    {
+      "id": "summonity:spinal_whip",
+      "required": false
+    },
+    {
+      "id": "terramity:murasama",
+      "required": false
+    },
+    {
+      "id": "tomeofblood:apprentice_tome_of_blood",
+      "required": false
+    },
+    {
+      "id": "tomeofblood:archmage_tome_of_blood",
+      "required": false
+    },
+    {
+      "id": "tomeofblood:novice_tome_of_blood",
+      "required": false
+    },
+    {
+      "id": "too_many_bows:crimson_nexus",
+      "required": false
+    },
+    {
+      "id": "too_many_bows:vitality_weaver",
+      "required": false
+    },
+    {
+      "id": "uniqueaccessories:bloody_knife",
+      "required": false
+    },
+    {
+      "id": "somakespells:fragmented_sword_1",
+      "required": false
+    },
+    {
+      "id": "somakespells:fragmented_sword_2",
+      "required": false
+    },
+    {
+      "id": "somakespells:fragmented_sword_3",
+      "required": false
+    }
+  ]
+}

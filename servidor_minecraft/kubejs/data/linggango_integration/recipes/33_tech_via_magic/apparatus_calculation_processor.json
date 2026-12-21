@@ -1,0 +1,21 @@
+{
+  "type": "ars_nouveau:enchanting_apparatus",
+  "keepNbtOfReagent": false,
+  "output": {
+    "item": "ae2:calculation_processor"
+  },
+  "pedestalItems": [
+    {
+      "item": "ae2:printed_silicon"
+    },
+    {
+      "tag": "forge:dusts/redstone"
+    }
+  ],
+  "reagent": [
+    {
+      "item": "ae2:printed_calculation_processor"
+    }
+  ],
+  "sourceCost": 250
+}

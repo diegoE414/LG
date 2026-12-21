@@ -1,0 +1,10 @@
+
+[appearance]
+	#Look of the settings screen.
+	#Allowed Values: DARK, LIGHT, COFFEE
+	theme = "DARK"
+	#Blur the game behind the settings screen.
+	background_blur = true
+	#Turn off button, switch and list animations.
+	reduce_motion = false
+

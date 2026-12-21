@@ -1,0 +1,121 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "evolvedmekanism:chemixer",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:dense_alloying_factory",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:dense_bin",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:dense_chemical_tank",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:dense_combining_factory",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:dense_compressing_factory",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:dense_crushing_factory",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:dense_energy_cube",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:dense_enriching_factory",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:dense_fluid_tank",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:dense_induction_cell",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:dense_induction_provider",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:dense_infusing_factory",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:dense_injecting_factory",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:dense_logistical_transporter",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:dense_mechanical_pipe",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:dense_personal_barrel",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:dense_personal_chest",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:dense_pressurized_tube",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:dense_purifying_factory",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:dense_sawing_factory",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:dense_smelting_factory",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:dense_solar_generator",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:dense_thermodynamic_conductor",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:dense_tier_installer",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:dense_universal_cable",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:qio_drive_hypra_solidified",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:qio_drive_singularity",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:supercharging_element",
+      "required": false
+    }
+  ]
+}

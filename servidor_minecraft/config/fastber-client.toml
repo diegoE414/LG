@@ -1,0 +1,12 @@
+#Bake static block entities into chunk meshes instead of drawing them every frame.
+enabled = true
+#How many block entities may be captured for baking in a single frame.
+#Range: 1 ~ 256
+capturesPerFrame = 8
+#Extra block entity type ids to bake, for modded blocks whose renderer only changes through block events, block entity updates or block state changes.
+extraBlockEntityTypes = []
+#Block entity type ids that are never baked.
+excludedBlockEntityTypes = []
+#Log a summary of baked and rejected block entity types once a minute.
+logStats = false
+

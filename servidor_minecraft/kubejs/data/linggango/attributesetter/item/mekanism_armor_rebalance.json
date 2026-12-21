@@ -1,0 +1,329 @@
+{
+  "mekanismtools:osmium_helmet": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 2.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.01,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "mekanismtools:osmium_chestplate": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 2.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.02,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "mekanismtools:osmium_leggings": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 2.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.01,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "mekanismtools:osmium_boots": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 2.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.01,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "mekanismtools:lapis_lazuli_helmet": [
+    {
+      "attribute": "minecraft:generic.armor",
+      "value": 1.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:experience_gained",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "mekanismtools:lapis_lazuli_chestplate": [
+    {
+      "attribute": "minecraft:generic.armor",
+      "value": 1.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:experience_gained",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "mekanismtools:lapis_lazuli_leggings": [
+    {
+      "attribute": "minecraft:generic.armor",
+      "value": 1.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:experience_gained",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "mekanismtools:lapis_lazuli_boots": [
+    {
+      "attribute": "minecraft:generic.armor",
+      "value": 1.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:experience_gained",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "mekanismtools:refined_glowstone_helmet": [
+    {
+      "attribute": "minecraft:generic.armor_toughness",
+      "value": 2.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 4.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.03,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.luck",
+      "value": 2.0,
+      "operation": "ADDITION"
+    }
+  ],
+  "mekanismtools:refined_glowstone_chestplate": [
+    {
+      "attribute": "minecraft:generic.armor_toughness",
+      "value": 2.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 2.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.02,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:overheal",
+      "value": 0.03,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:damage_taken",
+      "value": -0.03,
+      "operation": "ADDITION"
+    }
+  ],
+  "mekanismtools:refined_glowstone_leggings": [
+    {
+      "attribute": "minecraft:generic.armor_toughness",
+      "value": 2.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 2.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:crit_damage",
+      "value": 0.2,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:crit_chance",
+      "value": 0.05,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:overheal",
+      "value": 0.02,
+      "operation": "ADDITION"
+    }
+  ],
+  "mekanismtools:refined_glowstone_boots": [
+    {
+      "attribute": "minecraft:generic.armor_toughness",
+      "value": 1.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:dodge_chance",
+      "value": 0.1,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "linggango_tweaks:roll_count",
+      "value": 2.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "linggango_tweaks:roll_distance",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "mekanismtools:refined_obsidian_helmet": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 4.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:damage_taken",
+      "value": -0.05,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "irons_lib:healing_received",
+      "value": 0.02,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": -0.05,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": -0.05,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:arrow_damage",
+      "value": -0.05,
+      "operation": "ADDITION"
+    }
+  ],
+  "mekanismtools:refined_obsidian_chestplate": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 6.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:damage_taken",
+      "value": -0.05,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "irons_lib:healing_received",
+      "value": 0.03,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": -0.15,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": -0.1,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:spell_power",
+      "value": -0.1,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "mekanismtools:refined_obsidian_leggings": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 4.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:damage_taken",
+      "value": -0.05,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "irons_lib:healing_received",
+      "value": 0.03,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": -0.1,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": -0.1,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": -0.1,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "mekanismtools:refined_obsidian_boots": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 4.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:damage_taken",
+      "value": -0.05,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "irons_lib:healing_received",
+      "value": 0.02,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": -0.05,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": -0.05,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:dodge_chance",
+      "value": -0.1,
+      "operation": "ADDITION"
+    }
+  ]
+}

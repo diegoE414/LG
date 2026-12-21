@@ -1,0 +1,21 @@
+{
+  "type": "ars_nouveau:imbuement",
+  "count": 2,
+  "input": {
+    "tag": "forge:ingots/iron"
+  },
+  "output": "naturesaura:infused_iron",
+  "pedestalItems": [
+    {
+      "item": {
+        "item": "ars_nouveau:earth_essence"
+      }
+    },
+    {
+      "item": {
+        "item": "naturesaura:gold_powder"
+      }
+    }
+  ],
+  "source": 2500
+}

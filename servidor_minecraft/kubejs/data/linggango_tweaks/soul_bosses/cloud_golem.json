@@ -1,0 +1,13 @@
+{
+  "tier": "emerald",
+  "color": "D8E4F0",
+  "soul": "legendary_monsters:cloud_golem",
+  "entities": {
+    "legendary_monsters:cloud_golem": {
+      "health": 750,
+      "armor": 18,
+      "damage": 1.267,
+      "drops": true
+    }
+  }
+}

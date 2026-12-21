@@ -1,0 +1,113 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "expatternprovider:assembler_matrix_crafter",
+      "required": false
+    },
+    {
+      "id": "expatternprovider:assembler_matrix_frame",
+      "required": false
+    },
+    {
+      "id": "expatternprovider:assembler_matrix_glass",
+      "required": false
+    },
+    {
+      "id": "expatternprovider:assembler_matrix_pattern",
+      "required": false
+    },
+    {
+      "id": "expatternprovider:assembler_matrix_speed",
+      "required": false
+    },
+    {
+      "id": "expatternprovider:assembler_matrix_wall",
+      "required": false
+    },
+    {
+      "id": "megacells:1m_crafting_storage",
+      "required": false
+    },
+    {
+      "id": "megacells:cable_mega_interface",
+      "required": false
+    },
+    {
+      "id": "megacells:cable_mega_pattern_provider",
+      "required": false
+    },
+    {
+      "id": "megacells:cell_component_1m",
+      "required": false
+    },
+    {
+      "id": "megacells:chemical_storage_cell_1m",
+      "required": false
+    },
+    {
+      "id": "megacells:fluid_storage_cell_1m",
+      "required": false
+    },
+    {
+      "id": "megacells:greater_energy_card",
+      "required": false
+    },
+    {
+      "id": "megacells:item_storage_cell_1m",
+      "required": false
+    },
+    {
+      "id": "megacells:mega_crafting_accelerator",
+      "required": false
+    },
+    {
+      "id": "megacells:mega_crafting_monitor",
+      "required": false
+    },
+    {
+      "id": "megacells:mega_crafting_unit",
+      "required": false
+    },
+    {
+      "id": "megacells:mega_energy_cell",
+      "required": false
+    },
+    {
+      "id": "megacells:mega_fluid_cell_housing",
+      "required": false
+    },
+    {
+      "id": "megacells:mega_interface",
+      "required": false
+    },
+    {
+      "id": "megacells:mega_item_cell_housing",
+      "required": false
+    },
+    {
+      "id": "megacells:mega_pattern_provider",
+      "required": false
+    },
+    {
+      "id": "megacells:portable_chemical_cell_1m",
+      "required": false
+    },
+    {
+      "id": "megacells:portable_fluid_cell_1m",
+      "required": false
+    },
+    {
+      "id": "megacells:portable_item_cell_1m",
+      "required": false
+    },
+    {
+      "id": "megacells:portable_source_cell_1m",
+      "required": false
+    },
+    {
+      "id": "megacells:source_storage_cell_1m",
+      "required": false
+    }
+  ]
+}

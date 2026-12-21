@@ -1,0 +1,15 @@
+{
+  "__comment": "Instructions: https://blakesmods.com/docs/cucumber/tags-config",
+  "forge:ingots/graphite": "null",
+  "forge:rubber": "null",
+  "forge:ingots/titanium": "null",
+  "forge:dusts/saltpeter": "bloodmagic:saltpeter",
+  "forge:silicon": "ae2:silicon",
+  "forge:gems/peridot": "null",
+  "forge:ingots/tungsten": "null",
+  "forge:ingots/mithril": "irons_spellbooks:mithril_ingot",
+  "forge:dusts/niter": "thermal:niter_dust",
+  "forge:ingots/platinum": "null",
+  "forge:ingots/chrome": "null",
+  "forge:ingots/iridium": "terramity:iridium"
+}

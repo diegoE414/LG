@@ -1,0 +1,30 @@
+{
+  "type": "goety:ritual",
+  "ritual_type": "goety:craft",
+  "activation_item": {
+    "item": "goety:empty_focus"
+  },
+  "craftType": "frost",
+  "soulCost": 10,
+  "duration": 10,
+  "ingredients": [
+    {
+      "item": "irons_spellbooks:ice_rune"
+    },
+    {
+      "item": "irons_spellbooks:frozen_bone"
+    },
+    {
+      "item": "irons_spellbooks:permafrost_shard"
+    },
+    {
+      "item": "irons_spellbooks:magic_cloth"
+    },
+    {
+      "item": "minecraft:blue_ice"
+    }
+  ],
+  "result": {
+    "item": "linggango_tweaks:cryomancer_focus"
+  }
+}

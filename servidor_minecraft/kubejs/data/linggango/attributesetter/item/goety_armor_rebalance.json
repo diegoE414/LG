@@ -1,0 +1,226 @@
+{
+  "goety:black_iron_helmet": [
+    {
+      "attribute": "irons_spellbooks:spell_power",
+      "value": 0.02,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:crit_chance",
+      "value": 0.03,
+      "operation": "ADDITION"
+    }
+  ],
+  "goety:black_iron_chestplate": [
+    {
+      "attribute": "irons_spellbooks:spell_power",
+      "value": 0.02,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 3.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "irons_spellbooks:cast_time_reduction",
+      "value": 0.02,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "goety:cooldown_discount",
+      "value": 0.03,
+      "operation": "ADDITION"
+    }
+  ],
+  "goety:black_iron_leggings": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 3.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "irons_spellbooks:cooldown_reduction",
+      "value": 0.02,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "goety:casting_speed",
+      "value": 0.03,
+      "operation": "ADDITION"
+    }
+  ],
+  "goety:black_iron_boots": [
+    {
+      "attribute": "attributeslib:crit_damage",
+      "value": 0.03,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "irons_spellbooks:mana_regen",
+      "value": 0.02,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "goety:cursed_paladin_helmet": [
+    {
+      "attribute": "irons_spellbooks:spell_power",
+      "value": 0.03,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "goety:spell_potency",
+      "value": 1,
+      "operation": "ADDITION"
+    }
+  ],
+  "goety:cursed_paladin_chestplate": [
+    {
+      "attribute": "irons_spellbooks:cast_time_reduction",
+      "value": 0.03,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "goety:casting_speed",
+      "value": 0.03,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 4.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "goety_revelation:soul_increase_efficiency",
+      "value": 0.02,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:eldritch_spell_power",
+      "value": 0.02,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "goety:cursed_paladin_leggings": [
+    {
+      "attribute": "irons_spellbooks:ender_spell_power",
+      "value": 0.03,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "l2damagetracker:crit_rate",
+      "value": 0.03,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "goety:cooldown_discount",
+      "value": 0.03,
+      "operation": "ADDITION"
+    }
+  ],
+  "goety:cursed_paladin_boots": [
+    {
+      "attribute": "irons_spellbooks:mana_regen",
+      "value": 0.02,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:max_mana",
+      "value": 30.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "irons_spellbooks:cooldown_reduction",
+      "value": 0.02,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "goety:dark_helmet": [
+    {
+      "attribute": "irons_spellbooks:spell_power",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:mana_regen",
+      "value": 0.03,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "ars_nouveau:ars_nouveau.perk.mana_regen",
+      "value": 0.3,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "goety:soul_discount",
+      "value": 0.05,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "goety:spell_potency",
+      "value": 1,
+      "operation": "ADDITION"
+    }
+  ],
+  "goety:dark_chestplate": [
+    {
+      "attribute": "irons_spellbooks:spell_power",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 8.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "goety:soul_discount",
+      "value": 0.1,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "irons_spellbooks:cast_time_reduction",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "goety:dark_leggings": [
+    {
+      "attribute": "irons_spellbooks:cooldown_reduction",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:spell_power",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "goety:dark_boots": [
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:spell_power",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:crit_chance",
+      "value": 0.1,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "irons_lib:crit_damage",
+      "value": 0.15,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "linggango_tweaks:roll_recharge",
+      "value": 0.2,
+      "operation": "MULTIPLY_BASE"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "type": "create:filling",
+  "ingredients": [
+    {
+      "item": "create:cinder_flour"
+    },
+    {
+      "fluid": "create:potion",
+      "amount": 25,
+      "nbt": {
+        "Bottle": "REGULAR",
+        "Potion": "minecraft:fire_resistance"
+      }
+    }
+  ],
+  "results": [
+    {
+      "item": "minecraft:blaze_powder"
+    }
+  ]
+}

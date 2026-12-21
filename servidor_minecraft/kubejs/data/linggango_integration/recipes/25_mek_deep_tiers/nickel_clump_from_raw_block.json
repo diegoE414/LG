@@ -1,0 +1,25 @@
+{
+  "type": "mekanism:purifying",
+  "conditions": [
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "forge:storage_blocks/raw_nickel"
+      }
+    }
+  ],
+  "chemicalInput": {
+    "amount": 2,
+    "gas": "mekanism:oxygen"
+  },
+  "itemInput": {
+    "ingredient": {
+      "tag": "forge:storage_blocks/raw_nickel"
+    }
+  },
+  "output": {
+    "count": 18,
+    "item": "linggango_tweaks:clump_nickel"
+  }
+}

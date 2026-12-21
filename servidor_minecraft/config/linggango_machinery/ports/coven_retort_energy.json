@@ -1,0 +1,13 @@
+{
+  "id": "coven_retort_energy",
+  "name": "Coven Retort Energy Port",
+  "controllerIds": [
+    "linggango_tweaks:coven_retort"
+  ],
+  "type": "linggango_tweaks:energy",
+  "config": {
+    "capacity": 200000,
+    "maxReceive": 5000,
+    "maxExtract": 5000
+  }
+}

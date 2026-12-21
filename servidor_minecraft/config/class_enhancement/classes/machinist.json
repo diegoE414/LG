@@ -1,0 +1,66 @@
+{
+  "name": "Steampunk Machinist",
+  "description": "You see the world as a machine, and you have the wrench to automate it.",
+  "icon": "create:wrench",
+  "color": "#FF8833",
+  "order": 120,
+  "growth": 0.06,
+  "stats": [
+    "&a+2 Block Reach",
+    "&a+40% Mining Speed",
+    "&c-20% Melee Damage",
+    "&c-1 Heart",
+    "&cNo Mana"
+  ],
+  "attributes": [
+    "forge:block_reach=2.0:addition",
+    "puffish_attributes:mining_speed=0.4:multiply_base",
+    "puffish_attributes:melee_damage=-0.2:multiply_base",
+    "minecraft:generic.max_health=-2.0:addition",
+    "irons_spellbooks:max_mana=-1000.0:addition",
+    "ars_nouveau:ars_nouveau.perk.max_mana=-1000.0:addition"
+  ],
+  "main_hand": "create:wrench=1",
+  "armor": [
+    "create:copper_diving_helmet=1",
+    "create:copper_backtank=1",
+    "create:copper_diving_boots=1"
+  ],
+  "items": [
+    "create:andesite_casing=4"
+  ],
+  "commands": [
+    "scale set pehkui:height 1.0 %player%",
+    "scale set pehkui:width 1.0 %player%",
+    "scale persist set true %player%"
+  ],
+  "skill": {
+    "id": "linggango_tweaks:energize",
+    "name": "Energize",
+    "icon": "minecraft:lightning_rod",
+    "cooldown": "30s",
+    "description": "Call lightning onto yourself. Shocks mobs in a 15x15 area, harder with every keeper you've beaten, and pushes 10k FE into nearby machines."
+  },
+  "passives": [
+    {
+      "id": "linggango_tweaks:attunement",
+      "name": "Attuned: Lightning",
+      "description": "Your hits also count as Lightning at half strength: +12% against mobs weak to Lightning, +25% when boosted, never resisted. Overcharge builds 50% faster for you.",
+      "params": {
+        "kind": "lightning",
+        "strength": 0.5,
+        "buildup": 1.5
+      }
+    },
+    {
+      "id": "linggango_tweaks:energized_plating",
+      "name": "Energized Plating",
+      "description": "Lightning that hits you repairs your armour by the damage plus 5% of its durability. Energize does it without the damage."
+    },
+    {
+      "id": "linggango_tweaks:steam_engine",
+      "name": "Steam Engine",
+      "description": "Your backtank never runs out of air."
+    }
+  ]
+}

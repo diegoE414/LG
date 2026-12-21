@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "ad_astra:venus_gold_ore",
+      "required": false
+    }
+  ]
+}

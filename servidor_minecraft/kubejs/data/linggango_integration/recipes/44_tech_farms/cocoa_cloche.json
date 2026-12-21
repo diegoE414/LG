@@ -1,0 +1,20 @@
+{
+  "type": "immersiveengineering:cloche",
+  "input": {
+    "item": "minecraft:cocoa_beans"
+  },
+  "soil": {
+    "item": "minecraft:jungle_log"
+  },
+  "results": [
+    {
+      "item": "minecraft:cocoa_beans",
+      "count": 2
+    }
+  ],
+  "time": 800,
+  "render": {
+    "type": "generic",
+    "block": "minecraft:cocoa"
+  }
+}

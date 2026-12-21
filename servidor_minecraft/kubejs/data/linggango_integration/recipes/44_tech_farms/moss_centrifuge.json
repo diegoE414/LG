@@ -1,0 +1,25 @@
+{
+  "type": "thermal:centrifuge",
+  "ingredient": {
+    "item": "minecraft:moss_block"
+  },
+  "result": [
+    {
+      "item": "minecraft:glow_berries",
+      "chance": 0.1
+    },
+    {
+      "item": "minecraft:azalea",
+      "chance": 0.05
+    },
+    {
+      "item": "minecraft:small_dripleaf",
+      "chance": 0.04
+    },
+    {
+      "item": "minecraft:spore_blossom",
+      "chance": 0.01
+    }
+  ],
+  "energy": 1600
+}

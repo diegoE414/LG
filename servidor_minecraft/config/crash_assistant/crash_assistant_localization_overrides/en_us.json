@@ -1,0 +1,12 @@
+{
+  "gui.title_crashed_with_report_oops": "$LANG.gui.title_crashed_with_report$. Let's get you back in.",
+  "gui.title_crashed_without_report_oops": "$LANG.gui.title_crashed_without_report$. Let's get you back in.",
+  "gui.comment_under_title": "Press '$LANG.gui.upload_all_comment$' and paste the message it copies into $CONFIG.text.support_place$.\nTell us what you were doing right before the crash. Even a small detail helps us fix it faster.",
+  "gui.comment_under_title_cant_resolve": "If the logs don't make sense to you, that's completely fine. Join the $CONFIG.text.support_name$ and we will take a look.",
+  "gui.comment_under_title_pls_report": "Want to report it or need a hand? Join the $CONFIG.text.support_name$.",
+  "gui.comment_under_title_screenshot_notice": "Please send the uploaded logs, not a screenshot of this window. A screenshot can't tell us what went wrong.",
+  "gui.request_help_button": "Get help in the $CONFIG.text.support_name$",
+  "gui.upload_all_button": "Upload the logs and copy a message for support",
+  "gui.upload_all_finished_button": "Copy the support message again",
+  "gui.simple_mode.button": "Show the logs (Expert Mode)"
+}

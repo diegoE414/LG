@@ -1,0 +1,41 @@
+{
+  "type": "industrialforegoing:dissolution_chamber",
+  "input": [
+    {
+      "item": "undergarden:utherium_crystal"
+    },
+    {
+      "item": "undergarden:utherium_crystal"
+    },
+    {
+      "item": "undergarden:utherium_crystal"
+    },
+    {
+      "item": "minecraft:netherrack"
+    },
+    {
+      "item": "minecraft:netherrack"
+    },
+    {
+      "item": "minecraft:nether_wart"
+    },
+    {
+      "item": "minecraft:diamond"
+    },
+    {
+      "item": "industrialforegoing:pink_slime_ingot"
+    }
+  ],
+  "inputFluid": "{Amount:1000,FluidName:\"minecraft:lava\"}",
+  "processingTime": 300,
+  "output": {
+    "item": "armageddon_mod:fiery_wither_skull",
+    "count": 1
+  },
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "industrialforegoing"
+    }
+  ]
+}

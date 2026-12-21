@@ -1,0 +1,22 @@
+{
+  "structures": [
+    {
+      "structure": "dungeons_arise:ceryneian_hind",
+      "weight": 1
+    },
+    {
+      "structure": "dungeons_arise:desert_hall",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "salt": 319515602,
+    "spacing": 128,
+    "separation": 64,
+    "type": "integrated_api:advanced_random_spread",
+    "super_exclusion_zone": {
+      "chunk_count": 10,
+      "other_set": "#dungeons_arise:major_avoid"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "type": "immersiveengineering:crusher",
+  "conditions": [
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "forge:dusts/silver"
+      }
+    }
+  ],
+  "energy": 2400,
+  "input": {
+    "item": "create:crushed_raw_silver"
+  },
+  "result": {
+    "tag": "forge:dusts/silver"
+  },
+  "secondaries": [
+    {
+      "chance": 0.125,
+      "output": {
+        "tag": "forge:dusts/silver"
+      }
+    }
+  ]
+}

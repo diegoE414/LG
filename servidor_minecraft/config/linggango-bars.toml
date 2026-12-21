@@ -1,0 +1,62 @@
+
+#Stacked health bar. Health above 20 is drawn as orange hearts over the red row instead of more rows.
+[health]
+	#Stack this bar. Off turns every change to this bar off.
+	allow_layers = true
+	#Draw the row count, since stacked rows are hidden behind each other.
+	allow_count = true
+	#Use the coloured icons on the first row too, not only on the rows above it.
+	colorize_first_row = false
+	#Swap the colours: vanilla icons on the front row, coloured icons on the row behind.
+	inverse_coloring = false
+
+#Stacked armor bar. Armor above 20 is drawn as coloured icons over the first row.
+[armor]
+	#Stack this bar. Off turns every change to this bar off.
+	allow_layers = true
+	#Draw the row count, since stacked rows are hidden behind each other.
+	allow_count = true
+	#Use the coloured icons on the first row too, not only on the rows above it.
+	colorize_first_row = false
+	#Swap the colours: vanilla icons on the front row, coloured icons on the row behind.
+	inverse_coloring = false
+	#Do not draw empty icons, so the bar can be shorter than ten icons.
+	skip_empty_armor_points = true
+
+#A separate bar for armor toughness, from diamond and netherite armor.
+[toughness]
+	#Draw the armor toughness bar. With only this on, it behaves like the vanilla armor bar without any stacking.
+	armor_toughness_bar = false
+	#Draw the toughness bar on the left side, above health and armor, instead of above hunger.
+	left_side = false
+	#Stack this bar. Off turns every change to this bar off.
+	allow_layers = false
+	#Draw the row count, since stacked rows are hidden behind each other.
+	allow_count = false
+	#Use the coloured icons on the first row too, not only on the rows above it.
+	colorize_first_row = false
+	#Swap the colours: vanilla icons on the front row, coloured icons on the row behind.
+	inverse_coloring = false
+	#Do not draw empty icons, so the bar can be shorter than ten icons.
+	skip_empty_armor_points = true
+
+#The small number next to a stacked bar that says how many rows it has.
+[row_count]
+	#Colour of the row count, any chat formatting colour.
+	#Allowed Values: BLACK, DARK_BLUE, DARK_GREEN, DARK_AQUA, DARK_RED, DARK_PURPLE, GOLD, GRAY, DARK_GRAY, BLUE, GREEN, AQUA, RED, LIGHT_PURPLE, YELLOW, WHITE
+	row_count_color = "WHITE"
+	#Draw the row count with the normal font. The numbers come out bigger.
+	force_font_renderer = false
+	#Only count rows that are completely full.
+	count_full_rows_only = false
+	#Show the row count even when there is only one row.
+	always_render_row_count = false
+	#Draw an x after the row count number.
+	row_count_x = true
+
+[general]
+	#Move chat up so it stays above the armor and absorption rows.
+	move_chat_above_armor = true
+	#Move the experience level number up a little so it sits above the experience bar.
+	move_experience_above_bar = true
+

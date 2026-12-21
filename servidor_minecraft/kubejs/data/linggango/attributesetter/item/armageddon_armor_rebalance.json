@@ -1,0 +1,853 @@
+{
+  "armageddon_mod:helionite_armor_helmet": [
+    {
+      "attribute": "minecraft:generic.armor",
+      "value": -1.0,
+      "operation": "ADDITION",
+      "uuid": "1e791b92-0050-4100-8000-000000000001"
+    },
+    {
+      "attribute": "minecraft:generic.armor_toughness",
+      "value": -6.0,
+      "operation": "ADDITION",
+      "uuid": "1e791b92-0050-4100-8000-000000000002"
+    },
+    {
+      "attribute": "minecraft:generic.knockback_resistance",
+      "value": 0.15,
+      "operation": "ADDITION",
+      "uuid": "1e791b92-0050-4100-8000-000000000003"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE",
+      "uuid": "1e791b92-0050-4100-8000-000000000004"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE",
+      "uuid": "1e791b92-0050-4100-8000-000000000005"
+    },
+    {
+      "attribute": "irons_spellbooks:holy_spell_power",
+      "value": 0.15,
+      "operation": "MULTIPLY_BASE",
+      "uuid": "1e791b92-0050-4100-8000-000000000006"
+    },
+    {
+      "attribute": "irons_spellbooks:spell_power",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE",
+      "uuid": "1e791b92-0050-4100-8000-000000000007"
+    },
+    {
+      "attribute": "irons_spellbooks:max_mana",
+      "value": 130.0,
+      "operation": "ADDITION",
+      "uuid": "1e791b92-0050-4100-8000-000000000008"
+    },
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE",
+      "uuid": "1e791b92-0050-4100-8000-000000000009"
+    }
+  ],
+  "armageddon_mod:helionite_armor_chestplate": [
+    {
+      "attribute": "minecraft:generic.armor",
+      "value": -1.0,
+      "operation": "ADDITION",
+      "uuid": "1e791b92-0051-4100-8000-000000000001"
+    },
+    {
+      "attribute": "minecraft:generic.armor_toughness",
+      "value": -6.0,
+      "operation": "ADDITION",
+      "uuid": "1e791b92-0051-4100-8000-000000000002"
+    },
+    {
+      "attribute": "minecraft:generic.knockback_resistance",
+      "value": 0.15,
+      "operation": "ADDITION",
+      "uuid": "1e791b92-0051-4100-8000-000000000003"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE",
+      "uuid": "1e791b92-0051-4100-8000-000000000004"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE",
+      "uuid": "1e791b92-0051-4100-8000-000000000005"
+    },
+    {
+      "attribute": "irons_spellbooks:holy_spell_power",
+      "value": 0.15,
+      "operation": "MULTIPLY_BASE",
+      "uuid": "1e791b92-0051-4100-8000-000000000006"
+    },
+    {
+      "attribute": "irons_spellbooks:spell_power",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE",
+      "uuid": "1e791b92-0051-4100-8000-000000000007"
+    },
+    {
+      "attribute": "irons_spellbooks:max_mana",
+      "value": 130.0,
+      "operation": "ADDITION",
+      "uuid": "1e791b92-0051-4100-8000-000000000008"
+    },
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE",
+      "uuid": "1e791b92-0051-4100-8000-000000000009"
+    }
+  ],
+  "armageddon_mod:helionite_armor_leggings": [
+    {
+      "attribute": "minecraft:generic.armor",
+      "value": -1.0,
+      "operation": "ADDITION",
+      "uuid": "1e791b92-0052-4100-8000-000000000001"
+    },
+    {
+      "attribute": "minecraft:generic.armor_toughness",
+      "value": -6.0,
+      "operation": "ADDITION",
+      "uuid": "1e791b92-0052-4100-8000-000000000002"
+    },
+    {
+      "attribute": "minecraft:generic.knockback_resistance",
+      "value": 0.15,
+      "operation": "ADDITION",
+      "uuid": "1e791b92-0052-4100-8000-000000000003"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE",
+      "uuid": "1e791b92-0052-4100-8000-000000000004"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE",
+      "uuid": "1e791b92-0052-4100-8000-000000000005"
+    },
+    {
+      "attribute": "irons_spellbooks:holy_spell_power",
+      "value": 0.15,
+      "operation": "MULTIPLY_BASE",
+      "uuid": "1e791b92-0052-4100-8000-000000000006"
+    },
+    {
+      "attribute": "irons_spellbooks:spell_power",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE",
+      "uuid": "1e791b92-0052-4100-8000-000000000007"
+    },
+    {
+      "attribute": "irons_spellbooks:max_mana",
+      "value": 130.0,
+      "operation": "ADDITION",
+      "uuid": "1e791b92-0052-4100-8000-000000000008"
+    },
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE",
+      "uuid": "1e791b92-0052-4100-8000-000000000009"
+    }
+  ],
+  "armageddon_mod:helionite_armor_boots": [
+    {
+      "attribute": "minecraft:generic.armor",
+      "value": -1.0,
+      "operation": "ADDITION",
+      "uuid": "1e791b92-0053-4100-8000-000000000001"
+    },
+    {
+      "attribute": "minecraft:generic.armor_toughness",
+      "value": -6.0,
+      "operation": "ADDITION",
+      "uuid": "1e791b92-0053-4100-8000-000000000002"
+    },
+    {
+      "attribute": "minecraft:generic.knockback_resistance",
+      "value": 0.15,
+      "operation": "ADDITION",
+      "uuid": "1e791b92-0053-4100-8000-000000000003"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE",
+      "uuid": "1e791b92-0053-4100-8000-000000000004"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE",
+      "uuid": "1e791b92-0053-4100-8000-000000000005"
+    },
+    {
+      "attribute": "irons_spellbooks:holy_spell_power",
+      "value": 0.15,
+      "operation": "MULTIPLY_BASE",
+      "uuid": "1e791b92-0053-4100-8000-000000000006"
+    },
+    {
+      "attribute": "irons_spellbooks:spell_power",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE",
+      "uuid": "1e791b92-0053-4100-8000-000000000007"
+    },
+    {
+      "attribute": "irons_spellbooks:max_mana",
+      "value": 130.0,
+      "operation": "ADDITION",
+      "uuid": "1e791b92-0053-4100-8000-000000000008"
+    },
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE",
+      "uuid": "1e791b92-0053-4100-8000-000000000009"
+    }
+  ],
+  "armageddon_mod:novice_builder_armor_helmet": [
+    {
+      "attribute": "minecraft:generic.armor",
+      "value": 2.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.armor_toughness",
+      "value": 1.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.luck",
+      "value": 2.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "irons_spellbooks:spell_power",
+      "value": 0.03,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:experience_gained",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:novice_builder_armor_chestplate": [
+    {
+      "attribute": "minecraft:generic.armor",
+      "value": 3.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.armor_toughness",
+      "value": 2.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 4.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:damage_taken",
+      "value": -0.02,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:novice_builder_armor_leggings": [
+    {
+      "attribute": "minecraft:generic.armor",
+      "value": 2.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.armor_toughness",
+      "value": 1.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:dodge_chance",
+      "value": 0.05,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:arrow_damage",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:novice_builder_armor_boots": [
+    {
+      "attribute": "minecraft:generic.armor",
+      "value": 2.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.armor_toughness",
+      "value": 1.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:experience_gained",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.02,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:gilded_armor_helmet": [
+    {
+      "attribute": "minecraft:generic.armor",
+      "value": 1.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.armor_toughness",
+      "value": 1.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.luck",
+      "value": 1.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.02,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:experience_gained",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:gilded_armor_chestplate": [
+    {
+      "attribute": "minecraft:generic.armor",
+      "value": 1.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.armor_toughness",
+      "value": 1.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.luck",
+      "value": 1.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 4.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.02,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:gilded_armor_leggings": [
+    {
+      "attribute": "minecraft:generic.armor",
+      "value": 1.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.armor_toughness",
+      "value": 1.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.luck",
+      "value": 1.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:dodge_chance",
+      "value": 0.02,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.02,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:gilded_armor_boots": [
+    {
+      "attribute": "minecraft:generic.armor",
+      "value": 1.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.armor_toughness",
+      "value": 1.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.luck",
+      "value": 1.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "linggango_tweaks:roll_count",
+      "value": 1.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:crit_chance",
+      "value": 0.02,
+      "operation": "ADDITION"
+    }
+  ],
+  "armageddon_mod:voiderite_armor_helmet": [
+    {
+      "attribute": "attributeslib:crit_damage",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "ars_nouveau:ars_nouveau.perk.mana_regen",
+      "value": 3.5,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:dodge_chance",
+      "value": 0.05,
+      "operation": "ADDITION"
+    }
+  ],
+  "armageddon_mod:voiderite_armor_chestplate": [
+    {
+      "attribute": "attributeslib:crit_damage",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "ars_nouveau:ars_nouveau.perk.mana_regen",
+      "value": 3.5,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:dodge_chance",
+      "value": 0.05,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:crit_chance",
+      "value": 0.05,
+      "operation": "ADDITION"
+    }
+  ],
+  "armageddon_mod:voiderite_armor_leggings": [
+    {
+      "attribute": "attributeslib:crit_damage",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "ars_nouveau:ars_nouveau.perk.mana_regen",
+      "value": 3.5,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:dodge_chance",
+      "value": 0.05,
+      "operation": "ADDITION"
+    }
+  ],
+  "armageddon_mod:voiderite_armor_boots": [
+    {
+      "attribute": "forge:entity_gravity",
+      "value": -0.02,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:crit_damage",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "ars_nouveau:ars_nouveau.perk.mana_regen",
+      "value": 3.5,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:dodge_chance",
+      "value": 0.05,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.25,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:elvenite_armor_helmet": [
+    {
+      "attribute": "forge:entity_gravity",
+      "value": 0.02,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "forge:swim_speed",
+      "value": -0.02,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:damage_taken",
+      "value": -0.02,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:mining_speed",
+      "value": 0.05,
+      "operation": "ADDITION"
+    }
+  ],
+  "armageddon_mod:elvenite_armor_chestplate": [
+    {
+      "attribute": "forge:entity_gravity",
+      "value": 0.02,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "forge:swim_speed",
+      "value": -0.02,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:damage_taken",
+      "value": -0.02,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:mining_speed",
+      "value": 0.05,
+      "operation": "ADDITION"
+    }
+  ],
+  "armageddon_mod:elvenite_armor_leggings": [
+    {
+      "attribute": "forge:entity_gravity",
+      "value": 0.02,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "forge:swim_speed",
+      "value": -0.02,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:damage_taken",
+      "value": -0.02,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:mining_speed",
+      "value": 0.05,
+      "operation": "ADDITION"
+    }
+  ],
+  "armageddon_mod:elvenite_armor_boots": [
+    {
+      "attribute": "forge:entity_gravity",
+      "value": 0.02,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "forge:swim_speed",
+      "value": -0.02,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:damage_taken",
+      "value": -0.02,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:mining_speed",
+      "value": 0.05,
+      "operation": "ADDITION"
+    }
+  ],
+  "armageddon_mod:arion_helmet_helmet": [
+    {
+      "attribute": "attributeslib:crit_damage",
+      "value": -0.5,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:crit_chance",
+      "value": 0.2,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:jump_height",
+      "value": -0.1,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": -0.025,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:mining_speed",
+      "value": 0.05,
+      "operation": "ADDITION"
+    }
+  ],
+  "armageddon_mod:bloody_armor_helmet": [
+    {
+      "attribute": "attributeslib:healing_received",
+      "value": 0.05,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "animus:sigil_cost_reduction",
+      "value": 0.05,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:overheal",
+      "value": 0.12,
+      "operation": "ADDITION"
+    }
+  ],
+  "armageddon_mod:bloody_armor_chestplate": [
+    {
+      "attribute": "attributeslib:crit_chance",
+      "value": 0.15,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:jump_height",
+      "value": -0.1,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": -0.0375,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:healing_received",
+      "value": 0.05,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "animus:sigil_cost_reduction",
+      "value": 0.05,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "ending_library:natural_regeneration_increase",
+      "value": 0.05,
+      "operation": "ADDITION"
+    }
+  ],
+  "armageddon_mod:bloody_armor_leggings": [
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": -0.0375,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:healing_received",
+      "value": 0.05,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "animus:sigil_cost_reduction",
+      "value": 0.05,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "ending_library:natural_regeneration_increase",
+      "value": 0.05,
+      "operation": "ADDITION"
+    }
+  ],
+  "armageddon_mod:bloody_armor_boots": [
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": -0.0375,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:healing_received",
+      "value": 0.05,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "animus:sigil_cost_reduction",
+      "value": 0.05,
+      "operation": "ADDITION"
+    }
+  ],
+  "armageddon_mod:zoranths_helmet_helmet": [
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": -0.0375,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "goety_revelation:resistance",
+      "value": 0.15,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:apprentice_builder_armor_helmet": [
+    {
+      "attribute": "minecraft:generic.armor_toughness",
+      "value": 1.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.luck",
+      "value": 4.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "irons_spellbooks:spell_power",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:experience_gained",
+      "value": 0.15,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_lib:healing_received",
+      "value": 0.05,
+      "operation": "ADDITION"
+    }
+  ],
+  "armageddon_mod:apprentice_builder_armor_chestplate": [
+    {
+      "attribute": "minecraft:generic.armor",
+      "value": 3.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.armor_toughness",
+      "value": 2.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 6.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "brutality:damage_taken",
+      "value": -0.03,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 2.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "armageddon_mod:apprentice_builder_armor_leggings": [
+    {
+      "attribute": "minecraft:generic.armor",
+      "value": 2.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.armor_toughness",
+      "value": 1.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:experience_gained",
+      "value": 0.15,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.luck",
+      "value": 2.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:dodge_chance",
+      "value": 0.05,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 2.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "irons_lib:healing_received",
+      "value": 0.05,
+      "operation": "ADDITION"
+    }
+  ],
+  "armageddon_mod:apprentice_builder_armor_boots": [
+    {
+      "attribute": "minecraft:generic.armor_toughness",
+      "value": 1.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:experience_gained",
+      "value": 0.1,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.04,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "brutality:damage_taken",
+      "value": -0.02,
+      "operation": "ADDITION"
+    }
+  ]
+}

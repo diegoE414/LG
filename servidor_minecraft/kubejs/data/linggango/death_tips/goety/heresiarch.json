@@ -1,0 +1,46 @@
+{
+  "entity": "goety:heresiarch",
+  "name": "The Heresiarch",
+  "tier": 4,
+  "aliases": [
+    "goety:burning_hoglin",
+    "goety:hell_bolt",
+    "goety:surging_orb"
+  ],
+  "phases": [
+    {
+      "name": "Weak spots",
+      "tips": [
+        "Weak to Holy and Pierce, resists Dark and Fire.",
+        "A weakness takes 25 percent more, a resistance 25 percent less. The right weather or place makes it 50."
+      ]
+    },
+    {
+      "name": "How it fights",
+      "tips": [
+        "It teleports around the arena and swings when you get close. Watch where it stares, that is where it is about to appear.",
+        "Its spells rotate: Burning Hoglins, a blast trap that sprays acid venom, sapping, slowness and weakness, hell bolts and a barrage of surging orbs.",
+        "It blesses nearby cultists with Hysteria: they hit 75 percent harder and move a quarter faster but lose a tenth of their health every second. Back off for ten seconds and they burn themselves out."
+      ]
+    },
+    {
+      "name": "Its monolith",
+      "tips": [
+        "At full health with no target it chants at its monolith. Pull it away from the monolith before you start the real fight."
+      ]
+    },
+    {
+      "name": "Parry and dodge",
+      "tips": [
+        "Parry (F) cancels a hit and everything it would put on you, but a boss never staggers from it. Parry to survive, not to punish.",
+        "A red ring is a heavy hit: it cannot be parried, dash or roll (R) through it. A blue ring is the opposite: rolling fails, parry it."
+      ]
+    },
+    {
+      "name": "Not recommended",
+      "tips": [
+        "It resists dark and fire damage."
+      ]
+    }
+  ]
+}

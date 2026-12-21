@@ -1,0 +1,31 @@
+{
+  "type": "goety:ritual",
+  "ritual_type": "goety:summon_tamed",
+  "activation_item": {
+    "item": "goety:animation_core"
+  },
+  "craftType": "geoturgy",
+  "entity_to_summon": "terramity:duskrok",
+  "soulCost": 25,
+  "duration": 12,
+  "ingredients": [
+    {
+      "item": "terramity:moonstone"
+    },
+    {
+      "item": "terramity:igneostone"
+    },
+    {
+      "item": "terramity:moonstone"
+    },
+    {
+      "item": "terramity:igneostone"
+    },
+    {
+      "item": "goety:jade"
+    }
+  ],
+  "result": {
+    "item": "goety:jei_dummy/none"
+  }
+}

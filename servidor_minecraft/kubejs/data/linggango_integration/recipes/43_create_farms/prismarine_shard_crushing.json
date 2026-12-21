@@ -1,0 +1,19 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "minecraft:prismarine_shard"
+    }
+  ],
+  "results": [
+    {
+      "item": "minecraft:lapis_lazuli",
+      "chance": 0.15
+    },
+    {
+      "item": "create:copper_nugget",
+      "chance": 0.12
+    }
+  ],
+  "processingTime": 130
+}

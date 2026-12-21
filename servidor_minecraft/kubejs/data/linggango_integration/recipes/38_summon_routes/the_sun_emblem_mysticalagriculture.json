@@ -1,0 +1,32 @@
+{
+  "type": "mysticalagriculture:infusion",
+  "input": {
+    "item": "minecraft:sunflower"
+  },
+  "ingredients": [
+    {
+      "item": "armageddon_mod:bloody_ingot"
+    },
+    {
+      "item": "armageddon_mod:bloody_ingot"
+    },
+    {
+      "item": "armageddon_mod:bloody_ingot"
+    },
+    {
+      "item": "armageddon_mod:bloody_ingot"
+    },
+    {
+      "item": "mysticalagriculture:awakened_supremium_block"
+    }
+  ],
+  "result": {
+    "item": "armageddon_mod:the_sun_emblem"
+  },
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mysticalagriculture"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "entity": "goety:apostle",
+  "name": "Apollyon, Lord of the Apocalypse",
+  "tier": 9,
+  "id": "goety_revelation:apollyon",
+  "variant_tag": "lt_apollyon",
+  "aliases": [
+    "goety:inferno",
+    "goety:malghast",
+    "goety:damned",
+    "goety:obsidian_monolith",
+    "goety:hell_blast",
+    "goety:lavaball",
+    "goety:hell_cloud",
+    "goety:fire_tornado",
+    "goety:fire_blast_trap",
+    "goety:nether_meteor",
+    "goety:hellfire",
+    "goety_revelation:wither_servant",
+    "goety_revelation:doom_arrow"
+  ],
+  "phases": [
+    {
+      "name": "Weak spots",
+      "tips": [
+        "Weak to Holy and Frost, resists Fire and Arcane.",
+        "Inferno: weak to Frost, resists Fire.",
+        "Obsidian Monolith: weak to Blunt and Lightning, resists Fire and Pierce.",
+        "A weakness takes 25 percent more, a resistance 25 percent less. The right weather or place makes it 50."
+      ]
+    },
+    {
+      "name": "The trial",
+      "tips": [
+        "Apollyon's name walks through every Apostle title as it loses health, fourteen slices in all. Each slice brings its own blessings, so the fight changes about every seven percent of its health bar.",
+        "In the Overworld it is an incarnation: every hit you deal is capped at 20, so raw burst does nothing. Sustained damage and good uptime win.",
+        "Near it the titles bite: as the Abhorrent it saps you hard within 5 blocks, which makes you take far more damage, as the Cruel it slows you to a crawl within 3 blocks, as the Pyre Lord it burns everything close.",
+        "As the Genesis it does everything at once: regenerates, burns, speeds up, resists. Burst it through that slice as fast as you can."
+      ]
+    },
+    {
+      "name": "The Nether",
+      "tips": [
+        "The true Apollyon waits in the Nether, and killing it there is the end of the journey. It takes a quarter less damage permanently, shrugs off hits for a second and a half after each one and pierces a third of your armour and enchantment protection.",
+        "In phase two it hits twice as hard and four times as hard as the Genesis. Fire blast traps rain around it and its monoliths raise Wither servants every 45 seconds. It cannot be hurt while a monolith stands, so break them.",
+        "Below the last seven percent it becomes the Apocalypse: curios stop working, curses and sapping land on whoever it targets. Have your armour do the work there, not your trinkets.",
+        "When it finally falls, run. Its death opens a barrier 17 blocks wide for half a minute that burns away a slice of your maximum health many times a second and freezes you in place. If the barrier kills anything, Apollyon rises again into the Apocalypse."
+      ]
+    },
+    {
+      "name": "Parry and dodge",
+      "tips": [
+        "Parry (F) cancels a hit and everything it would put on you, but a boss never staggers from it. Parry to survive, not to punish.",
+        "A red ring is a heavy hit: it cannot be parried, dash or roll (R) through it. A blue ring is the opposite: rolling fails, parry it."
+      ]
+    },
+    {
+      "name": "Hostility traits",
+      "tips": [
+        "Fixed at hostility level 666 with no extra health. Its blessings swap on every title, so watch the action bar line, it tells you when it changes.",
+        "In the Nether each slice gets one more rank of everything plus hellfire, and the final slice adds a killer aura and adapts to whatever damage you keep using. Mix your damage types at the end."
+      ]
+    },
+    {
+      "name": "Not recommended",
+      "tips": [
+        "Lightning, fall damage and suffocation do nothing. The Atonement Voucher is gone from the pack, there is no way to make it leave."
+      ]
+    }
+  ]
+}

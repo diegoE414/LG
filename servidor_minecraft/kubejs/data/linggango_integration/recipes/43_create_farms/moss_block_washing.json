@@ -1,0 +1,34 @@
+{
+  "type": "create:splashing",
+  "ingredients": [
+    {
+      "item": "minecraft:moss_block"
+    }
+  ],
+  "results": [
+    {
+      "item": "minecraft:glow_berries",
+      "chance": 0.1
+    },
+    {
+      "item": "minecraft:azalea",
+      "chance": 0.05
+    },
+    {
+      "item": "minecraft:small_dripleaf",
+      "chance": 0.04
+    },
+    {
+      "item": "minecraft:flowering_azalea",
+      "chance": 0.03
+    },
+    {
+      "item": "minecraft:big_dripleaf",
+      "chance": 0.02
+    },
+    {
+      "item": "minecraft:spore_blossom",
+      "chance": 0.01
+    }
+  ]
+}

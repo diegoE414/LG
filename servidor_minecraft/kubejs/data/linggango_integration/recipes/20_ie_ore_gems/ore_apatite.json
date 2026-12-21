@@ -1,0 +1,30 @@
+{
+  "type": "immersiveengineering:crusher",
+  "conditions": [
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "forge:ores/apatite"
+      }
+    },
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "forge:gems/apatite"
+      }
+    }
+  ],
+  "energy": 6000,
+  "input": {
+    "tag": "forge:ores/apatite"
+  },
+  "result": {
+    "base_ingredient": {
+      "tag": "forge:gems/apatite"
+    },
+    "count": 12
+  },
+  "secondaries": []
+}

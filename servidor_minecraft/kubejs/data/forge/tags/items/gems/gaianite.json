@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "terramity:gaianite_cluster",
+      "required": false
+    }
+  ]
+}

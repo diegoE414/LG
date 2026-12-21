@@ -1,0 +1,46 @@
+
+[mobs]
+	#Whether TNT thrown by Festive Creepers damages terrain
+	festiveCreeperDestruction = true
+	#Maximum number of Baby Spiders spawning alongside a Mother Spider
+	#Range: 0 ~ 32
+	maxSpiderFamilySize = 1
+	#Whether the Lost Miner makes villager sounds
+	lostMinerSounds = true
+	#Whether the Trollager can tear blocks out of the terrain to throw
+	trollagerDestruction = true
+	#Percentage chance that a spawning Treasure Slime is tameable
+	#Range: 0 ~ 100
+	tameableSlimeChance = 5
+	#Percentage chance that a Filch Lizard spawns holding loot
+	#Range: 0 ~ 100
+	filchLizardLootChance = 25
+	#Whether the Traveling Merchant can settle down after being bribed with a block of emeralds
+	merchantCanSettle = true
+	#Whether Dodos slowly convert grass blocks into mycelium
+	dodoMycelium = true
+	#Whether the Traveling Merchant walks indoors
+	merchantVisitsHouses = true
+	#Whether Rocket Creepers launch even without headroom
+	rocketCreeperAlwaysJumps = false
+	#Whether Haunted Tools drop their weapon at full durability
+	hauntedToolFullDurability = false
+	#Whether Grove Sprites plant the saplings they carry
+	groveSpritesPlant = true
+	#Minimum number of emeralds a rescued Lost Miner rewards
+	#Range: 0 ~ 64
+	lostMinerRewardBase = 2
+	#Additional random emeralds a rescued Lost Miner may reward
+	#Range: 0 ~ 64
+	lostMinerRewardBonus = 2
+	#How rare Mimic chests are in caves: higher is rarer, 0 disables them
+	#Range: 0 ~ 1000
+	mimicChestRarity = 25
+
+[spawning]
+	#Percentage of natural Primitive Mobs spawns that are allowed to proceed.
+	#Lower this in large modpacks where mobs compete for spawn slots and Primitive Mobs feel too frequent.
+	#Does not affect eggs, breeding, or mobs spawned by other mobs (e.g. Baby Spiders).
+	#Range: 0 ~ 100
+	naturalSpawnRatePercent = 70
+

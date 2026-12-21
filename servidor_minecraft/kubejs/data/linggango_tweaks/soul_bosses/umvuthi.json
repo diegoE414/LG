@@ -1,0 +1,13 @@
+{
+  "tier": "emerald",
+  "color": "F2B33D",
+  "soul": "mowziesmobs:umvuthi",
+  "entities": {
+    "mowziesmobs:umvuthi": {
+      "health": 750,
+      "armor": 18,
+      "damage": 1.0,
+      "drops": true
+    }
+  }
+}

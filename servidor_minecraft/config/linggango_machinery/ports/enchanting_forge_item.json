@@ -1,0 +1,12 @@
+{
+  "id": "enchanting_forge_item",
+  "name": "Enchanting Forge Item Port",
+  "controllerIds": [
+    "linggango_tweaks:enchanting_forge"
+  ],
+  "type": "linggango_tweaks:item",
+  "config": {
+    "rows": 3,
+    "columns": 4
+  }
+}

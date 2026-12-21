@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "DMD",
+    "AEA",
+    "DMD"
+  ],
+  "key": {
+    "D": {
+      "item": "goety:dark_fabric"
+    },
+    "M": {
+      "item": "irons_spellbooks:magic_cloth"
+    },
+    "A": {
+      "item": "irons_spellbooks:arcane_essence"
+    },
+    "E": {
+      "item": "minecraft:ender_eye"
+    }
+  },
+  "result": {
+    "item": "terramity:occult_fabric"
+  }
+}

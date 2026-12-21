@@ -1,0 +1,26 @@
+{
+  "type": "bloodmagic:soulforge",
+  "minimumDrain": 400,
+  "drain": 100,
+  "input0": {
+    "item": "undergarden:utherium_crystal"
+  },
+  "input1": {
+    "item": "minecraft:diamond"
+  },
+  "input2": {
+    "item": "minecraft:nether_wart"
+  },
+  "input3": {
+    "item": "bloodmagic:defaultcrystal"
+  },
+  "output": {
+    "item": "armageddon_mod:fiery_wither_skull"
+  },
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "bloodmagic"
+    }
+  ]
+}

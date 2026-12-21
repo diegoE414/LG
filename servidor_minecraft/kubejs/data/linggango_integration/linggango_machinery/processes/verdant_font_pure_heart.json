@@ -1,0 +1,31 @@
+{
+  "structureId": "linggango_integration:verdant_font",
+  "ticks": 84,
+  "inputs": [
+    {
+      "type": "linggango_tweaks:input/consume",
+      "ingredient": {
+        "type": "linggango_tweaks:item",
+        "item": "enigmaticlegacy:earth_heart",
+        "count": 1
+      }
+    },
+    {
+      "type": "linggango_tweaks:input/consume",
+      "ingredient": {
+        "type": "linggango_tweaks:energy",
+        "amount": 5000
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "type": "linggango_tweaks:output/simple",
+      "ingredient": {
+        "type": "linggango_tweaks:item",
+        "item": "covenant_of_the_seven:pure_heart",
+        "count": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "type": "ars_nouveau:enchanting_apparatus",
+  "keepNbtOfReagent": false,
+  "output": {
+    "item": "ae2:printed_calculation_processor"
+  },
+  "pedestalItems": [
+    {
+      "tag": "forge:dusts/redstone"
+    }
+  ],
+  "reagent": [
+    {
+      "item": "ae2:certus_quartz_crystal"
+    }
+  ],
+  "sourceCost": 100
+}

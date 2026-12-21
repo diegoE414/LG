@@ -1,0 +1,54 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a ",
+    "bP",
+    "c "
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:egg"
+    },
+    "b": {
+      "item": "armageddon_mod:calamitous_core"
+    },
+    "c": {
+      "item": "minecraft:nether_wart"
+    },
+    "P": [
+      {
+        "type": "forge:partial_nbt",
+        "item": "linggango_tweaks:boss_soul",
+        "nbt": {
+          "boss": "cataclysm:ancient_remnant"
+        }
+      },
+      {
+        "type": "forge:partial_nbt",
+        "item": "linggango_tweaks:boss_soul",
+        "nbt": {
+          "boss": "soulsweapons:chaos_monarch"
+        }
+      },
+      {
+        "type": "forge:partial_nbt",
+        "item": "linggango_tweaks:boss_soul",
+        "nbt": {
+          "boss": "bosses_of_mass_destruction:gauntlet"
+        }
+      },
+      {
+        "type": "forge:partial_nbt",
+        "item": "linggango_tweaks:boss_soul",
+        "nbt": {
+          "boss": "bosses_of_mass_destruction:obsidilith"
+        }
+      }
+    ]
+  },
+  "result": {
+    "item": "armageddon_mod:cocoon_of_blood",
+    "count": 1
+  }
+}

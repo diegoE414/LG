@@ -1,0 +1,68 @@
+{
+  "mutantmonsters:mutant_skeleton_skull": [
+    {
+      "attribute": "attributeslib:arrow_damage",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:draw_speed",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+
+  "mutantmonsters:mutant_skeleton_chestplate": [
+    {
+      "attribute": "minecraft:generic.armor_toughness",
+      "value": 1.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:arrow_damage",
+      "value": 0.12,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+
+  "mutantmonsters:mutant_skeleton_leggings": [
+    {
+      "attribute": "minecraft:generic.armor_toughness",
+      "value": 1.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "too_many_bows:bow_crit_chance",
+      "value": 0.10,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:arrow_damage",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+
+  "mutantmonsters:mutant_skeleton_boots": [
+    {
+      "attribute": "minecraft:generic.armor_toughness",
+      "value": 1.0,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.10,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:dodge_chance",
+      "value": 0.10,
+      "operation": "ADDITION"
+    },
+    {
+      "attribute": "attributeslib:draw_speed",
+      "value": 0.05,
+      "operation": "MULTIPLY_BASE"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "type": "create:mechanical_crafting",
+  "acceptMirrored": false,
+  "pattern": [
+    "ABCA",
+    "DSFD",
+    "GEHG",
+    " I C"
+  ],
+  "key": {
+    "S": {
+      "item": "linggango_tweaks:shard_of_compressed_mana"
+    },
+    "F": {
+      "item": "linggango_tweaks:fartinium_ingot"
+    },
+    "A": {
+      "item": "mekanism:pellet_antimatter"
+    },
+    "B": {
+      "item": "ae2:singularity"
+    },
+    "C": {
+      "item": "ad_astra:calorite_ingot"
+    },
+    "D": {
+      "item": "evolvedmekanism:overclocked_control_circuit"
+    },
+    "E": {
+      "item": "evolvedmekanism:quantum_energy_cube"
+    },
+    "G": {
+      "item": "create_new_age:overcharged_diamond"
+    },
+    "H": {
+      "item": "justdirethings:eclipsealloy_ingot"
+    },
+    "I": {
+      "item": "mekanismgenerators:laser_focus_matrix"
+    }
+  },
+  "result": {
+    "count": 1,
+    "item": "linggango_tweaks:magic_vessel"
+  }
+}

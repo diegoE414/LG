@@ -1,0 +1,41 @@
+{
+  "entity": "born_in_chaos_v1:supreme_bonescaller_stage_2",
+  "name": "entity.born_in_chaos_v1.supreme_bonescaller_stage_2",
+  "gui_scale": 0.5,
+  "gui_x_offset": 0.0,
+  "gui_y_offset": 0.0,
+  "gui_z_offset": 0.0,
+  "sim_cost": 2560,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "item": "hostilenetworks:overworld_prediction"
+  },
+  "fabricator_drops": [
+    {
+      "item": "minecraft:bone",
+      "count": 16
+    },
+    {
+      "item": "born_in_chaos_v1:shattered_skull",
+      "count": 16
+    },
+    {
+      "item": "born_in_chaos_v1:seedof_chaos",
+      "count": 16
+    },
+    {
+      "item": "born_in_chaos_v1:death_totem",
+      "count": 16
+    },
+    {
+      "item": "born_in_chaos_v1:orbofthe_summoner",
+      "count": 16
+    },
+    {
+      "item": "born_in_chaos_v1:spiritual_dust",
+      "count": 16
+    }
+  ]
+}

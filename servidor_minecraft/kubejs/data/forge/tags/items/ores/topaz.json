@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "terramity:topaz_ore",
+      "required": false
+    },
+    {
+      "id": "terramity:deepslate_topaz_ore",
+      "required": false
+    }
+  ]
+}

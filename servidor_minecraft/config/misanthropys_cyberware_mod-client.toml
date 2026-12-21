@@ -1,0 +1,5 @@
+#Cut the heavier screen and world effects, as if a shader pack or Fast graphics were on.
+reducedVisuals = false
+#Draw the glowing slash trails behind Mantis Blades.
+mantisBladeTrails = false
+

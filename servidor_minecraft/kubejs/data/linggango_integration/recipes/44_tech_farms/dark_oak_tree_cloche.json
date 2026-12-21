@@ -1,0 +1,23 @@
+{
+  "type": "immersiveengineering:cloche",
+  "input": {
+    "item": "minecraft:dark_oak_sapling"
+  },
+  "soil": {
+    "item": "minecraft:dirt"
+  },
+  "results": [
+    {
+      "item": "minecraft:dark_oak_log",
+      "count": 3
+    },
+    {
+      "item": "minecraft:stick"
+    }
+  ],
+  "time": 1600,
+  "render": {
+    "type": "generic",
+    "block": "minecraft:dark_oak_sapling"
+  }
+}

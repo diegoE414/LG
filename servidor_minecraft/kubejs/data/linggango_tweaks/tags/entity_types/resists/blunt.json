@@ -1,0 +1,117 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "alexscaves:caramel_cube",
+      "required": false
+    },
+    {
+      "id": "alexscaves:ferrouslime",
+      "required": false
+    },
+    {
+      "id": "alexscaves:gummy_bear",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:comb_jelly",
+      "required": false
+    },
+    {
+      "id": "block_factorys_bosses:yeti",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:sludge",
+      "required": false
+    },
+    {
+      "id": "fdbosses:geburah",
+      "required": false
+    },
+    {
+      "id": "goety:crypt_slime",
+      "required": false
+    },
+    {
+      "id": "goety:crypt_slime_servant",
+      "required": false
+    },
+    {
+      "id": "goety:slime_servant",
+      "required": false
+    },
+    {
+      "id": "goety:tropical_slime_servant",
+      "required": false
+    },
+    {
+      "id": "goetyhostility:tropical_slime",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:overgrown_colossus",
+      "required": false
+    },
+    {
+      "id": "macabre:gargamaw",
+      "required": false
+    },
+    {
+      "id": "minecraft:slime",
+      "required": false
+    },
+    {
+      "id": "minecraft:warden",
+      "required": false
+    },
+    {
+      "id": "netherexp:ecto_slab",
+      "required": false
+    },
+    {
+      "id": "primitive_mobs:brain_slime",
+      "required": false
+    },
+    {
+      "id": "primitive_mobs:treasure_slime",
+      "required": false
+    },
+    {
+      "id": "species:cruncher",
+      "required": false
+    },
+    {
+      "id": "species:quake",
+      "required": false
+    },
+    {
+      "id": "terramity:gob",
+      "required": false
+    },
+    {
+      "id": "terramity:super_sniffer",
+      "required": false
+    },
+    {
+      "id": "terramity:thunker",
+      "required": false
+    },
+    {
+      "id": "terramity:ultra_sniffer",
+      "required": false
+    },
+    {
+      "id": "terramity:uvogre",
+      "required": false
+    },
+    {
+      "id": "opposing_force:fire_slime",
+      "required": false
+    },
+    {
+      "id": "opposing_force:trembler",
+      "required": false
+    }
+  ]
+}

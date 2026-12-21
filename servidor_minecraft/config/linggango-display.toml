@@ -1,0 +1,292 @@
+
+[display_tweaks]
+	#Automatically locks max framerate to your monitor's refresh rate and enables VSync.
+	autoFpsSync = false
+	#Offers a set of Java startup flags on the title screen when your launcher is not already passing them. Nothing is changed without you pressing a button.
+	showJvmFlagsPrompt = true
+	#On-screen framerate counter. Simple shows the current framerate, advanced also shows the lowest and average framerate of the last minute.
+	#Allowed Values: OFF, SIMPLE, ADVANCED
+	fpsCounter = "SIMPLE"
+	#Where the framerate counter sits along the top of the screen.
+	#Allowed Values: LEFT, CENTER, RIGHT
+	fpsCounterPosition = "LEFT"
+	#Appends the percentage of allocated memory currently in use to the framerate counter.
+	fpsCounterMemory = false
+	#Shows how long each single player world has been played for in the world selection list, read from that world's stats files.
+	showWorldPlayTime = true
+	#Tracks how long you spend on each multiplayer server and shows it in the server list. Turning this off also stops the tracking.
+	showServerPlayTime = true
+	#Makes fullscreen fill the monitor with an undecorated window instead of taking exclusive control of it, so alt tabbing is instant and the cursor moves to other monitors freely. Toggle fullscreen itself with F11 as usual.
+	borderlessFullscreen = true
+	#Show parry state as a small shield just right of the hotbar instead of a panel in the corner.
+	parry_crosshair_icon = true
+	#Show the parry cooldown as a bar under the icon.
+	#Off means the icon itself drains and refills instead, which is the default.
+	parry_cooldown_bar = false
+	#Show your arms and held items in first person during parries, dashes, rolls, kicks and the bash,
+	#the way Better Combat shows attacks. Off means the vanilla hands stay and only the camera moves.
+	#Always off when the First Person Model or Real Camera mods are installed.
+	first_person_animations = true
+	#Draws every Linggango menu, popup and machine screen in the frost look: charcoal panels, navy outlines and the sky blue of the logo.
+	#Off brings back the older look each screen used to have.
+	frostTheme = false
+	#How fast the parry swings (parry_left and parry_right) play. 1 is the speed they were made at,
+	#2 plays them in half the time, windup and wind down included.
+	#Range: 0.25 ~ 4.0
+	parry_animation_speed = 1.0
+	#The two Better Combat attack animations played as the parry swings, one at random per press.
+	#Any attack_animations entry of any loaded pack works, as namespace:name. The defaults are from
+	#Malfu's Combat Animations, which this modpack ships; nothing of them is inside this mod.
+	parry_animation_left = "malfu_combat_animation:two_handed_up_lr"
+	parry_animation_right = "malfu_combat_animation:two_handed_downup_rl"
+	#The clip tick the parry swings start from. Better Combat swings spend their first 10 ticks winding up:
+	#0 plays that windup in full, 10 snaps straight into the first key, 12 also skips the first two keys
+	#of the swing. /lt_anim start <tick> tries a value in game without a restart.
+	#Range: 0 ~ 30
+	parry_animation_start = 12
+	#Keep playerAnimator poses (Better Combat attacks and stances, the parries, rolls, dashes and kicks) on
+	#Entity Model Features player models. The resource pack otherwise animates over the arms, drops every arm
+	#position key and hides the swing in first person. Only does anything with Entity Model Features installed.
+	emf_animation_poses = true
+	#How much of the look pitch tips the whole figure during a Better Combat attack in third person.
+	#Better Combat uses 0.75, which tips the body over on top of the resource pack's own lean. The parry
+	#swings use the same number.
+	#Range: 0.0 ~ 1.0
+	attack_figure_tilt = 0.05
+	#Better Combat attack animations whose whole-figure movement is scaled, as namespace:name=factor.
+	#The stock mace slam pitches the figure 60 degrees forward; 0.35 brings that down to about 20.
+	attack_figure_scale = ["bettercombat:one_handed_slam=0.35"]
+	#When the FA+Player resource pack may play its sprint-jump leap (the lean with one leg kicked up).
+	#ALWAYS is the pack as shipped; FORWARD keeps it for jumps while moving forward, the case it was made
+	#for, and gives backward, sideways and standing jumps the plain hop; NEVER always uses the plain hop.
+	#Allowed Values: ALWAYS, FORWARD, NEVER
+	emf_jump_leap = "ALWAYS"
+	#Which install finished the first launch setup, as a hash of this game folder's path. A copied or freshly installed pack has a different path, so it asks again. Clear it to see the setup on the next title screen.
+	setupDoneFor = "ebd59b57"
+	#Frees the resource pack and data pack icons when you close their screen, instead of keeping them in memory until you quit. Saves about 20 MB once you have opened that screen.
+	releasePackIcons = true
+	#The visuals pick the setup last applied: very_low, low, default, high, high_vibrant or ultra. The setup shows it again when you reopen it.
+	setupVisuals = "default"
+
+[leaf_culling]
+	#Hides the faces between touching mangrove roots the same way leaf culling does. Only mangrove swamps notice this one.
+	cullMangroveRoots = true
+	#How many layers of leaves a tree keeps before the rest is thrown away instead of being sent to your graphics card.
+	#0 turns leaf culling off entirely. 1 keeps only the outer shell, which is the fastest but leaves trees looking hollow when you see through the gaps in the leaf texture. 2 is the sweet spot. 4 is barely faster than off but looks the fullest.
+	#Chunks only pick this up when they are rebuilt, which happens automatically when you change it.
+	#Range: 0 ~ 4
+	leafCullingDepth = 1
+
+[movement]
+	#Lets you sprint in every direction instead of only straight ahead. Strafing and backing away keep the full sprint speed, and a sprint jump throws you the way you are actually moving rather than the way you are looking.
+	omniDirectionalSprint = false
+	#At high speed (dashes, bunny hops) the field of view widens, speed lines streak past the screen edge and the wind picks up.
+	speedEffects = true
+	#Tilts the first person camera a few degrees into rolls.
+	cameraTilt = true
+
+[loading_screen]
+	#Replaces the chunk grid on the world loading screen with a progress bar, a live breakdown of what the world generator is working on, and a running chunk count. The same styling is used for the terrain loading screen when you join a server.
+	betterLoadingScreen = true
+	#Plays the slowly panning title screen panorama behind every loading screen instead of the tiled dirt background. This covers joining, changing dimension, saving and quitting.
+	loadingScreenPanorama = true
+	#Plays a note that climbs a scale every time world generation passes another ten percent, then a chime the moment the terrain is ready and you are actually in the world.
+	loadingScreenSound = true
+
+[fast_quit]
+	#Sends you back to the title screen the moment you leave a single player world, and lets that world finish saving on its own thread.
+	#Anything that needs the world back, joining it again, editing, deleting, backing it up, or closing the game, waits for the save on its own.
+	fastQuit = true
+	#Shows a popup in the corner once a world you left has finished saving.
+	fastQuitToasts = true
+	#Shows how long a world has been saving for, in the world list and on the popup.
+	fastQuitShowSavingTime = true
+	#Thread priority a world is given while it saves in the background, so the save costs you as little framerate as possible. Lower means smoother now and a slower save. 5 is the normal priority and 0 leaves it alone.
+	#Range: 0 ~ 10
+	fastQuitBackgroundPriority = 2
+
+[panorama]
+	#Size in pixels of each of the six faces the Take Panorama key captures. The vanilla title panorama is 1024.
+	#Bigger is sharper on large monitors and costs more video memory when a panorama is used behind the menus.
+	#Range: 256 ~ 8192
+	panoramaResolution = 2048
+	#Shows the slowly panning panorama behind menus that would otherwise show the dirt background, the way newer versions do.
+	#The faces come from config/linggango/panoramas/menu (panorama_0.png to panorama_5.png), or config/linggango/panoramas/create_world for the Create New World screen,
+	#and fall back to the title screen panorama of your resource packs. The links chat shows after you capture a panorama fill those folders for you.
+	#A panorama in the menu folder also replaces the title screen panorama, whatever this is set to.
+	menuPanorama = true
+	#How strongly whatever sits behind a menu is blurred: the panorama outside a world, the world itself behind the pause menu and options.
+	#0 turns the blur off and leaves in-world menus with the vanilla dark tint.
+	#Range: 0 ~ 20
+	menuBlur = 6
+	#Also blur the world behind inventories, chests and other container screens. Off keeps those on the vanilla tint, which is cheaper.
+	menuBlurContainers = false
+	#Milliseconds a face has to hold still before it is captured: no chunk has appeared or vanished for this long and the chunk builder is idle.
+	#This is what gives chunk builds and culling mods time to catch up with the new direction. Raise it if faces still come out half loaded; each face gives up after 8 seconds regardless.
+	#Range: 100 ~ 5000
+	panoramaSettleTime = 500
+	#Draws the animated pixel art landscape behind the title screen, loading screens and every menu instead of a panorama.
+	#It follows your clock and runs a full day in ten minutes, and clicking things in it does stuff. Off goes back to the panorama above.
+	pixelBackground = true
+
+[water_depth]
+	#How strongly water is tinted by its depth, as a percentage. Water turns darker and bluer the further the floor is below the surface, so you can read how deep a lake or ocean is from above.
+	#0 turns it off. Chunks only pick this up when they are rebuilt, which happens automatically when you change it.
+	#Range: 0 ~ 100
+	waterDepthTint = 100
+	#Water this many blocks deep or less keeps its normal colour.
+	#Range: 0 ~ 63
+	waterShallowDepth = 3
+	#Water this many blocks deep or more shows the full deep tint. Anything in between fades from one to the other.
+	#Range: 1 ~ 64
+	waterDeepDepth = 20
+	#The colour deep water is multiplied by, as #RRGGBB. The default pulls it towards a darker blue, #FFFFFF would change nothing.
+	waterDeepTint = "#4a65b5"
+	#How many blocks the tint is blended across the floor, so a cliff under the water does not show up as a hard line. 0 still blends across each block face.
+	#Range: 0 ~ 4
+	waterTintSmoothing = 2
+	#How much of the normal underwater view distance is left once you have dived down to the deep depth, so the water closes in the deeper you go. 1 leaves the fog alone.
+	#Range: 0.1 ~ 1.0
+	underwaterFogAtDepth = 1.0
+
+[combat]
+	#Every melee hit freezes your swing and the target for a moment, longer for heavier weapons and crits.
+	meleeHitstop = true
+
+[render_scale]
+	#Resolution the world is drawn at, as a percentage of the window. The hotbar, chat and menus always stay at full resolution.
+	#Below 100 trades sharpness for framerate, above 100 draws the world bigger and shrinks it down for smoother edges at a framerate cost.
+	#Range: 25 ~ 200
+	renderScale = 100
+	#Dynamic render scale. When the framerate stays under this target the scale steps down, never below half
+	#of renderScale, and climbs back once there is room. Steps that do not raise the framerate are undone. 0 is off.
+	#Range: 0 ~ 240
+	renderScaleTargetFps = 0
+	#How the world is stretched back to the window size when the render scale is not 100.
+	#PIXELATED keeps hard pixel edges, SMOOTH blends them for a softer picture, FSR uses AMD FidelityFX Super Resolution 1
+	#to keep edges clean. FSR only applies below 100, above 100 it falls back to SMOOTH.
+	#Allowed Values: PIXELATED, SMOOTH, FSR
+	renderScaleUpscaler = "PIXELATED"
+	#Sharpens the world with AMD FidelityFX RCAS when it is stretched back to the window size, to win back detail lost
+	#to a lower render scale. 100 is off, 300 is the strongest. Does nothing while the render scale is 100.
+	#Range: 100 ~ 300
+	renderScaleSharpness = 100
+	#Blends the last few frames into the picture while the render scale is below 100 to smooth jagged edges and shimmer,
+	#so a lower render scale looks closer to full resolution. Needs the SMOOTH or FSR upscaler, is skipped while a shader pack
+	#or any menu is open, and costs a little extra GPU time and memory at window resolution. Fast moving mobs can leave a faint trail.
+	renderScaleTemporal = false
+
+[first_person]
+	#How far behind your eyes the body sits with whole_body on, in blocks. Raise it if a bulky chestplate
+	#still creeps into the edge of the screen when you look down.
+	#Range: 0.2 ~ 0.6
+	body_distance = 0.2125
+	#Your arms in first person are your real arms, holding your items the way they do in third person
+	#instead of floating in front of the camera.
+	real_arms = false
+	#Also draw your chest, legs, feet and armor when you look down.
+	#Your head and anything worn on it is never drawn, so nothing covers your view.
+	whole_body = false
+	#How far behind your eyes your shoulders sit when only the arms are drawn, in blocks.
+	#Lower it and more of your arm shows when you swing.
+	#Range: 0.0 ~ 0.4
+	arm_distance = 0.1
+
+[inventory_pages]
+	#Plays a soft bag rustle when you flip to another page of your inventory.
+	page_sound = true
+	#How loud the page flip rustle is.
+	#Range: 0.0 ~ 1.0
+	page_sound_volume = 0.7
+
+[fast_ping]
+	#Makes the multiplayer list and joining faster. Servers typed as a plain IP address no longer wait on a reverse DNS lookup, and they skip the pointless SRV record query that only exists for domain names.
+	#Also lets the server list ping more servers at once and remembers recent SRV lookups. Turn this off if a server behaves oddly when you join it.
+	fastPing = true
+	#How many servers the multiplayer list pings at the same time. Vanilla is 5, so a few dead servers that never answer hold up everything behind them.
+	#Needs a restart. Only applies while fastPing is on.
+	#Range: 5 ~ 32
+	fastPingThreads = 12
+	#How long an SRV record lookup for a server domain is remembered, in seconds, so refreshing the list or joining right after a ping does not ask DNS again. 0 turns the memory off.
+	#A lookup that failed slowly is never remembered, so a hiccup in your connection cannot hide a server's SRV record.
+	#Range: 0 ~ 600
+	fastPingLookupCacheSeconds = 60
+
+[quest_notices]
+	#Shows a small card at the right edge of the screen when you finish a quest.
+	quest_completed = true
+	#Says on the card when the quest has a reward waiting to be claimed.
+	reward_ready = true
+	#Says on the card how many new quests the one you finished opened up.
+	new_quests = true
+	#Shows a gold card when you finish a whole chapter.
+	chapters = true
+	#Plays a soft chime with a card, at most once every ten seconds. Gold cards always chime.
+	sound = true
+	#Every this many minutes, quietly reminds you of rewards you have not claimed yet. 0 turns it off.
+	#Range: 0 ~ 30
+	reward_reminder_minutes = 10
+
+[chaos_ring]
+	#Draws the swirling aura and rising motes around players who wear both rings.
+	#Turn it off to hide it on everyone. The Chaos Surge sigil still plays.
+	aura = true
+	#Draws the aura and motes around yourself. Turn it off to hide only your own, other players keep theirs.
+	aura_self = true
+
+[item_physics]
+	#Dropped items lie flat on the ground and blocks rest on a face, instead of floating and spinning. Items tumble while they fly and settle when they land.
+	enabled = true
+	#How fast items tumble in the air. Thrown items spin faster than dropped ones, and water, lava and cobwebs slow them down.
+	#Range: 0.0 ~ 3.0
+	spin_speed = 1.0
+	#Dropped items give off a thin beam of light in their rarity colour, so they stand out from the ground and from gore.
+	shine = true
+	#Draws plain dropped items on your graphics card in one go instead of one by one, which makes big piles of items far cheaper. Enchanted, named, burning and specially rendered items still draw the normal way. Turns itself off with shader packs and Fabulous graphics.
+	gpu_draw = true
+
+[tutorials]
+	#Shows icon guides in the tooltips of system items, and a card when the world gets harder after a big boss.
+	enabled = true
+
+[enchant_outline]
+	#Draws a glowing outline around enchanted weapons and tools while they are held, and around a held Totem of Undying. Turns itself off with a shader pack or Fast graphics.
+	enabled = true
+	#How thick the outline is, from 1 (wire) to 5 (chunky).
+	#Range: 1 ~ 5
+	thickness = 3
+	#The outline colour for weapons and tools, as #RRGGBB.
+	color = "#D088FC"
+	#The outline colour for the Totem of Undying, as #RRGGBB.
+	totem_color = "#FFF3A5"
+	#Cycles the outline through every colour instead of using the colours above.
+	rgb = false
+	#How fast the colours cycle in RGB mode. 0.5 takes 6 seconds per loop.
+	#Range: 0.0 ~ 1.0
+	rgb_speed = 0.5
+	#The outline pulses red when a held item is about to break.
+	durability_alert = true
+	#Only outline your own items, not what other players and mobs are holding.
+	only_me = false
+
+[placement]
+	#Hold use with a block and sweep over a wall or along a line: every time the block you aim at changes to a new spot, the next block goes down at once instead of waiting out the repeat delay.
+	#Blocks you could interact with instead of placing against (chests, doors, levers) are left on the normal delay unless you are sneaking.
+	accuratePlacement = true
+	#How long, in ticks, use has to be held before the sweep starts placing at once.
+	#Range: 1 ~ 20
+	placementHoldTicks = 3
+
+[chat]
+	#Shows the sender's face, hat layer included, before chat lines from players.
+	chatHeads = true
+
+[name_tags]
+	#A name tag is not drawn while a solid block is between you and the whole of that player or mob.
+	#Your own team and spectating are never affected.
+	hideBehindWalls = true
+
+[tooltips]
+	#Beehive and bee nest items list how many bees are inside and the honey level.
+	hiveTooltip = true
+

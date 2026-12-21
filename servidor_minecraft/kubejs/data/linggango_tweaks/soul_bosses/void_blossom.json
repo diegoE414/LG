@@ -1,0 +1,13 @@
+{
+  "tier": "blood",
+  "color": "7A2AB0",
+  "soul": "bosses_of_mass_destruction:void_blossom",
+  "entities": {
+    "bosses_of_mass_destruction:void_blossom": {
+      "health": 3200,
+      "armor": 45,
+      "damage": 1.714,
+      "drops": true
+    }
+  }
+}

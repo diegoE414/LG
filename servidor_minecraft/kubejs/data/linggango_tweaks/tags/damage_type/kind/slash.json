@@ -1,0 +1,77 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "ars_nouveau:windshear",
+      "required": false
+    },
+    {
+      "id": "brutality:deathsaw",
+      "required": false
+    },
+    {
+      "id": "cataclysm:shredder",
+      "required": false
+    },
+    {
+      "id": "cataclysm:sword_dance",
+      "required": false
+    },
+    {
+      "id": "cofh_core:knife",
+      "required": false
+    },
+    {
+      "id": "create:mechanical_saw",
+      "required": false
+    },
+    {
+      "id": "dungeonsdelight:cleaver",
+      "required": false
+    },
+    {
+      "id": "fdbosses:malkuth_slashes",
+      "required": false
+    },
+    {
+      "id": "goety:sword",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:sawblade",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:sawblade_turret",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:sawmill",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:cut",
+      "required": false
+    },
+    {
+      "id": "lethality:meowrasama_slash",
+      "required": false
+    },
+    {
+      "id": "weapon:slashdamage",
+      "required": false
+    },
+    {
+      "id": "opposing_force:sawblade",
+      "required": false
+    },
+    {
+      "id": "opposing_force:terror_saw",
+      "required": false
+    },
+    {
+      "id": "opposing_force:tomahawk",
+      "required": false
+    }
+  ]
+}

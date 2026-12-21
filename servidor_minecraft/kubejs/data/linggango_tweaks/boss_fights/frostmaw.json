@@ -1,0 +1,14 @@
+{
+  "entities": [
+    "mowziesmobs:frostmaw"
+  ],
+  "strike": {
+    "interval": 300,
+    "damage": 1.0,
+    "sure_share": 0.5
+  },
+  "pull": {
+    "after": 140,
+    "strength": 1.2
+  }
+}

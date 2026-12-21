@@ -1,0 +1,36 @@
+
+#Classes are defined as JSON files in config/class_enhancement/classes/ or in datapacks under
+#data/<namespace>/class_enhancement/class/. See config/class_enhancement/classes/README.md.
+[classes]
+	#Load the four classes shipped with the mod (warrior, ranger, tanker, none). A config file with the same id replaces one.
+	builtInClasses = true
+	#Let players change their class with /class or the class menu key. Operators can always change it.
+	allowReselection = false
+	#Give the starting kit again when a player changes class. When false only the first class a player picks hands out its kit.
+	kitOnChange = false
+	#Tell every player in chat when someone picks a class.
+	announceSelections = false
+
+#Classes with a 'growth' value get stronger for every milestone advancement the player has.
+[growth]
+	#Advancement ids that count as milestones, for example "minecraft:story/enter_the_nether".
+	#A class's positive attribute values are multiplied by 1 + growth x milestones reached.
+	milestones = ["armageddon_mod:the_iron_keeper", "armageddon_mod:the_gold_keeper", "armageddon_mod:the_emerald_keeper", "armageddon_mod:the_diamond_keeper", "armageddon_mod:the_netherite_keeper", "armageddon_mod:the_elvenite_keeper", "armageddon_mod:the_voiderite_keeper", "armageddon_mod:the_cataclysm_keeper", "armageddon_mod:the_blood_keeper", "armageddon_mod:the_sun_keeper", "armageddon_mod:the_shadow_keeper"]
+
+[menu]
+	#Ticks to wait after joining before the class menu opens for players without a class.
+	#Range: 0 ~ 400
+	openDelayTicks = 0
+	#When Difficulty Enhancement is installed, open the class menu only after the difficulty has been chosen.
+	waitForDifficulty = true
+
+#Keeps players without a class safe while the menu is open.
+[setup_protection]
+	enabled = true
+	blockDamage = true
+	clearFire = true
+	resetFallDistance = true
+	keepAirFull = true
+	keepFoodFull = true
+	keepHealthFull = true
+

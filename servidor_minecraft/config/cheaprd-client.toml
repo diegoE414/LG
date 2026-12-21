@@ -1,0 +1,44 @@
+#Turns the whole mod on or off.
+enabled = true
+#Skip far leaf faces hidden inside trees.
+cullInnerLeaves = true
+#How far you see, in chunks. Past your render distance chunks are drawn cheaper.
+#Range: 0 ~ 64
+lodDistance = 0
+#Grass and flowers past 8 chunks: 0 none, 1 few, 2 some, 3 more, 4 all.
+#Range: 0 ~ 4
+farPlants = 2
+#Merge flat far surfaces into big faces. Shaders off only.
+mergeFaces = true
+#Draw very far land in 2 and 4 block cells. Needs mergeFaces.
+coarseCells = true
+#Chunk distance where coarse cells start.
+#Range: 16 ~ 64
+coarseFrom = 64
+#Reuse a cached picture of far land between updates. Shaders off only.
+ringImpostor = true
+#Don't draw mobs and items past your render distance.
+hideFarEntities = true
+#Don't draw far chests, signs and the like.
+hideFarBlockEntities = true
+#Far block entities update once a second instead of every tick.
+slowFarBlockEntities = true
+#Far animated textures like water and lava stop animating.
+stillFarTextures = true
+#Re-sort far water less often.
+lazyFarWaterSort = true
+#Far light changes redraw after new land is built.
+lazyFarLight = true
+#Reuse terrain draw lists when nothing changed.
+drawListCache = true
+#Compute far grass and leaf colors at lower resolution.
+coarseFarColors = true
+#Far plants don't sway and far leaves skip their overlay.
+simpleFarFoliage = true
+#Lower far detail only after you stand still for 1 second.
+deferDowngrades = true
+#Singleplayer: far chunks are read from the save instead of staying loaded on the server.
+farFromDisk = true
+#On servers: keep and save chunks you have seen and show them out to the LOD distance.
+serverCache = true
+

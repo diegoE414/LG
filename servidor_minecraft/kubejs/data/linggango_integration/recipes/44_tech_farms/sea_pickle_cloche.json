@@ -1,0 +1,20 @@
+{
+  "type": "immersiveengineering:cloche",
+  "input": {
+    "item": "minecraft:sea_pickle"
+  },
+  "soil": {
+    "item": "minecraft:sand"
+  },
+  "results": [
+    {
+      "item": "minecraft:sea_pickle",
+      "count": 2
+    }
+  ],
+  "time": 800,
+  "render": {
+    "type": "generic",
+    "block": "minecraft:sea_pickle"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "mekanism:enriching",
+  "input": {
+    "amount": 4,
+    "ingredient": {
+      "item": "minecraft:kelp"
+    }
+  },
+  "output": {
+    "item": "minecraft:slime_ball"
+  }
+}

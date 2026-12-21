@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 2,
+  "items": [
+    "$minecraft:armor",
+    "mutantmonsters:mutant_skeleton_skull",
+    "$minecraft:universal_enchants_horse_armor"
+  ],
+  "incompatible": [
+    "netherexp:phantasm_hull",
+    "minecraft:blast_protection",
+    "linggango_tweaks:extra_projectile_protection",
+    "enigmaticaddons:frost_protection",
+    "minecraft:fire_protection"
+  ]
+}

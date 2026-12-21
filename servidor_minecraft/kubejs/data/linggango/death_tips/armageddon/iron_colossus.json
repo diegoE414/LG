@@ -1,0 +1,52 @@
+{
+  "entity": "armageddon_mod:the_iron_colossus",
+  "name": "The Iron Colossus",
+  "tier": 1,
+  "aliases": [
+    "armageddon_mod:iron_colossus_iron_block"
+  ],
+  "phases": [
+    {
+      "name": "Weak spots",
+      "tips": [
+        "Weak to Blunt and Lightning, resists Slash.",
+        "A weakness takes 25 percent more, a resistance 25 percent less. The right weather or place makes it 50."
+      ]
+    },
+    {
+      "name": "How it fights",
+      "tips": [
+        "Every big attack starts with it freezing in place for a second or two. When it stops walking, dash out of its reach.",
+        "It drops a ring of anvils from the sky around itself. When smoke bursts out of it, step away and never stand under the anvils.",
+        "The ground slam throws you into the air and hits everyone within 4 blocks. Dash out when it winds up, or parry it if you are caught.",
+        "It throws iron blocks that slow you on hit. They fly straight, so dash sideways, do not jump.",
+        "One attack stuns you for two seconds inside 6 blocks, and the next hit follows. Fight at the edge of its reach and step in only right after an attack lands."
+      ]
+    },
+    {
+      "name": "Parry and dodge",
+      "tips": [
+        "Parry (F) cancels a hit and everything it would put on you, but a boss never staggers from it. Parry to survive, not to punish.",
+        "A red ring is a heavy hit: it cannot be parried, dash or roll (R) through it. A blue ring is the opposite: rolling fails, parry it.",
+        "Nothing it does directly takes more than half your health in one hit. That first hit is your warning to get out."
+      ]
+    },
+    {
+      "name": "Hostility traits",
+      "tips": [
+        "Hostility level 50: +35% health and +25% damage over its base. Once your own level passes 25 it climbs with you, and every death drops your level by a third.",
+        "Tanky I: +20% health and +15 armour. Weak weapons bounce off it, armour penetration and heavy hits are what count.",
+        "Stray, Weakener and Distorter II: every hit that lands slows you, weakens you and gives 12 seconds of nausea. A parried hit gives you nothing.",
+        "Gravity: jumps near it are short, and a hit while you are in the air slams you into the floor. Stay on the ground."
+      ]
+    },
+    {
+      "name": "Not recommended",
+      "tips": [
+        "Fire, lava, explosions, poison, wither, weakness and thrown potions do nothing to it. Hit it with a plain weapon.",
+        "It gains a lot of health for every extra player in the party, so a bigger party is not a free win.",
+        "When hit it only switches target every ten seconds, so a friend hitting it will not pull it off you right away."
+      ]
+    }
+  ]
+}

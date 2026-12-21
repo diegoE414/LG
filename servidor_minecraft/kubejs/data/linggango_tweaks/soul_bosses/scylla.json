@@ -1,0 +1,13 @@
+{
+  "tier": "blood",
+  "color": "4AD0C8",
+  "soul": "cataclysm:scylla",
+  "entities": {
+    "cataclysm:scylla": {
+      "health": 3200,
+      "armor": 45,
+      "damage": 1.111,
+      "drops": true
+    }
+  }
+}

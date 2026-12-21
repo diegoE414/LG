@@ -1,0 +1,13 @@
+{
+  "type": "createaddition:charging",
+  "input": {
+    "item": "minecraft:amethyst_shard",
+    "count": 1
+  },
+  "result": {
+    "item": "ars_nouveau:source_gem",
+    "count": 1
+  },
+  "energy": 30000,
+  "maxChargeRate": 1000
+}

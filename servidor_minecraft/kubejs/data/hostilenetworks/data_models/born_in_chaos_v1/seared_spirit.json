@@ -1,0 +1,33 @@
+{
+  "entity": "born_in_chaos_v1:seared_spirit",
+  "name": "entity.born_in_chaos_v1.seared_spirit",
+  "gui_scale": 1.0,
+  "gui_x_offset": 0.0,
+  "gui_y_offset": 0.0,
+  "gui_z_offset": 0.0,
+  "sim_cost": 512,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "item": "hostilenetworks:nether_prediction"
+  },
+  "fabricator_drops": [
+    {
+      "item": "minecraft:charcoal",
+      "count": 16
+    },
+    {
+      "item": "born_in_chaos_v1:flaming_evil_pumpkin",
+      "count": 16
+    },
+    {
+      "item": "born_in_chaos_v1:ethereal_spirit",
+      "count": 16
+    },
+    {
+      "item": "born_in_chaos_v1:fire_dust",
+      "count": 16
+    }
+  ]
+}

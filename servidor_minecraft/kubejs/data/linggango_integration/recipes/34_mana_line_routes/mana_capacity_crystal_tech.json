@@ -1,0 +1,27 @@
+{
+  "type": "create:mechanical_crafting",
+  "acceptMirrored": false,
+  "pattern": [
+    "CDC",
+    "CBC",
+    "AAA"
+  ],
+  "key": {
+    "A": {
+      "item": "thermal:rf_coil_storage_augment"
+    },
+    "B": {
+      "item": "mekanism:elite_energy_cube"
+    },
+    "C": {
+      "item": "minecraft:amethyst_shard"
+    },
+    "D": {
+      "item": "createaddition:capacitor"
+    }
+  },
+  "result": {
+    "count": 1,
+    "item": "linggango_tweaks:mana_capacity_crystal"
+  }
+}

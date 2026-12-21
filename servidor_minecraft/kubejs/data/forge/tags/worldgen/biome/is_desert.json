@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    {"id": "lithoform:daisy_desert", "required": false},
+    {"id": "lithoform:palm_oasis", "required": false}
+  ]
+}

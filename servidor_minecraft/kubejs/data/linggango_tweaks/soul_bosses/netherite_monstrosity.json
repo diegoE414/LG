@@ -1,0 +1,13 @@
+{
+  "tier": "netherite",
+  "color": "E0662E",
+  "soul": "cataclysm:netherite_monstrosity",
+  "entities": {
+    "cataclysm:netherite_monstrosity": {
+      "health": 1300,
+      "armor": 28,
+      "damage": 0.533,
+      "drops": true
+    }
+  }
+}

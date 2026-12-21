@@ -1,0 +1,31 @@
+{
+  "type": "goety:ritual",
+  "ritual_type": "goety:summon_tamed",
+  "activation_item": {
+    "item": "minecraft:iron_door"
+  },
+  "craftType": "necroturgy",
+  "entity_to_summon": "born_in_chaos_v1:door_knight",
+  "soulCost": 30,
+  "duration": 15,
+  "ingredients": [
+    {
+      "item": "goety:ectoplasm"
+    },
+    {
+      "item": "born_in_chaos_v1:dark_metal_ingot"
+    },
+    {
+      "item": "born_in_chaos_v1:armor_plate_from_dark_metal"
+    },
+    {
+      "item": "born_in_chaos_v1:dark_metal_ingot"
+    },
+    {
+      "item": "goety:ectoplasm"
+    }
+  ],
+  "result": {
+    "item": "goety:jei_dummy/none"
+  }
+}

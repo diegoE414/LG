@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "linggango_tweaks:hostile_core"
+    },
+    {
+      "item": "minecraft:netherite_scrap"
+    }
+  ],
+  "result": {
+    "item": "linggango_tweaks:trait_lure",
+    "nbt": "{trait:\"l2hostility:adaptive\"}"
+  }
+}

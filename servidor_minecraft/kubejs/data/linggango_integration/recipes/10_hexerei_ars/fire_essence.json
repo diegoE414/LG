@@ -1,0 +1,41 @@
+{
+  "type": "hexerei:mixingcauldron",
+  "liquid": {
+    "fluid": "minecraft:water"
+  },
+  "ingredients": [
+    {
+      "item": "hexerei:dried_belladonna_flowers"
+    },
+    {
+      "item": "hexerei:dried_belladonna_flowers"
+    },
+    {
+      "item": "hexerei:dried_belladonna_flowers"
+    },
+    {
+      "item": "hexerei:dried_mugwort_leaves"
+    },
+    {
+      "item": "hexerei:dried_mandrake_flowers"
+    },
+    {
+      "item": "ars_nouveau:magebloom"
+    },
+    {
+      "item": "ars_nouveau:source_gem"
+    },
+    {
+      "item": "ars_nouveau:source_gem"
+    }
+  ],
+  "output": {
+    "count": 2,
+    "item": "ars_nouveau:fire_essence"
+  },
+  "liquidOutput": {
+    "fluid": "minecraft:water"
+  },
+  "fluidLevelsConsumed": 333,
+  "heatRequirement": "heated"
+}

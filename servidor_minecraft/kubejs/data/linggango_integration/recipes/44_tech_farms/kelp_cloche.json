@@ -1,0 +1,20 @@
+{
+  "type": "immersiveengineering:cloche",
+  "input": {
+    "item": "minecraft:kelp"
+  },
+  "soil": {
+    "item": "minecraft:sand"
+  },
+  "results": [
+    {
+      "item": "minecraft:kelp",
+      "count": 2
+    }
+  ],
+  "time": 800,
+  "render": {
+    "type": "generic",
+    "block": "minecraft:kelp"
+  }
+}

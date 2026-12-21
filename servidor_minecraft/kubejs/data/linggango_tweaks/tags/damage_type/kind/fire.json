@@ -1,0 +1,193 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "ad_astra:rocket_flames",
+      "required": false
+    },
+    {
+      "id": "alexscaves:nuke",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:flamebound_pact_damage_type",
+      "required": false
+    },
+    {
+      "id": "ars_elemental:hellfire",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:flare",
+      "required": false
+    },
+    {
+      "id": "attributeslib:fire_damage",
+      "required": false
+    },
+    {
+      "id": "cataclysm:deathlaser",
+      "required": false
+    },
+    {
+      "id": "cataclysm:flame_strike",
+      "required": false
+    },
+    {
+      "id": "cataclysm:laser",
+      "required": false
+    },
+    {
+      "id": "create:fan_fire",
+      "required": false
+    },
+    {
+      "id": "create:fan_lava",
+      "required": false
+    },
+    {
+      "id": "dungeonsdelight:dungeon_stove_burn",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:stove_burn",
+      "required": false
+    },
+    {
+      "id": "fdbosses:malkuth_hellshaper",
+      "required": false
+    },
+    {
+      "id": "fromtheshadows:incinerate",
+      "required": false
+    },
+    {
+      "id": "goety:boiling",
+      "required": false
+    },
+    {
+      "id": "goety:fire_breath",
+      "required": false
+    },
+    {
+      "id": "goety:hellfire",
+      "required": false
+    },
+    {
+      "id": "goety:indirect_hellfire",
+      "required": false
+    },
+    {
+      "id": "goety:magic_fire",
+      "required": false
+    },
+    {
+      "id": "goety:magic_fireball",
+      "required": false
+    },
+    {
+      "id": "goety:no_owner_magic_fireball",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:revolver_dragonsbreath",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:revolver_dragonsbreath_turret",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:fire_field",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:fire_magic",
+      "required": false
+    },
+    {
+      "id": "l2complements:soul_flame",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:laser",
+      "required": false
+    },
+    {
+      "id": "lethality:brimstone_flames",
+      "required": false
+    },
+    {
+      "id": "lethality:hellfire",
+      "required": false
+    },
+    {
+      "id": "mekanism:laser",
+      "required": false
+    },
+    {
+      "id": "minecraft:fireball",
+      "required": false
+    },
+    {
+      "id": "minecraft:hot_floor",
+      "required": false
+    },
+    {
+      "id": "minecraft:in_fire",
+      "required": false
+    },
+    {
+      "id": "minecraft:lava",
+      "required": false
+    },
+    {
+      "id": "minecraft:on_fire",
+      "required": false
+    },
+    {
+      "id": "minecraft:unattributed_fireball",
+      "required": false
+    },
+    {
+      "id": "netherexp:volatile_scoria_explosion",
+      "required": false
+    },
+    {
+      "id": "netherexp:will_o_wisp",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:dragon_mist",
+      "required": false
+    },
+    {
+      "id": "soulsweapons:player_fire",
+      "required": false
+    },
+    {
+      "id": "traveloptics:asteroid_impact_crater",
+      "required": false
+    },
+    {
+      "id": "traveloptics:nullflare_fire",
+      "required": false
+    },
+    {
+      "id": "undergarden:shard_torch",
+      "required": false
+    },
+    {
+      "id": "opposing_force:laser",
+      "required": false
+    },
+    {
+      "id": "opposing_force:laser_bolt",
+      "required": false
+    },
+    {
+      "id": "opposing_force:thrown_laser_blade",
+      "required": false
+    }
+  ]
+}

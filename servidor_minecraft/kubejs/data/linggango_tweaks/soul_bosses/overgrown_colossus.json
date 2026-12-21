@@ -1,0 +1,13 @@
+{
+  "tier": "iron",
+  "color": "6FA35A",
+  "soul": "legendary_monsters:overgrown_colossus",
+  "entities": {
+    "legendary_monsters:overgrown_colossus": {
+      "health": 450,
+      "armor": 12,
+      "damage": 0.357,
+      "drops": true
+    }
+  }
+}

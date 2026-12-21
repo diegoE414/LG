@@ -1,0 +1,32 @@
+# Echelon dimension tier weights
+# One line = one dimension
+# Format: dimension_id=[tier1,tier2,tier3,tier4,tier5,tier6]
+# You can use: *=[...] or modid:*=[...]
+# Exact ids win over modid:* which wins over *.
+# All six weights at 0 means loot in this dimension gets no reforge.
+
+minecraft:overworld=[100,10,1,0,0,0]
+undergarden:undergarden=[80,40,8,1,0,0]
+minecraft:the_nether=[10,100,50,5,1,0]
+bloodmagic:dungeon=[20,80,50,8,1,0]
+procedural_dungeons:dungeon=[30,80,40,6,1,0]
+deeperdarker:otherside=[4,30,90,30,5,1]
+minecraft:the_end=[0,10,100,10,3,1]
+ad_astra:earth_orbit=[15,60,45,10,2,0]
+ad_astra:moon=[8,45,75,20,4,1]
+ad_astra:moon_orbit=[8,45,75,20,4,1]
+ad_astra:mars=[1,12,60,60,12,2]
+ad_astra:mars_orbit=[1,12,60,60,12,2]
+ad_astra:venus=[0,6,35,70,20,4]
+ad_astra:venus_orbit=[0,6,35,70,20,4]
+ad_astra:mercury=[0,6,35,70,20,4]
+ad_astra:mercury_orbit=[0,6,35,70,20,4]
+ad_astra:glacio=[0,3,20,65,30,8]
+ad_astra:glacio_orbit=[0,3,20,65,30,8]
+macabre:limbo=[0,8,40,65,18,4]
+macabre:the_pit=[0,3,20,60,30,10]
+armageddon_boss_dimensions:arena_dim=[0,0,8,45,40,16]
+compactmachines:compact_world=[0,0,0,0,0,0]
+ae2:spatial_storage=[0,0,0,0,0,0]
+irons_spellbooks:pocket_dimension=[0,0,0,0,0,0]
+*=[35,55,35,10,2,1]

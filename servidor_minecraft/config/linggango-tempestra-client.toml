@@ -1,0 +1,17 @@
+
+#How the Tempestra bolts are drawn. None of this changes where lightning lands.
+[tempestra]
+	#Turn off to fall back to the vanilla four line bolt.
+	enabled = true
+	#Bolts further away than this are skipped. Lower it if storms cost you frames.
+	#Range: 16.0 ~ 2048.0
+	max_distance = 256.0
+	#Sides per bolt segment. Every side is two triangles per pass, so this is the
+	#single biggest cost in a heavy storm. 3 is noticeably cheaper and barely reads as flatter.
+	#Range: 3 ~ 12
+	tube_sides = 4
+	#The wide halo drawn over the first few ticks of a strike.
+	glow_flash = true
+	#Ground rays and drifting embers at the point of impact.
+	impact_effects = true
+

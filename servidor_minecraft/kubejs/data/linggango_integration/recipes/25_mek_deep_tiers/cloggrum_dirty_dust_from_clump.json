@@ -1,0 +1,11 @@
+{
+  "type": "mekanism:crushing",
+  "input": {
+    "ingredient": {
+      "tag": "mekanism:clumps/cloggrum"
+    }
+  },
+  "output": {
+    "item": "linggango_tweaks:dirty_dust_cloggrum"
+  }
+}

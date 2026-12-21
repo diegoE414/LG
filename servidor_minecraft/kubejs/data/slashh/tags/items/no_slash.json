@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#linggango_tweaks:damage/blunt",
+      "required": false
+    },
+    {
+      "id": "#linggango_tweaks:damage/pierce",
+      "required": false
+    }
+  ]
+}

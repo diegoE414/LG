@@ -1,0 +1,27 @@
+{
+  "type": "create:mechanical_crafting",
+  "acceptMirrored": false,
+  "pattern": [
+    "ABA",
+    "ACA",
+    "ADA"
+  ],
+  "key": {
+    "A": {
+      "item": "thermal:rf_coil_xfer_augment"
+    },
+    "B": {
+      "item": "evolvedmekanism:alloy_subatomic"
+    },
+    "C": {
+      "item": "create_new_age:generator_coil"
+    },
+    "D": {
+      "item": "immersiveengineering:coil_hv"
+    }
+  },
+  "result": {
+    "count": 1,
+    "item": "linggango_tweaks:mana_regeneration_crystal"
+  }
+}

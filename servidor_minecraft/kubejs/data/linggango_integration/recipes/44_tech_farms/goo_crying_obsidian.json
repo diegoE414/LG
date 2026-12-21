@@ -1,0 +1,12 @@
+{
+  "type": "justdirethings:goospread",
+  "craftingDuration": 2400,
+  "id": "linggango_integration:44_tech_farms/goo_crying_obsidian",
+  "input": {
+    "Name": "minecraft:obsidian"
+  },
+  "output": {
+    "Name": "minecraft:crying_obsidian"
+  },
+  "tierRequirement": 2
+}

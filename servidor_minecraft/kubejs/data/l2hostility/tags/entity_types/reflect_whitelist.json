@@ -1,0 +1,41 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#forge:bosses",
+      "required": false
+    },
+    {
+      "id": "#linggango_tweaks:nightmare_bosses",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:arion_tyrant_of_the_emerald_wrath_soldat",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:blood_orb",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:bringer_of_doom_p_2",
+      "required": false
+    },
+    {
+      "id": "armageddon_mod:the_discord_illusion",
+      "required": false
+    },
+    {
+      "id": "cataclysm:ignited_berserker",
+      "required": false
+    },
+    {
+      "id": "terramity:gatmancer",
+      "required": false
+    },
+    {
+      "id": "twilightforest:knight_phantom",
+      "required": false
+    }
+  ]
+}

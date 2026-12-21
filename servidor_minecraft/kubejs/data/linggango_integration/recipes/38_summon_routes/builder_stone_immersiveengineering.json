@@ -1,0 +1,36 @@
+{
+  "type": "immersiveengineering:arc_furnace",
+  "input": {
+    "item": "minecraft:emerald"
+  },
+  "additives": [
+    {
+      "base_ingredient": {
+        "item": "minecraft:stone"
+      },
+      "count": 3
+    },
+    {
+      "item": "minecraft:lapis_lazuli"
+    },
+    {
+      "item": "minecraft:redstone"
+    },
+    {
+      "item": "minecraft:gold_ingot"
+    }
+  ],
+  "energy": 102400,
+  "time": 200,
+  "results": [
+    {
+      "item": "armageddon_mod:builder_stone"
+    }
+  ],
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "immersiveengineering"
+    }
+  ]
+}

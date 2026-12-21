@@ -1,0 +1,13 @@
+{
+  "tier": "diamond",
+  "color": "B05AD0",
+  "soul": "meetyourfight:dame_fortuna",
+  "entities": {
+    "meetyourfight:dame_fortuna": {
+      "health": 1000,
+      "armor": 22,
+      "damage": 1.444,
+      "drops": true
+    }
+  }
+}

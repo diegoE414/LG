@@ -1,0 +1,18 @@
+{
+  "type": "thermal:insolator",
+  "ingredient": {
+    "item": "hexerei:yellow_dock_bush"
+  },
+  "result": [
+    {
+      "item": "hexerei:yellow_dock_leaves",
+      "chance": 2.0
+    },
+    {
+      "item": "hexerei:yellow_dock_bush",
+      "chance": 1.0
+    }
+  ],
+  "energy_mod": 1.5,
+  "water_mod": 1.5
+}

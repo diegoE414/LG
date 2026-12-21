@@ -1,0 +1,8 @@
+{
+  "type": "goety:soul_absorber_recipes",
+  "ingredient": {
+    "item": "mob_grinding_utils:solid_xp_baby"
+  },
+  "soulIncrease": 2,
+  "cookingtime": 40
+}

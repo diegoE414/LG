@@ -1,0 +1,13 @@
+{
+  "id": "sanguine_alembic_energy",
+  "name": "Sanguine Alembic Energy Port",
+  "controllerIds": [
+    "linggango_tweaks:sanguine_alembic"
+  ],
+  "type": "linggango_tweaks:energy",
+  "config": {
+    "capacity": 200000,
+    "maxReceive": 5000,
+    "maxExtract": 5000
+  }
+}

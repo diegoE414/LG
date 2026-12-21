@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "LAL"
+  ],
+  "key": {
+    "L": {
+      "item": "minecraft:leather"
+    },
+    "A": {
+      "item": "alexscaves:amber"
+    }
+  },
+  "result": {
+    "item": "alexscaves:tough_hide"
+  }
+}

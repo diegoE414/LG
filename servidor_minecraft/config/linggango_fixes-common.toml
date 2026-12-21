@@ -1,0 +1,10 @@
+
+[structure_blending]
+	#Fills under floating structures, cuts the hill out of buried ones and slopes the ground into them. Only affects new chunks
+	enabled = true
+	#Structure ids that are never blended, like "minecraft:village_plains"
+	excluded = []
+	#How uneven the blended slopes are. 0 gives smooth even slopes, 1 gives wavy edges and bumpy ground
+	#Range: 0.0 ~ 1.0
+	slope_irregularity = 1.0
+

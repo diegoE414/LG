@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 2,
+  "items": [
+    "$minecraft:bow",
+    "create:potato_cannon",
+    "$minecraft:crossbow"
+  ],
+  "incompatible": [
+    "celestial_enchantments:lightning_arrow",
+    "celestial_enchantments:arrow_of_traction",
+    "celestial_enchantments:explosive_arrow"
+  ]
+}

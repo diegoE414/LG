@@ -1,0 +1,61 @@
+{
+  "entity": "armageddon_mod:the_chaos",
+  "name": "The Chaos, Second Calamity",
+  "tier": 7,
+  "aliases": [
+    "armageddon_mod:chaos_meteorite_projectile",
+    "armageddon_mod:chaos_projectile",
+    "armageddon_mod:chaos_slash"
+  ],
+  "phases": [
+    {
+      "name": "Weak spots",
+      "tips": [
+        "Weak to Pierce and Frost, resists Fire and Arcane.",
+        "A weakness takes 25 percent more, a resistance 25 percent less. The right weather or place makes it 50."
+      ]
+    },
+    {
+      "name": "The three calamities",
+      "tips": [
+        "You fight all three at once. Kill the Chaos first, it has the least armour and does the most from range. Then the Famine. The Discord last."
+      ]
+    },
+    {
+      "name": "How it fights",
+      "tips": [
+        "It flies, it is fast and it has almost no armour. Bows and guns win this fight, melee only when it comes down.",
+        "It appears on top of you with a huge explosion. Dash off the moment it shows up.",
+        "Meteors fall four at a time, explode, set you on fire and stun on a direct hit. Never stand still while they fall.",
+        "The straight shots come in threes and explode on you. Strafe or parry them.",
+        "It calls a wither skeleton, a blaze and a witch. Kill the witch first.",
+        "It blinds you and yanks you around within 12 blocks. Face away from lava and edges.",
+        "Its blade gives Chaos State: you explode after three seconds. Run away from your friends if you see it."
+      ]
+    },
+    {
+      "name": "Parry and dodge",
+      "tips": [
+        "Parry (F) cancels a hit and everything it would put on you, but a boss never staggers from it. Parry to survive, not to punish.",
+        "A red ring is a heavy hit: it cannot be parried, dash or roll (R) through it. A blue ring is the opposite: rolling fails, parry it.",
+        "Nothing it does directly takes more than half your health in one hit. That first hit is your warning to get out."
+      ]
+    },
+    {
+      "name": "Hostility traits",
+      "tips": [
+        "Hostility level 260: +208% health and +130% damage over its base. Once your own level passes 130 it climbs with you, and every death drops your level by a third.",
+        "Dispell II: spells are squashed to a fraction, so ranged here means arrows and bullets, not magic. Its hits ignore Protection and Resistance and switch off enchantments on two pieces for 15 seconds.",
+        "Grenade V: five exploding homing bullets in the air at once. Shoot them down or parry.",
+        "Blinder: 12 seconds of blindness on every hit. Reflect II: a tenth of your melee damage comes back at you.",
+        "Reprint: it copies your enchantments and hits harder for every enchantment level you wear."
+      ]
+    },
+    {
+      "name": "Not recommended",
+      "tips": [
+        "Bleeding is cleansed. Fire, explosions, lightning, anvils, dragon breath, wither and thrown potions do nothing."
+      ]
+    }
+  ]
+}

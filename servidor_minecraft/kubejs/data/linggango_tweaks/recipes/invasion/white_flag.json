@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["WW", "WW", "S "],
+  "key": {"W": {"item": "minecraft:white_wool"}, "S": {"tag": "forge:rods/wooden"}},
+  "result": {"item": "linggango_tweaks:white_flag"}
+}

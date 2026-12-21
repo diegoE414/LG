@@ -1,0 +1,13 @@
+{
+  "tier": "gold",
+  "color": "8FE3FF",
+  "soul": "legendary_monsters:frostbitten_golem",
+  "entities": {
+    "legendary_monsters:frostbitten_golem": {
+      "health": 550,
+      "armor": 15,
+      "damage": 0.469,
+      "drops": true
+    }
+  }
+}

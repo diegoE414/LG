@@ -1,0 +1,13 @@
+{
+  "tier": "blood",
+  "color": "8A8F3A",
+  "soul": "soulsweapons:accursed_lord_boss",
+  "entities": {
+    "soulsweapons:accursed_lord_boss": {
+      "health": 3200,
+      "armor": 45,
+      "damage": 2.0,
+      "drops": true
+    }
+  }
+}

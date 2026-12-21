@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "minecraft:banners"
+    }
+  ],
+  "result": {
+    "item": "minecraft:white_banner"
+  }
+}

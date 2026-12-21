@@ -1,0 +1,82 @@
+{
+  "roacw:plaguebringer_visor": [
+    {
+      "attribute": "irons_spellbooks:lightning_spell_power",
+      "value": 0.35,
+      "uuid": "791bc4f1-fde7-5dcc-893a-d2ab2da31cd6",
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:spell_power",
+      "value": 0.15,
+      "uuid": "791bc4f1-fde7-5dcc-893a-d2ab2da31cd6",
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.05,
+      "uuid": "791bc4f1-fde7-5dcc-893a-d2ab2da31cd6",
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "roacw:plaguebringer_frame": [
+    {
+      "attribute": "irons_spellbooks:lightning_spell_power",
+      "value": 0.35,
+      "uuid": "b68e4308-1f49-51b5-bf58-10f80f2539b7",
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:spell_power",
+      "value": 0.15,
+      "uuid": "b68e4308-1f49-51b5-bf58-10f80f2539b7",
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.05,
+      "uuid": "b68e4308-1f49-51b5-bf58-10f80f2539b7",
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "roacw:plaguebringer_leggings": [
+    {
+      "attribute": "irons_spellbooks:lightning_spell_power",
+      "value": 0.35,
+      "uuid": "f209f692-8cad-56c9-8e3b-fe2d03df1782",
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:spell_power",
+      "value": 0.15,
+      "uuid": "f209f692-8cad-56c9-8e3b-fe2d03df1782",
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.05,
+      "uuid": "f209f692-8cad-56c9-8e3b-fe2d03df1782",
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+  "roacw:plaguebringer_pistons": [
+    {
+      "attribute": "irons_spellbooks:lightning_spell_power",
+      "value": 0.35,
+      "uuid": "f752fc6c-86ec-5e44-b6f4-496ec864b0b9",
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:spell_power",
+      "value": 0.15,
+      "uuid": "f752fc6c-86ec-5e44-b6f4-496ec864b0b9",
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.05,
+      "uuid": "f752fc6c-86ec-5e44-b6f4-496ec864b0b9",
+      "operation": "MULTIPLY_BASE"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "mythsandlegends:ironshade_helmet": [
+    {
+      "attribute": "irons_spellbooks:ender_spell_power",
+      "value": 0.01,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:eldritch_spell_power",
+      "value": 0.01,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "minecraft:generic.max_health",
+      "value": 2.0,
+      "operation": "ADDITION"
+    }
+  ],
+
+  "mythsandlegends:ironshade_chestplate": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.02,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "irons_spellbooks:spell_power",
+      "value": 0.01,
+      "operation": "MULTIPLY_BASE"
+    }
+  ],
+
+  "mythsandlegends:ironshade_leggings": [
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.01,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:life_steal",
+      "value": 0.01,
+      "operation": "ADDITION"
+    }
+  ],
+
+  "mythsandlegends:ironshade_boots": [
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.01,
+      "operation": "MULTIPLY_BASE"
+    },
+    {
+      "attribute": "attributeslib:dodge_chance",
+      "value": 0.01,
+      "operation": "ADDITION"
+    }
+  ]
+}

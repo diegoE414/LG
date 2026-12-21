@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "NRN",
+    "HCH",
+    "NRN"
+  ],
+  "key": {
+    "N": {
+      "item": "minecraft:netherite_ingot"
+    },
+    "R": {
+      "item": "fallen_traits:rage"
+    },
+    "H": {
+      "item": "linggango_tweaks:hostile_core"
+    },
+    "C": {
+      "item": "l2hostility:chaos_ingot"
+    }
+  },
+  "result": {
+    "item": "fallen_traits:rage_glove"
+  },
+  "show_notification": true
+}

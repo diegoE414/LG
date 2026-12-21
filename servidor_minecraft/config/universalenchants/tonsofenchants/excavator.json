@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 2,
+  "items": [
+    "$minecraft:pickaxe",
+    "industrialforegoing:infinity_drill"
+  ],
+  "incompatible": [
+    "tonsofenchants:tnt_miner"
+  ]
+}

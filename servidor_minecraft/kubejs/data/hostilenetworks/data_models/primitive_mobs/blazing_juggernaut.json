@@ -1,0 +1,25 @@
+{
+  "entity": "primitive_mobs:blazing_juggernaut",
+  "name": "entity.primitive_mobs.blazing_juggernaut",
+  "gui_scale": 1.0,
+  "gui_x_offset": 0.0,
+  "gui_y_offset": 0.0,
+  "gui_z_offset": 0.0,
+  "sim_cost": 512,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "item": "hostilenetworks:nether_prediction"
+  },
+  "fabricator_drops": [
+    {
+      "item": "minecraft:blaze_powder",
+      "count": 16
+    },
+    {
+      "item": "minecraft:blaze_rod",
+      "count": 16
+    }
+  ]
+}

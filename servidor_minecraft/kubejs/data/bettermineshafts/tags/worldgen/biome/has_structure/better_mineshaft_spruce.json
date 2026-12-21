@@ -1,0 +1,16 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "lithoform:ochre_pines",
+      "required": false
+    },
+    {
+      "id": "lithoform:redwood_coast",
+      "required": false
+    },
+    "minecraft:windswept_hills",
+    "minecraft:windswept_gravelly_hills",
+    "minecraft:windswept_forest"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "entity": "goety:conquillager",
+  "name": "entity.goety.conquillager",
+  "gui_scale": 1.0,
+  "gui_x_offset": 0.0,
+  "gui_y_offset": 0.0,
+  "gui_z_offset": 0.0,
+  "sim_cost": 256,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "item": "hostilenetworks:overworld_prediction"
+  },
+  "fabricator_drops": [
+    {
+      "item": "minecraft:emerald",
+      "count": 16
+    },
+    {
+      "item": "minecraft:gold_ingot",
+      "count": 16
+    },
+    {
+      "item": "minecraft:cocoa_beans",
+      "count": 16
+    },
+    {
+      "item": "minecraft:gunpowder",
+      "count": 16
+    }
+  ]
+}

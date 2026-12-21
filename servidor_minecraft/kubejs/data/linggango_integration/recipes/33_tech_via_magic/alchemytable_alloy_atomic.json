@@ -1,0 +1,26 @@
+{
+  "type": "bloodmagic:alchemytable",
+  "input": [
+    {
+      "tag": "mekanism:alloys/reinforced"
+    },
+    {
+      "tag": "forge:dusts/refined_obsidian"
+    },
+    {
+      "tag": "forge:dusts/refined_obsidian"
+    },
+    {
+      "tag": "forge:dusts/refined_obsidian"
+    },
+    {
+      "tag": "forge:dusts/refined_obsidian"
+    }
+  ],
+  "output": {
+    "item": "mekanism:alloy_atomic"
+  },
+  "syphon": 5000,
+  "ticks": 300,
+  "upgradeLevel": 2
+}

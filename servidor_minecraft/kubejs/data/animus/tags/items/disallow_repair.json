@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "bloodmagic:alchemy_flask",
+    "bloodmagic:alchemy_flask_lingering",
+    "bloodmagic:alchemy_flask_throwable"
+  ]
+}

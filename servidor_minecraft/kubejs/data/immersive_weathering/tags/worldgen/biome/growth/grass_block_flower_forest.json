@@ -1,0 +1,18 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:flower_forest",
+    {
+      "id": "lithoform:bluebell_wood",
+      "required": false
+    },
+    {
+      "id": "lithoform:paradise_meadow",
+      "required": false
+    },
+    {
+      "id": "lithoform:blossom_scarp",
+      "required": false
+    }
+  ]
+}

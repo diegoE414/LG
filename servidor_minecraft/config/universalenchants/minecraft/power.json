@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 2,
+  "items": [
+    "$minecraft:bow",
+    "cataclysm:cursed_bow",
+    "cataclysm:wrath_of_the_desert",
+    "biomancy:caustic_gunblade",
+    "biomancy:dev_arm_cannon",
+    "create:potato_cannon",
+    "$minecraft:crossbow"
+  ],
+  "incompatible": [
+    "netherexp:artemis",
+    "celestial_enchantments:arrow_storm",
+    "celestial_enchantments:sharp_arrow",
+    "bowenchants:enhanced_power",
+    "celestial_enchantments:divine_projection"
+  ]
+}

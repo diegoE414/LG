@@ -1,0 +1,485 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "ars_nouveau:alteration_table",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:basic_spell_turret",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:brazier_relay",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:glyph_split",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:redstone_relay",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:relay",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:relay_collector",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:relay_deposit",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:relay_splitter",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:ritual_brazier",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:rotating_spell_turret",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:storage_lectern",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:timer_spell_turret",
+      "required": false
+    },
+    {
+      "id": "bloodmagic:bloodlightsigil",
+      "required": false
+    },
+    {
+      "id": "bloodmagic:icesigil",
+      "required": false
+    },
+    {
+      "id": "bloodmagic:masterritualstone",
+      "required": false
+    },
+    {
+      "id": "bloodmagic:ritualdiviner",
+      "required": false
+    },
+    {
+      "id": "bloodmagic:ritualstone",
+      "required": false
+    },
+    {
+      "id": "bloodmagic:sigilofholding",
+      "required": false
+    },
+    {
+      "id": "bloodmagic:sigilofmagnetism",
+      "required": false
+    },
+    {
+      "id": "enigmaticaddons:explorer_scroll",
+      "required": false
+    },
+    {
+      "id": "enigmaticaddons:hunter_scroll",
+      "required": false
+    },
+    {
+      "id": "enigmaticlegacy:insignia",
+      "required": false
+    },
+    {
+      "id": "enigmaticlegacy:ocean_stone",
+      "required": false
+    },
+    {
+      "id": "goety:brew_bag",
+      "required": false
+    },
+    {
+      "id": "goety:dark_altar_blackstone",
+      "required": false
+    },
+    {
+      "id": "goety:dark_altar_crypt_stone",
+      "required": false
+    },
+    {
+      "id": "goety:dark_altar_deepslate",
+      "required": false
+    },
+    {
+      "id": "goety:dark_altar_prismarine",
+      "required": false
+    },
+    {
+      "id": "goety:dark_altar_stone",
+      "required": false
+    },
+    {
+      "id": "goety:diamond_ravager_armor",
+      "required": false
+    },
+    {
+      "id": "goety:diamond_trampler_armor",
+      "required": false
+    },
+    {
+      "id": "goety:empty_soul_jar",
+      "required": false
+    },
+    {
+      "id": "goety:frost_crown",
+      "required": false
+    },
+    {
+      "id": "goety:gold_ravager_armor",
+      "required": false
+    },
+    {
+      "id": "goety:gold_trampler_armor",
+      "required": false
+    },
+    {
+      "id": "goety:grand_robe",
+      "required": false
+    },
+    {
+      "id": "goety:grand_turban",
+      "required": false
+    },
+    {
+      "id": "goety:haunted_armor_stand",
+      "required": false
+    },
+    {
+      "id": "goety:hook_bell",
+      "required": false
+    },
+    {
+      "id": "goety:iron_ravager_armor",
+      "required": false
+    },
+    {
+      "id": "goety:iron_trampler_armor",
+      "required": false
+    },
+    {
+      "id": "goety:jei_dummy/none",
+      "required": false
+    },
+    {
+      "id": "goety:nameless_cape",
+      "required": false
+    },
+    {
+      "id": "goety:nameless_crown",
+      "required": false
+    },
+    {
+      "id": "goety:necro_cape",
+      "required": false
+    },
+    {
+      "id": "goety:nether_crown",
+      "required": false
+    },
+    {
+      "id": "goety:netherite_ravager_armor",
+      "required": false
+    },
+    {
+      "id": "goety:netherite_trampler_armor",
+      "required": false
+    },
+    {
+      "id": "goety:ominous_decree",
+      "required": false
+    },
+    {
+      "id": "goety:ominous_idol",
+      "required": false
+    },
+    {
+      "id": "goety:ominous_pyre",
+      "required": false
+    },
+    {
+      "id": "goety:order_focus",
+      "required": false
+    },
+    {
+      "id": "goety:pedestal_blackstone",
+      "required": false
+    },
+    {
+      "id": "goety:pedestal_crypt_stone",
+      "required": false
+    },
+    {
+      "id": "goety:pedestal_deepslate",
+      "required": false
+    },
+    {
+      "id": "goety:pedestal_prismarine",
+      "required": false
+    },
+    {
+      "id": "goety:pedestal_stone",
+      "required": false
+    },
+    {
+      "id": "goety:reinforced_redstone_block",
+      "required": false
+    },
+    {
+      "id": "goety:shade_gravestone",
+      "required": false
+    },
+    {
+      "id": "goety:shade_ossuary",
+      "required": false
+    },
+    {
+      "id": "goety:soul_healer",
+      "required": false
+    },
+    {
+      "id": "goety:soul_jar",
+      "required": false
+    },
+    {
+      "id": "goety:troop_focus",
+      "required": false
+    },
+    {
+      "id": "goety:undeath_potion",
+      "required": false
+    },
+    {
+      "id": "goety:unholy_fabric",
+      "required": false
+    },
+    {
+      "id": "goety:void_shard",
+      "required": false
+    },
+    {
+      "id": "goety:wild_crown",
+      "required": false
+    },
+    {
+      "id": "goety:wild_robe",
+      "required": false
+    },
+    {
+      "id": "goety:witch_cauldron",
+      "required": false
+    },
+    {
+      "id": "goety_cataclysm:fabricator",
+      "required": false
+    },
+    {
+      "id": "goety_revelation:dimensional_will",
+      "required": false
+    },
+    {
+      "id": "goety_revelation:puzzle_item",
+      "required": false
+    },
+    {
+      "id": "goetyawaken:ally_pithos",
+      "required": false
+    },
+    {
+      "id": "goetyawaken:ancient_gong",
+      "required": false
+    },
+    {
+      "id": "goetyawaken:catacombs_reliquary",
+      "required": false
+    },
+    {
+      "id": "goetyawaken:creeper_focus",
+      "required": false
+    },
+    {
+      "id": "goetyawaken:death_cap_mushroom",
+      "required": false
+    },
+    {
+      "id": "goetyawaken:fake_appointment",
+      "required": false
+    },
+    {
+      "id": "goetyawaken:ghost_havoc_focus",
+      "required": false
+    },
+    {
+      "id": "goetyawaken:gold_grimoire",
+      "required": false
+    },
+    {
+      "id": "goetyawaken:infestation_focus",
+      "required": false
+    },
+    {
+      "id": "goetyawaken:killer_focus",
+      "required": false
+    },
+    {
+      "id": "goetyawaken:mushroom_coated_alloy_block",
+      "required": false
+    },
+    {
+      "id": "goetyawaken:mushroom_missile_focus",
+      "required": false
+    },
+    {
+      "id": "goetyawaken:rock_launch_focus",
+      "required": false
+    },
+    {
+      "id": "goetyawaken:scatter_bomb_focus",
+      "required": false
+    },
+    {
+      "id": "goetyawaken:sculk_spore",
+      "required": false
+    },
+    {
+      "id": "goetyawaken:seismic_focus",
+      "required": false
+    },
+    {
+      "id": "goetyawaken:superaggregated_mycelial_circuit",
+      "required": false
+    },
+    {
+      "id": "goetyawaken:swelling_pendant",
+      "required": false
+    },
+    {
+      "id": "goetyawaken:torment_focus",
+      "required": false
+    },
+    {
+      "id": "goetyawaken:wololo_focus",
+      "required": false
+    },
+    {
+      "id": "hexerei:broom_whistle",
+      "required": false
+    },
+    {
+      "id": "hexerei:willow_broom",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:arcane_anvil",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:gold_spell_book",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:rare_ink",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:rotten_spell_book",
+      "required": false
+    },
+    {
+      "id": "linggango_tweaks:apothecarist_focus",
+      "required": false
+    },
+    {
+      "id": "linggango_tweaks:cryomancer_focus",
+      "required": false
+    },
+    {
+      "id": "linggango_tweaks:cultist_focus",
+      "required": false
+    },
+    {
+      "id": "linggango_tweaks:fading_shard_of_compressed_mana",
+      "required": false
+    },
+    {
+      "id": "linggango_tweaks:mana_regeneration_crystal",
+      "required": false
+    },
+    {
+      "id": "linggango_tweaks:necromancer_focus",
+      "required": false
+    },
+    {
+      "id": "linggango_tweaks:priest_focus",
+      "required": false
+    },
+    {
+      "id": "linggango_tweaks:pyromancer_focus",
+      "required": false
+    },
+    {
+      "id": "mahoutsukai:scroll_borrowed_authority",
+      "required": false
+    },
+    {
+      "id": "mahoutsukai:scroll_cup_of_heaven",
+      "required": false
+    },
+    {
+      "id": "mahoutsukai:scroll_damage_replication",
+      "required": false
+    },
+    {
+      "id": "mahoutsukai:scroll_mystic_staff",
+      "required": false
+    },
+    {
+      "id": "mahoutsukai:scroll_rho_aias",
+      "required": false
+    },
+    {
+      "id": "mahoutsukai:scroll_spatial_disorientation",
+      "required": false
+    },
+    {
+      "id": "mahoutsukai:spatial_disorientation_staff",
+      "required": false
+    },
+    {
+      "id": "naturesaura:animal_container",
+      "required": false
+    },
+    {
+      "id": "naturesaura:flower_generator",
+      "required": false
+    },
+    {
+      "id": "naturesaura:grated_chute",
+      "required": false
+    },
+    {
+      "id": "naturesaura:item_distributor",
+      "required": false
+    },
+    {
+      "id": "naturesaura:moss_generator",
+      "required": false
+    },
+    {
+      "id": "naturesaura:oak_generator",
+      "required": false
+    }
+  ]
+}

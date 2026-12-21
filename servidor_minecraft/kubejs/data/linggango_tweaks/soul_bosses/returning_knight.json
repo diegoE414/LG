@@ -1,0 +1,13 @@
+{
+  "tier": "netherite",
+  "color": "B8C4E8",
+  "soul": "soulsweapons:returning_knight",
+  "entities": {
+    "soulsweapons:returning_knight": {
+      "health": 1300,
+      "armor": 28,
+      "damage": 1.333,
+      "drops": true
+    }
+  }
+}

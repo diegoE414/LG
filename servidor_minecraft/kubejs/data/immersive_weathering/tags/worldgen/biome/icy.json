@@ -1,0 +1,61 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "lithoform:moraine_taiga",
+      "required": false
+    },
+    {
+      "id": "lithoform:aspen_grove",
+      "required": false
+    },
+    {
+      "id": "lithoform:patterned_tundra",
+      "required": false
+    },
+    {
+      "id": "lithoform:old_growth_taiga",
+      "required": false
+    },
+    {
+      "id": "lithoform:rime_caves",
+      "required": false
+    },
+    {
+      "id": "lithoform:frost_blossom",
+      "required": false
+    },
+    {
+      "id": "lithoform:fir_colonnade",
+      "required": false
+    },
+    {
+      "id": "lithoform:glacier_spires",
+      "required": false
+    },
+    {
+      "id": "lithoform:crag_peaks",
+      "required": false
+    },
+    {
+      "id": "lithoform:rime_barrens",
+      "required": false
+    },
+    {
+      "id": "lithoform:larch_tundra",
+      "required": false
+    },
+    {
+      "id": "lithoform:rust_terraces",
+      "required": false
+    },
+    {
+      "id": "lithoform:ice_hummocks",
+      "required": false
+    },
+    {
+      "id": "lithoform:ghost_pines",
+      "required": false
+    }
+  ]
+}
